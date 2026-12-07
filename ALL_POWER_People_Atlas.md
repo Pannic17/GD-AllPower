@@ -14,11 +14,11 @@
 
 Simone是非裔美国跨性别女性，1963年21岁，已经完成社会性别转换。她最初依靠街头经验、人情和反应速度保护自己与身边的人。对她而言，安全首先是一件具体的事情：妹妹能否走进校门、朋友能否回家、一间住所能否继续开门。
 
-O’Connor是早年的街头伙伴，Leon是童年好友，Vivian则始终拥有独立于姐姐的判断。Simone进入Bellandi关系网络后，学会在地方政治、地下生意与私人承诺之间周旋；这些能力后来被带进组织，也不断受到公共责任的检验。
+O'Connor是早年的街头伙伴，Leon是童年好友，Vivian则始终拥有独立于姐姐的判断。Simone进入Bellandi关系网络后，学会在地方政治、地下生意与私人承诺之间周旋；这些能力后来被带进组织，也不断受到公共责任的检验。
 
 成为行动事务部长之后，她在四位领导人的不同路线之间推动实际工作。早餐、医疗、住房与灾后救援让她逐渐发现：亲自替人解决问题，与建立让居民共同决定的制度，并不是同一件事。她推动建设，但不取代Trey的最高精神领袖位置。
 
-Franklin之死与O’Connor的曝光把政治迫害带入最亲密的信任关系。她可以决定怎样处理证据与背叛者，却不能撤销已经发生的损失；也不能为了党内利益替Vivian决定医学调查的边界。
+Franklin之死与O'Connor的曝光把政治迫害带入最亲密的信任关系。她可以决定怎样处理证据与背叛者，却不能撤销已经发生的损失；也不能为了党内利益替Vivian决定医学调查的边界。
 
 最后革命由她与再次接管的Robert共同主持。统一组织在所有路线结束，她在所有路线必然存活。逃亡、服刑、特赦、独立生活或进入Bellandi网络是不同处境与身份的候选组合，不是同时发生的唯一人生。
 
@@ -99,7 +99,7 @@ Franklin相信，一个组织是否属于人民，可以从它怎样分配食物
 
 Blackwood毁坏后，他把救援推进为跨社区的联盟建设，与José、Walter等独立组织者协作。联盟不是由他单方面授予其他群体位置，而是承认不同社区可以带着自己的利益共同谈判。
 
-M34的遇害摧毁了一个具体的人和一套正在形成的信任。O’Connor的背叛直到M52才获得确认；后来的证据可以揭露责任，却不能让Franklin回来。
+M34的遇害摧毁了一个具体的人和一套正在形成的信任。O'Connor的背叛直到M52才获得确认；后来的证据可以揭露责任，却不能让Franklin回来。
 
 **动机：** 把公共资源和政治发言权交到居民手中。
 
@@ -131,13 +131,13 @@ M45中，归来的Trey将他驱逐。终章中他可能哀悼旧友，但哀悼�
 
 **历史人物参照：** Eldridge Cleaver
 
-### William O’Connor / C06
+### William O'Connor / C06
 
 **游戏职务：** Chief of Security，安全事务主管
 
 **人物主题：** 一个共同生活过的背叛者
 
-O’Connor首先以街头伙伴进入Simone的生活。他熟悉街区的规矩，也知道怎样让紧张的场面重新变成朋友之间的玩笑。组织成立后，这种熟人网络和实用判断让他进入安全工作；他不是一个从第一幕起就写在脸上的敌人。
+O'Connor首先以街头伙伴进入Simone的生活。他熟悉街区的规矩，也知道怎样让紧张的场面重新变成朋友之间的玩笑。组织成立后，这种熟人网络和实用判断让他进入安全工作；他不是一个从第一幕起就写在脸上的敌人。
 
 M05中的被捕与获释埋下线索，但当时的Simone与玩家都不掌握完整证据。他的秘密身份是FBI有偿线人，直接联系人是Raymond Mitchell；这条联络线与PLP内部的安全职务属于两套不同关系。
 
@@ -151,7 +151,7 @@ M53应当是有情感重量的对峙。他可以作证、受审、离城或拒�
 
 **关联任务：** M03、M05、M10、M13、M20、M34、M35、M36、M38、M52、M53
 
-**历史人物参照：** William O’Neal
+**历史人物参照：** William O'Neal
 
 ### Daniel Hollis / C07
 
@@ -505,7 +505,7 @@ M33中的联盟并不抹平不同社区的经历。信任需要具体合作，�
 
 Anthony Sr.把地方政治理解为长期积累的关系：谁会接电话、谁记得一项帮助、谁能协调看似互不相干的机构。这使他成为Simone早期认识城市权力的重要入口。
 
-家族可以与社区建设合作，也会维护自己的政治资源。它不是统一反派阵营；Bellandi家族的地下交易与腐败属于虚构，不应转嫁给D’Alesandro家族。
+家族可以与社区建设合作，也会维护自己的政治资源。它不是统一反派阵营；Bellandi家族的地下交易与腐败属于虚构，不应转嫁给D'Alesandro家族。
 
 **动机：** 维持地方政治网络的延续。
 
@@ -513,7 +513,7 @@ Anthony Sr.把地方政治理解为长期积累的关系：谁会接电话、谁
 
 **关联任务：** M04、M21、E06
 
-**历史人物参照：** Thomas D’Alesandro Jr.
+**历史人物参照：** Thomas D'Alesandro Jr.
 
 ### Anthony Bellandi Jr. / C49
 
@@ -531,7 +531,7 @@ M21中，Simone与他维持有限市政合作。联盟与改革的结果取决�
 
 **关联任务：** M21、M32、E06
 
-**历史人物参照：** Thomas D’Alesandro III
+**历史人物参照：** Thomas D'Alesandro III
 
 ### Elizabeth Bellandi / C50
 
@@ -589,7 +589,7 @@ Frank往来于港口商业与工会关系之间。一次运输安排、一次劳
 
 ## FBI
 
-联邦调查局局长、地方负责人及特别探员。O’Connor在党内保留公开职务，秘密线人关系在关系页单独呈现。
+联邦调查局局长、地方负责人及特别探员。O'Connor在党内保留公开职务，秘密线人关系在关系页单独呈现。
 
 ### J. Edward Harwood / C29
 
@@ -635,7 +635,7 @@ Hale最初通过对犯罪网络的调查进入Simone的生活。他的克制与�
 
 **人物主题：** 把背叛变成一项日常联络
 
-Mitchell是O’Connor的直接联系人。他把接触安排、信息交换与压力管理变成看似例行的工作，使跨越私人信任的行为进入制度化流程。
+Mitchell是O'Connor的直接联系人。他把接触安排、信息交换与压力管理变成看似例行的工作，使跨越私人信任的行为进入制度化流程。
 
 M52至M53的证据使这种流程重新显露为具体选择与责任。调查可以追问他如何管理线人，但游戏事实不能直接作为历史Roy Mitchell犯罪责任的证明。
 
@@ -1071,7 +1071,7 @@ Rosenfeld以贷款、信用与土地投资影响城市变化。他不必直接�
 |---|---|---|---|
 | Simone Carter | 姐妹 | Vivian Carter | 家庭与公共卫生线交汇；Vivian保有调查自主权。 |
 | Simone Carter | 童年好友 | Leon Brooks | 战争经历最终连接老兵运动与社区联盟。 |
-| Simone Carter | 信任与背叛 | William O’Connor | 从街头伙伴到安全主管，M52揭露线人身份。 |
+| Simone Carter | 信任与背叛 | William O'Connor | 从街头伙伴到安全主管，M52揭露线人身份。 |
 | Trey Maxwell | 联合创始人与路线分歧 | Robert Shaw | 两次权力接替，Two Lines失败不抹去共同责任。 |
 | Trey Maxwell | 共同体与群众基础 | Franklin Humphrey | 黄金时代合作；Franklin掌握社区财政与联盟。 |
 | Trey Maxwell | 合作至驱逐 | Ed Crawford | 犯罪经济与共同体路线分歧，在M45公开决裂。 |
@@ -1080,8 +1080,8 @@ Rosenfeld以贷款、信用与土地投资影响城市变化。他不必直接�
 | Simone Carter | 行动与最后的领导 | Robert Shaw | 终章主持革命，M60结束组织，E01送别。 |
 | Simone Carter | 共同建设Blackwood | Franklin Humphrey | 早餐、医疗、合作经济与彩虹联盟的执行伙伴。 |
 | Simone Carter | 独立政治盟友 | Audrey Dawson | 妇女解放、性少数平等、司法权利与制度约束。 |
-| William O’Connor | 渗透与遇害关联 | Franklin Humphrey | M34的背叛在M52才被确认，具体执行细节待写。 |
-| Raymond Mitchell | 线人与直接联系人 | William O’Connor | FBI线人管理关系；不等同PLP内部命令链。 |
+| William O'Connor | 渗透与遇害关联 | Franklin Humphrey | M34的背叛在M52才被确认，具体执行细节待写。 |
+| Raymond Mitchell | 线人与直接联系人 | William O'Connor | FBI线人管理关系；不等同PLP内部命令链。 |
 | Richard Hale | 办事处与特别探员 | Raymond Mitchell | Black Winter地方执行与联络。 |
 | J. Edward Harwood | 联邦上级与地方执行 | Richard Hale | 联邦支持不使州政府与军队成为FBI下属。 |
 | Richard Hale | 后期掩盖中的利益合作 | Dr. John Caldwell | 公共卫生调查引发政治丑闻后建立交集。 |
@@ -1130,11 +1130,11 @@ Rosenfeld以贷款、信用与土地投资影响城市变化。他不必直接�
 
 - [美国国家档案馆：Cleaver](https://www.archives.gov/research/african-americans/individuals/eldridge-cleaver)
 
-### 威廉·奥尼尔 / William O’Neal
+### 威廉·奥尼尔 / William O'Neal
 
 被FBI用于渗透伊利诺伊州黑豹党的线人，其活动与Fred Hampton遭突袭的历史密切相关。
 
-**改编边界：** O’Connor与Simone的街头友谊、M52揭露时点及候选结局属于游戏。
+**改编边界：** O'Connor与Simone的街头友谊、M52揭露时点及候选结局属于游戏。
 
 - [美国国家档案馆：Hampton与线人背景](https://www.archives.gov/research/african-americans/individuals/fred-hampton)
 
@@ -1309,7 +1309,7 @@ Young Patriots Organization的组织者及field secretary，参与白人工人�
 
 ### 罗伊·米切尔 / Roy Mitchell
 
-FBI芝加哥办事处探员，曾是线人William O’Neal的联络与管理人员。
+FBI芝加哥办事处探员，曾是线人William O'Neal的联络与管理人员。
 
 **改编边界：** Raymond Mitchell的具体指令、责任与结局属于游戏，需要独立情节证据。
 
@@ -1387,15 +1387,15 @@ FBI芝加哥办事处探员，曾是线人William O’Neal的联络与管理人�
 
 - [美国国会记录：1972年转载报道](https://www.congress.gov/92/crecb/1972/08/01/GPO-CRECB-1972-pt20-5-2.pdf)
 
-### 托马斯·达历山德罗二世 / Thomas D’Alesandro Jr.
+### 托马斯·达历山德罗二世 / Thomas D'Alesandro Jr.
 
 曾任巴尔的摩市长与美国众议员，其地方政治活动的档案由巴尔的摩大学收藏。
 
 **改编边界：** Bellandi的腐败、地下交易与犯罪网络完全属于虚构，不指控真实家族。
 
-- [巴尔的摩大学：D’Alesandro档案](https://archivesspace.ubalt.edu/repositories/2/resources/34)
+- [巴尔的摩大学：D'Alesandro档案](https://archivesspace.ubalt.edu/repositories/2/resources/34)
 
-### 托马斯·达历山德罗三世 / Thomas D’Alesandro III
+### 托马斯·达历山德罗三世 / Thomas D'Alesandro III
 
 律师与地方政治人物，1967—1971年担任巴尔的摩市长。
 
@@ -1405,7 +1405,7 @@ FBI芝加哥办事处探员，曾是线人William O’Neal的联络与管理人�
 
 ### 南希·佩洛西 / Nancy Pelosi
 
-美国政治人物，出生于巴尔的摩的D’Alesandro家族，后在加州发展政治生涯并担任众议院议长。
+美国政治人物，出生于巴尔的摩的D'Alesandro家族，后在加州发展政治生涯并担任众议院议长。
 
 **改编边界：** Elizabeth的1960年代地方活动、政商网络和E06关系属于虚构，不能当作真实Pelosi经历。
 
