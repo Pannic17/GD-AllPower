@@ -86,3 +86,9 @@ Pages从`gh-pages`分支根目录发布，`main`保存源码。默认部署前�
 - [模拟城市地图](https://pannic17.github.io/GD-AllPower/#/map)：生成式城市底图，叠加可点击地区、设施筛选、年代标注和缩放；可切换结构示意图。
 
 城市源数据维护于`content/city.json`；模拟地图原图为`public/maps/new-carthage-atlas.png`；生成提示词和资产说明见`docs/assets/New_Carthage_Map_Prompt.md`。本次使用内置图像生成工具，未使用API脚本。`docs/City_Atlas.md`及网站下载副本由构建器生成。新地理方位、区域边界和设施落点为规划草案，页面区分明确地点与主题关联，不改变原版剧情定案或历史映射。
+
+## 场景概念图与图像叙事
+
+城市首页、地区目录与八个地区页采用大幅首屏、倾斜明信片、错落图片卡片与短标题编排。参考GTA VI官网的地区展示节奏，保留ALL POWER的复古工业城市背景和A—L导航。九张图片均为内置图像生成工具制作的原创概念，位于`public/concepts/`，提示词与来源说明见`docs/CONCEPT_ART_PROMPTS.md`。不使用Rockstar截图或角色素材。
+
+点击场景图片可进入画廊，支持上一张／下一张、左右方向键、Escape关闭；下方图片延迟加载。图中人物为环境角色，不是核心角色造型定案。Blackwood图表现1969年毁坏之前的社区繁荣；新增场景图不改变现有任务、年代分流或人物固定设定。

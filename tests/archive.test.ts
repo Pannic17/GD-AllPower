@@ -6,6 +6,7 @@ import { createArchiveRouter } from "../src/router";
 import { archive, chapters, chapterPath } from "../src/data/archive";
 import { legacyPages, normalizeLegacyHash } from "../src/router/legacy";
 import { city } from "../src/data/city";
+import { useConceptGallery } from "../src/composables/useConceptGallery";
 
 let wrapper: VueWrapper | undefined;
 beforeAll(() => {
@@ -19,6 +20,7 @@ beforeAll(() => {
   };
 });
 afterEach(() => {
+  useConceptGallery().close();
   wrapper?.unmount();
   wrapper = undefined;
 });
@@ -35,6 +37,45 @@ async function open(path: string) {
 }
 
 describe("archive navigation and content", () => {
+  it("opens concept art, changes slides with the keyboard and closes accessibly", async () => {
+    const { app, router } = await open("/city");
+    await app
+      .find('button[aria-label="放大概念图：新迦太基城市全景"]')
+      .trigger("click");
+    await flushPromises();
+    const gallery = app.find("dialog.concept-lightbox");
+    expect(gallery.attributes()).toHaveProperty("open");
+    expect(gallery.find("img").attributes("src")).toContain("new-carthage.png");
+    await gallery.trigger("keydown", { key: "ArrowRight" });
+    await flushPromises();
+    expect(gallery.find("img").attributes("src")).toContain("west-end.png");
+    expect(router.currentRoute.value.path).toBe("/city");
+    await gallery.find('button[aria-label="关闭概念图"]').trigger("click");
+    await flushPromises();
+    expect(gallery.attributes("open")).toBeUndefined();
+  });
+  it("updates district art when switching profiles and closes the gallery on route change", async () => {
+    const { app, router } = await open("/districts/blackwood");
+    expect(app.find(".place-hero-image").attributes("src")).toContain(
+      "blackwood.png",
+    );
+    await app.find(".next-place").trigger("click");
+    await vi.waitFor(() =>
+      expect(router.currentRoute.value.path).toBe("/districts/velvet"),
+    );
+    await flushPromises();
+    expect(app.find(".place-hero-image").attributes("src")).toContain(
+      "velvet.png",
+    );
+    await app
+      .find('button[aria-label="放大概念图：天鹅绒区"]')
+      .trigger("click");
+    await flushPromises();
+    expect(app.find(".concept-lightbox").attributes()).toHaveProperty("open");
+    await router.push("/missions");
+    await flushPromises();
+    expect(app.find(".concept-lightbox").attributes("open")).toBeUndefined();
+  });
   it("resolves city routes and rejects nonexistent district profiles", async () => {
     const router = createArchiveRouter(createMemoryHistory());
     for (const path of [

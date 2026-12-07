@@ -5,6 +5,7 @@ import { normalizeLegacyHash } from "./router/legacy";
 import "./styles/archive.css";
 import "./styles/app.css";
 import "./styles/city.css";
+import "./styles/places.css";
 
 const legacyPath = normalizeLegacyHash(location.hash);
 if (legacyPath)

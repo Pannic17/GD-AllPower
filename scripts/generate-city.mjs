@@ -5,6 +5,37 @@ export async function generateCity(root, narrative, rightsNotice) {
   const city = JSON.parse(
     await readFile(path.join(root, "content/city.json"), "utf8"),
   );
+  const arts = [city.art, ...city.districts.map((d) => d.art)];
+  const artIds = new Set();
+  const artPaths = new Set();
+  for (const art of arts) {
+    if (
+      !art ||
+      !art.id ||
+      !art.alt ||
+      !art.caption ||
+      !art.title ||
+      !art.year ||
+      artIds.has(art.id) ||
+      artPaths.has(art.src)
+    )
+      throw new Error("Missing or duplicate city concept art");
+    const publicRoot = path.resolve(root, "public");
+    const file = path.resolve(publicRoot, art.src);
+    if (
+      !file.startsWith(publicRoot + path.sep) ||
+      !art.src.startsWith("concepts/")
+    )
+      throw new Error(`Invalid concept asset path: ${art.src}`);
+    const bytes = await readFile(file);
+    if (
+      bytes.length < 1024 ||
+      bytes.subarray(0, 8).toString("hex") !== "89504e470d0a1a0a"
+    )
+      throw new Error(`Invalid concept PNG: ${art.src}`);
+    artIds.add(art.id);
+    artPaths.add(art.src);
+  }
   const ids = new Set(),
     slugs = new Set(),
     places = new Set();
@@ -119,9 +150,22 @@ export async function generateCity(root, narrative, rightsNotice) {
     "## 地图阅读说明\n\n" +
     city.mapGuide.map((g) => `### ${g.title}\n\n${g.text}`).join("\n\n") +
     "\n";
+  md +=
+    "\n## 原创场景概念图\n\n以下为生成式虚构场景概念，不是历史照片或核心人物正式造型。Blackwood图表现1969年毁坏之前的繁荣。\n\n" +
+    arts
+      .map(
+        (art) =>
+          `- **${art.title}**（${art.year}）：${art.caption}。资产：${art.src}。`,
+      )
+      .join("\n") +
+    "\n";
   await mkdir(path.join(root, "docs"), { recursive: true });
   await mkdir(path.join(root, "public"), { recursive: true });
   await writeFile(path.join(root, "docs/City_Atlas.md"), md);
   await writeFile(path.join(root, "public/ALL_POWER_City_Atlas.md"), md);
-  return { districts: ids.size, landmarks: places.size };
+  return {
+    districts: ids.size,
+    landmarks: places.size,
+    conceptImages: artIds.size,
+  };
 }

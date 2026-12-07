@@ -65,3 +65,9 @@ GitHub Pages没有应用路由回退规则，因此采用Hash路由：
 `content/city.json`保存城市文案、八个地区、六个年代、十五个设施节点与逐条地点证据。`scripts/generate-city.mjs`检查角色／故事线／任务引用、地图坐标与状态，并生成`docs/City_Atlas.md`和可下载副本。地图原图随`public/maps`发布，采用内置图像生成结果，说明及提示词位于`docs/assets`。
 
 路由为`/city`、`/districts`、`/districts/:slug`及`/map`。地图的`district`、`era`、`layer`、`category`查询参数支持刷新恢复。地图组件使用SVG叠加原图，地区和设施同时提供鼠标、触摸与键盘入口，名称列表可替代图形操作。原图为综合空间草案，年代切换仅改变地区状态标注，不把互斥终章合为一条固定城市历史。
+
+## 介绍页视觉与概念画廊
+
+`content/city.json`中的`art`记录图片路径、替代文本、年代及说明；各地区的`accent`定义点缀色。`PlaceHero.vue`提供大幅首屏，`ConceptImage.vue`提供可放大的明信片图片，`ConceptLightbox.vue`与`useConceptGallery.ts`管理九张图的键盘切换与关闭。路由切换会关闭画廊，缩略图片使用延迟加载。`styles/places.css`仅作用于城市与地区介绍，不改变任务档案和地图的阅读样式。
+
+构建器验证图片路径、唯一ID和PNG文件签名，并在城市图志中列出九张图的元数据。提示词见`docs/CONCEPT_ART_PROMPTS.md`；素材位于`public/concepts/`，必须随Pages发布。维护新图片时同步修改替代文本与概念场景年代，避免将图片氛围当作任务发生日期或人物造型定案。

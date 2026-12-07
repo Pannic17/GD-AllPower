@@ -4,6 +4,7 @@ import { normalize } from "./archive";
 
 // The content generator validates IDs, coordinate shapes and enum values before build.
 export const city = raw as unknown as CityData;
+export const conceptGallery = [city.art, ...city.districts.map((d) => d.art)];
 export const districtBySlug = (slug: string) =>
   city.districts.find((d) => d.slug === slug);
 export const districtById = (id: string) =>

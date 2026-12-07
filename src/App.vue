@@ -2,6 +2,7 @@
 import { RouterLink, RouterView, useRoute } from "vue-router";
 import { chapters, chapterPath, chapterNumber, assetUrl } from "./data/archive";
 import DetailDialog from "./components/DetailDialog.vue";
+import ConceptLightbox from "./components/ConceptLightbox.vue";
 const route = useRoute();
 const navigation = [
   ["/city", "城市介绍", "A"],
@@ -71,7 +72,13 @@ function active(path: string) {
       >
     </div>
   </aside>
-  <div class="workspace">
+  <div
+    class="workspace"
+    :class="{
+      'place-editorial':
+        route.path === '/city' || route.path.startsWith('/districts'),
+    }"
+  >
     <header class="topbar">
       <span>叙事研究档案 / NARRATIVE ARCHIVE</span
       ><span>V5.0 <b>1963—1972</b></span>
@@ -86,4 +93,5 @@ function active(path: string) {
     </footer>
   </div>
   <DetailDialog />
+  <ConceptLightbox />
 </template>

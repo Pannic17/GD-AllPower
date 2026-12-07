@@ -1,4 +1,12 @@
 export type PlaceEvidence = "explicit" | "thematic";
+export interface ConceptArt {
+  id: string;
+  src: string;
+  title: string;
+  alt: string;
+  caption: string;
+  year: string;
+}
 export interface PlaceMission {
   missionId: string;
   kind: PlaceEvidence;
@@ -11,6 +19,8 @@ export interface CityEra {
   summary: string;
 }
 export interface District {
+  art: ConceptArt;
+  accent: string;
   id: string;
   slug: string;
   name: string;
@@ -47,6 +57,7 @@ export interface Landmark {
   missionIds: string[];
 }
 export interface CityData {
+  art: ConceptArt;
   name: string;
   english: string;
   subtitle: string;
