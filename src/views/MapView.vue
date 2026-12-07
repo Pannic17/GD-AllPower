@@ -71,7 +71,7 @@ function resetZoom() {
       />
       <div class="map-masthead-shade" />
       <div class="map-masthead-copy">
-        <p class="place-kicker">C / EXPLORE THE PEOPLE’S STREETS</p>
+        <p class="place-kicker">C / EXPLORE THE PEOPLE'S STREETS</p>
         <h1>NEW CARTHAGE<br /><em>ATLAS.</em><span>把故事放回城市</span></h1>
         <p>
           沿着街道，读懂一座城。<br />在地区、人物与共同生活之间，找到故事的坐标。

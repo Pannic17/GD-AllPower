@@ -38,7 +38,7 @@ function active(path: string) {
   <aside class="sidebar">
     <RouterLink class="brand" to="/chapters"
       ><span>ALL<br />POWER<span class="brand-dot">.</span></span
-      ><small>THE PEOPLE’S STREETS</small></RouterLink
+      ><small>THE PEOPLE'S STREETS</small></RouterLink
     >
     <div class="edition">美国篇 <span>VOL. 05 / 1963—1972</span></div>
     <nav id="nav" aria-label="主要栏目">

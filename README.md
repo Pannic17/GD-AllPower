@@ -115,4 +115,4 @@ Pages从`gh-pages`分支根目录发布，`main`保存源码。默认部署前�
 
 人物目录以Simone Carter的独立首屏开场，搭配专属便装肖像及街头、社区工作和私人时间三张场景图。她不在下方党内人物中重复出现；搜索和群体筛选仍覆盖全部54人。其他分组依次为黑豹党、家庭与亲友、社会与关联组织、Bellandi家族、FBI、州政府与地方司法、联邦政府、公共卫生及资本。
 
-content/simone.json维护主角展示文案及四张图；图片和提示词见docs/assets/Simone_Character_Art_Prompts.md。FBI从联邦政府中拆出为独立阅读分组，O’Connor仍保留党内公开身份。
+content/simone.json维护主角展示文案及四张图；图片和提示词见docs/assets/Simone_Character_Art_Prompts.md。FBI从联邦政府中拆出为独立阅读分组，O'Connor仍保留党内公开身份。

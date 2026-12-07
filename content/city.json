@@ -91,7 +91,7 @@
       "english": "West End",
       "naming": "existing",
       "tagline": "私人忠诚起步的街道",
-      "summary": "Simone早期谋生与组织街头关系的地区，也是O’Connor以朋友身份进入她生活的起点。",
+      "summary": "Simone早期谋生与组织街头关系的地区，也是O'Connor以朋友身份进入她生活的起点。",
       "atmosphere": "夜总会后门、临街商铺、楼顶与修车空间构成这里的视觉基调。这里首先是有人工作、照顾家人和互相借钱的居住地，不能只被写成犯罪标签。",
       "dailyLife": "一份夜班工作、一辆需要修好的车和一笔拖欠房租，都能决定一个人的下一步。Simone熟悉这些关系，却在Vivian的校门事件后意识到，熟人网络无法解决所有制度问题。",
       "conflict": "私人保护能迅速处理纠纷，也会让帮助依附于个人权威。组织成立后，西区分部需要回答：居民是否能在不效忠任何个人的情况下获得服务？",
@@ -146,7 +146,7 @@
         "streets": {
           "condition": "ordinary",
           "title": "关系与生计",
-          "text": "Simone以私人关系处理纠纷，与O’Connor形成伙伴关系。"
+          "text": "Simone以私人关系处理纠纷，与O'Connor形成伙伴关系。"
         },
         "golden": {
           "condition": "building",
@@ -303,7 +303,7 @@
         {
           "missionId": "M03",
           "kind": "explicit",
-          "note": "Simone与O’Connor在Velvet District吃饭并接触互助网络。"
+          "note": "Simone与O'Connor在Velvet District吃饭并接触互助网络。"
         },
         {
           "missionId": "M09",

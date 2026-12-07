@@ -39,5 +39,5 @@ export const assetUrl = (path: string) => `${import.meta.env.BASE_URL}${path}`;
 export const normalize = (value: string) =>
   value
     .toLocaleLowerCase()
-    .replace(/[’‘']/g, "")
+    .replace(/[\u2019\u2018']/g, "")
     .replace(/oconner/g, "oconnor");

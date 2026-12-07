@@ -55,9 +55,9 @@
     {
       "id": "HP05",
       "nameZh": "威廉·奥尼尔",
-      "name": "William O’Neal",
+      "name": "William O'Neal",
       "summary": "被FBI用于渗透伊利诺伊州黑豹党的线人，其活动与Fred Hampton遭突袭的历史密切相关。",
-      "boundary": "O’Connor与Simone的街头友谊、M52揭露时点及候选结局属于游戏。",
+      "boundary": "O'Connor与Simone的街头友谊、M52揭露时点及候选结局属于游戏。",
       "sources": [
         {
           "title": "美国国家档案馆：Hampton与线人背景",
@@ -346,7 +346,7 @@
       "id": "HP27",
       "nameZh": "罗伊·米切尔",
       "name": "Roy Mitchell",
-      "summary": "FBI芝加哥办事处探员，曾是线人William O’Neal的联络与管理人员。",
+      "summary": "FBI芝加哥办事处探员，曾是线人William O'Neal的联络与管理人员。",
       "boundary": "Raymond Mitchell的具体指令、责任与结局属于游戏，需要独立情节证据。",
       "sources": [
         {
@@ -475,12 +475,12 @@
     {
       "id": "HP37",
       "nameZh": "托马斯·达历山德罗二世",
-      "name": "Thomas D’Alesandro Jr.",
+      "name": "Thomas D'Alesandro Jr.",
       "summary": "曾任巴尔的摩市长与美国众议员，其地方政治活动的档案由巴尔的摩大学收藏。",
       "boundary": "Bellandi的腐败、地下交易与犯罪网络完全属于虚构，不指控真实家族。",
       "sources": [
         {
-          "title": "巴尔的摩大学：D’Alesandro档案",
+          "title": "巴尔的摩大学：D'Alesandro档案",
           "url": "https://archivesspace.ubalt.edu/repositories/2/resources/34"
         }
       ]
@@ -488,7 +488,7 @@
     {
       "id": "HP38",
       "nameZh": "托马斯·达历山德罗三世",
-      "name": "Thomas D’Alesandro III",
+      "name": "Thomas D'Alesandro III",
       "summary": "律师与地方政治人物，1967—1971年担任巴尔的摩市长。",
       "boundary": "Anthony Jr.的新迦太基治理、家族利益与地下关系为虚构。",
       "sources": [
@@ -502,7 +502,7 @@
       "id": "HP39",
       "nameZh": "南希·佩洛西",
       "name": "Nancy Pelosi",
-      "summary": "美国政治人物，出生于巴尔的摩的D’Alesandro家族，后在加州发展政治生涯并担任众议院议长。",
+      "summary": "美国政治人物，出生于巴尔的摩的D'Alesandro家族，后在加州发展政治生涯并担任众议院议长。",
       "boundary": "Elizabeth的1960年代地方活动、政商网络和E06关系属于虚构，不能当作真实Pelosi经历。",
       "sources": [
         {

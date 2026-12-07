@@ -10,7 +10,7 @@ import ConceptImage from "../components/ConceptImage.vue";
   <div class="place-page city-editorial">
     <PlaceHero
       :art="city.art"
-      eyebrow="A / WELCOME TO THE PEOPLE’S STREETS"
+      eyebrow="A / WELCOME TO THE PEOPLE'S STREETS"
       :title="city.name"
       :english="city.english"
       intro="一座城市，许多种生活。1963—1972。"

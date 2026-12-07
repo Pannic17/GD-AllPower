@@ -7,7 +7,7 @@ import ArchiveStats from "../components/ArchiveStats.vue";
   <SectionHeading
     eyebrow="THE STORY / 美国篇 V5.0"
     title="一座城市，一场革命"
-    english="The People’s Streets"
+    english="The People's Streets"
     number="02"
     intro="1963—1972 · New Carthage / 新迦太基"
   /><ArchiveStats />

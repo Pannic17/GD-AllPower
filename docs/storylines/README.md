@@ -4,7 +4,7 @@
 
 - [Simone与四位领导人：黑豹党的崛起与覆灭](revolution.md)
 - [Vivian与Caldwell：科学、医学伦理与公共权力](medicine.md)
-- [Franklin与O’Connor：群众理想、信任与背叛](betrayal.md)
+- [Franklin与O'Connor：群众理想、信任与背叛](betrayal.md)
 - [Robert与Harrington：革命路线、司法与组织责任](justice.md)
 - [Leon与Hargrove：战争、爱国主义与国家暴力](veterans.md)
 - [Simone与Bellandi家族：革命权力与个人权力的分离](bellandi.md)
