@@ -22,7 +22,7 @@
 - [规模汇总与待定事项](#scale)
 - [史实核对来源](#sources)
 - [逐任务完整剧情扩写](#expanded-narrative)
-- [按故事线阅读](#storyline-paths)
+- [不同故事线](#storyline-paths)
 
 
 <a id="fixed"></a>
@@ -2478,7 +2478,7 @@ Vivian的研究与患者权利工作、Leon的老兵组织以及Robert寄来的�
 
 <a id="storyline-paths"></a>
 
-## 15. 按故事线阅读
+## 15. 不同故事线
 
 人物与主题线可以交叉，五条终章路线互斥。下列阶段为同一任务全文的不同阅读编排，不改变V5.0固定事实。每条线另见docs/storylines下的独立文档。
 
