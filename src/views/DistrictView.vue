@@ -27,11 +27,7 @@ const nextDistrict = computed(
 );
 </script>
 <template>
-  <div
-    class="place-page district-editorial"
-    :style="{ '--place-accent': district.accent }"
-    :key="district.id"
-  >
+  <div class="place-page district-editorial" :key="district.id">
     <PlaceHero
       :art="district.art"
       :eyebrow="`${district.id} / ${district.naming === 'existing' ? '沿用现有地名' : '功能性规划地区'}`"

@@ -39,7 +39,6 @@ const districts = computed(() => filterDistricts(query.value));
           v-for="(district, i) in districts"
           :key="district.id"
           class="district-card district-postcard"
-          :style="{ '--place-accent': district.accent }"
           :class="{ 'postcard-offset': i % 2 === 1 }"
         >
           <ConceptImage :art="district.art" :priority="i < 2" postcard />

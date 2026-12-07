@@ -44,7 +44,7 @@
 }
 .narrative-aftermath {
   padding: 18px;
-  background: #eae9e0;
+  background: var(--surface);
   border-left: 3px solid var(--red);
 }
 .branch-svg {
@@ -55,10 +55,10 @@
 .branch-scroll {
   overflow: auto;
   border: 1px solid var(--line);
-  background: #ecece3;
+  background: var(--surface-deep);
 }
 .graph-edges path {
-  stroke: #8c9688;
+  stroke: #8f7973;
   stroke-width: 2;
   fill: none;
 }
@@ -67,7 +67,7 @@
 }
 .graph-node rect {
   fill: var(--paper);
-  stroke: #7c8977;
+  stroke: #ad918a;
   stroke-width: 1.5;
 }
 .graph-node text {
@@ -81,7 +81,7 @@
 }
 .graph-node.selected rect,
 .graph-node:focus rect {
-  fill: #dce3d3;
+  fill: var(--accent-tint);
   stroke: var(--red);
   stroke-width: 3;
 }

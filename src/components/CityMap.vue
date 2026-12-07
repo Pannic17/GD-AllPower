@@ -35,8 +35,11 @@ const places = computed(() =>
       />
     </template>
     <template v-else>
-      <rect width="1040" height="760" fill="#e9e7dc" />
-      <path d="M865 0 Q825 180 860 360 T875 760 H1040 V0Z" fill="#b6c8c8" />
+      <rect width="1040" height="760" class="map-base-land" />
+      <path
+        d="M865 0 Q825 180 860 360 T875 760 H1040 V0Z"
+        class="map-base-water"
+      />
       <g class="map-road-network">
         <path
           d="M325 30 V720 M575 30 V720 M35 207 H850 M35 482 H865 M35 708 H875"

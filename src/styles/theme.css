@@ -1,0 +1,210 @@
+:root {
+  color-scheme: dark;
+  --page: #2c2c2c;
+  --surface: #333131;
+  --surface-raised: #3b3535;
+  --surface-hover: #443a39;
+  --surface-deep: #272626;
+  --text: #ddd8d2;
+  --text-muted: #b8b0aa;
+  --accent: #cf918b;
+  --accent-fill: #86514e;
+  --accent-hover: #975d58;
+  --accent-tint: #423332;
+  --border: #574d4b;
+  --border-soft: #45403e;
+  --paper: var(--page);
+  --ink: var(--text);
+  --red: var(--accent);
+  --line: var(--border-soft);
+  --muted: var(--text-muted);
+  --white: var(--surface);
+  --dark: var(--surface-deep);
+}
+html {
+  scrollbar-color: #79645f var(--page);
+}
+::selection {
+  color: #eee7e1;
+  background: #80534f;
+}
+body,
+.workspace {
+  background: var(--page);
+}
+button,
+input,
+select,
+dialog {
+  color: var(--text);
+}
+input::placeholder {
+  color: var(--text-muted);
+  opacity: 1;
+}
+input[type="checkbox"] {
+  accent-color: var(--accent-fill);
+}
+.sidebar {
+  background: var(--surface-deep);
+}
+.topbar,
+.page-footer {
+  background: var(--page);
+}
+.nav-item.active {
+  background: var(--accent-tint);
+  color: var(--text);
+  box-shadow: inset 3px 0 var(--accent);
+}
+.nav-item.active > span:first-child {
+  color: var(--accent);
+  opacity: 1;
+}
+.chip.active,
+.place-button,
+.place-editorial .city-navigation .active,
+.map-editorial .map-district-switch .chip.active {
+  background: var(--accent-fill);
+  border-color: var(--accent-fill);
+  color: #eee7e1;
+}
+.place-button:hover {
+  background: var(--accent-hover);
+  border-color: var(--accent-hover);
+}
+.place-button.subtle {
+  background: #2c2c2c99;
+  border-color: #a28c86;
+}
+.place-button.subtle:hover {
+  background: var(--surface-hover);
+}
+.place-editorial .place-hero-copy {
+  --place-text: #eee7e1;
+}
+.place-editorial,
+.place-page,
+.district-postcard {
+  --place-accent: var(--accent);
+}
+.search input:focus-visible {
+  outline: none;
+}
+.search:focus-within {
+  border-color: var(--accent);
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+.char-card .initial {
+  background: var(--accent-tint);
+  color: var(--accent);
+}
+dialog {
+  border: 1px solid var(--border);
+}
+.graph-node rect {
+  fill: var(--surface);
+}
+.graph-node.selected rect,
+.graph-node:focus rect {
+  fill: var(--accent-tint);
+}
+.relation-svg .center {
+  fill: var(--accent-fill);
+}
+.map-district-label rect,
+.map-north rect {
+  fill: var(--surface);
+  stroke: #ad918a;
+}
+.map-district-name,
+.map-place text,
+.map-north text,
+.map-north path {
+  fill: var(--text);
+}
+.map-district-status {
+  fill: #c5bcb4;
+}
+.map-editorial .map-district.selected .map-district-label rect {
+  fill: #724542;
+  stroke: var(--accent);
+}
+.map-editorial .map-district.selected text {
+  fill: #eee7e1;
+}
+.map-place circle {
+  fill: #57554a;
+  stroke: #e0d4c5;
+}
+.map-place.institution circle {
+  fill: var(--accent-fill);
+  stroke: #e0d4c5;
+}
+.map-place.everyday circle {
+  fill: #56616b;
+  stroke: #e0d4c5;
+}
+.map-place:focus circle,
+.map-place:hover circle {
+  stroke: var(--accent);
+}
+.map-base-land {
+  fill: var(--page);
+}
+.map-base-water {
+  fill: #363e41;
+}
+.map-water-label {
+  fill: #b8c3c5;
+}
+.map-road-network path {
+  stroke: #9d9790;
+}
+.map-road-network .map-railway {
+  stroke: #746e69;
+}
+.chapter-index,
+.chapter-cover:nth-child(8) .chapter-index {
+  color: #84726e;
+}
+.stats,
+.section-head,
+.edition,
+th,
+.flow > div,
+.mission-toc,
+.chapter-mission,
+.storyline-milestones,
+.storyline-stage-head {
+  border-color: var(--border);
+}
+.scene-dialogue {
+  border-left-color: var(--accent-fill);
+}
+@media print {
+  :root {
+    color-scheme: light;
+    --page: #fff;
+    --surface: #f2f0ed;
+    --surface-raised: #ebe8e4;
+    --surface-hover: #e8e3de;
+    --surface-deep: #ece8e4;
+    --text: #272525;
+    --text-muted: #57514e;
+    --accent: #79403d;
+    --accent-tint: #eee3e1;
+    --border: #aaa19c;
+    --border-soft: #c7c0ba;
+  }
+  .place-editorial {
+    --place-bg: var(--page);
+    --place-text: var(--text);
+    --place-soft: var(--text-muted);
+  }
+  .place-hero-copy,
+  .map-masthead-copy {
+    color: #eee7e1;
+  }
+}

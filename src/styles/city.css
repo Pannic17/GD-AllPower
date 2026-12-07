@@ -11,13 +11,13 @@
   display: grid;
   grid-template-columns: 1fr 220px;
   background: var(--dark);
-  color: var(--paper);
+  color: var(--ink);
   padding: 36px;
   gap: 30px;
   border-top: 4px solid var(--red);
 }
 .city-hero .eyebrow {
-  color: #b7c8ad;
+  color: var(--accent);
 }
 .city-hero h2 {
   font: clamp(28px, 4vw, 46px)/1.4 var(--serif);
@@ -27,17 +27,17 @@
   max-width: 580px;
   font-size: 15px;
   line-height: 1.9;
-  color: #c9d0c3;
+  color: var(--text-muted);
 }
 .city-primary-link {
   display: inline-block;
-  color: var(--paper);
-  border-bottom: 1px solid #89947e;
+  color: var(--ink);
+  border-bottom: 1px solid var(--border);
   padding: 8px 0;
   text-decoration: none;
 }
 .city-hero-index {
-  border-left: 1px solid #65715d;
+  border-left: 1px solid var(--border);
   padding-left: 26px;
   display: flex;
   flex-direction: column;
@@ -50,7 +50,7 @@
 .city-hero-index small {
   font: 13px var(--sans);
   margin-left: 8px;
-  color: #c9d0c3;
+  color: var(--text-muted);
 }
 .city-hero-index p {
   font-size: 12px;
@@ -234,7 +234,7 @@
 .map-era-note {
   border-left: 3px solid var(--red);
   padding: 16px 20px;
-  background: #e9e8de;
+  background: var(--surface);
   margin-bottom: 22px;
 }
 .map-era-note p {
@@ -276,7 +276,7 @@
 .city-map-scroll {
   max-height: 720px;
   overflow: auto;
-  background: #e9e7dc;
+  background: var(--surface-deep);
 }
 .city-map-svg {
   width: 100%;
@@ -287,22 +287,22 @@
   cursor: pointer;
 }
 .map-district polygon {
-  fill: #d3d2c6;
+  fill: #5e5b56;
   stroke: #8e9988;
   stroke-width: 1.4;
   transition: fill-opacity 0.15s;
 }
 .map-district.building polygon {
-  fill: #c5d5b7;
+  fill: #626f5b;
 }
 .map-district.pressure polygon {
-  fill: #e0c9a9;
+  fill: #807053;
 }
 .map-district.damaged polygon {
-  fill: #d7a59c;
+  fill: #8a5d57;
 }
 .map-district.legacy polygon {
-  fill: #bdc5d3;
+  fill: #626e7b;
 }
 .city-map-svg.illustrated .map-district polygon {
   fill-opacity: 0.08;
@@ -418,20 +418,20 @@
 .map-legend i {
   width: 10px;
   height: 10px;
-  background: #d3d2c6;
+  background: #5e5b56;
   border: 1px solid #777;
 }
 .map-legend .building i {
-  background: #c5d5b7;
+  background: #626f5b;
 }
 .map-legend .pressure i {
-  background: #e0c9a9;
+  background: #807053;
 }
 .map-legend .damaged i {
-  background: #d7a59c;
+  background: #8a5d57;
 }
 .map-legend .legacy i {
-  background: #bdc5d3;
+  background: #626e7b;
 }
 .map-caption {
   font-size: 11px !important;
@@ -457,21 +457,21 @@
 }
 .map-district-era {
   padding: 16px;
-  border-left: 3px solid #66785c;
-  background: #edf0e5;
+  border-left: 3px solid #9caa92;
+  background: #353934;
   margin: 20px 0;
 }
 .map-district-era.pressure {
-  background: #f1e7d6;
-  border-color: #a88248;
+  background: #403a30;
+  border-color: #ae9767;
 }
 .map-district-era.damaged {
-  background: #f0ded9;
-  border-color: #a73e33;
+  background: #443331;
+  border-color: #bf8980;
 }
 .map-district-era.legacy {
-  background: #e4e8ee;
-  border-color: #607895;
+  background: #333a40;
+  border-color: #9baab7;
 }
 .map-district-era > span {
   font-size: 11px;
@@ -523,7 +523,7 @@
 }
 .map-place-row.active {
   border-color: var(--red);
-  background: #eee7dc;
+  background: var(--surface-hover);
 }
 .map-district-switch {
   display: flex;
@@ -565,7 +565,7 @@
   }
   .city-hero-index {
     border-left: 0;
-    border-top: 1px solid #65715d;
+    border-top: 1px solid var(--border);
     padding: 20px 0 0;
     flex-direction: row;
     flex-wrap: wrap;

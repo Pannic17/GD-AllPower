@@ -1,15 +1,15 @@
 .place-editorial {
-  --place-bg: #19241f;
-  --place-panel: #23332c;
-  --place-accent: #e9be7f;
-  --place-text: #fff3db;
-  --place-soft: #c9c8b8;
+  --place-bg: var(--page);
+  --place-panel: var(--surface);
+  --place-accent: var(--accent);
+  --place-text: var(--text);
+  --place-soft: var(--text-muted);
   background: var(--place-bg);
   color: var(--place-text);
 }
 .place-editorial .topbar {
-  background: #19241f;
-  color: #bebcac;
+  background: var(--page);
+  color: var(--text-muted);
   border-color: #ffffff20;
 }
 .place-editorial main {
@@ -18,16 +18,16 @@
   overflow: hidden;
 }
 .place-editorial .page-footer {
-  background: #151f1a;
+  background: var(--page);
   border-color: #ffffff24;
-  color: #b7b9aa;
+  color: var(--text-muted);
 }
 .place-editorial .page-footer a {
   color: var(--place-accent);
 }
 .place-page {
   background:
-    radial-gradient(ellipse at 10% 35%, #65402d38, transparent 48%),
+    radial-gradient(ellipse at 10% 35%, #86514e25, transparent 48%),
     var(--place-bg);
   color: var(--place-text);
 }
@@ -48,7 +48,7 @@
   min-height: 630px;
   height: min(820px, 88svh);
   isolation: isolate;
-  background: #4e4939;
+  background: var(--surface);
   overflow: hidden;
 }
 .place-hero-image {
@@ -63,8 +63,8 @@
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(90deg, #0b1a1780, transparent 75%),
-    linear-gradient(0deg, #14231ff5 0%, #10201d88 30%, transparent 74%);
+    linear-gradient(90deg, #27262699, transparent 75%),
+    linear-gradient(0deg, #2c2c2cfa 0%, #27262699 30%, transparent 74%);
 }
 .place-hero-copy {
   position: relative;
@@ -103,7 +103,7 @@
   font-size: 17px;
   line-height: 1.9;
   margin-bottom: 22px;
-  color: #fff3db;
+  color: var(--text);
 }
 .place-hero-actions {
   display: flex;
@@ -118,7 +118,7 @@
   padding: 11px 20px;
   background: var(--place-accent);
   border: 1px solid var(--place-accent);
-  color: #19241f;
+  color: var(--page);
   font-size: 13px;
   font-weight: 700;
   text-decoration: none;
@@ -129,12 +129,12 @@
 }
 .place-button:hover {
   transform: translateY(-3px);
-  background: #ffe0a8;
+  background: var(--accent-hover);
 }
 .place-button.subtle {
-  background: #17291b55;
+  background: #2c2c2c88;
   color: var(--place-text);
-  border-color: #f8efd182;
+  border-color: #a28c86;
 }
 .place-button.subtle:hover {
   background: #fff2;
@@ -147,16 +147,16 @@
   min-height: 40px;
   border: 1px solid #fff6;
   padding: 10px 15px;
-  background: #15211b7a;
+  background: #2c2c2c99;
   backdrop-filter: blur(10px);
-  color: #fff3db;
+  color: var(--text);
   font-size: 12px;
 }
 .place-hero-credit {
   position: absolute;
   bottom: 18px;
   right: 24px;
-  color: #e9e4cf;
+  color: #d5c9c1;
   font-size: 10px;
   letter-spacing: 1px;
   z-index: 1;
@@ -168,7 +168,7 @@
 }
 .place-editorial .city-navigation .chip {
   color: var(--place-text);
-  border: 1px solid #f4e5b84d;
+  border: 1px solid var(--border);
   background: transparent;
   border-radius: 99px;
   padding: 7px 15px;
@@ -177,7 +177,7 @@
 .place-editorial .city-navigation .active {
   background: var(--place-accent);
   border-color: var(--place-accent);
-  color: #19241f;
+  color: var(--page);
 }
 .place-lead {
   display: grid;
@@ -210,8 +210,8 @@
   display: inline-block;
   transform: rotate(-5deg);
   font: 900 14px/1.5 var(--sans);
-  border: 1px solid #d8b58080;
-  color: #dfbe8c;
+  border: 1px solid #86514eaa;
+  color: var(--accent);
   padding: 9px 20px;
   margin-bottom: 22px;
   letter-spacing: 2px;
@@ -246,11 +246,11 @@
   min-width: 0;
 }
 .concept-figure.postcard {
-  background: #f7eedb;
+  background: var(--surface-raised);
   padding: 10px 10px 0;
   transform: rotate(-2deg);
   box-shadow: 0 14px 45px #0005;
-  color: #393a30;
+  color: var(--text);
   transition: transform 0.35s;
 }
 .concept-figure.postcard:hover {
@@ -262,7 +262,7 @@
   width: 100%;
   position: relative;
   overflow: hidden;
-  background: #354237;
+  background: var(--surface-deep);
   color: var(--place-text);
 }
 .concept-image img {
@@ -286,7 +286,7 @@
   place-items: center;
   border: 1px solid #fffa;
   color: #fff;
-  background: #15211b80;
+  background: #2c2c2c99;
   font-size: 16px;
 }
 .concept-figure figcaption {
@@ -309,7 +309,7 @@
   font-size: 13px;
   font-weight: 700;
   text-decoration: none;
-  border-bottom: 1px solid #e9be7f66;
+  border-bottom: 1px solid #86514eaa;
   padding: 5px 0;
 }
 .place-text-link:hover {
@@ -339,9 +339,9 @@
   display: block;
   overflow: hidden;
   min-height: 240px;
-  color: #fff3db;
+  color: var(--text);
   text-decoration: none;
-  background: #334538;
+  background: var(--surface-deep);
 }
 .place-teaser img {
   width: 100%;
@@ -355,7 +355,7 @@
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(0deg, #10221df5, transparent 85%);
+  background: linear-gradient(0deg, #2c2c2cf5, transparent 85%);
 }
 .place-teaser > div {
   position: absolute;
@@ -367,7 +367,7 @@
 .place-teaser span {
   font-size: 10px;
   letter-spacing: 1px;
-  color: #efd3a2;
+  color: #d3aaa4;
 }
 .place-teaser h3 {
   font-size: 26px;
@@ -376,7 +376,7 @@
 .place-teaser p {
   font-size: 12px;
   margin: 0;
-  color: #e2dfcf;
+  color: var(--text);
 }
 .place-teaser > b {
   position: absolute;
@@ -438,12 +438,12 @@
 .place-disclaimer {
   font-size: 11px;
   line-height: 1.9;
-  color: #aeb3a5;
+  color: var(--text-muted);
   margin: 25px 0;
 }
 .district-index {
   background:
-    radial-gradient(ellipse at 90% 30%, #60452a45, transparent 60%), #1a2923;
+    radial-gradient(ellipse at 90% 30%, #86514e28, transparent 60%), var(--page);
 }
 .district-index-heading {
   padding: 60px 0 30px;
@@ -485,11 +485,11 @@
   min-height: 27px;
 }
 .place-search-row input::placeholder {
-  color: #bdc1af;
+  color: var(--text-muted);
 }
 .place-search-row .city-count {
   font-size: 12px;
-  color: #c8cabd;
+  color: var(--text-muted);
   margin: 0;
 }
 .district-postcards {
@@ -543,7 +543,7 @@
 }
 .district-postcard-copy small {
   font-size: 11px;
-  color: #aeb9ab;
+  color: var(--text-muted);
 }
 .place-editorial .district-card-links {
   border-color: #fff3;
@@ -578,15 +578,15 @@
   font-size: 13px;
 }
 .place-editorial .tag {
-  border-color: #adba9e;
-  color: #c2d0b3;
+  border-color: var(--border);
+  color: var(--text-muted);
 }
 .place-editorial .tag.red {
-  border-color: #b99a7e;
-  color: #e8b899;
+  border-color: var(--accent-fill);
+  color: var(--accent);
 }
 .place-editorial .place-task-kind {
-  color: #aeb3a5;
+  color: var(--text-muted);
 }
 .next-place {
   position: relative;
@@ -595,7 +595,7 @@
   overflow: hidden;
   margin-top: 70px;
   text-decoration: none;
-  background: #3d4939;
+  background: var(--surface);
 }
 .next-place > img {
   position: absolute;
@@ -609,7 +609,7 @@
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg, #10211df2, #10211d22);
+  background: linear-gradient(90deg, #2c2c2cf2, #2c2c2c22);
 }
 .next-place > div {
   position: relative;
@@ -624,7 +624,7 @@
   color: var(--place-accent);
 }
 .next-place p {
-  color: #e1e1cf;
+  color: var(--text);
   font-size: 14px;
 }
 .next-place:hover > img {
@@ -633,8 +633,8 @@
 .concept-lightbox {
   padding: 0;
   border: 1px solid #fff3;
-  background: #111b17;
-  color: #f8eedc;
+  background: var(--surface-deep);
+  color: var(--text);
   width: calc(100vw - 48px);
   max-width: 1500px;
   max-height: 94svh;
@@ -642,7 +642,7 @@
   box-shadow: 0 20px 100px #000c;
 }
 .concept-lightbox::backdrop {
-  background: #07110ff0;
+  background: #202020f0;
   backdrop-filter: blur(8px);
 }
 .concept-lightbox-toolbar {
@@ -655,7 +655,7 @@
 }
 .concept-lightbox-toolbar p {
   font-size: 9px;
-  color: #d5b988;
+  color: var(--accent);
   letter-spacing: 2px;
   margin: 0 0 7px;
 }
@@ -664,7 +664,7 @@
   margin: 0;
 }
 .concept-lightbox button {
-  color: #f8eedc;
+  color: var(--text);
   font-size: 13px;
   border: 1px solid #fff4;
   padding: 9px 13px;
@@ -675,7 +675,7 @@
   height: auto;
   max-height: 69svh;
   object-fit: contain;
-  background: #0a1511;
+  background: #232222;
 }
 .concept-lightbox-footer {
   display: grid;
@@ -688,7 +688,7 @@
   text-align: center;
 }
 .concept-lightbox-footer span {
-  color: #e3c28c;
+  color: var(--accent);
   font-size: 11px;
   letter-spacing: 2px;
 }
@@ -698,10 +698,10 @@
 }
 .concept-lightbox-footer small {
   font-size: 10px;
-  color: #bfc4b3;
+  color: var(--text-muted);
 }
 .place-editorial :focus-visible {
-  outline-color: #e9be7f;
+  outline-color: var(--accent);
 }
 @media (min-width: 1600px) {
   .place-hero-copy {

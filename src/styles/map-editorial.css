@@ -1,6 +1,6 @@
 .map-editorial {
   background:
-    radial-gradient(ellipse at 90% 35%, #60452a38, transparent 58%), #19241f;
+    radial-gradient(ellipse at 90% 35%, #86514e22, transparent 58%), var(--page);
 }
 .map-atlas-masthead {
   position: relative;
@@ -12,7 +12,7 @@
   gap: 25px;
   padding: 55px clamp(22px, 4vw, 64px) 45px;
   overflow: hidden;
-  background: #283b2d;
+  background: var(--surface);
 }
 .map-masthead-image,
 .map-masthead-shade {
@@ -29,8 +29,8 @@
 }
 .map-masthead-shade {
   background:
-    linear-gradient(90deg, #11251eea, transparent 95%),
-    linear-gradient(0deg, #19241ffa, transparent 85%);
+    linear-gradient(90deg, #272626ea, transparent 95%),
+    linear-gradient(0deg, #2c2c2cfa, transparent 85%);
 }
 .map-masthead-copy {
   max-width: 760px;
@@ -55,7 +55,7 @@
 .map-masthead-copy > p:last-child {
   font-size: 13px;
   line-height: 1.9;
-  color: #d1d5c3;
+  color: var(--text-muted);
   margin: 0;
 }
 .map-masthead-index {
@@ -68,7 +68,7 @@
   display: flex;
   flex-direction: column;
   font-size: 10px;
-  color: #d1d5c3;
+  color: var(--text-muted);
   gap: 8px;
 }
 .map-masthead-index b {
@@ -79,7 +79,7 @@
   position: absolute;
   right: 24px;
   bottom: 12px;
-  color: #aebaaa;
+  color: var(--text-muted);
   font-size: 9px;
   letter-spacing: 1px;
 }
@@ -114,8 +114,8 @@
   min-width: 150px;
 }
 .map-editorial .map-toolbar select {
-  background: #23352b;
-  border-color: #8f9e7e66;
+  background: var(--surface);
+  border-color: var(--border);
   color: var(--place-text);
   font-size: 12px;
   min-height: 42px;
@@ -123,7 +123,7 @@
   border-radius: 2px;
 }
 .map-editorial .map-toolbar option {
-  background: #23352b;
+  background: var(--surface);
   color: var(--place-text);
 }
 .map-editorial .map-toolbar .map-checkbox {
@@ -156,59 +156,59 @@
   align-items: start;
 }
 .map-editorial .city-map-frame {
-  background: #f7eedb;
+  background: var(--surface-raised);
   padding: 9px;
   border: 0;
   box-shadow: 0 15px 40px #0004;
-  color: #303c2f;
+  color: var(--text);
 }
 .map-editorial .map-zoom-controls {
   padding: 6px 2px 13px;
-  border-color: #c7bda7;
+  border-color: var(--border);
   gap: 7px;
   font-size: 11px;
 }
 .map-editorial .map-zoom-controls .chip {
   background: transparent;
-  border-color: #aba28c;
-  color: #344033;
+  border-color: var(--border);
+  color: var(--text);
   font-size: 11px;
   padding: 5px 9px;
 }
 .map-editorial .map-zoom-controls .chip:hover:not(:disabled) {
-  background: #e0d4b5;
+  background: var(--surface-hover);
 }
 .map-editorial .map-original-link {
-  color: #42523d;
+  color: var(--text-muted);
   font-size: 10px;
 }
 .map-editorial .city-map-scroll {
-  background: #e7dfcd;
+  background: var(--surface-deep);
 }
 .map-editorial .map-legend {
   padding: 15px 6px 0;
   gap: 12px;
   font-size: 10px;
-  color: #44503e;
+  color: var(--text-muted);
 }
 .map-editorial .map-caption {
   font-size: 9px !important;
   margin: 10px 6px 5px !important;
-  color: #777966;
+  color: var(--text-muted);
   letter-spacing: 0.2px;
 }
 .map-editorial .map-district.selected polygon,
 .map-editorial .map-district:focus polygon {
-  stroke: #e9be7f !important;
+  stroke: var(--accent) !important;
   stroke-width: 4 !important;
   fill-opacity: 0.14 !important;
 }
 .map-editorial .map-district.selected .map-district-label rect {
-  fill: #e9be7f;
-  stroke: #e9be7f;
+  fill: var(--accent);
+  stroke: var(--accent);
 }
 .map-editorial .map-district.selected text {
-  fill: #1a3024;
+  fill: var(--text);
 }
 .map-editorial .map-inspector {
   background: #ffffff04;
@@ -241,25 +241,25 @@
   line-height: 1.95;
 }
 .map-editorial .map-district-era {
-  background: #68825514;
-  border-color: #aabd87;
+  background: #71816b14;
+  border-color: #9caa92;
   padding: 15px;
   margin: 20px 0;
 }
 .map-editorial .map-district-era.pressure {
-  background: #c49b5e12;
-  border-color: #c49b5e;
+  background: #ae976712;
+  border-color: #ae9767;
 }
 .map-editorial .map-district-era.damaged {
-  background: #a85c4f19;
-  border-color: #d18a74;
+  background: #a7605819;
+  border-color: #bf8980;
 }
 .map-editorial .map-district-era.legacy {
-  background: #7f97b819;
-  border-color: #9ab0c4;
+  background: #81919f19;
+  border-color: #9baab7;
 }
 .map-editorial .map-district-era > span {
-  color: #b7c1ac;
+  color: var(--text-muted);
   font-size: 10px;
 }
 .map-editorial .map-district-era h3 {
@@ -267,7 +267,7 @@
   color: var(--place-text);
 }
 .map-editorial .map-active-place {
-  border-color: #ba9b62;
+  border-color: var(--accent-fill);
   background: #ffffff05;
 }
 .map-editorial .map-active-place h3 {
@@ -293,13 +293,13 @@
   font-size: 12px;
 }
 .map-editorial .map-place-row small {
-  color: #aeb9a7;
+  color: var(--text-muted);
   font-size: 10px;
 }
 .map-editorial .map-place-row:hover,
 .map-editorial .map-place-row.active {
-  background: #e9be7f12;
-  border-color: #e9be7f99;
+  background: var(--accent-tint);
+  border-color: var(--accent-fill);
 }
 .map-editorial .map-district-switch {
   margin: 24px 0 12px;
@@ -316,7 +316,7 @@
 .map-editorial .map-district-switch .chip.active {
   background: var(--place-accent);
   border-color: var(--place-accent);
-  color: #19241f;
+  color: var(--page);
 }
 .map-editorial .map-linked-missions > p {
   color: var(--place-soft);
@@ -325,8 +325,8 @@
 }
 .map-editorial .note {
   background: #ffffff04;
-  border-left: 2px solid #e9be7f80;
-  color: #b6bdad;
+  border-left: 2px solid var(--accent-fill);
+  color: var(--text-muted);
   font-size: 11px;
   line-height: 1.9;
   margin-top: 30px;
