@@ -81,7 +81,6 @@ const timelineGroups = computed(() => [
       </div>
     </header>
     <SimoneGallery v-if="person.id === 'C05'" expanded />
-    <CharacterRelations :key="person.id" :person-id="person.id" />
     <div class="person-dossier-layout">
       <div>
         <section id="background" class="person-background">
@@ -174,5 +173,6 @@ const timelineGroups = computed(() => [
       </aside>
     </div>
     <p class="people-draft-note">{{ peopleData.note }}</p>
+    <CharacterRelations :key="person.id" :person-id="person.id" />
   </div>
 </template>
