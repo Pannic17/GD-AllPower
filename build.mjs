@@ -4,6 +4,8 @@ import path from 'node:path';
 
 const root = path.dirname(fileURLToPath(import.meta.url));
 const dist = path.join(root, 'dist');
+const license = await readFile(path.join(root, 'LICENSE'), 'utf8');
+const rightsNotice = '> © 2026 Pannic17。保留所有权利。原创剧情未经书面授权不得复制、改编或再发布；法定例外及平台权限见项目 LICENSE。\n\n';
 const data = JSON.parse(await readFile(path.join(root, 'story-data.json'), 'utf8'));
 const storylineSource = JSON.parse(await readFile(path.join(root, 'content/storylines.json'), 'utf8'));
 data.storylines = storylineSource.lines;
@@ -50,7 +52,7 @@ if (expansion) {
       chapter += narrative(data.missions.find(m => m.id === 'M60'));
     } else chapter += missions.map(narrative).join('');
     const file = a.id === 'P' ? 'prologue.md' : a.id === 'E' ? 'epilogue.md' : `act-${['I','II','III','IV','V','VI','VII'].indexOf(a.id)+1}.md`;
-    await writeFile(path.join(root, 'docs', 'chapters', file), chapter.trimEnd() + '\n');
+    await writeFile(path.join(root, 'docs', 'chapters', file), rightsNotice + chapter.trimEnd() + '\n');
     appendix += `## ${a.label} · ${a.title}\n\n` + chapter.split('> V5.0剧情扩写草案，固定人物设定与历史边界保持不变。\n\n')[1];
   }
   appendix += '\n<a id="storyline-paths"></a>\n\n## 15. 按故事线阅读\n\n人物与主题线可以交叉，五条终章路线互斥。下列阶段为同一任务全文的不同阅读编排，不改变V5.0固定事实。每条线另见docs/storylines下的独立文档。\n\n';
@@ -89,6 +91,10 @@ if (data.routes.map(r => r.missionIds.length).join(',') !== '3,3,4,5,6') throw n
 if (data.histories.length !== 43 || data.characters.length !== 54) throw new Error('Unexpected index counts');
 await mkdir(dist, { recursive: true });
 await writeFile(path.join(dist, '.nojekyll'), '');
+await writeFile(path.join(dist, 'LICENSE.txt'), license);
+const escapeHtml = text => text.replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char]));
+const licensePage = `<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>版权与使用限制 | ALL POWER</title><style>body{margin:0;background:#f4f3eb;color:#222b25;font:16px/1.85 system-ui,sans-serif}main{max-width:850px;margin:auto;padding:32px 24px}a{color:#a4322c}pre{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere}h1{font-size:28px}</style></head><body><main><a href="index.html">← 返回叙事档案</a><h1>版权与使用限制</h1><p>本项目采用专有许可，保留所有权利。公开展示不代表授权复用。</p><p><a href="LICENSE.txt" download>下载完整许可声明</a></p><pre>${escapeHtml(license)}</pre></main></body></html>\n`;
+await writeFile(path.join(dist, 'license.html'), licensePage);
 const serialized = JSON.stringify({ ...data, documentMarkdown: markdown }, null, 2).replace(/</g, '\\u003c');
 const dataScript = `window.ALL_POWER_DATA = ${serialized};\n`;
 await writeFile(path.join(dist, 'data.js'), dataScript);
@@ -106,7 +112,7 @@ for (const line of data.storylines) {
     text += `## ${stage.title}（${stage.years}）\n\n${stage.summary}\n\n` + stage.missionIds.map(id => fullNarrative(data.missions.find(m => m.id === id))).join('');
     if (stage.kind === 'fork') text += '### 终章分流\n\n' + line.routeIds.map(id => { const r = data.routes.find(r => r.id === id); return `- [${r.title}](route-${id.toLowerCase()}.md)：${r.summary}`; }).join('\n') + '\n\n';
   }
-  await writeFile(path.join(root, 'docs', 'storylines', `${line.slug}.md`), text.trimEnd() + '\n');
+  await writeFile(path.join(root, 'docs', 'storylines', `${line.slug}.md`), rightsNotice + text.trimEnd() + '\n');
   storylineIndex += `- [${line.title}：${line.subtitle}](${line.slug}.md)\n`;
 }
 storylineIndex += '\n## 五条终章路线\n\n';
@@ -116,7 +122,7 @@ for (const r of data.routes) {
   let text = `# ${r.id} — ${r.titleEn} / ${r.title}\n\n革命高点：${r.peak}\n\n${r.summary}\n\n> 本页只串联本条路线。其他四条互斥，不是后续章节。所有路线汇入M60，E01固定，其余个人结局按条件组合。\n\n`;
   text += missionIds.map(id => fullNarrative(data.missions.find(m => m.id === id))).join('');
   text += '## 尾声候选\n\n' + data.missions.filter(m => m.type === 'epilogue').map(fullNarrative).join('');
-  await writeFile(path.join(root, 'docs', 'storylines', `route-${r.id.toLowerCase()}.md`), text.trimEnd() + '\n');
+  await writeFile(path.join(root, 'docs', 'storylines', `route-${r.id.toLowerCase()}.md`), rightsNotice + text.trimEnd() + '\n');
   storylineIndex += `- [${r.title}](route-${r.id.toLowerCase()}.md)\n`;
 }
 await writeFile(path.join(root, 'docs', 'storylines', 'README.md'), storylineIndex);
@@ -129,6 +135,7 @@ const css = await readFile(path.join(dist, 'styles.css'), 'utf8');
 const app = await readFile(path.join(dist, 'app.js'), 'utf8');
 const storylineApp = await readFile(path.join(dist, 'storylines.js'), 'utf8');
 const singleFile = html.replace('<body>', '<body data-single="true">').replace('<link rel="stylesheet" href="styles.css">', `<style>${css}</style>`)
+  .replace('href="license.html"', `href="data:text/plain;charset=utf-8,${encodeURIComponent(license).replace(/'/g, '%27')}" download="LICENSE.txt"`)
   .replace('<script src="data.js"></script>', `<script>${dataScript.replace(/<\/script/gi, '<\\/script')}</script>`)
   .replace('<script src="storylines.js"></script>', `<script>${storylineApp.replace(/<\/script/gi, '<\\/script')}</script>`)
   .replace('<script src="app.js"></script>', `<script>${app.replace(/<\/script/gi, '<\\/script')}</script>`);

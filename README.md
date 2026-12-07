@@ -2,6 +2,14 @@
 
 交互式叙事档案与完整剧情文档。故事发生于1963—1972年的架空美国城市New Carthage。
 
+## 版权与使用限制
+
+**© 2026 Pannic17。保留所有权利。本项目采用[专有许可](LICENSE)，公开展示不代表开源或授权复用。**
+
+未经相关权利人事先书面许可，不得复制、再发布、分发、翻译或改编受保护的剧情、人物设定、对白、任务、分支、结局及其他原创内容，也不得将其用于其他游戏、小说、影视等作品；商业和非商业用途均受限制。注明来源不能替代许可。
+
+历史事实、公有领域材料、第三方权利及法定例外不在上述专有权主张范围内。GitHub 服务条款规定的站内查看与 fork 权限仍适用，详情见 LICENSE。网页底部提供完整版权说明，下载的剧情文档也附有版权声明。
+
 - 60个主线任务、21个终章分支、8个尾声候选。
 - 54名虚构人物、26条人物关系、43条历史事件映射。
 - 序章、七幕、尾声各有独立HTML页面；第七幕为可缩放、可选路线、可点任务的分支图。
@@ -78,8 +86,16 @@ Simone为非裔美国跨性别女性，所有路线存活，不直接继承Trey�
 
 远端仓库：https://github.com/Pannic17/GD-AllPower
 
-发布入口（Pages启用并完成首次部署后生效）：https://pannic17.github.io/GD-AllPower/
+发布入口：https://pannic17.github.io/GD-AllPower/
 
-推送到 main 后，GitHub Actions 自动执行 node build.mjs，校验剧情数据并发布 dist 目录。也可以在 Actions 中手动运行 Deploy All Power to GitHub Pages。仓库的 Pages 发布源应选择 GitHub Actions。
+发布源为 `gh-pages` 分支根目录，使用 GitHub Pages 的分支发布方式。`main` 保留完整源码，`gh-pages` 仅放生成的网站内容。账号的 GitHub Actions 因账单问题无法启动，因此不依赖自有 Actions 工作流发布；首次分支发布已于2026-12-07验证成功。
+
+修改内容后，在项目目录运行以下命令即可校验、生成并更新网站：
+
+```powershell
+.\publish-pages.ps1 -Message 'Update All Power website'
+```
+
+发布脚本在临时目录检出 `gh-pages`，仅更新发布分支，不强制推送、不覆盖源码分支；保留临时检出供排查。源码变更仍需另行提交到 `main`。`.github/workflows/pages.yml` 仅保留手动校验入口，待账号恢复后可使用。
 
 网页路径采用相对地址，支持项目子路径；源码、内容文件与构建工具不作为网站根目录发布。
