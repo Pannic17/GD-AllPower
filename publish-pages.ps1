@@ -12,8 +12,13 @@ function Invoke-GitChecked {
     if ($LASTEXITCODE -ne 0) { throw "Git failed with exit code $LASTEXITCODE" }
 }
 
-& node (Join-Path $projectRoot 'build.mjs')
-if ($LASTEXITCODE -ne 0) { throw 'Website validation failed; nothing was published.' }
+Push-Location -LiteralPath $projectRoot
+try {
+    & npm run build
+    if ($LASTEXITCODE -ne 0) { throw 'Website validation failed; nothing was published.' }
+} finally {
+    Pop-Location
+}
 
 # Use an isolated checkout; the source branch is never replaced or force-pushed.
 $publishDirectory = Join-Path ([IO.Path]::GetTempPath()) ('all-power-pages-' + [guid]::NewGuid().ToString('N'))

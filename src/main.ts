@@ -1,0 +1,16 @@
+import { createApp } from "vue";
+import App from "./App.vue";
+import { createArchiveRouter } from "./router";
+import { normalizeLegacyHash } from "./router/legacy";
+import "./styles/archive.css";
+import "./styles/app.css";
+
+const legacyPath = normalizeLegacyHash(location.hash);
+if (legacyPath)
+  history.replaceState(
+    null,
+    "",
+    `${location.pathname}${location.search}#${legacyPath}`,
+  );
+const router = createArchiveRouter();
+createApp(App).use(router).mount("#app");

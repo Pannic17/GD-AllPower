@@ -1,5 +1,11 @@
 .sites-runtime/
 node_modules/
+dist/
+src/generated/
+public/ALL_POWER_Narrative_Bible_V5.md
+public/LICENSE.txt
+public/THIRD_PARTY_NOTICES.txt
+*.tsbuildinfo
 *.tar.gz
 *.zip
 .env

@@ -1,0 +1,128 @@
+import {
+  createRouter,
+  createWebHashHistory,
+  type RouterHistory,
+  type RouteRecordRaw,
+} from "vue-router";
+import {
+  chapterBySlug,
+  storylineBySlug,
+  finalRouteById,
+} from "../data/archive";
+
+export const routes: RouteRecordRaw[] = [
+  { path: "/", redirect: "/chapters" },
+  {
+    path: "/chapters",
+    component: () => import("../views/ChaptersView.vue"),
+    meta: { title: "逐幕剧情" },
+  },
+  {
+    path: "/chapters/:slug",
+    component: () => import("../views/ChapterView.vue"),
+    meta: { title: "章节剧情" },
+  },
+  {
+    path: "/storylines",
+    component: () => import("../views/StorylinesView.vue"),
+    meta: { title: "按故事线阅读" },
+  },
+  {
+    path: "/storylines/:slug",
+    component: () => import("../views/StorylineView.vue"),
+    meta: { title: "故事线" },
+  },
+  {
+    path: "/routes/:id",
+    component: () => import("../views/RouteView.vue"),
+    meta: { title: "终章路线" },
+  },
+  {
+    path: "/missions",
+    component: () => import("../views/MissionsView.vue"),
+    meta: { title: "任务档案" },
+  },
+  {
+    path: "/characters",
+    component: () => import("../views/CharactersView.vue"),
+    meta: { title: "人物与关系" },
+  },
+  {
+    path: "/history",
+    component: () => import("../views/HistoryView.vue"),
+    meta: { title: "历史映射" },
+  },
+  {
+    path: "/overview",
+    component: () => import("../views/OverviewView.vue"),
+    meta: { title: "故事与固定设定" },
+  },
+  {
+    path: "/leadership",
+    component: () => import("../views/LeadershipView.vue"),
+    meta: { title: "领导权更迭" },
+  },
+  {
+    path: "/endings",
+    component: () => import("../views/EndingsView.vue"),
+    meta: { title: "终章与尾声" },
+  },
+  {
+    path: "/document",
+    component: () => import("../views/DocumentView.vue"),
+    alias: "/story",
+    meta: { title: "完整剧情文档" },
+  },
+  {
+    path: "/license",
+    component: () => import("../views/LicenseView.vue"),
+    meta: { title: "版权与使用限制" },
+  },
+  {
+    path: "/:pathMatch(.*)*",
+    name: "not-found",
+    component: () => import("../views/NotFoundView.vue"),
+    meta: { title: "页面未找到" },
+  },
+];
+
+export function createArchiveRouter(
+  history: RouterHistory = createWebHashHistory(import.meta.env.BASE_URL),
+) {
+  const router = createRouter({
+    history,
+    routes,
+    scrollBehavior(to, from, saved) {
+      if (saved) return saved;
+      if (to.hash) return { el: to.hash, top: 24 };
+      if (to.path === from.path) return false;
+      return { top: 0 };
+    },
+  });
+  router.beforeEach((to) => {
+    const valid = to.path.startsWith("/chapters/")
+      ? chapterBySlug(String(to.params.slug))
+      : to.path.startsWith("/storylines/")
+        ? storylineBySlug(String(to.params.slug))
+        : to.path.startsWith("/routes/")
+          ? finalRouteById(String(to.params.id))
+          : true;
+    if (!valid)
+      return {
+        name: "not-found",
+        params: { pathMatch: ["not-found"] },
+        query: { from: to.fullPath },
+      };
+  });
+  router.afterEach((to) => {
+    const title = to.path.startsWith("/chapters/")
+      ? chapterBySlug(String(to.params.slug))?.title
+      : to.path.startsWith("/storylines/")
+        ? storylineBySlug(String(to.params.slug))?.title
+        : to.path.startsWith("/routes/")
+          ? finalRouteById(String(to.params.id))?.title
+          : undefined;
+    document.title = `${title || String(to.meta.title || "叙事档案")} | ALL POWER V5.0`;
+  });
+  return router;
+}

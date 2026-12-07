@@ -1,6 +1,8 @@
 # ALL POWER · 美国篇 V5.0
 
-交互式叙事档案与完整剧情文档。故事发生于1963—1972年的架空美国城市New Carthage。
+采用 **Vue 3 + Vite + TypeScript + Vue Router** 的交互式叙事档案。故事发生于1963—1972年的架空美国城市New Carthage。
+
+在线阅读：[ALL POWER](https://pannic17.github.io/GD-AllPower/)
 
 ## 版权与使用限制
 
@@ -10,92 +12,69 @@
 
 历史事实、公有领域材料、第三方权利及法定例外不在上述专有权主张范围内。GitHub 服务条款规定的站内查看与 fork 权限仍适用，详情见 LICENSE。网页底部提供完整版权说明，下载的剧情文档也附有版权声明。
 
-- 60个主线任务、21个终章分支、8个尾声候选。
-- 54名虚构人物、26条人物关系、43条历史事件映射。
-- 序章、七幕、尾声各有独立HTML页面；第七幕为可缩放、可选路线、可点任务的分支图。
-- 89个任务均有完整剧情、对白与收束，新增约4.4万字；保留关键词搜索、人物关系、历史映射、领导权更迭、全文阅读与Markdown下载。
-- 新增“按故事线阅读”：7条人物／主题线及5条终章路线各有独立页面，提供阶段时间线、连续全文、剧情走向视图和交汇任务跳转。
-- 中文界面，响应式布局，键盘操作、减少动态效果和打印样式。
+## 开发与构建
 
-## 打开
-
-直接双击 `dist/ALL_POWER_Interactive.html` 即可离线使用完整交互功能；同目录需保留剧情Markdown，供下载链接使用。也可以打开 `dist/index.html`，并保留其同目录的 `styles.css`、`app.js` 和 `data.js`。
-
-本地预览：
+需要Node.js 22.12或更高版本。
 
 ```powershell
-python -m http.server 5081 --bind 127.0.0.1 --directory dist
+npm ci
+npm run dev
 ```
 
-然后访问 `http://127.0.0.1:5081/`。
+打开终端显示的 `/GD-AllPower/` 地址。正式构建与验证：
 
-## 内容与文件
+```powershell
+npm run build
+npm test
+npm run preview
+```
+
+Vite版使用开发／预览服务运行；旧的双击单文件方式已由应用入口取代。章节、故事线和终章路线均有独立路由，可直接打开、刷新、收藏和分享。旧HTML页面地址会跳转到对应新页面。
+
+## 内容与功能
+
+- 60个主线任务、21个互斥终章分支、8个候选尾声；89个任务均保留完整剧情、对白与收束。
+- 序章、七幕、尾声，以及七条人物／主题线和五条终章路线各有独立地址。
+- 第七幕保留可缩放、可选路线、可用键盘操作的分支图。
+- 任务检索、篇章／人物／历史筛选；筛选条件存于网址，刷新后恢复。
+- 人物职务、54名虚构人物、26条人物关系、43条历史映射及领导权更迭。
+- 任务、人物与历史详情支持网址直达；故事线可切换全文／剧情走向并跳到交汇任务。
+- 完整Markdown下载、打印、响应式页面、专有许可和第三方许可入口。
+
+## 内容维护
 
 | 文件 | 用途 |
 |---|---|
-| `ALL_POWER_Narrative_Bible_V5.md` | 完整人物职务、剧情、60主线、21分支、8尾声及历史索引 |
-| `story-data.json` | 可维护的结构化内容数据，页面组件不硬编码剧情 |
-| `dist/index.html` | 交互网页入口 |
-| `dist/storylines.html` | 按故事线阅读目录 |
-| `dist/storyline-*.html` | 7条人物与主题线的独立页面 |
-| `dist/route-r1.html`—`dist/route-r5.html` | 5条终章路线的独立页面，包含共用前情、专属分支、M60及尾声候选 |
-| `content/storylines.json` | 每条线的阶段、顺序、人物、衔接说明及最终去向 |
-| `docs/storylines/*.md` | 自动生成的故事线与路线阅读文档 |
-| `dist/storylines.js` | 故事线阅读视图与交汇导航 |
-| `dist/app.js` | 导航、检索、筛选、关系图与详情逻辑 |
-| `dist/styles.css` | 档案视觉、手机布局与打印样式 |
-| `content/narrative-expansion.json` | 89个任务的逐项剧情扩写，包含连续叙事、对白、收束 |
-| `docs/chapters/*.md` | 自动生成的9篇独立章节文档 |
-| `dist/prologue.html`、`dist/act-1.html`—`dist/act-7.html`、`dist/epilogue.html` | 真实独立篇章页面，可直接打开或收藏 |
-| `build.mjs` | 校验索引与剧情完整性，生成分幕页面、章节文档、完整文档附录及单文件网页 |
-| `.openai/hosting.json` | Sites项目标识与静态目录 |
+| `story-data.json` | 原版V5.0设定、人物职务、任务索引、历史映射与关系 |
+| `content/narrative-expansion.json` | 逐任务剧情、对白、收束 |
+| `content/storylines.json` | 七条故事线的阶段、任务顺序及交汇关系 |
+| `src/` | TypeScript、Vue组件、路由、复用组件及样式 |
+| `scripts/generate-content.mjs` | 校验并生成数据与剧情文档 |
+| `ALL_POWER_Narrative_Bible_V5.md` | 完整叙事文档，扩写附录由生成器维护 |
+| `docs/chapters/`、`docs/storylines/` | 自动生成的分幕、分线文档 |
+| `tests/archive.test.ts` | 路由与关键交互验证 |
+| `docs/FRONTEND.md` | 路由、架构、维护与发布说明 |
 
-原版设定与索引维护于 `story-data.json`，逐任务扩写维护于 `content/narrative-expansion.json`。完整剧情附录与 `docs/chapters` 为自动生成内容，修改扩写后运行：
-
-```powershell
-node build.mjs
-```
-
-该操作校验60/21/8数量、稳定ID及关联索引，更新 `dist/data.js`、网页内的全文、下载副本和单文件网页。无需安装依赖。
+修改剧情后运行`npm run build`，会校验60/21/8、关联ID、每项剧情完整性和TypeScript，再生成发布目录。无需手动修改生成结果。
 
 ## 固定设定与创作边界
 
 Simone为非裔美国跨性别女性，所有路线存活，不直接继承Trey的最高精神领袖地位。Robert在Two Lines后留城，Trey死后第二次领导，组织覆灭后才赴好莱坞做编剧。
 
-游戏人物、游戏职务与责任链均为虚构或综合改编。历史实际年份、剧情移置、史实核对链接和待核验参考分列。好莱坞编剧不是Bobby Seale的真实归宿；Blackwood轰炸不是1969年的真实联邦军事事件；塔斯基吉不是主动感染实验。
+游戏人物、游戏职务与责任链均为虚构或综合改编。历史实际年份、剧情移置、来源链接和待核验参考分列。好莱坞编剧不是Bobby Seale的真实归宿；Blackwood轰炸不是1969年的真实联邦军事事件；塔斯基吉不是主动感染实验。
 
-21个终章分支分属五条互斥路线，并非单次全部经历。8个尾声是候选记录；法律处境与社会身份可组合。未编造分支数值门槛，未补定凶手或总统知情程度。
+21个终章分支属于五条互斥路线；8个尾声为候选记录，法律处境与社会身份可组合。路线数值门槛、Trey凶手、总统知情程度等仍未定案。
 
-本项目于2026-12-07依据用户提供的最终V5.0及补齐内容整理。新增B01—B21稳定索引、分支中文译名、关系和直接任务关联用于查阅，不替代尚未确定的剧本细节。
-
-## 本次扩写依据
-
-参考用户给出的共享V1.0叙事方式，以及已读取的V4.0与V5.0内容。新增连续场景和对白是本次创作草案，并非对V1.0—V4.0全部原文的逐字恢复。旧版Elijah、Marcus X、1971年终章及Simone可能死亡等内容不覆盖最新V5.0。
-
-网页保留本地离线用法，并按用户于2026-12-07的要求配置 GitHub Pages。
-
-## 按故事线阅读
-
-从 `dist/storylines.html` 打开七条人物／主题线：Simone与四位领导人、Vivian与Caldwell、Franklin与O’Connor、Robert与Harrington、Leon与Hargrove、Simone与Bellandi家族、Trey与Hale。每条线按阶段串联原有完整任务，通过同一任务下方的交汇链接可切到其他线的对应位置。
-
-五条终章路线各自从M55—M59的共用前情开始，接本路线专属分支，汇入M60与尾声。人物线允许交叉，终章五路线互斥；候选尾声按条件选择或组合。单文件网页也包含这些阅读视图。
-
-修改阅读编排请维护 `content/storylines.json`，修改任务正文仍维护 `content/narrative-expansion.json`，然后运行 `node build.mjs`。生成文档不需要手动重复修改。
+参考用户提供的V1.0叙事方式，以及已读取的V4.0、V5.0内容；新增连续场景与对白为扩写草案，并非旧版全文的逐字恢复。旧版Elijah、Marcus X、1971年终章及Simone可能死亡等内容不覆盖最新V5.0。
 
 ## GitHub Pages
 
-远端仓库：https://github.com/Pannic17/GD-AllPower
+源码：[Pannic17/GD-AllPower](https://github.com/Pannic17/GD-AllPower)。网站：[在线阅读](https://pannic17.github.io/GD-AllPower/)。
 
-发布入口：https://pannic17.github.io/GD-AllPower/
-
-发布源为 `gh-pages` 分支根目录，使用 GitHub Pages 的分支发布方式。`main` 保留完整源码，`gh-pages` 仅放生成的网站内容。账号的 GitHub Actions 因账单问题无法启动，因此不依赖自有 Actions 工作流发布；首次分支发布已于2026-12-07验证成功。
-
-修改内容后，在项目目录运行以下命令即可校验、生成并更新网站：
+Pages从`gh-pages`分支根目录发布，`main`保存源码。默认部署前缀为`/GD-AllPower/`，采用Hash路由以支持静态托管下的刷新与直达。
 
 ```powershell
 .\publish-pages.ps1 -Message 'Update All Power website'
 ```
 
-发布脚本在临时目录检出 `gh-pages`，仅更新发布分支，不强制推送、不覆盖源码分支；保留临时检出供排查。源码变更仍需另行提交到 `main`。`.github/workflows/pages.yml` 仅保留手动校验入口，待账号恢复后可使用。
-
-网页路径采用相对地址，支持项目子路径；源码、内容文件与构建工具不作为网站根目录发布。
+脚本先构建，再在临时目录检出并更新`gh-pages`；不强制推送、不覆盖源码分支。源码变更另行提交到`main`。GitHub自有Actions任务此前因账号账单问题无法启动，分支发布已验证可用；保留的手动工作流执行依赖安装、构建和测试。

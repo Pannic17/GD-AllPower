@@ -1,0 +1,57 @@
+# 前端结构与维护
+
+网页采用 Vue 3、Vite、TypeScript 和 Vue Router；专有许可继续覆盖项目原创内容，第三方依赖保留自身许可。
+
+## 命令
+
+```powershell
+npm ci
+npm run dev
+npm run build
+npm test
+npm run preview
+```
+
+`dev` 与 `build` 都会先生成叙事数据及下载文档；`build` 同时执行严格 TypeScript 检查。开发时默认访问终端显示的 `/GD-AllPower/` 地址。
+
+## 数据与页面
+
+- `story-data.json`：V5.0固定设定、60主线、21互斥分支、8候选尾声、人物、关系与43条历史映射。
+- `content/narrative-expansion.json`：89个候选任务的完整剧情、对白和收束。
+- `content/storylines.json`：七条人物／主题线的阅读顺序、阶段与交汇关系。
+- `scripts/generate-content.mjs`：校验数量和关联，生成完整剧情文档、分幕与分线文档、前端JSON及下载资源。
+- `src/types/narrative.ts`：叙事数据类型。
+- `src/data/archive.ts`：数据访问、篇章地址和静态资源地址。
+- `src/router/index.ts`：懒加载路由、合法编号校验、标题与滚动行为。
+- `src/views/`：各栏目路由页面；动态篇章、故事线和路线共用组件模板但拥有独立地址。
+- `src/components/`：全文任务、关系详情、分支图、章节导航等复用组件。
+- `src/composables/`：网址筛选状态及详情状态。
+- `src/generated/`、`public`中的文档副本、`dist/`为生成结果，不手动修改。
+
+## 路由
+
+GitHub Pages没有应用路由回退规则，因此采用Hash路由：
+
+| 路径 | 用途 |
+|---|---|
+| `/#/chapters` | 逐幕剧情目录 |
+| `/#/chapters/prologue`、`/#/chapters/act-1`—`act-7`、`/#/chapters/epilogue` | 独立篇章 |
+| `/#/storylines`、`/#/storylines/betrayal`等 | 故事线目录和独立故事线 |
+| `/#/routes/r1`—`r5` | 五条互斥终章路线 |
+| `/#/missions`、`/#/characters`、`/#/history` | 可检索任务、人物、历史映射 |
+| `/#/overview`、`/#/leadership`、`/#/endings` | 固定设定、权力变化、尾声 |
+| `/#/document`、`/#/license` | 完整文档与专有许可 |
+
+任务筛选使用查询参数，例如 `/#/missions?act=VI&q=O%E2%80%99Connor`。`mission`、`character`、`history`参数打开对应详情，可分享、刷新、前进及后退。人物筛选使用`person`参数，历史筛选使用`event`参数，避免与详情参数冲突。
+
+故事线内任务使用路由片段，例如 `/#/storylines/betrayal#M34`。`mode=outline`切换剧情走向视图。不存在的章节、故事线与路线显示404页面，不悄悄替换为其他内容。
+
+构建会为旧的`act-7.html`、`storyline-*.html`、`route-*.html`等生成跳转页；旧`index.html#mission/M53`等书签在启动时转为新路由。旧单文件入口现在跳转到应用，Vite版通过开发或预览服务运行，不再以双击HTML作为离线运行方式。
+
+## 发布
+
+默认资源前缀为`/GD-AllPower/`。如部署到其他路径，在构建时设置`VITE_BASE_PATH`，例如根域部署为`/`。资源链接统一经过Vite基础路径处理。
+
+`publish-pages.ps1`执行`npm run build`，再在独立临时检出中更新`gh-pages`分支。`main`保存源码与锁定文件；`dist`不纳入源码版本管理。现有GitHub Pages继续从`gh-pages`根目录发布。手动GitHub校验工作流已改为`npm ci`、构建及测试。
+
+自动测试覆盖：动态地址、旧链接兼容、无效地址、网址筛选恢复、详情直达、分支选择、全文／走向切换、交汇导航、历史边界与专有许可展示。

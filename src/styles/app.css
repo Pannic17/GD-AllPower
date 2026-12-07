@@ -1,0 +1,171 @@
+.chapter-item {
+  display: block;
+  padding: 5px 0;
+  color: var(--muted);
+  font-size: 12px;
+  text-decoration: none;
+}
+.chapter-item.active {
+  color: var(--red);
+  font-weight: 700;
+}
+.page-footer {
+  flex-wrap: wrap;
+}
+.page-footer a {
+  color: var(--red);
+  text-decoration: underline;
+}
+.chapter-prose {
+  max-width: 900px;
+}
+.chapter-prose p {
+  line-height: 1.95;
+}
+.chapter-links {
+  margin-top: 18px;
+}
+.narrative-aftermath {
+  padding: 18px;
+  background: #eae9e0;
+  border-left: 3px solid var(--red);
+}
+.branch-svg {
+  max-width: none;
+  height: auto;
+  display: block;
+}
+.branch-scroll {
+  overflow: auto;
+  border: 1px solid var(--line);
+  background: #ecece3;
+}
+.graph-edges path {
+  stroke: #8c9688;
+  stroke-width: 2;
+  fill: none;
+}
+.graph-node {
+  cursor: pointer;
+}
+.graph-node rect {
+  fill: var(--paper);
+  stroke: #7c8977;
+  stroke-width: 1.5;
+}
+.graph-node text {
+  font-size: 15px;
+  fill: var(--ink);
+  pointer-events: none;
+}
+.graph-node .graph-id {
+  font-size: 12px;
+  fill: var(--red);
+}
+.graph-node.selected rect,
+.graph-node:focus rect {
+  fill: #dce3d3;
+  stroke: var(--red);
+  stroke-width: 3;
+}
+.graph-route-label {
+  font-size: 16px;
+  fill: var(--red);
+  font-weight: 600;
+}
+.branch-svg .dim {
+  opacity: 0.2;
+}
+.graph-controls {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: start;
+  flex-wrap: wrap;
+}
+.graph-reader {
+  scroll-margin-top: 24px;
+  margin-top: 30px;
+}
+.license-text {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font: inherit;
+  max-width: 900px;
+  line-height: 1.9;
+}
+.document-body {
+  overflow-wrap: anywhere;
+}
+.document-body table {
+  display: block;
+  overflow-x: auto;
+}
+.chapter-mission,
+.storyline-stage {
+  scroll-margin-top: 24px;
+}
+.relation-svg g[role="button"] {
+  cursor: pointer;
+}
+.relation-svg g[role="button"]:focus circle {
+  stroke: #fff;
+  stroke-width: 4;
+}
+dialog .chapter-mission > header {
+  display: none;
+}
+.document-body a {
+  color: var(--red);
+  text-decoration: underline;
+}
+.document-body pre {
+  white-space: pre-wrap;
+}
+.storyline-card,
+.route-page-card {
+  text-decoration: none;
+}
+.skip-link:focus {
+  z-index: 1000;
+}
+button:focus-visible,
+a:focus-visible,
+select:focus-visible,
+input:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--red);
+  outline-offset: 3px;
+}
+@media (max-width: 760px) {
+  .storyline-milestones {
+    grid-template-columns: 1fr;
+  }
+  .graph-controls {
+    display: block;
+  }
+  .license-text {
+    font-size: 14px;
+  }
+  .chapter-item {
+    font-size: 14px;
+  }
+}
+
+.skip-link {
+  position: absolute;
+  left: 16px;
+  top: -80px;
+  background: var(--paper);
+  padding: 10px 16px;
+  color: var(--ink);
+}
+.skip-link:focus {
+  top: 8px;
+}
+.chapter-card {
+  text-decoration: none;
+}
+.chapter-card:hover h3 {
+  text-decoration: underline;
+}
