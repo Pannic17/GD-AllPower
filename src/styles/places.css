@@ -208,7 +208,6 @@
 }
 .place-stamp {
   display: inline-block;
-  transform: rotate(-5deg);
   font: 900 14px/1.5 var(--sans);
   border: 1px solid #86514eaa;
   color: var(--accent);
