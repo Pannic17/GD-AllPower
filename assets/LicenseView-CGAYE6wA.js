@@ -1,4 +1,4 @@
-import{A as e,B as t,C as n,E as r,L as i,a,j as o,k as s,x as c}from"./index-D40fjfRE.js";import{t as l}from"./SectionHeading-S4j0vI2C.js";var u=`ALL POWER — Proprietary License / 专有许可
+import{B as e,K as t,L as n,P as r,R as i,Y as a,f as o,j as s,k as c}from"./index-BAu6mhwQ.js";import{t as l}from"./SectionHeading-aH__TgZK.js";var u=`ALL POWER — Proprietary License / 专有许可
 
 Copyright (c) 2026 Pannic17. All rights reserved.
 版权所有 (c) 2026 Pannic17。保留所有权利。
@@ -75,4 +75,4 @@ and does not expand the rights actually held by the rights holder.
 Contact the rights holder through the Pannic17 GitHub account identified by
 this repository, describing the material, intended use and distribution scope,
 and obtain written permission before reuse. Silence is not permission.
-`,d=[`href`],f={class:`license-text`},p=[`href`],m=e({__name:`LicenseView`,setup(e){return(e,m)=>(o(),r(c,null,[s(l,{eyebrow:`COPYRIGHT / 专有许可`,title:`版权与使用限制`,english:`All rights reserved`,intro:`© 2026 Pannic17。公开展示不代表授权复用。`}),n(`a`,{class:`linked`,href:i(a)(`LICENSE.txt`),download:``},`下载完整许可声明`,8,d),n(`pre`,f,t(i(u)),1),m[0]||=n(`h2`,{class:`section-head`},`第三方软件`,-1),m[1]||=n(`p`,null,`网站使用的第三方软件保留各自许可，项目的专有许可不替代这些许可。`,-1),n(`a`,{href:i(a)(`THIRD_PARTY_NOTICES.txt`)},`查看第三方软件许可声明`,8,p)],64))}});export{m as default};
+`,d=[`href`],f={class:`license-text`},p=[`href`],m=i({__name:`LicenseView`,setup(i){return(i,m)=>(e(),r(c,null,[n(l,{eyebrow:`COPYRIGHT / 专有许可`,title:`版权与使用限制`,english:`All rights reserved`,intro:`© 2026 Pannic17。公开展示不代表授权复用。`}),s(`a`,{class:`linked`,href:t(o)(`LICENSE.txt`),download:``},`下载完整许可声明`,8,d),s(`pre`,f,a(t(u)),1),m[0]||=s(`h2`,{class:`section-head`},`第三方软件`,-1),m[1]||=s(`p`,null,`网站使用的第三方软件保留各自许可，项目的专有许可不替代这些许可。`,-1),s(`a`,{href:t(o)(`THIRD_PARTY_NOTICES.txt`)},`查看第三方软件许可声明`,8,p)],64))}});export{m as default};
