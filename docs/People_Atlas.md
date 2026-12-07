@@ -1115,7 +1115,7 @@ Rosenfeld以贷款、信用与土地投资影响城市变化。他不必直接�
 
 ### 休伊·P.牛顿 / Huey P. Newton
 
-1966年与Bobby Seale在奥克兰共同创建黑豹党，历史职务为国防部长。
+1966年，牛顿与Bobby Seale在奥克兰创立黑豹党，担任国防部长，将反对警察暴力、黑人自决与社会主义主张结合起来。围绕他的审判和释放运动，黑豹党获得了广泛关注；其后与Eldridge Cleaver的路线分歧，又把社区服务和革命策略的矛盾推向前台。这些背景帮助理解Trey的入狱、归来、共同体重建及与Ed的决裂。游戏将不同年代的经历重新编排，Trey在1972年的死亡也提前借鉴了牛顿1989年遇害的悲剧。
 
 **改编边界：** Trey的最高主席职务、1972年死亡和新迦太基经历属于虚构；Newton实际于1989年遇害。
 
@@ -1123,23 +1123,25 @@ Rosenfeld以贷款、信用与土地投资影响城市变化。他不必直接�
 
 ### 鲍比·西尔 / Bobby Seale
 
-黑豹党联合创始人，担任主席；组织创立于1966年的奥克兰。
+西尔于1966年与Huey Newton共同创立黑豹党，担任主席，并参与将政治纲领转化为组织活动。他卷入纽黑文审判后，案件成为声援运动的焦点；1971年相关指控被撤销，1973年他又参加奥克兰市长选举，进入决选但未当选。这段经历为Robert的主席身份、司法困境和选举路线提供背景，也解释了游戏为何让街头组织讨论市政治理。Robert在路线争论后仍留在城中、两次接管以及最终赴好莱坞写剧本，是角色自身的故事。
 
 **改编边界：** Robert的两次接管与赴好莱坞编剧是游戏设定，不是Seale的真实归宿。
 
-- [美国国家档案馆：黑豹党](https://www.archives.gov/research/african-americans/black-power/black-panthers)
+- [美国国家档案馆：Bobby Seale生平与1973年选举](https://www.archives.gov/research/african-americans/individuals/bobby-seale)
+- [耶鲁大学：纽黑文审判时间线](https://aap68.yale.edu/sites/default/files/new_haven_black_panther_trials_and_may_day_at_yale.pdf)
 
 ### 弗雷德·汉普顿 / Fred Hampton
 
-伊利诺伊州黑豹党领导人，推动免费早餐、社区组织与跨群体合作，1969年12月在芝加哥警方突袭中遇害。
+汉普顿是伊利诺伊州黑豹党领导人，组织免费早餐、社区动员，并推动黑人、拉丁裔与贫困白人团体之间的彩虹联盟。他试图把共同的住房、贫困与警察暴力问题变成跨群体合作的基础。1969年12月4日，他与Mark Clark在芝加哥警方突袭中遇害，FBI线人渗透也成为事件的重要背景。Franklin的社区建设、联合阵线及M34的悲剧，借鉴的正是群众组织能力与政治迫害相互交织的历史。
 
 **改编边界：** Franklin在架空城市的财政职务及Blackwood经历不等同真实履历。
 
 - [美国国家档案馆：Hampton](https://www.archives.gov/research/african-americans/individuals/fred-hampton)
+- [大峡谷州立大学：Young Lords与彩虹联盟档案](https://www.gvsu.edu/gvnext/2018/library-exhibit-celebrates-history-of-the-young-lords-10697.htm)
 
 ### 埃尔德里奇·克利弗 / Eldridge Cleaver
 
-作家、黑豹党领导人物，《Soul on Ice》作者；其政治经历与党内路线冲突有重要联系。
+克利弗是《Soul on Ice》的作者，也是黑豹党早期的信息部长，其写作和公开活动使他成为组织的重要发言人物。1968年与警方交火后，他离开美国，在海外继续政治活动，并于1971年与Huey Newton发生公开路线分裂。这段历史为Ed强调对抗、与Trey争夺组织方向以及最终被驱逐提供参照。游戏把Ed安排为国防部长，并加入犯罪化和地下经济剧情；这些内容不能视为克利弗生平的逐项重现。
 
 **改编边界：** Ed的国防部长职务、地下经济剧情与驱逐过程是综合改编。
 
@@ -1147,23 +1149,24 @@ Rosenfeld以贷款、信用与土地投资影响城市变化。他不必直接�
 
 ### 威廉·奥尼尔 / William O'Neal
 
-被FBI用于渗透伊利诺伊州黑豹党的线人，其活动与Fred Hampton遭突袭的历史密切相关。
+奥尼尔是FBI在伊利诺伊州黑豹党内部使用的线人，进入组织后担任安全工作，使他能够接触领导层及内部信息。他向联络探员提供过汉普顿住所的平面图，相关资料进入1969年突袭的准备过程，后来也成为调查与诉讼中的重要线索。O'Connor的双重身份由此获得历史参照，游戏则将重点放在长期友谊、组织信任与背叛留下的伤害上。M52揭露身份、M53对峙及他的多种结局，均为架空叙事。
 
 **改编边界：** O'Connor与Simone的街头友谊、M52揭露时点及候选结局属于游戏。
 
 - [美国国家档案馆：Hampton与线人背景](https://www.archives.gov/research/african-americans/individuals/fred-hampton)
+- [伊利诺伊州历史保护档案：黑豹党、线人与突袭资料](https://dnrhistoric.illinois.gov/content/dam/soi/en/web/dnrhistoric/documents/Update_Illinois%20Chapter%20of%20the%20Black%20Panther%20Party%20MPD%20reduced.pdf)
 
 ### 戴维·希利亚德 / David Hilliard
 
-黑豹党早期领导成员，曾担任参谋长，参与组织的日常运作。
+希利亚德曾任黑豹党参谋长，是理解组织日常运作的重要人物。领导人的演说之外，党还需要持续协调干部、地方活动与社区服务；他后来讲述的奥克兰历史，包含党部、早餐计划和社区公共设施等具体地点。这种将政治目标落实为日常工作的视角，为Daniel Hollis的组织协调角色提供参照。Daniel在新迦太基的职务履行、人际关系与终章经历，仍按游戏设定展开。
 
 **改编边界：** Daniel的具体人生与终章职务履行仍依游戏文本，不自动继承原型经历。
 
-- [人物资料：David Hilliard（百科索引）](https://en.wikipedia.org/wiki/David_Hilliard)
+- [加州大学伯克利分校：Hilliard讲述党与奥克兰社区历史](https://belonging.berkeley.edu/walking-through-history-david-hilliard-former-black-panther-party-leader)
 
 ### 凯瑟琳·克利弗 / Kathleen Cleaver
 
-黑豹党活动家，参与组织传播与公共工作；后成为法律学者，其档案由埃默里大学收藏。
+凯瑟琳·克利弗先参与学生非暴力协调委员会，1967年加入黑豹党，担任通讯秘书，负责宣传、演说和政治声援等工作。她的经历说明，组织的公共影响力也依靠女性干部的传播、联络与持续劳动。她后来接受法律教育并从事民权和监狱改革相关工作，留下大量照片、通信与演讲档案。Katherine Crawford的传播职能参考这一背景，但游戏中的婚姻、党内关系和具体行动另有设定。
 
 **改编边界：** Katherine的游戏职务和人际关系独立于真实人物的婚姻与生平。
 
@@ -1171,47 +1174,50 @@ Rosenfeld以贷款、信用与土地投资影响城市变化。他不必直接�
 
 ### 埃里卡·哈金斯 / Ericka Huggins
 
-黑豹党组织者与教育工作者，参与社区建设；美国国会图书馆保存其民权口述史。
+哈金斯是黑豹党组织者与教育工作者，曾参与洛杉矶和纽黑文的党务。她与Bobby Seale在纽黑文案件中受审，1971年指控被撤销；1973—1981年，她担任奥克兰社区学校负责人，推动社区参与的儿童教育。她的经历让黑豹党历史中的照料、教学和公共服务具有具体面貌，是Evelyn Hayes教育工作的参照。游戏将相关实践压缩进自己的年代，并未把哈金斯后来的全部经历移给Evelyn。
 
 **改编边界：** Evelyn的教育部长职务与尚未写定的结局不直接等同历史。
 
 - [美国国会图书馆：口述史](https://www.loc.gov/item/2016655435/)
+- [哈金斯本人：奥克兰社区学校经历](https://www.erickahuggins.com/bio)
+- [美国国家档案馆：哈金斯与纽黑文审判](https://www.archives.gov/research/african-americans/individuals/ericka-huggins)
 
 ### 伊莱恩·布朗 / Elaine Brown
 
-黑豹党领导人，1974年起在Newton离美期间领导该党，也从事文化与政治工作。
+布朗既参与黑豹党的文化与宣传工作，也投入地方选举政治。1974年Huey Newton离开美国后，她开始领导黑豹党，任内继续推动社区项目与政治组织工作。她的经历提示读者，女性成员承担了实际领导责任，艺术、公共服务和选举同样属于党的历史。Eleanor Brooks的文化角色及游戏中的市政路线可结合这一背景理解；布朗在1974年后的领导经历，不改变本作止于1972年的领导权顺序。
 
 **改编边界：** Eleanor的文化事务职务不改变本作既定的五阶段领导权顺序。
 
 - [美国国家档案馆：Brown](https://rediscovering-black-history.blogs.archives.gov/2016/09/27/elaine-brown-leader-and-activist/)
+- [美国国家档案馆：Elaine Brown](https://www.archives.gov/research/african-americans/individuals/elaine-brown)
 
 ### 班奇·卡特 / Bunchy Carter
 
-黑豹党南加州组织的重要领导成员，其经历涉及街头组织向政治活动的转变。
+班奇·卡特是洛杉矶黑豹党的重要领导人，也是加州大学洛杉矶分校扩大教育机会项目的学生。他的活动连接街头社区与校园政治，体现了黑人权力运动在不同城市和社会空间中的扩展。1969年1月17日，他与John Huggins在校园内遇害，事件与当时黑人组织之间的冲突有关。Bernard Coleman的分部工作借鉴这种地方组织背景，但本作没有据此直接确定他的死亡或复制真实校园事件。
 
 **改编边界：** Bernard的西区分部与个人命运为虚构，未直接复制历史死亡事件。
 
-- [人物资料：Bunchy Carter（百科索引）](https://en.wikipedia.org/wiki/Bunchy_Carter)
+- [加州大学洛杉矶分校：Carter与Huggins纪念及事件背景](https://www.aap.ucla.edu/events/carter-huggins-day-annual-commemoration/)
 
 ### 鲍比·赫顿 / Bobby Hutton
 
-黑豹党早期青年成员与首任财务负责人，1968年在与警方冲突后身亡。
+赫顿是黑豹党创立后最早加入的成员之一，担任早期财务负责人，加入时仍是少年。他的经历体现了青年在组织成长中的参与，也显示政治对抗如何迅速改变年轻成员的人生。1968年4月6日，他在奥克兰一场涉及黑豹党成员与警方的冲突后被警察枪杀，年仅17岁，死亡经过引发争议和抗议。Billy Hudson参考了这段青年成员的历史位置，但并不因此自动继承赫顿的命运。
 
 **改编边界：** Billy的独立任务与结局尚未固定，原型死亡不自动成为游戏定案。
 
-- [人物资料：Bobby Hutton（百科索引）](https://en.wikipedia.org/wiki/Bobby_Hutton)
+- [PBS：Bobby Hutton生平与1968年事件](https://www.pbs.org/hueypnewton/people/people_hutton.html)
 
 ### 安吉拉·戴维斯 / Angela Davis
 
-学者与政治活动家，长期讨论种族、阶级、性别和监禁制度；曾任加州大学圣克鲁兹分校教授。
+戴维斯是学者与政治活动家，其思想关注种族、阶级、性别及监禁制度。1970年，她因与马林县法院枪击事件有关的指控遭通缉和监禁，国际性的释放戴维斯运动随后展开；1972年，她在审判中获判无罪。这段历史为M42的司法声援、校园动员及Audrey的独立政治身份提供背景。Audrey与Trey、Robert的长期合作，以及和Vivian在大学的师友联系，属于游戏建立的人物网络。
 
 **改编边界：** Audrey是独立政治盟友，其案件细节与游戏组织归属单独书写。
 
-- [加州大学圣克鲁兹分校：学术简介](https://directory.ucsc.edu/cd_detail?guid=G000122719)
+- [加州大学圣克鲁兹分校：戴维斯生平与审判背景](https://campusdirectory.ucsc.edu/cd_detail?uid=aydavis)
 
 ### 薇薇安·马龙 / Vivian Malone
 
-1963年与James Hood进入阿拉巴马大学就读，成为该校废除种族隔离历史的重要人物。
+1963年6月11日，马龙与James Hood在联邦保护下进入阿拉巴马大学注册，面对州长George Wallace对废除种族隔离的阻挠。她此后继续学业，并于1965年成为该校首位取得学位的非裔学生。这段经历让入学权利从政策争论变成一个年轻人能否走进课堂、完成学业的现实问题，是M01与Vivian Carter入学场景的部分参照。游戏中的姐妹关系、公共卫生研究和医学揭露，均由Vivian自己的剧情展开。
 
 **改编边界：** Vivian Carter仅在入学意象上部分致敬；医学调查、家庭关系为原创。
 
@@ -1219,7 +1225,7 @@ Rosenfeld以贷款、信用与土地投资影响城市变化。他不必直接�
 
 ### 马尔科姆·X / Malcolm X
 
-黑人政治思想家与运动领袖，其民族主义、自决与解放思想影响了1960年代的政治讨论，1965年遇刺。
+马尔科姆·X强调黑人尊严、自决与自卫，对1960年代黑人权力运动产生重要影响。1964年离开伊斯兰民族组织并赴海外旅行后，他的政治思考继续变化，也探索与其他民权力量合作的可能，不能仅用固定的温和与激进对立概括。1965年2月21日，他在纽约遇刺。M08借此呈现思想领袖死亡对年轻组织者的震动，Marcus K的演讲和人物交往则是游戏创作。
 
 **改编边界：** Marcus K是虚构思想家，具体演讲与新迦太基人物关系不是历史原文。
 
@@ -1227,7 +1233,7 @@ Rosenfeld以贷款、信用与土地投资影响城市变化。他不必直接�
 
 ### 马丁·路德·金 / Martin Luther King Jr.
 
-牧师、民权运动领袖，倡导非暴力直接行动；1968年支持孟菲斯环卫工人罢工期间遇刺。
+金以非暴力直接行动推动民权运动，晚年进一步把种族平等与贫困、劳动尊严和经济正义联系起来。1968年，他支持孟菲斯黑人环卫工人争取工资、安全条件和工会承认的罢工，并于4月4日在当地遇刺。M25的劳动抗争与M26的城市哀恸由此获得连贯背景：运动争取的不只是法律条文，也包括日常生活中的尊严。Michael Kingwood的城市经历及主角们的反应属于虚构改编。
 
 **改编边界：** Michael Kingwood的架空城市场景与后续角色反应属于剧情创作。
 
@@ -1235,7 +1241,7 @@ Rosenfeld以贷款、信用与土地投资影响城市变化。他不必直接�
 
 ### 斯托克利·卡迈克尔 / Stokely Carmichael / Kwame Ture
 
-学生非暴力协调委员会领导人，因推动Black Power主张而具有重要影响，后来改名Kwame Ture。
+卡迈克尔参与自由乘车运动、选民登记和南方基层组织工作，1966年成为学生非暴力协调委员会主席，并使Black Power口号广泛传播。他的经历反映了部分活动者从争取融入既有制度，转向强调黑人自主组织与政治权力的变化；他与金存在策略分歧，也在反战问题上形成交集。Sterling Caldwell的学生运动背景可放在这一思想争论中阅读，但其组织归属与个人选择由游戏另行确定。
 
 **改编边界：** Sterling的具体组织转向和结局仍未固定。
 
@@ -1243,15 +1249,15 @@ Rosenfeld以贷款、信用与土地投资影响城市变化。他不必直接�
 
 ### 詹姆斯·鲍德温 / James Baldwin
 
-美国作家与公共知识分子，以小说和散文探讨种族、身份、亲密关系及美国社会。
+鲍德温通过小说、散文、演说和公共讨论，追问种族主义如何进入家庭、亲密关系与美国社会的自我认识。《The Fire Next Time》等作品与民权运动处于同一时代，他既参与公共行动，也保留作家对政治语言和个人经验的独立判断。这为James Beaumont提供了参照：人物可以与运动同行，同时追问组织口号未能表达的生活。游戏中的作品、谈话及与Simone的关系均为原创。
 
 **改编边界：** James Beaumont的作品、对白和城市经历为原创，不引用原型长篇文本。
 
-- [美国国会图书馆：Baldwin](https://www.loc.gov/item/n79076619/james-baldwin/)
+- [美国国会图书馆：James Baldwin的写作与民权活动](https://blogs.loc.gov/families/2020/07/james-baldwin-youth/)
 
 ### 玛莎·P.约翰逊 / Marsha P. Johnson
 
-纽约性少数解放与街头互助活动家，与Sylvia Rivera共同参与STAR及互助住房工作。
+约翰逊是纽约性少数解放与街头互助活动家，参与石墙时期及之后的运动。1970年，她与Sylvia Rivera共同创办STAR，支持无家可归、处境脆弱的性别少数者，使解放诉求与住所、食物和照料联系起来。M10的互助住房与M40的街头运动借鉴的是这种持续的生存实践，Martha Jackson也由此获得部分人物参照。关于石墙起点的争议，不被简化成她投出第一块砖的确定故事。
 
 **改编边界：** 不把有争议的石墙起始细节或“第一块砖”说法写成确定事实。
 
@@ -1259,7 +1265,7 @@ Rosenfeld以贷款、信用与土地投资影响城市变化。他不必直接�
 
 ### 西尔维娅·里维拉 / Sylvia Rivera
 
-性少数解放与街头互助组织者，与Marsha P. Johnson共同参与STAR，为边缘青年争取生存空间。
+里维拉参与纽约性少数解放和街头互助，与Marsha P. Johnson共同创办STAR，为缺少稳定住所的性别少数者争取支持。她的历史位置也提醒读者：运动内部仍需面对谁能够发声、谁的生活需求被忽视的问题，取得公共可见性并不意味着所有人得到照料。Sofia Ramírez及互助住房线借鉴这一视角，将居所和日常组织作为政治的一部分。游戏中的个人经历和合作关系不等同里维拉的真实履历。
 
 **改编边界：** Sofia的个人经历属于虚构；STAR互助与石墙的具体细节应分别核对。
 
@@ -1267,31 +1273,32 @@ Rosenfeld以贷款、信用与土地投资影响城市变化。他不必直接�
 
 ### 何塞·希门尼斯 / José “Cha Cha” Jiménez
 
-Young Lords领导人，推动波多黎各裔社区政治组织与城市社区诉求。
+希门尼斯推动芝加哥Young Lords从街头团体转向政治组织，反对城市更新中波多黎各裔和其他贫困居民被迫迁离，并争取社区自主及平等权利。Young Lords后来参与跨社区的彩虹联盟，与黑豹党等组织合作，把不同族群面对的住房和贫困问题联系起来。这为José Mendoza的社区立场与M33的联盟谈判提供背景：伙伴带着自身诉求参与合作，而非成为黑豹党的附属部门。
 
 **改编边界：** José Mendoza的组织、任务与联盟谈判为虚构，不等同真实个人全部活动。
 
-- [德保罗大学：Young Lords报纸档案](https://digicol.lib.depaul.edu/digital/collection/younglords)
+- [希门尼斯本人研究：Young Lords在Lincoln Park](https://scholarworks.gvsu.edu/sss/96/)
 
 ### 威廉·费斯珀曼 / William “Preacherman” Fesperman
 
-Young Patriots Organization的组织者及field secretary，参与白人工人社区政治工作。
+费斯珀曼是Young Patriots Organization的组织者和外勤书记，该组织主要联系芝加哥贫困的南方白人移民。1969年，他在反法西斯统一战线会议上的讲话，将反对种族主义与贫困白人的处境联系起来；Young Patriots也参与了最初的彩虹联盟。这段历史为Walter Freeman及M33提供背景，说明跨族群合作需要面对真实的阶级处境与偏见，不能仅靠共同口号。游戏中的人物谈判与联盟走向为虚构。
 
 **改编边界：** Walter Freeman是综合改编角色；联盟中的具体对白与行动不是历史记录。
 
-- [Fesperman作者资料与本人文章](https://viewpointmag.com/author/william-preacherman-fesperman/)
+- [费斯珀曼1969年会议讲话与组织背景](https://viewpointmag.com/2015/08/10/young-patriots-at-the-united-front-against-fascism-conference/)
 
 ### 约翰·F.肯尼迪 / John F. Kennedy
 
-美国第35任总统，任期1961—1963年，1963年遇刺；联邦介入大学废除隔离构成序章背景。
+肯尼迪于1961—1963年担任美国第35任总统。1963年6月，他将阿拉巴马州国民警卫队置于联邦指挥之下，以保障黑人学生入学，并在全国讲话中将民权问题作为国家必须回应的道德问题。同年11月22日，他在达拉斯遇刺。这两件事构成M01与M02的时代转折：联邦干预曾为平权打开空间，随后全国又陷入政治震荡；Jonathan F. Kessler借鉴这一总统背景。
 
 **改编边界：** Jonathan F. Kessler为虚构总统，不是本作反派。
 
 - [美国国会图书馆：总统任期索引](https://guides.loc.gov/presidents-portraits/chronological)
+- [肯尼迪总统图书馆：大学入学与民权讲话背景](https://www.jfklibrary.org/sites/default/files/2020-08/Whose%20Law%20Lesson%20Plan%202020.pdf)
 
 ### 林登·B.约翰逊 / Lyndon B. Johnson
 
-美国第36任总统，任期1963—1969年；其政府的民权改革与越战升级构成同时期背景。
+约翰逊在肯尼迪遇刺后继任总统，推动1964年《民权法》、1965年《投票权法》以及反贫困和公共福利改革；与此同时，美国对越南战争的投入在其任内大幅升级。改革承诺与战争代价并存，是理解游戏这一时期的重要背景。Lawrence B. Jefferson所处的时代既影响Vivian看到的制度机会，也进入Leon的征募、服役和归乡经历。游戏中具体的秘密行动责任仍需由剧情证据确定。
 
 **改编边界：** Lawrence B. Jefferson的具体剧情责任不能由真实职务直接推定。
 
@@ -1300,15 +1307,16 @@ Young Patriots Organization的组织者及field secretary，参与白人工人�
 
 ### 理查德·尼克松 / Richard Nixon
 
-美国第37任总统，1968年胜选，1969—1974年在任。其总统任期与本作后半段的真实时代背景重叠。
+尼克松在1968年的社会动荡中以法律与秩序等议题竞选，并于1969年就任美国第37任总统。他的胜选发生在反战示威、城市冲突及金和Robert Kennedy遇刺之后，反映出全国政治对秩序与安全的强烈争论。M29借用这一转折，为Richard Noland时代及游戏后半段的联邦压力铺垫背景。R5中拒绝承认临时政权、军事干预及对Black Winter的知情问题，均属于架空剧情。
 
 **改编边界：** Noland对架空Black Winter的知情及R5军事干预不是对Nixon真实行为的陈述。
 
 - [美国国会图书馆：总统任期索引](https://guides.loc.gov/presidents-portraits/chronological)
+- [尼克松总统图书馆：1968年总统竞选](https://www.nixonlibrary.gov/museum/exhibitions/richard-nixon-1968-presidential-campaign-50th-anniversary)
 
 ### 罗伯特·F.肯尼迪 / Robert F. Kennedy
 
-曾任美国司法部长，后任纽约州参议员，1968年参加总统竞选期间遇刺。
+罗伯特·肯尼迪于1961—1964年担任美国司法部长，参与肯尼迪政府处理民权冲突，之后当选纽约州参议员。1968年，他参加总统竞选，6月在洛杉矶遭枪击并于次日去世；其遇刺与金的死亡共同加深了当年的政治震荡。M28借此表现改革希望再次被打断，以及主角们对制度道路的怀疑。Robert F. Kessler是这一历史位置的虚构参照人物，与黑豹党主席Robert Shaw是两个人。
 
 **改编边界：** Robert F. Kessler与Robert Shaw是不同的虚构人物。
 
@@ -1316,15 +1324,16 @@ Young Patriots Organization的组织者及field secretary，参与白人工人�
 
 ### J.埃德加·胡佛 / J. Edgar Hoover
 
-自1924年起领导联邦调查机构，1972年去世；其任内的联邦反情报活动是本作制度参照之一。
+胡佛自1924年起领导联邦调查机构，直到1972年去世，任期跨越多届总统。其领导时期实施的COINTELPRO针对多种政治组织开展秘密反情报活动，其中也包括黑豹党，涉及削弱、扰乱与破坏组织活动。这一背景帮助理解Harwood所代表的机构连续性，以及游戏中调查、渗透和公共权力如何交织。Black Winter的具体关系网、个人命令和结局仍是游戏设定，不能由真实职务直接推定。
 
 **改编边界：** Harwood的游戏命运不自动等同Hoover的真实死亡与全部机构责任。
 
 - [FBI：历任局长Hoover](https://www.fbi.gov/history/directors/j-edgar-hoover)
+- [美国国家档案馆：COINTELPRO起点与目标](https://text-message.blogs.archives.gov/2020/03/26/when-the-fbi-used-a-stamp-collecting-club-as-a-counterintelligence-tool/)
 
 ### 罗伊·米切尔 / Roy Mitchell
 
-FBI芝加哥办事处探员，曾是线人William O'Neal的联络与管理人员。
+米切尔是FBI芝加哥办事处的探员，也是William O'Neal的线人联络与管理人员。奥尼尔提供的黑豹党内部信息和汉普顿住所图纸，经调查系统进入地方执法行动，相关过程后来在诉讼与档案披露中受到追问。这为Raymond Mitchell的剧情位置提供参照，使线人故事不仅涉及个人背叛，也涉及联络、使用资料与机构责任。游戏中的具体指令与处理结果仍需单独成立。
 
 **改编边界：** Raymond Mitchell的具体指令、责任与结局属于游戏，需要独立情节证据。
 
@@ -1332,39 +1341,42 @@ FBI芝加哥办事处探员，曾是线人William O'Neal的联络与管理人员
 
 ### 乔治·华莱士 / George Wallace
 
-阿拉巴马州州长、种族隔离主义政治人物，1963年曾试图阻拦黑人学生在阿拉巴马大学注册。
+华莱士是以维护种族隔离著称的阿拉巴马州州长。1963年6月11日，他站在阿拉巴马大学注册地点门前，阻拦Vivian Malone与James Hood入学；肯尼迪政府将州国民警卫队联邦化后，两名学生得以注册。事件体现了州级政治抵抗、联邦权力与学生个人权利之间的直接冲突，是M01和George Whitmore最明确的参照。游戏把场景移至哥伦比亚州，后续政治发展也另有编排。
 
 **改编边界：** 本作把事件移置至虚构哥伦比亚州，Whitmore的后续政治剧情是综合改编。
 
 - [阿拉巴马大学：废除隔离历史](https://www.ua.edu/about/history/desegregation/)
+- [肯尼迪总统图书馆：校门冲突与国民警卫队联邦化](https://www.jfklibrary.org/sites/default/files/2020-08/Whose%20Law%20Lesson%20Plan%202020.pdf)
 
 ### 詹姆斯·罗兹 / James A. Rhodes
 
-俄亥俄州州长；1970年肯特大学危机中州政府与国民警卫队的角色是历史研究主题。
+罗兹是1970年肯特大学危机期间的俄亥俄州州长，曾在5月3日就当地动荡发表强硬讲话。次日，州国民警卫队在校园开枪，造成四名学生死亡、九人受伤，事件随后引发全国抗议及长期的调查、诉讼与争论。M41与Rhodeson的部分塑造借鉴这一背景，关注治安语言、州级决定和现场武装力量如何共同影响危机。游戏中的Blackwood事件并非罗兹的真实经历。
 
 **改编边界：** Rhodeson还融合其他政治人物特征，不代表真实Rhodes参与Blackwood架空事件。
 
 - [肯特大学：1970年5月4日档案](https://www.library.kent.edu/special-collections-and-archives/kent-state-shootings-may-4-collection)
+- [肯特大学：罗兹1970年5月3日讲话档案](https://omeka.library.kent.edu/special-collections/items/show/3789)
 
 ### 罗纳德·里根 / Ronald Reagan
 
-曾任加州州长与美国总统；其加州州长时期的治安政治属于Rhodeson的部分综合参照。
+里根于1967年出任加州州长，以治安、政府规模和财政等议题建立政治形象。1967年，他签署限制公共场所携带上膛枪支的Mulford Act；1969年伯克利校园危机中，他又动用国民警卫队应对动荡。这些州长时期的政策与行动，为M14及Rhodeson的治安政治提供部分综合参照。这里讨论的是游戏同期的州级权力背景，里根后来担任总统的经历不被移入1963—1972年。
 
 **改编边界：** 这里只讨论1960年代的参照，不将后来的总统任期移到游戏时代。
 
-- [人物资料：Ronald Reagan（百科索引）](https://en.wikipedia.org/wiki/Ronald_Reagan)
+- [里根总统图书馆：州长时期生平与时间线](https://www.reaganlibrary.gov/reagans/ronald-reagan/reagans-pre-presidential-biographical-sketch-timeline-1911-1980)
+- [里根州长档案：治安政策与Mulford Act](https://www.reaganlibrary.gov/public/2022-04/40-656-7386356-122-014-2022.pdf)
 
 ### 爱德华·汉拉汉 / Edward Hanrahan
 
-伊利诺伊州库克县检察官，与1969年Fred Hampton遇害后的司法争议相关。
+汉拉汉在1969年担任伊利诺伊州库克县检察官，其办公室所属警员参与了导致Fred Hampton与Mark Clark死亡的突袭。行动后的官方说法、证据披露和责任追究引发持续争议，并延伸为调查与诉讼。这段背景为Harrington提供了检察权与政治压力交织的参照，使游戏中的对抗不仅发生在街头，也发生在起诉、证据和法庭叙述中。游戏将多种司法经历集中到一名虚构人物，不把全部情节归于汉拉汉。
 
 **改编边界：** Harrington是综合虚构检察官；游戏中的新案件和责任不能转归历史人物。
 
-- [人物资料：Edward Hanrahan（百科索引）](https://en.wikipedia.org/wiki/Edward_Hanrahan)
+- [伊利诺伊州历史保护档案：汉普顿突袭与后续诉讼](https://dnrhistoric.illinois.gov/content/dam/soi/en/web/dnrhistoric/documents/Update_Illinois%20Chapter%20of%20the%20Black%20Panther%20Party%20MPD%20reduced.pdf)
 
 ### 约翰·查尔斯·卡特勒 / John Charles Cutler
 
-美国公共卫生医生，参与危地马拉性病接种实验，也与塔斯基吉研究有关。相关档案已公开。
+卡特勒是美国公共卫生系统的医生，曾主持1946—1948年在危地马拉开展的性病实验，研究涉及对士兵、囚犯和精神病患者等人群的主动病原暴露。相关档案显示，医学权威、机构合作与缺乏有效同意如何造成严重伤害。这为Caldwell作为综合医学反派提供部分参照；本作医学线同时借鉴塔斯基吉研究，但必须区分两者，不能把危地马拉的主动感染直接写成塔斯基吉研究的性质。
 
 **改编边界：** 危地马拉的主动感染与塔斯基吉隐瞒病情、阻碍治疗的研究不同；Caldwell为综合反派。
 
@@ -1372,7 +1384,7 @@ FBI芝加哥办事处探员，曾是线人William O'Neal的联络与管理人员
 
 ### 雷蒙德·冯德莱尔 / Raymond A. Vonderlehr
 
-参与塔斯基吉研究的早期公共卫生研究者，CDC时间线列有其相关研究文献。
+冯德莱尔参与塔斯基吉研究的早期工作，是1936年相关研究论文的作者之一。该研究始于1932年，在未取得有效知情同意的情况下观察黑人男性的病程，后来即使青霉素已成为有效治疗，参与者仍未得到应有治疗。这一背景帮助理解Voss所代表的研究起点与制度延续，也使M23、M24的档案疑问具有历史语境。游戏中的个人命令、任职跨度和与其他反派的关系仍为改编。
 
 **改编边界：** Voss的任职时段与个人责任须由游戏文本具体确定。
 
@@ -1380,7 +1392,7 @@ FBI芝加哥办事处探员，曾是线人William O'Neal的联络与管理人员
 
 ### 威廉·布朗 / William Brown
 
-塔斯基吉研究相关公共卫生行政材料中的部门负责人；内部文件记录了对研究状态的讨论。
+美国国家医学图书馆保存的塔斯基吉内部材料中，William J. Brown以性病部门负责人身份出现，并参与对研究现状的讨论。文件涉及研究价值、资源优先顺序及是否终止项目等问题，呈现了伤害如何在持续的行政判断中被处理。这为Bradford的官僚角色提供有限参照，让医学线追问项目为何长期延续。现存部门文件不等于完整个人传记，也不能证明游戏中的秘密合作和全部个人责任。
 
 **改编边界：** Bradford是综合虚构行政角色；部门文件不等于全部个人责任已经得到裁定。
 
@@ -1388,7 +1400,7 @@ FBI芝加哥办事处探员，曾是线人William O'Neal的联络与管理人员
 
 ### 彼得·巴克斯顿 / Peter Buxtun
 
-公共卫生系统内部举报人，对塔斯基吉研究提出异议，其线索推动了1972年的公开揭露。
+布克斯顿是公共卫生系统的内部举报人，曾多次质疑塔斯基吉研究的伦理基础。内部异议未能及时终止项目，直到1972年新闻揭露后，研究才进入广泛的公众审查并于当年结束。这段历史为Peter Whitman提供参照，也说明M51中的真相公开需要跨越机构惯性，而非找到一份文件就自动完成。游戏让他与Vivian、Jane共同推进调查，具体分工、取证过程和遭遇均属创作。
 
 **改编边界：** Peter Whitman与Vivian的具体协作及新迦太基事件属于虚构。
 
@@ -1396,15 +1408,16 @@ FBI芝加哥办事处探员，曾是线人William O'Neal的联络与管理人员
 
 ### 珍·海勒 / Jean Heller
 
-美联社调查记者，1972年报道塔斯基吉研究，使该事件受到广泛公众关注。
+海勒是美联社记者，1972年7月25日的报道揭露了塔斯基吉研究长期让黑人男性患者得不到适当治疗的事实，引发公众反应和官方审查。这为Jane Harlow在M51中的独立报道提供参照：内部线索需要被核实并转化为公众能够理解的证据。游戏中的合作与遭遇另属虚构。
 
 **改编边界：** Jane Harlow的调查场景和地方政治关系为原创，不等同真实报道全过程。
 
 - [美国国会记录：1972年转载报道](https://www.congress.gov/92/crecb/1972/08/01/GPO-CRECB-1972-pt20-5-2.pdf)
+- [美联社：海勒1972年塔斯基吉报道原文重刊](https://apnews.com/article/business-science-health-race-and-ethnicity-syphilis-e9dd07eaa4e74052878a68132cd3803a)
 
 ### 托马斯·达历山德罗二世 / Thomas D'Alesandro Jr.
 
-曾任巴尔的摩市长与美国众议员，其地方政治活动的档案由巴尔的摩大学收藏。
+托马斯·达历山德罗二世先后担任美国众议员和巴尔的摩市长，市长任期为1947—1959年。他的档案保留了选举、公众活动、通信及学校、医院等城市建设项目，展示地方政治如何依靠长期的人际网络和公共事务积累影响。这为Anthony Bellandi Sr.及M21的地方政治机器提供背景，重点在政治资源的代际延续。Bellandi家族的腐败、地下交易及与Simone的联系则完全属于虚构。
 
 **改编边界：** Bellandi的腐败、地下交易与犯罪网络完全属于虚构，不指控真实家族。
 
@@ -1412,23 +1425,23 @@ FBI芝加哥办事处探员，曾是线人William O'Neal的联络与管理人员
 
 ### 托马斯·达历山德罗三世 / Thomas D'Alesandro III
 
-律师与地方政治人物，1967—1971年担任巴尔的摩市长。
+托马斯·达历山德罗三世于1967—1971年担任巴尔的摩市长，之前曾任市议会主席。其任期面对学校、住房、城市更新等治理问题，1968年金遇刺后，巴尔的摩也经历了严重动荡。这为Anthony Bellandi Jr.与M21提供背景：继承家族政治声望之后，市长仍必须处理居民生活和城市危机。游戏并未复制真实市长的全部政策，其家族利益冲突、革命路线和个人责任均按虚构剧情展开。
 
 **改编边界：** Anthony Jr.的新迦太基治理、家族利益与地下关系为虚构。
 
-- [马里兰历史与文化中心：人物档案](https://mdhistory.libraryhost.com/agents/people/3948)
+- [马里兰州档案馆：达历山德罗三世市长生涯](https://msa.maryland.gov/megafile/msa/speccol/sc3500/sc3520/012400/012491/html/dalesandro3.html)
 
 ### 南希·佩洛西 / Nancy Pelosi
 
-美国政治人物，出生于巴尔的摩的D'Alesandro家族，后在加州发展政治生涯并担任众议院议长。
+佩洛西出生于巴尔的摩的达历山德罗政治家庭，父亲与兄长都曾担任市长，后来在加州发展政治生涯。她于1987年进入美国众议院，并于2007年首次出任众议院议长，这些重要职务均晚于本作年代。Elizabeth Bellandi仅借鉴政治家庭、地方联系与女性政治参与的部分背景；游戏中的地方政党组织工作、调解关系和家族事务，不能被读作佩洛西在1960年代的真实履历。
 
 **改编边界：** Elizabeth的1960年代地方活动、政商网络和E06关系属于虚构，不能当作真实Pelosi经历。
 
-- [美国众议院：历史与个人简介](https://pelosi.house.gov/biography)
+- [美国众议院历史档案：Nancy Pelosi履历](https://history.house.gov/People/Detail/19519)
 
 ### 亚历克斯·拉克利 / Alex Rackley
 
-黑豹党成员，1969年因被怀疑为线人而遭当地党员杀害；案件引发纽黑文审判与政治争议。
+拉克利是黑豹党成员，1969年在纽黑文因被怀疑为警方线人，遭当地党员审讯、虐待并杀害。这是实际发生的党内犯罪，不能用组织受到政治迫害来抹去受害者和实施者的责任。案件随后引发针对多名成员的审判及大规模声援，Bobby Seale与Ericka Huggins的指控于1971年被撤销。M36、M37和M46借此区分错误怀疑、具体犯罪、领导责任与不同被告各自的司法结论。
 
 **改编边界：** 真实党内犯罪与后来针对不同被告的司法结论必须区分；M36的具体虚构人物与责任不能简单替代历史。
 
@@ -1436,7 +1449,7 @@ FBI芝加哥办事处探员，曾是线人William O'Neal的联络与管理人员
 
 ### 沃尔特·W.沃特斯 / Walter W. Waters
 
-1932年Bonus Army的重要组织者，带领一战退伍军人赴华盛顿争取提前支付补偿金。
+沃特斯是一战退伍军人，也是1932年Bonus Army的重要组织者。经济大萧条期间，退伍军人及家属赴华盛顿搭建营地，要求提前支付原定日后兑现的服役补偿，最终遭军警驱散。这为M58提供了营地、服役承诺与国家强制力量之间的历史意象。游戏将这一运动与1971年越战老兵反战行动融合，参与者、诉求和年代均有重编，不能把沃特斯直接视为Leon的同代人物。
 
 **改编边界：** 本作把1932年运动与1971年越战老兵活动融合于1972年，不把Waters写成游戏时代人物。
 
@@ -1444,8 +1457,9 @@ FBI芝加哥办事处探员，曾是线人William O'Neal的联络与管理人员
 
 ### 约翰·克里 / John Kerry
 
-越战退伍军人与反战活动参与者，1971年4月22日代表Vietnam Veterans Against the War在参议院作证。
+克里是越战退伍军人，1971年4月22日代表Vietnam Veterans Against the War在美国参议院外交关系委员会作证，公开质疑战争的代价与继续作战的理由。这一发声属于当时越战老兵反战运动的背景，使参战经历成为批评战争政策的立场来源。Leon及M58借鉴这种从服役到公共抗议的转变，并另行融入1932年的补偿金进军；Leon的家庭、组织经历与命运不等同克里的传记。
 
 **改编边界：** 用于理解越战老兵运动背景；Leon并非Kerry传记改名，1932与1971年的运动也不是同一事件。
 
 - [美国国会记录：1971年作证文本](https://www.govinfo.gov/content/pkg/GPO-CRECB-1971-pt10/pdf/GPO-CRECB-1971-pt10-5-3.pdf)
+- [美国参议院：克里回顾1971年老兵反战发声](https://www.foreign.senate.gov/press/rep/release/senator-john-kerry-delivers-senate-farewell-floor-address-)

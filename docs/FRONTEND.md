@@ -97,3 +97,7 @@ SimoneSpotlight.vue在目录首屏和C05档案复用专属肖像，SimoneGallery
 /factions为F栏唯一页面，content/factions.json保存八类势力的完整介绍、内部职责、资源、目标、权力边界、剧情阶段、人物及势力联系。q与kind查询参数保存搜索／分类，#faction-bellandi等片段在页内定位；跨势力链接清除筛选后跳至对应章节，不创建独立详情路由。人物链接和任务详情复用既有入口。
 
 generate-factions.mjs验证人物、任务、终章路线、势力互链与十六张专属WebP场景图，生成docs/Factions_Atlas.md与下载副本。专属场景图存于public/factions/，每类两张，统一加入现有键盘画廊；提示词见docs/assets/Faction_Art_Prompts.md。图片不复用城市图，建筑为环境草案，机构内部职责补充为草案；既有54人、29条人物关系及60/21/8任务结构不变。
+
+## 历史人物说明
+
+2026-12-07用户要求：历史人物简介写成一段，适度扩展与游戏相关的背景。content/historical-people.json的42位真实人物各有约三至四句，包含身份、相关活动或事件、游戏中的参照关系；boundary另列改编边界，sources保留可核查资料。任务详情、人物个人页、历史索引与人物下载文档共用同一份说明，不为凑长度补写未证实的个人经历，也不把架空罪责转归真实人物。
