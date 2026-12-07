@@ -15,6 +15,8 @@ import {
   characterPath,
   historicalById,
 } from "../data/people";
+import SimoneSpotlight from "../components/SimoneSpotlight.vue";
+import SimoneGallery from "../components/SimoneGallery.vue";
 import CharacterPortrait from "../components/CharacterPortrait.vue";
 import PeopleNav from "../components/PeopleNav.vue";
 import HistoricalPersonCard from "../components/HistoricalPersonCard.vue";
@@ -56,7 +58,8 @@ const otherId = (r: { from: string; to: string }) =>
       :to="{ path: '/characters', query: { faction: profile.factionId } }"
       >← {{ faction.title }}</RouterLink
     >
-    <header class="person-hero">
+    <SimoneSpotlight v-if="person.id === 'C05'" detail />
+    <header v-else class="person-hero">
       <CharacterPortrait :id="person.id" priority caption />
       <div>
         <p class="eyebrow">
@@ -81,6 +84,7 @@ const otherId = (r: { from: string; to: string }) =>
         >
       </div>
     </header>
+    <SimoneGallery v-if="person.id === 'C05'" expanded />
     <div class="person-dossier-layout">
       <div>
         <section class="person-background">

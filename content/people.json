@@ -16,33 +16,39 @@
     },
     {
       "id": "movements",
-      "title": "独立盟友与社会运动",
+      "title": "社会与关联组织",
       "english": "PEOPLE & MOVEMENTS",
-      "description": "宗教、教育、报道和社区运动中的独立参与者，不自动属于党的领导体系。"
-    },
-    {
-      "id": "federal",
-      "title": "总统与联邦机构",
-      "english": "FEDERAL POWER",
-      "description": "总统、联邦调查机构及军事指挥官。共同分类不代表共享同一条命令链。"
-    },
-    {
-      "id": "state",
-      "title": "州政府、执法与司法",
-      "english": "STATE & JUSTICE",
-      "description": "哥伦比亚州行政、州武装、地方警务与司法人物，各自拥有不同权限。"
-    },
-    {
-      "id": "medicine",
-      "title": "公共卫生、学术与报道",
-      "english": "MEDICINE & THE RECORD",
-      "description": "研究机构、社区医生、举报人与记者；同处医学线，并不意味着政治立场相同。"
+      "description": "独立政治盟友、宗教、学生与社区运动组织者。关联用于叙事阅读，不代表他们加入同一政党或命令体系。"
     },
     {
       "id": "bellandi",
       "title": "Bellandi家族与地方机器",
       "english": "THE LOCAL MACHINE",
       "description": "政党组织、市政关系、港口生意与地产利益交错，家族内部也存在分歧。"
+    },
+    {
+      "id": "fbi",
+      "title": "FBI",
+      "english": "FEDERAL BUREAU OF INVESTIGATION",
+      "description": "联邦调查局局长、地方负责人及特别探员。O’Connor在党内保留公开职务，秘密线人关系在关系页单独呈现。"
+    },
+    {
+      "id": "state",
+      "title": "州政府与地方司法",
+      "english": "STATE & JUSTICE",
+      "description": "哥伦比亚州行政、州武装、地方警务与司法人物，各自拥有不同权限。"
+    },
+    {
+      "id": "federal",
+      "title": "联邦政府",
+      "english": "FEDERAL GOVERNMENT",
+      "description": "总统、联邦司法与军事人物。FBI单列，联邦医学机构仍在公共卫生组中按故事职能阅读。"
+    },
+    {
+      "id": "medicine",
+      "title": "公共卫生、学术与报道",
+      "english": "MEDICINE & THE RECORD",
+      "description": "研究机构、社区医生、举报人与记者；同处医学线，并不意味着政治立场相同。"
     },
     {
       "id": "capital",
@@ -186,9 +192,9 @@
       "conflict": "私人忠诚、公共责任与个人权力之间的选择。",
       "historicalIds": [],
       "portrait": {
-        "src": "portraits/c05.webp",
-        "alt": "Simone Carter的原创生成角色肖像，虚构人物外观概念。",
-        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+        "src": "portraits/c05-special.webp",
+        "alt": "虚构主角Simone Carter的专属肖像，短自然卷发、金色耳环，穿牛仔夹克与酒红针织上衣。",
+        "caption": "原创主角专属外观草案 / 1960年代后期氛围 / 牛仔夹克与针织上衣"
       }
     },
     {
@@ -781,7 +787,7 @@
     {
       "id": "C29",
       "slug": "j-edward-harwood",
-      "factionId": "federal",
+      "factionId": "fbi",
       "featured": true,
       "tagline": "跨越总统任期的机构权力",
       "tags": [
@@ -798,7 +804,7 @@
         "HP26"
       ],
       "portrait": {
-        "src": "portraits/c29.webp",
+        "src": "portraits/c29-fbi.webp",
         "alt": "J. Edward Harwood的原创生成角色肖像，虚构人物外观概念。",
         "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
       }
@@ -806,7 +812,7 @@
     {
       "id": "C30",
       "slug": "richard-hale",
-      "factionId": "federal",
+      "factionId": "fbi",
       "featured": true,
       "tagline": "地方执行者，也有权力的边界",
       "tags": [
@@ -822,7 +828,7 @@
       "conflict": "控制他人所需的合作与无法完全支配的利益网络。",
       "historicalIds": [],
       "portrait": {
-        "src": "portraits/c30.webp",
+        "src": "portraits/c30-fbi.webp",
         "alt": "Richard Hale的原创生成角色肖像，虚构人物外观概念。",
         "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
       }
@@ -830,7 +836,7 @@
     {
       "id": "C31",
       "slug": "raymond-mitchell",
-      "factionId": "federal",
+      "factionId": "fbi",
       "featured": true,
       "tagline": "把背叛变成一项日常联络",
       "tags": [
@@ -847,7 +853,7 @@
         "HP27"
       ],
       "portrait": {
-        "src": "portraits/c31.webp",
+        "src": "portraits/c31-fbi.webp",
         "alt": "Raymond Mitchell的原创生成角色肖像，虚构人物外观概念。",
         "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
       }

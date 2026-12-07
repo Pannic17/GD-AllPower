@@ -1,3 +1,8 @@
 import { conceptGallery as cityGallery } from "./city";
 import { party } from "./parties";
-export const conceptGallery = [...cityGallery, ...party.artworks];
+import { simone } from "./simone";
+export const conceptGallery = [
+  ...cityGallery,
+  ...party.artworks,
+  ...simone.artworks,
+];

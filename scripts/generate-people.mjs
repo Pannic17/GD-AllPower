@@ -70,12 +70,47 @@ export async function generatePeople(root, archive, rightsNotice) {
     "# ALL POWER · 人物与历史参照档案\n\n" +
     people.note +
     "\n\n";
+  const simone = JSON.parse(
+    await readFile(path.join(root, "content/simone.json"), "utf8"),
+  );
+  if (simone.characterId !== "C05" || simone.artworks.length !== 4)
+    throw new Error("Invalid protagonist gallery");
+  const artIds = new Set();
+  for (const art of simone.artworks) {
+    if (
+      artIds.has(art.id) ||
+      !art.alt ||
+      !art.caption ||
+      !/^(characters\/simone\/[a-z-]+|portraits\/c05-special)\.webp$/.test(
+        art.src,
+      )
+    )
+      throw new Error("Invalid Simone art");
+    const bytes = await readFile(path.join(root, "public", art.src));
+    if (
+      bytes.toString("ascii", 0, 4) !== "RIFF" ||
+      bytes.toString("ascii", 8, 12) !== "WEBP"
+    )
+      throw new Error("Invalid Simone WebP");
+    artIds.add(art.id);
+  }
+  const characterDoc = (p) => {
+    const c = archive.characters.find((c) => c.id === p.id);
+    return `### ${c.name} / ${c.id}\n\n**游戏职务：** ${c.role}\n\n**人物主题：** ${p.tagline}\n\n${p.background.join("\n\n")}\n\n**动机：** ${p.motivation}\n\n**矛盾：** ${p.conflict}\n\n**关联任务：** ${c.missionIds.join("、") || "尚无固定任务归属"}\n\n**历史人物参照：** ${p.historicalIds.map((id) => history.people.find((h) => h.id === id).name).join("、") || c.prototype}\n\n`;
+  };
+  doc +=
+    "## 主角 · Simone Carter\n\n" +
+    characterDoc(people.characters.find((p) => p.id === "C05"));
+  doc += "### 专属肖像与生活场景\n\n" + simone.note + "\n\n";
+  for (const art of simone.artworks)
+    doc += `- **${art.title}**：${art.year} / ${art.caption}。${art.text || ""} 网页资产：public/${art.src}\n`;
+  doc += "\n";
   for (const f of people.factions) {
     doc += `## ${f.title}\n\n${f.description}\n\n`;
-    for (const p of people.characters.filter((p) => p.factionId === f.id)) {
-      const c = archive.characters.find((c) => c.id === p.id);
-      doc += `### ${c.name} / ${c.id}\n\n**游戏职务：** ${c.role}\n\n**人物主题：** ${p.tagline}\n\n${p.background.join("\n\n")}\n\n**动机：** ${p.motivation}\n\n**矛盾：** ${p.conflict}\n\n**关联任务：** ${c.missionIds.join("、") || "尚无固定任务归属"}\n\n**历史人物参照：** ${p.historicalIds.map((id) => history.people.find((h) => h.id === id).name).join("、") || c.prototype}\n\n`;
-    }
+    for (const p of people.characters.filter(
+      (p) => p.id !== "C05" && p.factionId === f.id,
+    ))
+      doc += characterDoc(p);
   }
   doc +=
     "## 既有人物关系\n\n| 人物 | 关系 | 人物 | 说明 |\n|---|---|---|---|\n" +
@@ -94,6 +129,7 @@ export async function generatePeople(root, archive, rightsNotice) {
   await writeFile(path.join(root, "public/ALL_POWER_People_Atlas.md"), doc);
   return {
     portraits: ids.size,
+    protagonistArtworks: artIds.size,
     featuredCharacters: people.characters.filter((c) => c.featured).length,
     historicalPeople: realIds.size,
   };

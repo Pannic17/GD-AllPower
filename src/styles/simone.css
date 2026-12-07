@@ -1,0 +1,332 @@
+.simone-spotlight {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.85fr);
+  gap: clamp(26px, 4vw, 68px);
+  align-items: center;
+  border-bottom: 1px solid var(--line);
+  padding: 16px 0 40px;
+  scroll-margin-top: 24px;
+}
+.simone-copy {
+  min-width: 0;
+}
+.simone-role-label {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: var(--muted);
+  margin: 24px 0 12px;
+}
+.simone-spotlight h1 {
+  font-family: Impact, "Arial Narrow", var(--sans);
+  font-size: clamp(72px, 7.7vw, 126px);
+  font-weight: 900;
+  line-height: 0.91;
+  text-transform: uppercase;
+  letter-spacing: -2px;
+  margin: 18px 0 26px;
+  overflow-wrap: normal;
+}
+.simone-spotlight h1 > span {
+  display: block;
+}
+.simone-title-dot {
+  color: var(--accent);
+}
+.simone-subtitle {
+  font: 700 clamp(21px, 2.2vw, 31px)/1.5 var(--serif);
+  color: var(--text);
+  margin: 0 0 20px;
+}
+.simone-introduction {
+  font-size: 15px;
+  line-height: 1.95;
+  color: var(--muted);
+  max-width: 580px;
+}
+.simone-facts {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 24px 0;
+  padding: 0;
+}
+.simone-facts li {
+  font-size: 11px;
+  padding: 7px 10px;
+  border: 1px solid var(--line);
+  color: var(--text);
+}
+.simone-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 20px;
+  align-items: center;
+  margin: 24px 0;
+}
+.simone-actions a {
+  font-size: 12px;
+  text-decoration: none;
+  color: var(--accent);
+  padding: 10px 0;
+}
+.simone-actions .simone-primary {
+  background: var(--accent-fill);
+  color: var(--text);
+  padding: 13px 18px;
+}
+.simone-actions a:hover {
+  text-decoration: underline;
+}
+.simone-concept-note {
+  font-size: 10px !important;
+  line-height: 1.9;
+  color: var(--muted);
+  max-width: 550px;
+}
+.simone-signature {
+  margin: 0;
+  position: relative;
+  min-width: 0;
+}
+.simone-signature button {
+  display: block;
+  position: relative;
+  width: 100%;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  padding: 0;
+  cursor: zoom-in;
+  overflow: hidden;
+}
+.simone-signature img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4/5;
+  object-fit: cover;
+}
+.simone-image-mark {
+  position: absolute;
+  inset: auto 0 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(transparent, #272626e8);
+  padding: 42px 20px 16px;
+  font: 11px var(--sans);
+  letter-spacing: 2px;
+  color: var(--text);
+}
+.simone-image-mark b {
+  font-size: 20px;
+}
+.simone-signature figcaption {
+  font-size: 9px;
+  letter-spacing: 1px;
+  color: var(--muted);
+  padding: 10px 0;
+  text-align: right;
+}
+.simone-gallery {
+  margin: 35px 0 55px;
+}
+.simone-gallery header {
+  margin-bottom: 24px;
+}
+.simone-gallery h2 {
+  font: 700 clamp(23px, 2.8vw, 33px)/1.5 var(--serif);
+  margin: 10px 0;
+}
+.simone-gallery header > p:last-child {
+  font-size: 12px;
+  color: var(--muted);
+}
+.simone-scenes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+.simone-scenes article {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  min-width: 0;
+}
+.simone-scenes .concept-figure {
+  margin: 0;
+}
+.simone-scenes .concept-image {
+  aspect-ratio: 16/9;
+  transform: none;
+}
+.simone-scenes .concept-image img {
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  transform: none;
+}
+.simone-scenes .concept-figure figcaption {
+  font-size: 9px;
+  padding: 10px 14px;
+  line-height: 1.8;
+  display: block;
+}
+.simone-scenes .concept-figure figcaption small {
+  display: none;
+}
+.simone-scene-copy {
+  padding: 0 14px 16px;
+}
+.simone-scene-copy h3 {
+  font: 700 17px/1.5 var(--serif);
+  margin: 4px 0;
+}
+.simone-scene-copy p {
+  font-size: 13px;
+  line-height: 1.95;
+  color: var(--muted);
+}
+.simone-gallery-expanded .simone-scenes {
+  grid-template-columns: 1fr;
+}
+.simone-gallery-expanded .simone-scenes article {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  align-items: center;
+}
+.simone-gallery-expanded .simone-scene-copy {
+  padding: 25px;
+}
+.people-directory-heading {
+  margin: 45px 0 20px;
+}
+.people-directory-heading h2 {
+  font: 700 30px var(--serif);
+  margin: 12px 0;
+}
+.people-directory-heading > p {
+  font-size: 14px;
+  color: var(--muted);
+}
+@media (min-width: 1500px) {
+  .simone-signature {
+    max-width: 470px;
+    justify-self: end;
+  }
+}
+@media (max-width: 1000px) {
+  .simone-spotlight {
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 26px;
+  }
+  .simone-spotlight h1 {
+    font-size: clamp(58px, 7vw, 88px);
+  }
+  .simone-facts {
+    gap: 6px;
+  }
+  .simone-facts li {
+    font-size: 10px;
+    padding: 5px 7px;
+  }
+  .simone-introduction {
+    font-size: 13px;
+  }
+  .simone-scenes {
+    gap: 12px;
+  }
+  .simone-gallery-expanded .simone-scenes article {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 700px) {
+  .simone-spotlight {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    padding-top: 0;
+    gap: 22px;
+  }
+  .simone-spotlight h1 {
+    font-size: clamp(69px, 20vw, 108px);
+    letter-spacing: -1px;
+  }
+  .simone-copy {
+    display: contents;
+  }
+  .simone-copy > .eyebrow {
+    order: 0;
+    margin-bottom: -12px;
+  }
+  .simone-role-label {
+    order: 1;
+    margin: 12px 0 0;
+  }
+  .simone-spotlight h1 {
+    order: 2;
+    margin: 0;
+  }
+  .simone-signature {
+    order: 3;
+  }
+  .simone-subtitle {
+    order: 4;
+    margin: 0;
+  }
+  .simone-introduction {
+    order: 5;
+    margin: 0;
+    font-size: 14px;
+  }
+  .simone-facts {
+    order: 6;
+    margin: 0;
+  }
+  .simone-actions {
+    order: 7;
+    margin: 0;
+  }
+  .simone-concept-note {
+    order: 8;
+    margin: 0;
+  }
+  .simone-signature img {
+    max-height: 520px;
+    object-position: center top;
+  }
+  .simone-scenes {
+    grid-template-columns: 1fr;
+  }
+  .simone-gallery-expanded .simone-scenes article {
+    display: block;
+  }
+  .simone-gallery-expanded .simone-scene-copy {
+    padding: 0 18px 18px;
+  }
+  .simone-scenes .concept-figure figcaption {
+    font-size: 10px;
+  }
+  .simone-scenes .concept-image {
+    aspect-ratio: 16/10;
+  }
+  .simone-scenes .concept-image img {
+    aspect-ratio: 16/10;
+  }
+  .simone-gallery {
+    margin-bottom: 40px;
+  }
+}
+@media print {
+  .simone-spotlight {
+    break-inside: avoid;
+  }
+  .simone-signature img {
+    max-height: 400px;
+    object-fit: contain;
+  }
+  .simone-actions {
+    display: none;
+  }
+  .simone-scenes {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

@@ -45,7 +45,7 @@ describe("party introduction and family classification", () => {
     await router.push("/characters?faction=movements");
     await flushPromises();
     expect(app.findAll(".person-card")).toHaveLength(9);
-    expect(app.find("main").text()).toContain("独立盟友与社会运动");
+    expect(app.find("main").text()).toContain("社会与关联组织");
     await router.push("/relationships?person=all&faction=family");
     await flushPromises();
     expect(

@@ -44,8 +44,8 @@ describe("character dossiers and historical people", () => {
       "/parties",
       "/chapters",
     ]);
-    expect(app.findAll(".person-card")).toHaveLength(54);
-    expect(app.findAll(".faction-section")).toHaveLength(8);
+    expect(app.findAll(".person-card")).toHaveLength(53);
+    expect(app.findAll(".faction-section")).toHaveLength(9);
     expect(
       app
         .findAll(".person-card img")

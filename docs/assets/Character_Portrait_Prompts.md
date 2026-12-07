@@ -1,6 +1,6 @@
 # 人物肖像生成记录
 
-使用内置 image_gen 生成。54张均为虚构角色概念图，不是历史照片、真实人物肖像或定稿外观。网页使用768像素宽WebP；原始选定PNG保留在本地 art/portraits/，不随Git发布。
+使用内置 image_gen 生成。54张均为虚构角色概念图，不是历史照片、真实人物肖像或定稿外观。网页一般使用768像素宽WebP；Simone专属肖像使用1000像素宽WebP；原始选定PNG保留在本地 art/portraits/，不随Git发布。
 
 ## 共用提示词
 
@@ -34,9 +34,9 @@ Ed Crawford, African American man late-30s, angular face, close cropped hair and
 
 ### C05
 
-Use case: stylized-concept. Asset type: original character portrait for ALL POWER, a fictional 1963–1972 American industrial-city narrative archive. Subject: Simone Carter, an adult African American transgender woman, about 26 in 1968, confident composed gaze, short natural curls, dark tailored jacket over a burgundy knit top, practical elegant late-1960s clothing. She is a community organizer and field operations minister, not a supreme leader. Composition: ONE person only, head and shoulders, centered, frontal three-quarter turn, full head visible, vertical 3:4 portrait suitable for a character card. Style: sophisticated hand-painted cinematic editorial illustration, realistic facial anatomy, fine brush texture and subtle film grain, warm skin, charcoal #2C2C2C background with muted brick-red ambient light, soft low-key side lighting. An entirely original face, not an actor or a historical figure. Dignified, human, no caricature, no weapons, no logos, no text, no letters, no captions, no watermarks. This is fictional concept art, not an archival photograph. Opaque background.
+Use the attached image ONLY as the identity and painting-style reference of Simone Carter, a fictional African American transgender woman in her late twenties, the protagonist of the alternate-history narrative ALL POWER set in New Carthage, fictional State of Columbia, 1963–1972. Keep her recognizable exact facial structure, warm brown complexion, short natural afro, cheek beauty mark, and gold hoop earrings across images. Respect her womanhood. Original cinematic painterly illustration with fine oil brushwork, period paper grain and natural anatomy, subtle charcoal and muted brick-red palette, warm cinematic side lighting. This is a character concept, not a historical photograph. No lettering, captions, logos, watermarks, modern objects, sexualization, guns or police violence. Generate ONE finished image. Make a unique premium lead-character portrait, vertical 4:5 composition from head to waist, no cropping of hair. Simone stands in a relaxed confident three-quarter pose with one thumb tucked in her denim jacket pocket, looking toward viewer, wearing an open faded indigo denim jacket over a burgundy rib-knit crew-neck top, plain dark trousers, no suit or formal collar. Background is a restrained smoky charcoal and faded brick-red painterly field with very faint abstract lines inspired by a 1960s street plan, no actual readable map. Strong enough silhouette for a large website character cover. Keep the face large and natural, fine detail in hair and fabric.
 
-网页资产：public/portraits/c05.webp
+网页资产：public/portraits/c05-special.webp
 
 ### C06
 
@@ -212,25 +212,25 @@ Robert F. Kessler, white American man early forties, tousled dark hair, slim fac
 
 J. Edward Harwood, white American man early seventies, thinning neatly combed silver hair, broad lined face, dark three-piece suit, quiet institutional authority, original face not a real FBI director. IMPORTANT: visibly PAINTED oil-and-gouache illustration, NOT a photograph. Plain charcoal and muted dark red backdrop only; NO office interior, NO signs, NO text. Period 1960s clothing, original face.
 
-背景编辑提示词：Use case: precise-object-edit. Edit target: the supplied original FICTIONAL character portrait. CHANGE ONLY THE PAINTED BACKGROUND: replace the charcoal / dark red backdrop behind the person with a clearly visible deep desaturated navy blue color field, approximately #35465D, slightly varied painterly texture with soft low-key lighting. Make the backdrop read as this color across the open space around the head and shoulders, not merely a tiny colored rim. Invariants: preserve the exact person, face, age, ethnicity, skin tone, gender presentation, hair, expression, pose, clothing, brush style, vertical composition and crop. Keep warm natural skin; do NOT tint or recolor the face or clothing. This is the same portrait with a different background, not a new identity. No words, no logos, no extra props, no colored border, no card frame. Opaque background. Maintain the sophisticated oil/gouache illustration. ALL POWER character asset C29.
+背景编辑提示词：EDIT TARGET: the attached existing fictional character portrait. Change ONLY its painted background from the present blue-gray to deep desaturated petroleum teal #314A50. Preserve the SAME exact person's face, age, hair, expression, pose, clothes, lighting, crop, brushwork and all foreground details. Keep the same vertical aspect ratio. Background should be a subtle textured flat painted field, no new objects or insignia, no text or watermark. This identifies the FBI reading group in a fictional narrative atlas; it does not alter the character.
 
-网页资产：public/portraits/c29.webp
+网页资产：public/portraits/c29-fbi.webp
 
 ### C30
 
 Richard Hale, white American man late forties, short greying brown hair, narrow thoughtful eyes, charcoal suit and plain narrow tie, calm professional federal investigator, restrained rather than villain caricature. IMPORTANT: visibly PAINTED oil-and-gouache illustration, NOT a photograph. Plain charcoal and muted dark red backdrop only; NO office interior, NO signs, NO text. Period 1960s clothing, original face.
 
-背景编辑提示词：Use case: precise-object-edit. Edit target: the supplied original FICTIONAL character portrait. CHANGE ONLY THE PAINTED BACKGROUND: replace the charcoal / dark red backdrop behind the person with a clearly visible deep desaturated navy blue color field, approximately #35465D, slightly varied painterly texture with soft low-key lighting. Make the backdrop read as this color across the open space around the head and shoulders, not merely a tiny colored rim. Invariants: preserve the exact person, face, age, ethnicity, skin tone, gender presentation, hair, expression, pose, clothing, brush style, vertical composition and crop. Keep warm natural skin; do NOT tint or recolor the face or clothing. This is the same portrait with a different background, not a new identity. No words, no logos, no extra props, no colored border, no card frame. Opaque background. Maintain the sophisticated oil/gouache illustration. ALL POWER character asset C30.
+背景编辑提示词：EDIT TARGET: the attached existing fictional character portrait. Change ONLY its painted background from the present blue-gray to deep desaturated petroleum teal #314A50. Preserve the SAME exact person's face, age, hair, expression, pose, clothes, lighting, crop, brushwork and all foreground details. Keep the same vertical aspect ratio. Background should be a subtle textured flat painted field, no new objects or insignia, no text or watermark. This identifies the FBI reading group in a fictional narrative atlas; it does not alter the character.
 
-网页资产：public/portraits/c30.webp
+网页资产：public/portraits/c30-fbi.webp
 
 ### C31
 
 Raymond Mitchell, white American man late thirties, dark neatly combed hair, thin rectangular spectacles, dark suit and off-white shirt, apparently approachable federal investigator, original face. IMPORTANT: visibly PAINTED oil-and-gouache illustration, NOT a photograph. Plain charcoal and muted dark red backdrop only; NO office interior, NO signs, NO text. Period 1960s clothing, original face.
 
-背景编辑提示词：Use case: precise-object-edit. Edit target: the supplied original FICTIONAL character portrait. CHANGE ONLY THE PAINTED BACKGROUND: replace the charcoal / dark red backdrop behind the person with a clearly visible deep desaturated navy blue color field, approximately #35465D, slightly varied painterly texture with soft low-key lighting. Make the backdrop read as this color across the open space around the head and shoulders, not merely a tiny colored rim. Invariants: preserve the exact person, face, age, ethnicity, skin tone, gender presentation, hair, expression, pose, clothing, brush style, vertical composition and crop. Keep warm natural skin; do NOT tint or recolor the face or clothing. This is the same portrait with a different background, not a new identity. No words, no logos, no extra props, no colored border, no card frame. Opaque background. Maintain the sophisticated oil/gouache illustration. ALL POWER character asset C31.
+背景编辑提示词：EDIT TARGET: the attached existing fictional character portrait. Change ONLY its painted background from the present blue-gray to deep desaturated petroleum teal #314A50. Preserve the SAME exact person's face, age, hair, expression, pose, clothes, lighting, crop, brushwork and all foreground details. Keep the same vertical aspect ratio. Background should be a subtle textured flat painted field, no new objects or insignia, no text or watermark. This identifies the FBI reading group in a fictional narrative atlas; it does not alter the character.
 
-网页资产：public/portraits/c31.webp
+网页资产：public/portraits/c31-fbi.webp
 
 ### C32
 

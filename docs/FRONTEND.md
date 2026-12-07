@@ -82,4 +82,10 @@ GitHub Pages没有应用路由回退规则，因此采用Hash路由：
 
 content/parties.json保存PLP组织介绍、补全草案、历史对照和四张组织概念图。/parties位于F栏，line=C02等查询参数保存当前党内路线；局部章节使用网址片段定位。generate-parties.mjs验证关联任务、人物和WebP图片，生成docs/Party_Atlas.md及公开下载副本。组织图位于public/organizations，原始生成记录见docs/assets/Party_Concept_Art_Prompts.md。
 
-人物分组新增family：C14、C15、C16；movements保留九名独立盟友。分类用于阅读，不等于党籍、血缘或政治命令链。肖像背景分色，卡片维持统一主题。
+人物分组新增family：C14、C15、C16；movements保留九名独立盟友，显示为“社会与关联组织”。分类用于阅读，不等于党籍、血缘或政治命令链。肖像背景分色，卡片维持统一主题。
+
+## 主角首屏与分组排序
+
+SimoneSpotlight.vue在目录首屏和C05档案复用专属肖像，SimoneGallery.vue展示三张生活场景，独立档案增加场景文字。主角匹配当前搜索／筛选时独立展示，其他分组排除C05以避免重复；54人总数保持不变。src/data/gallery.ts在原有13张图后追加四张主角图，支持键盘浏览。
+
+人物顺序由content/people.json的factions数组决定；FBI单独使用fbi，联邦政府只保留总统、联邦司法与联邦军事人物。prepare-portraits.mjs从人物资料读取当前文件名，旧版肖像保留；C05专属肖像宽1000，其他肖像宽768。生成器检查四张主角图并将主角置于下载文档最前。

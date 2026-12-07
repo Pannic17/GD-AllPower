@@ -1,0 +1,54 @@
+{
+  "characterId": "C05",
+  "eyebrow": "D / THE PROTAGONIST",
+  "title": "Simone Carter",
+  "subtitle": "街头、共同体，以及她自己。",
+  "introduction": "她从保护身边的人开始，穿过组织的黄金时代、背叛与最后革命。她是行动者，也是姐姐、朋友和一个仍要继续生活的人。",
+  "facts": [
+    "非裔跨性别女性",
+    "1963年 · 21岁",
+    "行动事务部长"
+  ],
+  "note": "沿用已有角色面貌制作的原创外观与生活场景草案；不同服装不代表额外任务、固定结局或新的身份设定。",
+  "artworks": [
+    {
+      "id": "simone-signature",
+      "key": "signature",
+      "src": "portraits/c05-special.webp",
+      "title": "Simone · 主角肖像",
+      "alt": "虚构主角Simone Carter的专属肖像，短自然卷发、金色耳环，穿牛仔夹克与酒红针织上衣。",
+      "year": "1960年代后期氛围",
+      "caption": "专属主角外观草案 / 牛仔夹克与针织上衣"
+    },
+    {
+      "id": "simone-street",
+      "key": "street",
+      "src": "characters/simone/street.webp",
+      "title": "街头的她",
+      "alt": "Simone穿黑色皮夹克与便装走过新迦太基的街区，手臂下夹着报纸。",
+      "year": "1960年代城市氛围",
+      "caption": "日常街头场景草案 / 皮夹克、针织衫与喇叭裤",
+      "text": "她熟悉街区里的目光、人情和沉默。加入组织之后，这些早年的经验仍是她理解城市的方式。"
+    },
+    {
+      "id": "simone-community",
+      "key": "community",
+      "src": "characters/simone/community.webp",
+      "title": "在共同体里",
+      "alt": "Simone穿卷袖衬衫和围裙，在社区早餐厨房中工作，并与志愿者交谈。",
+      "year": "1968游戏氛围",
+      "caption": "社区工作场景草案 / 卷袖衬衫与围裙",
+      "text": "公共责任也出现在厨房、排班和一次耐心的倾听里。她参与建设，但具体生活始终由许多人共同维系。"
+    },
+    {
+      "id": "simone-off-duty",
+      "key": "off-duty",
+      "src": "characters/simone/off-duty.webp",
+      "title": "属于自己的时间",
+      "alt": "Simone穿柔软的铁锈色开衫，坐在傍晚餐馆窗边，桌上有咖啡和合起的笔记本。",
+      "year": "1960年代末氛围",
+      "caption": "私人生活场景草案 / 开衫与日常衣着",
+      "text": "政治身份没有占据她的全部。她也会停下来喝咖啡、看街上的灯，拥有尚未被组织和他人定义的时间。"
+    }
+  ]
+}
