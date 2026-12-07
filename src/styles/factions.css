@@ -584,16 +584,6 @@
   border-radius: 50%;
   background: var(--institution-color);
 }
-.faction-color-label {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  color: var(--institution-color);
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  margin: 0 0 20px;
-}
 .faction-overview .concept-image,
 .faction-art-spread .concept-image {
   border-bottom: 3px solid var(--institution-color);

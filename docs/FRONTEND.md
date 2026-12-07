@@ -109,3 +109,5 @@ generate-factions.mjs验证人物、任务、终章路线、势力互链与十�
 2026-12-07其他势力视觉调整：entry.color保存代表色名称与十六进制值，FactionsView将其限定到--institution-color，用于导航圆点、标题色签、章节顶线与图片底边，不覆盖主题accent或卡片底色。两组图文分别采用左图右文、左文右图；700px以下保持图片在上且不隐藏说明。颜色元数据同步下载文档。
 
 2026-12-07新增第10项确定设定：历史改编与现实尺度。story-data.json保存全文，基础设定配图卡片及完整剧情下载文档同步；settingGuides补充对应配图及历史／势力／章节链接。固定项数量从archive.fixedRules动态显示，不再写死九项。创作原则的定稿记录见SETTING_DECISIONS.md。
+
+2026-12-07其他势力移除faction-color-label及颜色名称文案，继续通过--institution-color呈现章节分隔线、图片底边及导航圆点。color名称保留在数据中供设计与文档维护，页面不朗读或显示颜色说明。

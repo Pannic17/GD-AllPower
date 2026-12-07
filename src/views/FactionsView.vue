@@ -89,10 +89,6 @@ function reset() {
     :style="{ '--institution-color': entry.color.hex }"
   >
     <header class="faction-dossier-heading">
-      <p class="faction-color-label">
-        <span class="faction-color-dot" aria-hidden="true"></span>代表色 ·
-        {{ entry.color.name }}
-      </p>
       <p class="eyebrow">
         {{ entry.english }} / {{ categoryName(entry.category) }}
       </p>
