@@ -1,4 +1,4 @@
-import{B as e,H as t,I as n,N as r,Q as i,Y as a,j as o,p as s,z as c}from"./index-DGd7GiR8.js";import{t as l}from"./SectionHeading-CJXTGf38.js";var u=`ALL POWER — Proprietary License / 专有许可
+import{B as e,H as t,I as n,N as r,Q as i,Y as a,j as o,p as s,z as c}from"./index-Cg0MLZyG.js";import{t as l}from"./SectionHeading-CkTOMNY2.js";var u=`ALL POWER — Proprietary License / 专有许可
 
 Copyright (c) 2026 Pannic17. All rights reserved.
 版权所有 (c) 2026 Pannic17。保留所有权利。
