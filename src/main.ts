@@ -6,6 +6,7 @@ import "./styles/archive.css";
 import "./styles/app.css";
 import "./styles/city.css";
 import "./styles/places.css";
+import "./styles/map-editorial.css";
 
 const legacyPath = normalizeLegacyHash(location.hash);
 if (legacyPath)

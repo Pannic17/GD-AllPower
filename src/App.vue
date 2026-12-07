@@ -76,7 +76,9 @@ function active(path: string) {
     class="workspace"
     :class="{
       'place-editorial':
-        route.path === '/city' || route.path.startsWith('/districts'),
+        route.path === '/city' ||
+        route.path.startsWith('/districts') ||
+        route.path === '/map',
     }"
   >
     <header class="topbar">
