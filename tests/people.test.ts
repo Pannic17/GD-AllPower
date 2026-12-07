@@ -146,6 +146,30 @@ describe("character dossiers and historical people", () => {
     await router.push("/relationships?person=unknown");
     expect(router.currentRoute.value.path).toBe("/characters");
   });
+  it("prioritizes Audrey's leader and university ties and exposes them on both profiles", async () => {
+    const { app, router } = await open(characterPath("C13") + "#relationships");
+    expect(app.findAll(".relationship-record")).toHaveLength(4);
+    const links = app.findAll(".relationship-record>.person-read");
+    expect(links.slice(0, 3).map((a) => a.attributes("href"))).toEqual([
+      characterPath("C01") + "#relationships",
+      characterPath("C02") + "#relationships",
+      characterPath("C14") + "#relationships",
+    ]);
+    expect(app.find(".person-background").text()).toContain(
+      "不在PLP中央委员会",
+    );
+    expect(app.find(".person-background").text()).toContain("师友联系");
+    for (const id of ["C01", "C02", "C14"]) {
+      await router.push(characterPath(id) + "#relationships");
+      await flushPromises();
+      expect(app.find(".person-relations").text()).toContain("Audrey Dawson");
+      expect(app.find(".person-background").text()).toContain("Audrey");
+    }
+    expect(archive.relationships).toHaveLength(29);
+    expect(
+      archive.missions.find((m) => m.id === "M17")!.characterIds,
+    ).toContain("C13");
+  });
   it("keeps actual people and sourced context separate inside fictional mission details", async () => {
     const { app, router } = await open("/missions?mission=M01");
     const context = app.find("dialog .historical-context");

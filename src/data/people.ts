@@ -25,8 +25,16 @@ export const relationshipTypes: Record<string, string> = {
   betrayal: "信任与背叛",
   command: "指挥与联络",
 };
-export const relationsFor = (id: string) =>
-  archive.relationships.filter((r) => r.from === id || r.to === id);
+export const relationsFor = (id: string) => {
+  const order = profileById(id)?.relationshipOrder || [];
+  const rank = (relationId: string) => {
+    const index = order.indexOf(relationId);
+    return index < 0 ? order.length : index;
+  };
+  return archive.relationships
+    .filter((r) => r.from === id || r.to === id)
+    .sort((a, b) => rank(a.id) - rank(b.id));
+};
 export function peopleForMission(mission: Mission) {
   const characters = mission.characterIds.flatMap((id) =>
     (profileById(id)?.historicalIds || []).map((historicalId) => ({

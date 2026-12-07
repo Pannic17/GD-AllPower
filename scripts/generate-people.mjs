@@ -52,6 +52,17 @@ export async function generatePeople(root, archive, rightsNotice) {
       bytes.toString("ascii", 8, 12) !== "WEBP"
     )
       throw new Error(`Invalid portrait WebP: ${p.id}`);
+    if (
+      p.relationshipOrder &&
+      (new Set(p.relationshipOrder).size !== p.relationshipOrder.length ||
+        p.relationshipOrder.some(
+          (id) =>
+            !archive.relationships.some(
+              (r) => r.id === id && (r.from === p.id || r.to === p.id),
+            ),
+        ))
+    )
+      throw new Error("Invalid relationship reading order: " + p.id);
     ids.add(p.id);
     slugs.add(p.slug);
     paths.add(file);

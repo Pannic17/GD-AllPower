@@ -9,6 +9,7 @@ export interface CharacterProfile {
   motivation: string;
   conflict: string;
   historicalIds: string[];
+  relationshipOrder?: string[];
   portrait: { src: string; alt: string; caption: string };
 }
 export interface PeopleData {
