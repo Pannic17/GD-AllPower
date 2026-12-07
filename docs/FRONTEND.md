@@ -103,3 +103,5 @@ generate-factions.mjs验证人物、任务、终章路线、势力互链与十�
 2026-12-07用户要求：历史人物简介写成一段，适度扩展与游戏相关的背景。content/historical-people.json的42位真实人物各有约三至四句，包含身份、相关活动或事件、游戏中的参照关系；boundary另列改编边界，sources保留可核查资料。任务详情、人物个人页、历史索引与人物下载文档共用同一份说明，不为凑长度补写未证实的个人经历，也不把架空罪责转归真实人物。
 
 2026-12-07最新页面结构：A城市介绍；F其他势力之后为G基础设定（/overview），九项规则直接读取archive.fixedRules，配图与关联入口由src/data/settings.ts提供；尚待确定事项与全部反派收束同时保留。E党派介绍继续包含LeadershipSection及全部人物任务归属。/city#story-settings兼容跳转/overview#story-settings，/leadership仍跳转党派章节。侧栏连续编号A—M。
+
+2026-12-07其他势力历史背景扩写：content/factions.json的history为每类势力保存三组真实历史／游戏联系对照，共24组，包含年代、任务、虚构角色、真实人物与逐节资料来源。FactionHistory.vue全篇同页呈现，检索覆盖新增正文；生成器检查关联与来源并同步Factions_Atlas下载文档。历史参照不变更既有任务或角色事实。

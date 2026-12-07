@@ -11,6 +11,7 @@ import { assetUrl, characterById, finalRouteById } from "../data/archive";
 import { characterPath } from "../data/people";
 import { useQueryField } from "../composables/useQueryField";
 import SectionHeading from "../components/SectionHeading.vue";
+import FactionHistory from "../components/FactionHistory.vue";
 import ConceptImage from "../components/ConceptImage.vue";
 import CharacterPortrait from "../components/CharacterPortrait.vue";
 import EntityLinks from "../components/EntityLinks.vue";
@@ -90,6 +91,15 @@ function reset() {
       </p>
       <h2>{{ entry.name }}</h2>
       <p class="faction-tagline">{{ entry.tagline }}</p>
+      <RouterLink
+        class="faction-history-shortcut"
+        :to="{
+          path: route.path,
+          query: route.query,
+          hash: '#history-' + entry.id,
+        }"
+        >阅读历史背景与游戏映射 ↓</RouterLink
+      >
     </header>
     <div class="faction-overview">
       <ConceptImage :art="factionArt(entry)" />
@@ -210,6 +220,7 @@ function reset() {
         >
       </div>
     </section>
+    <FactionHistory :entry="entry" />
     <div class="faction-boundary">
       <strong>历史与虚构</strong>
       <p>{{ entry.boundary }}</p>

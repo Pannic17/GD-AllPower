@@ -429,3 +429,133 @@
     gap: 20px;
   }
 }
+
+.faction-history {
+  margin-top: 45px;
+  padding-top: 30px;
+  border-top: 2px solid var(--line);
+  scroll-margin-top: 24px;
+}
+.faction-history > header h3 {
+  font: 700 clamp(25px, 3vw, 34px)/1.5 var(--serif);
+  margin: 12px 0;
+}
+.faction-history > header > p:last-child {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.95;
+  max-width: 850px;
+}
+.faction-history-topic {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  padding: 25px;
+  margin: 25px 0;
+}
+.faction-history-topic > header {
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+  margin-bottom: 25px;
+}
+.faction-history-topic > header > span {
+  font: 700 30px/1.3 var(--serif);
+  color: var(--accent);
+}
+.faction-history-topic > header p {
+  font-size: 11px;
+  line-height: 1.7;
+  color: var(--muted);
+  margin: 0 0 9px;
+}
+.faction-history-topic h4 {
+  font: 700 clamp(20px, 2vw, 26px)/1.6 var(--serif);
+  margin: 0;
+}
+.faction-history-comparison {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+}
+.faction-history-comparison h5 {
+  font-size: 12px;
+  color: var(--accent);
+  margin: 0 0 14px;
+}
+.faction-history-comparison > section > p {
+  font-size: 14px;
+  line-height: 2;
+  margin: 0 0 20px;
+}
+.faction-history-real-people,
+.faction-history-game-people {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px 16px;
+}
+.faction-history-real-people a,
+.faction-history-game-people a {
+  font-size: 11px;
+  line-height: 1.8;
+  color: var(--accent);
+  overflow-wrap: anywhere;
+}
+.faction-history-missions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+.faction-history-missions .linked {
+  font-size: 11px;
+}
+.faction-history-sources {
+  border-top: 1px solid var(--line);
+  margin-top: 25px;
+  padding-top: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+}
+.faction-history-sources span {
+  font-size: 10px;
+  line-height: 1.8;
+  color: var(--muted);
+}
+.faction-history-sources a {
+  font-size: 11px;
+  line-height: 1.8;
+  color: var(--accent);
+  overflow-wrap: anywhere;
+}
+.faction-history-return,
+.faction-history-shortcut {
+  font-size: 12px;
+  color: var(--accent);
+}
+.faction-history-shortcut {
+  display: inline-block;
+  margin-bottom: 10px;
+}
+@media (max-width: 700px) {
+  .faction-history-comparison {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+  .faction-history-topic {
+    padding: 20px;
+  }
+  .faction-history-comparison > section + section {
+    border-top: 1px solid var(--line);
+    padding-top: 23px;
+  }
+}
+@media print {
+  .faction-history-topic {
+    break-inside: avoid;
+  }
+  .faction-history-return,
+  .faction-history-shortcut {
+    display: none;
+  }
+}

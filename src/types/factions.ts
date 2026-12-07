@@ -24,6 +24,20 @@ export interface FactionEntry {
   routeIds: string[];
   connections: { targetId: string; label: string; text: string }[];
   boundary: string;
+  history: {
+    intro: string;
+    sections: {
+      title: string;
+      years: string;
+      realWorld: string;
+      adaptation: string;
+      missionIds: string[];
+      characterIds: string[];
+      historicalPersonIds: string[];
+      sourceIds: string[];
+    }[];
+    sources: { id: string; title: string; url: string }[];
+  };
 }
 export interface FactionsData {
   version: string;

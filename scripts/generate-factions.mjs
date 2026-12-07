@@ -4,6 +4,9 @@ export async function generateFactions(root, archive, rightsNotice) {
   const data = JSON.parse(
     await readFile(path.join(root, "content/factions.json"), "utf8"),
   );
+  const historicalPeople = JSON.parse(
+    await readFile(path.join(root, "content/historical-people.json"), "utf8"),
+  ).people;
   const ids = new Set(),
     categories = new Set(data.categories.map((c) => c.id)),
     artIds = new Set(),
@@ -41,6 +44,34 @@ export async function generateFactions(root, archive, rightsNotice) {
       !e.scene?.text
     )
       throw new Error("Incomplete faction entry: " + e.id);
+    if (
+      !e.history?.intro ||
+      e.history.sections.length !== 3 ||
+      !e.history.sources.length
+    )
+      throw new Error("Missing faction historical context: " + e.id);
+    const historicalSourceIds = new Set(e.history.sources.map((s) => s.id));
+    if (
+      historicalSourceIds.size !== e.history.sources.length ||
+      e.history.sources.some((s) => !s.title || !s.url.startsWith("https://"))
+    )
+      throw new Error("Invalid faction history sources: " + e.id);
+    for (const topic of e.history.sections) {
+      if (
+        !topic.title ||
+        !topic.years ||
+        topic.realWorld.length < 60 ||
+        topic.adaptation.length < 60 ||
+        !topic.sourceIds.length ||
+        topic.sourceIds.some((id) => !historicalSourceIds.has(id)) ||
+        topic.historicalPersonIds.some(
+          (id) => !historicalPeople.some((p) => p.id === id),
+        )
+      )
+        throw new Error(
+          "Invalid historical comparison: " + e.id + "/" + topic.title,
+        );
+    }
     ids.add(e.id);
     if (
       e.artworks.length !== 2 ||
@@ -124,6 +155,37 @@ export async function generateFactions(root, archive, rightsNotice) {
           })
           .join("\n") +
         "\n\n";
+    doc += "### 历史背景与游戏设定的联系\n\n" + e.history.intro + "\n\n";
+    for (const topic of e.history.sections) {
+      doc +=
+        "#### " +
+        topic.title +
+        "\n\n" +
+        topic.years +
+        "\n\n**真实历史：** " +
+        topic.realWorld +
+        "\n\n**游戏中的联系：** " +
+        topic.adaptation +
+        "\n\n";
+      doc +=
+        "相关游戏人物：" +
+        topic.characterIds.map((id) => people(id).name).join("、") +
+        "\n\n对应任务：" +
+        missionList(topic.missionIds) +
+        "\n\n";
+      if (topic.historicalPersonIds.length)
+        doc +=
+          "历史人物：" +
+          topic.historicalPersonIds
+            .map((id) => historicalPeople.find((p) => p.id === id).nameZh)
+            .join("、") +
+          "\n\n";
+      doc +=
+        e.history.sources
+          .filter((s) => topic.sourceIds.includes(s.id))
+          .map((s) => "- [" + s.title + "](" + s.url + ")")
+          .join("\n") + "\n\n";
+    }
     doc +=
       `### 历史与虚构\n\n${e.boundary}\n\n主要任务索引：${missionList(e.missionIds)}\n\n### 专属场景图\n\n` +
       e.artworks

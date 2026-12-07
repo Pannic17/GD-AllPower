@@ -33,6 +33,40 @@ async function open(path: string) {
   return { app: wrapper, router };
 }
 describe("single-page introduction to other powers", () => {
+  it("shows all historical comparisons with sources and opens linked game tasks in place", async () => {
+    const { app, router } = await open("/factions");
+    expect(app.findAll(".faction-history")).toHaveLength(8);
+    expect(app.findAll(".faction-history-topic")).toHaveLength(24);
+    for (const topic of app.findAll(".faction-history-topic")) {
+      expect(topic.findAll(".faction-history-comparison>section")).toHaveLength(
+        2,
+      );
+      expect(
+        topic.findAll(".faction-history-sources a").length,
+      ).toBeGreaterThan(0);
+      expect(
+        topic
+          .findAll(".faction-history-sources a")
+          .every((a) => a.attributes("href")?.startsWith("https://")),
+      ).toBe(true);
+    }
+    const medicine = app.find("#history-medicine");
+    expect(medicine.text()).toContain("不能相互替代");
+    expect(app.find("#history-state").text()).toContain("1985年");
+    expect(app.find("#history-federal").text()).toContain("R5");
+    await medicine.find(".faction-history-missions button").trigger("click");
+    await flushPromises();
+    expect(router.currentRoute.value.path).toBe("/factions");
+    expect(router.currentRoute.value.query.mission).toBe("M06");
+    await app.find('button[aria-label="关闭详情"]').trigger("click");
+    await flushPromises();
+    await app.find('input[aria-label="搜索势力"]').setValue("HOLC");
+    await flushPromises();
+    expect(app.findAll(".faction-dossier")).toHaveLength(1);
+    expect(app.find(".faction-dossier").attributes("data-institution")).toBe(
+      "capital",
+    );
+  });
   it("opens each institution artwork in the keyboard gallery without leaving the shared page", async () => {
     const { app, router } = await open("/factions");
     await app.find("#faction-fbi .faction-overview button").trigger("click");
