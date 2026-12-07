@@ -24,10 +24,15 @@ import EntityLinks from "./EntityLinks.vue";
   </section>
   <section id="fixed-settings" class="settings-section">
     <header class="settings-section-heading">
-      <p class="place-kicker">THE CANON / 09 FOUNDATIONS</p>
+      <p class="place-kicker">
+        THE CANON /
+        {{ String(archive.fixedRules.length).padStart(2, "0") }} FOUNDATIONS
+      </p>
       <h2>固定的事实，开放的道路。</h2>
       <p>
-        以下九项沿用V5.0固定设定。每项附上相关人物、场景与任务，供继续阅读。
+        以下{{
+          archive.fixedRules.length
+        }}项为V5.0及后续确认的固定设定。每项附上相关场景与阅读链接，供继续了解。
       </p>
     </header>
     <div class="settings-rule-grid">

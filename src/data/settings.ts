@@ -108,6 +108,17 @@ export const settingGuides: SettingGuide[] = [
     ],
     missionIds: [],
   },
+  {
+    title: "以历史为基础的戏剧改编",
+    label: "GROUNDED IN HISTORY",
+    art: partyArt("people-assembly"),
+    links: [
+      { label: "历史映射与真实人物", to: "/history" },
+      { label: "势力的历史与游戏联系", to: "/factions" },
+      { label: "逐幕剧情", to: "/chapters" },
+    ],
+    missionIds: [],
+  },
 ];
 export const closurePeople = [
   "C33",
