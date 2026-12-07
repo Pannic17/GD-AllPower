@@ -55,3 +55,7 @@ GitHub Pages没有应用路由回退规则，因此采用Hash路由：
 `publish-pages.ps1`执行`npm run build`，再在独立临时检出中更新`gh-pages`分支。`main`保存源码与锁定文件；`dist`不纳入源码版本管理。现有GitHub Pages继续从`gh-pages`根目录发布。手动GitHub校验工作流已改为`npm ci`、构建及测试。
 
 自动测试覆盖：动态地址、旧链接兼容、无效地址、网址筛选恢复、详情直达、分支选择、全文／走向切换、交汇导航、历史边界与专有许可展示。
+
+## 依赖维护
+
+`package-lock.json`固定安装结果。`package.json`为测试工具传递依赖`glob`与`minimatch`指定了已修复的版本，保持Node.js 22.12兼容；更新测试工具后，先核对上游版本与`npm audit`结果，再决定是否移除覆盖。当前依赖检查为0项已知漏洞。
