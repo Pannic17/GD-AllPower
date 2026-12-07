@@ -1,21 +1,21 @@
 <script setup lang="ts">
 import { RouterLink, RouterView, useRoute } from "vue-router";
-import { chapters, chapterPath, assetUrl } from "./data/archive";
+import { chapters, chapterPath, chapterNumber, assetUrl } from "./data/archive";
 import DetailDialog from "./components/DetailDialog.vue";
 const route = useRoute();
 const navigation = [
-  ["/chapters", "逐幕剧情", "00"],
-  ["/city", "城市介绍", "09"],
-  ["/districts", "地区介绍", "10"],
-  ["/map", "模拟城市地图", "11"],
-  ["/storylines", "按故事线阅读", "08"],
-  ["/missions", "任务档案", "01"],
-  ["/overview", "故事与固定设定", "02"],
-  ["/characters", "人物与关系", "03"],
-  ["/leadership", "领导权更迭", "04"],
-  ["/history", "历史映射", "05"],
-  ["/endings", "终章与尾声", "06"],
-  ["/document", "完整剧情文档", "07"],
+  ["/city", "城市介绍", "A"],
+  ["/districts", "地区介绍", "B"],
+  ["/map", "模拟城市地图", "C"],
+  ["/chapters", "逐幕剧情", "D"],
+  ["/storylines", "按故事线阅读", "E"],
+  ["/missions", "任务档案", "F"],
+  ["/endings", "终章与尾声", "G"],
+  ["/characters", "人物与关系", "H"],
+  ["/leadership", "领导权更迭", "I"],
+  ["/history", "历史映射", "J"],
+  ["/overview", "故事与固定设定", "K"],
+  ["/document", "完整剧情文档", "L"],
 ];
 function active(path: string) {
   return (
@@ -58,7 +58,9 @@ function active(path: string) {
         :to="chapterPath(chapter.id)"
         class="chapter-item"
         active-class="active"
-        >{{ chapter.label }} · {{ chapter.title }}</RouterLink
+        :aria-label="`${chapterNumber(chapter.id)} · ${chapter.label} · ${chapter.title}`"
+        ><span class="chapter-number">{{ chapterNumber(chapter.id) }}</span
+        ><span>{{ chapter.title }}</span></RouterLink
       >
     </nav>
     <div class="sidebar-footer">

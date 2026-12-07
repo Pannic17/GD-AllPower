@@ -22,6 +22,7 @@ export const chapterSlug = (id: string) =>
       ? "epilogue"
       : `act-${["I", "II", "III", "IV", "V", "VI", "VII"].indexOf(id) + 1}`;
 export const chapterPath = (id: string) => `/chapters/${chapterSlug(id)}`;
+export const chapterNumber = (id: string) => (id === "P" ? "0" : id);
 export const chapterBySlug = (slug: string) =>
   chapters.find((a) => chapterSlug(a.id) === slug);
 export const missionById = (id: string) =>

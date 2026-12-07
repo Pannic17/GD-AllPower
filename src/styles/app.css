@@ -1,9 +1,26 @@
 .chapter-item {
-  display: block;
+  display: grid;
+  grid-template-columns: 30px minmax(0, 1fr);
+  gap: 8px;
+  align-items: baseline;
   padding: 5px 0;
   color: var(--muted);
   font-size: 12px;
   text-decoration: none;
+}
+.chapter-number {
+  font-family: var(--serif);
+  font-variant-numeric: lining-nums;
+}
+@media (max-width: 760px) {
+  .sidebar #nav .nav-item > span:first-child {
+    display: inline;
+    width: auto;
+    font-size: 11px;
+  }
+  .sidebar #nav .nav-item {
+    gap: 6px;
+  }
 }
 .chapter-item.active {
   color: var(--red);
