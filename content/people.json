@@ -9,10 +9,16 @@
       "description": "中央干部、社区工作者与基层组织者。职务不同，路线与责任也不同。"
     },
     {
+      "id": "family",
+      "title": "家庭与亲友",
+      "english": "FAMILY & CLOSE FRIENDS",
+      "description": "Vivian与Isaiah属于Simone的家庭关系；Leon是亲近的朋友与老兵组织者，不推定为血缘亲属。家庭与友谊也不代表统一的党派身份。"
+    },
+    {
       "id": "movements",
-      "title": "家庭、独立盟友与社会运动",
+      "title": "独立盟友与社会运动",
       "english": "PEOPLE & MOVEMENTS",
-      "description": "家人、老兵、教师与社会运动组织者；独立盟友不自动属于党的领导体系。"
+      "description": "宗教、教育、报道和社区运动中的独立参与者，不自动属于党的领导体系。"
     },
     {
       "id": "federal",
@@ -394,7 +400,7 @@
     {
       "id": "C14",
       "slug": "vivian-carter",
-      "factionId": "movements",
+      "factionId": "family",
       "featured": true,
       "tagline": "让证据不再替权力保持沉默",
       "tags": [
@@ -422,7 +428,7 @@
     {
       "id": "C15",
       "slug": "isaiah-walker",
-      "factionId": "movements",
+      "factionId": "family",
       "featured": true,
       "tagline": "不是一张被找到的医疗记录",
       "tags": [
@@ -445,7 +451,7 @@
     {
       "id": "C16",
       "slug": "leon-brooks",
-      "factionId": "movements",
+      "factionId": "family",
       "featured": true,
       "tagline": "从参军的希望，到返乡的责任",
       "tags": [

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, nextTick, ref, watch } from "vue";
 import { useRoute } from "vue-router";
-import { conceptGallery } from "../data/city";
+import { conceptGallery } from "../data/gallery";
 import { assetUrl } from "../data/archive";
 import { useConceptGallery } from "../composables/useConceptGallery";
 const { selected, close, move } = useConceptGallery();

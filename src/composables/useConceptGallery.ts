@@ -1,6 +1,6 @@
 import { shallowRef } from "vue";
 import type { ConceptArt } from "../types/city";
-import { conceptGallery } from "../data/city";
+import { conceptGallery } from "../data/gallery";
 
 const selected = shallowRef<ConceptArt>();
 export function useConceptGallery() {

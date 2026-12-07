@@ -35,16 +35,17 @@ describe("character dossiers and historical people", () => {
   it("places separate character and relationship pages immediately after the map", async () => {
     const { app } = await open("/characters");
     const navigation = app.findAll("#nav a").map((a) => a.attributes("href"));
-    expect(navigation.slice(0, 6)).toEqual([
+    expect(navigation.slice(0, 7)).toEqual([
       "/city",
       "/districts",
       "/map",
       "/characters",
       "/relationships",
+      "/parties",
       "/chapters",
     ]);
     expect(app.findAll(".person-card")).toHaveLength(54);
-    expect(app.findAll(".faction-section")).toHaveLength(7);
+    expect(app.findAll(".faction-section")).toHaveLength(8);
     expect(
       app
         .findAll(".person-card img")

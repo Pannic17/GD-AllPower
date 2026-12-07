@@ -10,14 +10,15 @@ const navigation = [
   ["/map", "模拟城市地图", "C"],
   ["/characters", "人物档案", "D"],
   ["/relationships", "人物关系", "E"],
-  ["/chapters", "逐幕剧情", "F"],
-  ["/storylines", "按故事线阅读", "G"],
-  ["/missions", "任务档案", "H"],
-  ["/endings", "终章与尾声", "I"],
-  ["/leadership", "领导权更迭", "J"],
-  ["/history", "历史映射", "K"],
-  ["/overview", "故事与固定设定", "L"],
-  ["/document", "完整剧情文档", "M"],
+  ["/parties", "党派介绍", "F"],
+  ["/chapters", "逐幕剧情", "G"],
+  ["/storylines", "按故事线阅读", "H"],
+  ["/missions", "任务档案", "I"],
+  ["/endings", "终章与尾声", "J"],
+  ["/leadership", "领导权更迭", "K"],
+  ["/history", "历史映射", "L"],
+  ["/overview", "故事与固定设定", "M"],
+  ["/document", "完整剧情文档", "N"],
 ];
 function active(path: string) {
   return (
@@ -79,7 +80,8 @@ function active(path: string) {
       'place-editorial':
         route.path === '/city' ||
         route.path.startsWith('/districts') ||
-        route.path === '/map',
+        route.path === '/map' ||
+        route.path === '/parties',
     }"
   >
     <header class="topbar">

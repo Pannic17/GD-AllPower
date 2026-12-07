@@ -39,6 +39,11 @@ export const routes: RouteRecordRaw[] = [
     meta: { title: "模拟城市地图" },
   },
   {
+    path: "/parties",
+    component: () => import("../views/PartiesView.vue"),
+    meta: { title: "党派介绍" },
+  },
+  {
     path: "/chapters",
     component: () => import("../views/ChaptersView.vue"),
     meta: { title: "逐幕剧情" },
