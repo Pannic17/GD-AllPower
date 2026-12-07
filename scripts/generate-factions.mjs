@@ -35,6 +35,8 @@ export async function generateFactions(root, archive, rightsNotice) {
     if (
       ids.has(e.id) ||
       !categories.has(e.category) ||
+      !e.color?.name ||
+      !/^#[0-9A-F]{6}$/.test(e.color?.hex || "") ||
       e.overview.length < 2 ||
       e.structure.length < 3 ||
       e.phases.length < 3 ||
@@ -117,7 +119,7 @@ export async function generateFactions(root, archive, rightsNotice) {
     data.entries.map((e) => `- ${e.name}`).join("\n") +
     "\n\n";
   for (const e of data.entries) {
-    doc += `## ${e.name} / ${e.english}\n\n**${e.tagline}**\n\n${e.summary}\n\n${e.overview.join("\n\n")}\n\n### 内部人物与职责\n\n`;
+    doc += `## ${e.name} / ${e.english}\n\n**${e.tagline}**\n\n代表色：${e.color.name}（${e.color.hex}，网页导览标识）\n\n${e.summary}\n\n${e.overview.join("\n\n")}\n\n### 内部人物与职责\n\n`;
     for (const part of e.structure)
       doc += `#### ${part.title}\n\n${part.text}\n\n相关人物：${part.characterIds.map((id) => people(id).name).join("、")}\n\n`;
     doc += `### ${e.scene.title}\n\n${e.scene.text}\n\n`;

@@ -4,6 +4,7 @@ export interface FactionEntry {
   name: string;
   english: string;
   category: string;
+  color: { name: string; hex: string };
   artworks: (ConceptArt & { key: "exterior" | "interior" })[];
   scene: { title: string; text: string };
   tagline: string;

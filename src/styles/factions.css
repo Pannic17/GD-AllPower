@@ -26,6 +26,9 @@
   margin: 20px 0;
 }
 .factions-jump a {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
   font-size: 12px;
   text-decoration: none;
   padding: 8px 12px;
@@ -33,7 +36,7 @@
   color: var(--text);
 }
 .factions-jump a:hover {
-  border-color: var(--accent);
+  border-color: var(--institution-color);
   color: var(--accent);
 }
 .factions-toolbar select {
@@ -41,7 +44,7 @@
 }
 .faction-dossier {
   padding: 45px 0 50px;
-  border-top: 2px solid var(--line);
+  border-top: 2px solid var(--institution-color);
   margin-top: 45px;
   scroll-margin-top: 24px;
   min-width: 0;
@@ -390,21 +393,29 @@
 
 .faction-art-spread {
   display: grid;
-  grid-template-columns: 1.3fr 1fr;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
   align-items: center;
   gap: 30px;
   margin: 40px 0;
 }
 .faction-art-spread .concept-figure {
+  grid-column: 2;
+  grid-row: 1;
+  min-width: 0;
   margin: 0;
 }
 .faction-art-spread .concept-image {
   transform: none;
 }
 .faction-art-spread .concept-image img {
-  aspect-ratio: 16/9;
+  aspect-ratio: 16/10;
   object-fit: cover;
   transform: none;
+}
+.faction-art-spread > div {
+  grid-column: 1;
+  grid-row: 1;
+  min-width: 0;
 }
 .faction-art-spread h3 {
   font: 700 clamp(22px, 2.5vw, 32px)/1.6 var(--serif);
@@ -427,6 +438,11 @@
   .faction-art-spread {
     grid-template-columns: 1fr;
     gap: 20px;
+  }
+  .faction-art-spread > .concept-figure,
+  .faction-art-spread > div {
+    grid-column: auto;
+    grid-row: auto;
   }
 }
 
@@ -558,4 +574,27 @@
   .faction-history-shortcut {
     display: none;
   }
+}
+
+.faction-color-dot {
+  display: inline-block;
+  flex: 0 0 9px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--institution-color);
+}
+.faction-color-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--institution-color);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  margin: 0 0 20px;
+}
+.faction-overview .concept-image,
+.faction-art-spread .concept-image {
+  border-bottom: 3px solid var(--institution-color);
 }

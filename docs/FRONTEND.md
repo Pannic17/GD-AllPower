@@ -105,3 +105,5 @@ generate-factions.mjs验证人物、任务、终章路线、势力互链与十�
 2026-12-07最新页面结构：A城市介绍；F其他势力之后为G基础设定（/overview），九项规则直接读取archive.fixedRules，配图与关联入口由src/data/settings.ts提供；尚待确定事项与全部反派收束同时保留。E党派介绍继续包含LeadershipSection及全部人物任务归属。/city#story-settings兼容跳转/overview#story-settings，/leadership仍跳转党派章节。侧栏连续编号A—M。
 
 2026-12-07其他势力历史背景扩写：content/factions.json的history为每类势力保存三组真实历史／游戏联系对照，共24组，包含年代、任务、虚构角色、真实人物与逐节资料来源。FactionHistory.vue全篇同页呈现，检索覆盖新增正文；生成器检查关联与来源并同步Factions_Atlas下载文档。历史参照不变更既有任务或角色事实。
+
+2026-12-07其他势力视觉调整：entry.color保存代表色名称与十六进制值，FactionsView将其限定到--institution-color，用于导航圆点、标题色签、章节顶线与图片底边，不覆盖主题accent或卡片底色。两组图文分别采用左图右文、左文右图；700px以下保持图片在上且不隐藏说明。颜色元数据同步下载文档。

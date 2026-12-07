@@ -254,6 +254,10 @@
             "url": "https://www.archives.gov/research/african-americans/individuals/bobby-seale"
           }
         ]
+      },
+      "color": {
+        "name": "灰紫",
+        "hex": "#B89AC0"
       }
     },
     {
@@ -493,6 +497,10 @@
             "url": "https://www.senate.gov/about/powers-procedures/investigations/church-committee.htm"
           }
         ]
+      },
+      "color": {
+        "name": "石油青",
+        "hex": "#80ADB5"
       }
     },
     {
@@ -735,6 +743,10 @@
             "url": "https://www.erickahuggins.com/bio"
           }
         ]
+      },
+      "color": {
+        "name": "书页金",
+        "hex": "#C6A987"
       }
     },
     {
@@ -980,6 +992,10 @@
             "url": "https://nmaahc.si.edu/explore/stories/black-panther-party-challenging-police-and-promoting-social-change"
           }
         ]
+      },
+      "color": {
+        "name": "苔绿",
+        "hex": "#A4B18A"
       }
     },
     {
@@ -1217,6 +1233,10 @@
             "url": "https://www.nps.gov/articles/the-1932-bonus-army.htm"
           }
         ]
+      },
+      "color": {
+        "name": "蓝灰",
+        "hex": "#96ADC8"
       }
     },
     {
@@ -1481,6 +1501,10 @@
             "url": "https://www.phila.gov/media/20220609141446/move-investigation-report-20220609.pdf"
           }
         ]
+      },
+      "color": {
+        "name": "灰棕",
+        "hex": "#BCA58F"
       }
     },
     {
@@ -1709,6 +1733,10 @@
             "url": "https://kinginstitute.stanford.edu/memphis-sanitation-workers-strike"
           }
         ]
+      },
+      "color": {
+        "name": "暗赭",
+        "hex": "#C49470"
       }
     },
     {
@@ -1966,6 +1994,10 @@
             "url": "https://www.nps.gov/articles/the-1932-bonus-army.htm"
           }
         ]
+      },
+      "color": {
+        "name": "墨绿",
+        "hex": "#8CB3A4"
       }
     }
   ]

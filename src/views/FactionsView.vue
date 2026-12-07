@@ -69,11 +69,13 @@ function reset() {
     <RouterLink
       v-for="entry in visible"
       :key="entry.id"
+      :style="{ '--institution-color': entry.color.hex }"
       :to="{
         path: route.path,
         query: route.query,
         hash: factionAnchor(entry.id),
       }"
+      ><span class="faction-color-dot" aria-hidden="true"></span
       >{{ entry.name }}</RouterLink
     >
   </nav>
@@ -84,8 +86,13 @@ function reset() {
     :key="entry.id"
     class="faction-dossier"
     :data-institution="entry.id"
+    :style="{ '--institution-color': entry.color.hex }"
   >
     <header class="faction-dossier-heading">
+      <p class="faction-color-label">
+        <span class="faction-color-dot" aria-hidden="true"></span>代表色 ·
+        {{ entry.color.name }}
+      </p>
       <p class="eyebrow">
         {{ entry.english }} / {{ categoryName(entry.category) }}
       </p>
