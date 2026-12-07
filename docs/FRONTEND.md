@@ -39,7 +39,7 @@ GitHub Pages没有应用路由回退规则，因此采用Hash路由：
 | `/#/storylines`、`/#/storylines/betrayal`等 | 故事线目录和独立故事线 |
 | `/#/routes/r1`—`r5` | 五条互斥终章路线 |
 | `/#/missions`、`/#/characters`、`/#/history` | 可检索任务、人物、历史映射 |
-| `/#/overview`、`/#/leadership`、`/#/endings` | 固定设定、权力变化、尾声 |
+| `/#/city#story-settings`、`/#/parties#leadership`、`/#/endings` | 固定设定、权力变化、尾声 |
 | `/#/document`、`/#/license` | 完整文档与专有许可 |
 
 任务筛选使用查询参数，例如 `/#/missions?act=VI&q=O%E2%80%99Connor`。`mission`、`character`、`history`参数打开对应详情，可分享、刷新、前进及后退。人物筛选使用`person`参数，历史筛选使用`event`参数，避免与详情参数冲突。
@@ -101,3 +101,5 @@ generate-factions.mjs验证人物、任务、终章路线、势力互链与十�
 ## 历史人物说明
 
 2026-12-07用户要求：历史人物简介写成一段，适度扩展与游戏相关的背景。content/historical-people.json的42位真实人物各有约三至四句，包含身份、相关活动或事件、游戏中的参照关系；boundary另列改编边界，sources保留可核查资料。任务详情、人物个人页、历史索引与人物下载文档共用同一份说明，不为凑长度补写未证实的个人经历，也不把架空罪责转归真实人物。
+
+2026-12-07页面合并：A基础设定包含StorySettingsSection与原城市内容；E党派介绍包含LeadershipSection及全部人物任务归属。/overview与/leadership仅作保留查询参数的兼容跳转。侧栏移除两个独立栏目，历史映射和完整文档顺延为K、L。

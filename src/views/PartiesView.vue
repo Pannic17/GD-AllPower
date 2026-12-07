@@ -5,6 +5,7 @@ import { party, partyArt } from "../data/parties";
 import { assetUrl, archive, characterById } from "../data/archive";
 import { characterPath } from "../data/people";
 import { useQueryField } from "../composables/useQueryField";
+import LeadershipSection from "../components/LeadershipSection.vue";
 import PlaceHero from "../components/PlaceHero.vue";
 import ConceptImage from "../components/ConceptImage.vue";
 import CharacterPortrait from "../components/CharacterPortrait.vue";
@@ -24,6 +25,7 @@ const sections = [
   ["programs", "生存计划"],
   ["currents", "内部路线"],
   ["phases", "组织历程"],
+  ["leadership", "领导权更迭"],
   ["companions", "联盟与党派"],
   ["historical-party", "历史与虚构"],
 ];
@@ -258,6 +260,7 @@ const sections = [
           >
         </div>
       </section>
+      <LeadershipSection />
       <section id="companions" class="party-section">
         <div class="party-image-spread">
           <div>

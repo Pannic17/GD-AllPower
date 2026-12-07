@@ -88,7 +88,7 @@ Pages从`gh-pages`分支根目录发布，`main`保存源码。默认部署前�
 
 ## 城市、地区与地图
 
-- [城市介绍](https://pannic17.github.io/GD-AllPower/#/city)：城市生活、权力结构与六个年代阶段。
+- [基础设定](https://pannic17.github.io/GD-AllPower/#/city)：故事与固定设定、城市生活、权力结构与六个年代阶段。
 - [地区介绍](https://pannic17.github.io/GD-AllPower/#/districts)：八个独立地区档案，包含景观、日常、矛盾、人物、故事线、设施与任务证据。
 - [城市地图](https://pannic17.github.io/GD-AllPower/#/map)：生成式城市底图，叠加可点击地区、设施筛选、年代标注和缩放；可切换结构示意图。
 
@@ -102,7 +102,7 @@ Pages从`gh-pages`分支根目录发布，`main`保存源码。默认部署前�
 
 ## 人物档案、关系与历史人物
 
-人物目录位于地图后的D栏，关系图及逐条说明整合到每个人物档案中；E为党派介绍，F为其他势力，其余栏目顺延为G—N。
+人物目录位于地图后的D栏，关系图及逐条说明整合到每个人物档案中；E为党派介绍，F为其他势力，其余栏目顺延为G—L。
 
 - `/characters`：54张生成式肖像，按九类组织与社会群体分组，可搜索和筛选重点人物。
 - `/characters/simone-carter` 等：54个人物独立地址，29位重点人物扩写，分列背景、动机、矛盾、关联任务、关系与真实原型。
@@ -126,3 +126,5 @@ Audrey的关系网络：与Trey长期思想交流，与Robert密切合作处理�
 F栏/factions紧接党派介绍，八类势力合在同一页：Bellandi家族、FBI、学校与教育、医学机构与社区医生、联邦政府、哥伦比亚州与地方司法、工业金融资本、独立社会组织与联合阵线。支持页内目录、搜索和类型筛选。每节完整列出人物分工、目标、资源、权力边界、剧情阶段和相互联系，可下载完整Markdown；不设各势力独立详情页。
 
 其他势力页的八类势力各有两张专属新生成场景图，共十六张，保存于public/factions/；原图在本地art/factions。内置生成提示词和逐图记录见docs/assets/Faction_Art_Prompts.md。
+
+领导权更迭及完整人物任务归属表合并至党派介绍的#leadership；故事、固定设定、尚待确定事项与反派收束合并至基础设定的#story-settings。旧/leadership与/overview保留兼容跳转。

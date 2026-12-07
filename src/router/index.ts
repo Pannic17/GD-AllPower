@@ -25,7 +25,7 @@ export const routes: RouteRecordRaw[] = [
   {
     path: "/city",
     component: () => import("../views/CityView.vue"),
-    meta: { title: "城市介绍" },
+    meta: { title: "基础设定" },
   },
   {
     path: "/districts",
@@ -114,13 +114,19 @@ export const routes: RouteRecordRaw[] = [
   },
   {
     path: "/overview",
-    component: () => import("../views/OverviewView.vue"),
-    meta: { title: "故事与固定设定" },
+    redirect: (to) => ({
+      path: "/city",
+      query: to.query,
+      hash: "#story-settings",
+    }),
   },
   {
     path: "/leadership",
-    component: () => import("../views/LeadershipView.vue"),
-    meta: { title: "领导权更迭" },
+    redirect: (to) => ({
+      path: "/parties",
+      query: to.query,
+      hash: "#leadership",
+    }),
   },
   {
     path: "/endings",

@@ -5,7 +5,7 @@ import DetailDialog from "./components/DetailDialog.vue";
 import ConceptLightbox from "./components/ConceptLightbox.vue";
 const route = useRoute();
 const navigation = [
-  ["/city", "城市介绍", "A"],
+  ["/city", "基础设定", "A"],
   ["/districts", "地区介绍", "B"],
   ["/map", "城市地图", "C"],
   ["/characters", "人物档案", "D"],
@@ -15,10 +15,8 @@ const navigation = [
   ["/storylines", "不同故事线", "H"],
   ["/missions", "任务档案", "I"],
   ["/endings", "终章与尾声", "J"],
-  ["/leadership", "领导权更迭", "K"],
-  ["/history", "历史映射", "L"],
-  ["/overview", "故事与固定设定", "M"],
-  ["/document", "完整剧情文档", "N"],
+  ["/history", "历史映射", "K"],
+  ["/document", "完整剧情文档", "L"],
 ];
 function active(path: string) {
   return (

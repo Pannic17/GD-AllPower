@@ -2,6 +2,7 @@
 import { RouterLink } from "vue-router";
 import { city } from "../data/city";
 import { assetUrl } from "../data/archive";
+import StorySettingsSection from "../components/StorySettingsSection.vue";
 import CityNav from "../components/CityNav.vue";
 import PlaceHero from "../components/PlaceHero.vue";
 import ConceptImage from "../components/ConceptImage.vue";
@@ -11,9 +12,9 @@ import ConceptImage from "../components/ConceptImage.vue";
     <PlaceHero
       :art="city.art"
       eyebrow="A / WELCOME TO THE PEOPLE'S STREETS"
-      :title="city.name"
-      :english="city.english"
-      intro="一座城市，许多种生活。1963—1972。"
+      title="基础设定"
+      english="Foundations"
+      intro="1963—1972 · 新迦太基，一座城市与一场革命。"
       ><RouterLink to="/districts" class="place-button"
         >走进八个地区 ↗</RouterLink
       ><RouterLink to="/map" class="place-button subtle"
@@ -22,7 +23,12 @@ import ConceptImage from "../components/ConceptImage.vue";
     >
     <div class="place-inner">
       <CityNav />
-      <section class="place-lead">
+      <nav class="party-navigation" aria-label="基础设定章节">
+        <RouterLink to="/city#story-settings">故事与固定设定</RouterLink
+        ><RouterLink to="/city#city-life">城市介绍</RouterLink>
+      </nav>
+      <StorySettingsSection />
+      <section id="city-life" class="place-lead">
         <div>
           <p class="place-kicker">BUILT BY PEOPLE. SHAPED BY POWER.</p>
           <h2>街道上的人，<br /><em>共同生活的制度。</em></h2>
