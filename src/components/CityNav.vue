@@ -8,7 +8,7 @@ import { RouterLink } from "vue-router";
     ><RouterLink to="/districts" class="chip" active-class="active"
       >地区介绍</RouterLink
     ><RouterLink to="/map" class="chip" active-class="active"
-      >互动地图</RouterLink
+      >城市地图</RouterLink
     >
   </nav>
 </template>

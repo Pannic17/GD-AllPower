@@ -59,7 +59,7 @@ if (expansion) {
     await writeFile(path.join(root, 'docs', 'chapters', file), rightsNotice + chapter.trimEnd() + '\n');
     appendix += `## ${a.label} · ${a.title}\n\n` + chapter.split('> V5.0剧情扩写草案，固定人物设定与历史边界保持不变。\n\n')[1];
   }
-  appendix += '\n<a id="storyline-paths"></a>\n\n## 15. 按故事线阅读\n\n人物与主题线可以交叉，五条终章路线互斥。下列阶段为同一任务全文的不同阅读编排，不改变V5.0固定事实。每条线另见docs/storylines下的独立文档。\n\n';
+  appendix += '\n<a id="storyline-paths"></a>\n\n## 15. 不同故事线\n\n人物与主题线可以交叉，五条终章路线互斥。下列阶段为同一任务全文的不同阅读编排，不改变V5.0固定事实。每条线另见docs/storylines下的独立文档。\n\n';
   for (const line of data.storylines) {
     appendix += `### ${line.id} — ${line.title} / ${line.subtitle}\n\n${line.opening}\n\n`;
     appendix += '| 阶段 | 剧情走向 | 对应任务 |\n|---|---|---|\n' + line.stages.map(s => `| ${s.title}（${s.years}） | ${s.summary} | ${s.missionIds.join('、')} |`).join('\n') + '\n\n';
@@ -69,7 +69,7 @@ if (expansion) {
   if (markdown.includes(narrativeStart)) markdown = markdown.slice(0, markdown.indexOf(narrativeStart)) + appendix;
   else markdown += '\n' + appendix;
   if (!markdown.includes('[逐任务完整剧情扩写]')) markdown = markdown.replace('- [史实核对来源](#sources)', '- [史实核对来源](#sources)\n- [逐任务完整剧情扩写](#expanded-narrative)');
-  if (!markdown.includes('[按故事线阅读]')) markdown = markdown.replace('- [逐任务完整剧情扩写](#expanded-narrative)', '- [逐任务完整剧情扩写](#expanded-narrative)\n- [按故事线阅读](#storyline-paths)');
+  if (!markdown.includes('](#storyline-paths)')) markdown = markdown.replace('- [逐任务完整剧情扩写](#expanded-narrative)', '- [逐任务完整剧情扩写](#expanded-narrative)\n- [不同故事线](#storyline-paths)');
   await writeFile(path.join(root, 'ALL_POWER_Narrative_Bible_V5.md'), markdown);
 }
 const ids = new Set();
@@ -95,7 +95,7 @@ if (data.routes.map(r => r.missionIds.length).join(',') !== '3,3,4,5,6') throw n
 if (data.histories.length !== 43 || data.characters.length !== 54) throw new Error('Unexpected index counts');
 await mkdir(path.join(root, 'docs', 'storylines'), { recursive: true });
 const fullNarrative = m => `### ${m.id} — ${m.titleEn} / ${m.title}\n\n${m.story.join('\n\n')}\n\n${m.dialogue.map(q => `> **${q.speaker}：** ${q.text}`).join('\n>\n')}\n\n**收束：** ${m.aftermath}\n\n`;
-let storylineIndex = '# 按故事线阅读\n\n人物与主题线可以交叉；五条终章路线互斥。全文复用V5.0任务扩写，固定设定与历史边界保持不变。\n\n';
+let storylineIndex = '# 不同故事线\n\n人物与主题线可以交叉；五条终章路线互斥。全文复用V5.0任务扩写，固定设定与历史边界保持不变。\n\n';
 for (const line of data.storylines) {
   const file = `storyline-${line.slug}.html`;
   let text = `# ${line.title}\n\n## ${line.subtitle}\n\n${line.opening}\n\n## 最终去向\n\n${line.ending}\n\n`;

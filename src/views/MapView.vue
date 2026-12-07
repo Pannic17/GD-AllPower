@@ -107,7 +107,7 @@ function resetZoom() {
             </select></label
           ><label
             >地图视图<select v-model="layer" aria-label="选择地图视图">
-              <option value="atlas">模拟城市地图</option>
+              <option value="atlas">城市地图</option>
               <option value="diagram">结构示意图</option>
             </select></label
           ><label
@@ -161,7 +161,7 @@ function resetZoom() {
             ref="mapScroller"
             class="city-map-scroll"
             tabindex="0"
-            aria-label="可滚动缩放的模拟城市地图"
+            aria-label="可滚动缩放的城市地图"
           >
             <div :style="{ width: `${zoom * 100}%` }">
               <CityMap
@@ -275,7 +275,7 @@ function resetZoom() {
           :href="assetUrl('maps/new-carthage-atlas.png')"
           download
           class="linked"
-          >下载模拟城市地图</a
+          >下载城市地图</a
         ><a :href="assetUrl('ALL_POWER_City_Atlas.md')" download class="linked"
           >下载城市与地区图志</a
         >

@@ -40,7 +40,7 @@ export const routes: RouteRecordRaw[] = [
   {
     path: "/map",
     component: () => import("../views/MapView.vue"),
-    meta: { title: "模拟城市地图" },
+    meta: { title: "城市地图" },
   },
   {
     path: "/parties",
@@ -65,7 +65,7 @@ export const routes: RouteRecordRaw[] = [
   {
     path: "/storylines",
     component: () => import("../views/StorylinesView.vue"),
-    meta: { title: "按故事线阅读" },
+    meta: { title: "不同故事线" },
   },
   {
     path: "/storylines/:slug",

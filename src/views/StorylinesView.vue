@@ -6,7 +6,7 @@ import RouteCards from "../components/RouteCards.vue";
 </script>
 <template>
   <SectionHeading
-    eyebrow="STORY THREADS / 按故事线阅读"
+    eyebrow="STORY THREADS / 不同故事线"
     title="同一座城市，七条道路"
     english="Storylines"
     number="08"

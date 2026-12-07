@@ -9,5 +9,5 @@ import SectionHeading from "../components/SectionHeading.vue";
     english="Page not found"
     intro="地址可能已更改，或所选章节、故事线与路线不存在。"
   /><RouterLink class="linked" to="/chapters">返回逐幕剧情</RouterLink
-  ><RouterLink class="linked" to="/storylines">按故事线阅读</RouterLink>
+  ><RouterLink class="linked" to="/storylines">不同故事线</RouterLink>
 </template>
