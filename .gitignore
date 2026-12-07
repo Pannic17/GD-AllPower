@@ -11,3 +11,4 @@ public/THIRD_PARTY_NOTICES.txt
 .env
 .env.*
 !.env.example
+public/ALL_POWER_City_Atlas.md

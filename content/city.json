@@ -1,0 +1,863 @@
+{
+  "name": "新迦太基",
+  "english": "New Carthage",
+  "subtitle": "一座工业港口城市，九年的共同生活",
+  "boundary": "城市及游戏人物为虚构。West End、Blackwood、Velvet District与Little Italy沿用现有剧情名称；其他地区采用功能性规划名称。地区文字为本次世界观扩写，地图方位、边界、邻接、道路和设施落点均为新增空间规划草案，尚非定稿关卡，不对应真实城市坐标。",
+  "introduction": [
+    "1963年的新迦太基，是一座工厂、港口、商业资本与地方政治机器交织的美国工业城市。码头的工作、夜总会的收入、大学的录取资格和市政厅的一纸决定，看似分属不同世界，却不断改变同一批居民的生活。所在州暂称哥伦比亚州，这一州名仍待定稿。",
+    "城市融合现有设定中奥克兰、芝加哥、巴尔的摩与旧金山的叙事特征，但不复刻任何一座真实城市的完整地理与历史。真实历史事件在独立索引中列出；新迦太基发生的政治阴谋、人物责任与终章革命均按虚构剧情阅读。",
+    "Simone最初依靠街头关系保护身边的人。随着早餐中心、诊所、互助住房、合作社与居民议会出现，城市成为她学习公共责任的地方。Vivian关心谁能决定自己的身体与学业，Franklin关心居民能否持续组织起来，Robert关心制度怎样承受危机。每条人物线都在同一座城里留下不同痕迹。",
+    "1972年的最后革命不会把所有地方推向同一种结果。五条互斥路线决定政治动员能够达到的高度，统一PLP最终覆灭；但一间继续开门的诊所、一份被保存的档案或一次未能维持的联盟，仍会改变革命之后的街道。Simone在所有路线存活，Robert在组织结束后才离城赴好莱坞。"
+  ],
+  "foundations": [
+    {
+      "title": "工作与生存",
+      "text": "港口、工业劳动、夜间服务业和小商业构成居民的日常。失业、房租、医疗与战争征募把宏观政治带进家庭；城市介绍不预设人口、面积或收入等尚未确定的数值。"
+    },
+    {
+      "title": "彼此交错的权力",
+      "text": "市政府、州政府、联邦机构、医疗机构、地方资本和地下网络各有资源与限制。它们并非一条由Hale统一指挥的权力链，也不等于各地区始终由某一派独占。"
+    },
+    {
+      "title": "从保护关系到公共制度",
+      "text": "从West End的私人忠诚，到Blackwood与第二共同体的合作生活，公共服务改变了谁有资格发言。非党员、性少数互助网络、医疗人员和工会保留自身立场。"
+    },
+    {
+      "title": "城市会记住失败",
+      "text": "Blackwood的毁坏、Franklin与Trey的死亡，以及不同路线留下的合作社和政治裂痕共同塑造尾声。地图的年代切换展示叙事状态，不代表已经实现的游戏场景破坏或城市模拟。"
+    }
+  ],
+  "eras": [
+    {
+      "id": "streets",
+      "title": "街头与校门",
+      "years": "1963—1966",
+      "summary": "从大学入学、街头友谊到性少数互助，私人生活逐渐与公共权力发生联系。"
+    },
+    {
+      "id": "golden",
+      "title": "黄金时代",
+      "years": "1966—1967",
+      "summary": "四方合作推动早餐、医疗与住房实践；公共机构开始成为组织与居民共同生活的基础。"
+    },
+    {
+      "id": "rupture",
+      "title": "空缺的王座",
+      "years": "1967—1969",
+      "summary": "领导权与社会压力上升，Blackwood经历繁荣及1969年的架空轰炸；本阶段不代表轰炸贯穿所有年份。"
+    },
+    {
+      "id": "dark",
+      "title": "灾后与黑暗时代",
+      "years": "1969—1970",
+      "summary": "救援、联盟与政治谋杀交织，司法危机和犯罪化侵蚀居民信任。"
+    },
+    {
+      "id": "commonwealth",
+      "title": "重建与最后革命",
+      "years": "1970—1972",
+      "summary": "Trey归来后整顿，第二共同体扩展；医学真相、线人曝光与老兵运动把故事引向终章。"
+    },
+    {
+      "id": "aftermath",
+      "title": "革命之后",
+      "years": "1972及以后",
+      "summary": "统一组织结束。以下是各路线可能留下的观察方向，不把所有候选尾声或政治结果合并为一个结局。"
+    }
+  ],
+  "mapGuide": [
+    {
+      "title": "先认地区，再看设施",
+      "text": "色块表示八个叙事地区，圆点表示剧情设施或规划节点。点击地区可查看介绍，点击设施可切换到它所在地区。设施的精确地址均未定稿。"
+    },
+    {
+      "title": "年代颜色不是势力占领",
+      "text": "切换年代会改变地区的叙事状态：日常、建设、承压、毁坏或遗产。颜色不表示族群属性、犯罪程度或固定派系领地。"
+    },
+    {
+      "title": "任务地点有不同证据",
+      "text": "“明确地点”表示现有文本点名该地区或设施；“主题关联”表示便于世界观阅读的归类，不能据此认定任务全程在此发生。B12等市政任务仍只属于对应互斥路线。"
+    },
+    {
+      "title": "读图方向与道路",
+      "text": "图上北朝上、港水在右侧，街道与联络线用于表达出行关系。这些方位是本次规划选择，没有真实经纬度、比例尺或可执行的导航路线。"
+    }
+  ],
+  "districts": [
+    {
+      "id": "D01",
+      "slug": "west-end",
+      "name": "西区",
+      "english": "West End",
+      "naming": "existing",
+      "tagline": "私人忠诚起步的街道",
+      "summary": "Simone早期谋生与组织街头关系的地区，也是O’Connor以朋友身份进入她生活的起点。",
+      "atmosphere": "夜总会后门、临街商铺、楼顶与修车空间构成这里的视觉基调。这里首先是有人工作、照顾家人和互相借钱的居住地，不能只被写成犯罪标签。",
+      "dailyLife": "一份夜班工作、一辆需要修好的车和一笔拖欠房租，都能决定一个人的下一步。Simone熟悉这些关系，却在Vivian的校门事件后意识到，熟人网络无法解决所有制度问题。",
+      "conflict": "私人保护能迅速处理纠纷，也会让帮助依附于个人权威。组织成立后，西区分部需要回答：居民是否能在不效忠任何个人的情况下获得服务？",
+      "arc": "M03的街头伙伴关系为M52—M53的真相和对峙埋下情感基础。后期的线人任务与尾声可从这里回望，但具体对峙及结局地点仍未锁定。",
+      "characterIds": ["C05", "C06", "C11"],
+      "storylineIds": ["SL01", "SL03"],
+      "missionLinks": [
+        {
+          "missionId": "M03",
+          "kind": "explicit",
+          "note": "任务明确在West End展开街头关系。"
+        },
+        {
+          "missionId": "M01",
+          "kind": "explicit",
+          "note": "姐妹从West End出发，主要冲突发生在大学。"
+        },
+        {
+          "missionId": "M13",
+          "kind": "thematic",
+          "note": "西区组织与早期自卫活动的主题关联，不锁定全部行动地点。"
+        },
+        {
+          "missionId": "M52",
+          "kind": "thematic",
+          "note": "线人曝光重写对早期友谊的理解。"
+        },
+        {
+          "missionId": "M53",
+          "kind": "thematic",
+          "note": "对峙回望共同经历，原文未确定具体地区。"
+        },
+        {
+          "missionId": "E02",
+          "kind": "thematic",
+          "note": "逃亡尾声中的旧街头网络，不是固定藏身地址。"
+        }
+      ],
+      "polygon": "55,220 300,220 300,470 55,470",
+      "label": [175, 340],
+      "eras": {
+        "streets": {
+          "condition": "ordinary",
+          "title": "关系与生计",
+          "text": "Simone以私人关系处理纠纷，与O’Connor形成伙伴关系。"
+        },
+        "golden": {
+          "condition": "building",
+          "title": "从街头进入组织",
+          "text": "早期行动与分部建设将熟人网络带入公共工作，居民的需要开始成为共同议题。"
+        },
+        "rupture": {
+          "condition": "pressure",
+          "title": "不同路线的牵引",
+          "text": "最高领袖缺席，西区居民承受组织竞争、战争与城市政治变化带来的压力。"
+        },
+        "dark": {
+          "condition": "pressure",
+          "title": "信任被消耗",
+          "text": "犯罪化与党内危机影响居民对组织的判断；不能把所有矛盾归于线人一人。"
+        },
+        "commonwealth": {
+          "condition": "building",
+          "title": "重新组织公共生活",
+          "text": "重建与反情报真相并行，昔日忠诚必须接受证据与公共责任的检验。"
+        },
+        "aftermath": {
+          "condition": "legacy",
+          "title": "街头关系继续变化",
+          "text": "旧成员可能进入新组织或地下网络，具体取决于路线与个人处境。"
+        }
+      }
+    },
+    {
+      "id": "D02",
+      "slug": "blackwood",
+      "name": "黑木区",
+      "english": "Blackwood",
+      "naming": "existing",
+      "tagline": "繁荣、毁坏与居民的重建",
+      "summary": "社区经济与公共建设的象征，也是全篇最重要的城市创伤所在地。",
+      "atmosphere": "繁荣期可围绕商铺、合作生产和公共服务形成连续街面；灾后则保留缺口、临时设施与修复痕迹。两种景观属于不同阶段，不同时堆成一张静态废墟图。",
+      "dailyLife": "Franklin的群众工作以生活需求为基础。居民关心早餐是否按时供应、住房能否修复、谁能获得医疗，以及捐赠和公共资金如何使用。",
+      "conflict": "繁荣提高了群众支持，也让财政、组织授权与领导权争议更为突出。毁坏后，幸存者需要实际救助，不能只成为政治象征。",
+      "arc": "M30建立繁荣高点，M31发生架空轰炸，M32进入救援与重建。E01回望废墟及以Franklin命名的社区学校；学校在地图中的落点是规划示意，不新增其历史责任链。",
+      "characterIds": ["C05", "C03", "C02"],
+      "storylineIds": ["SL01", "SL03", "SL07"],
+      "missionLinks": [
+        {
+          "missionId": "M30",
+          "kind": "explicit",
+          "note": "Blackwood的繁荣高点。"
+        },
+        {
+          "missionId": "M31",
+          "kind": "explicit",
+          "note": "Blackwood遭架空军事轰炸。"
+        },
+        {
+          "missionId": "M32",
+          "kind": "explicit",
+          "note": "灾后救援与重建。"
+        },
+        {
+          "missionId": "M33",
+          "kind": "thematic",
+          "note": "灾后群众联盟的社会基础，联盟活动不限于本区。"
+        },
+        {
+          "missionId": "E01",
+          "kind": "explicit",
+          "note": "告别行程经过Blackwood废墟；学校位置未定。"
+        }
+      ],
+      "polygon": "320,220 565,220 565,490 320,490",
+      "label": [442, 350],
+      "eras": {
+        "streets": {
+          "condition": "ordinary",
+          "title": "社区生活基础",
+          "text": "此时以既有居民、商业与生活需求理解地区，不提前宣告合作经济已经成熟。"
+        },
+        "golden": {
+          "condition": "building",
+          "title": "建设的可能",
+          "text": "免费服务与集体建设为之后的繁荣奠定叙事基础。"
+        },
+        "rupture": {
+          "condition": "damaged",
+          "title": "繁荣之后的1969年断裂",
+          "text": "M30的繁荣高点随后在M31遭到毁坏；颜色标示本阶段末的创伤，不抹去此前繁荣。"
+        },
+        "dark": {
+          "condition": "building",
+          "title": "灾后救援",
+          "text": "物资、住房与受伤居民的照护成为最迫切的工作，群众联盟也从具体救援中成长。"
+        },
+        "commonwealth": {
+          "condition": "building",
+          "title": "带着缺口重建",
+          "text": "公共设施可能恢复，但失去的人与被破坏的社会关系不能被一轮建设自动弥补。"
+        },
+        "aftermath": {
+          "condition": "legacy",
+          "title": "遗产不止一种",
+          "text": "部分设施与合作组织可能独立延续，另一些无法保留；差异随终章路线变化。"
+        }
+      }
+    },
+    {
+      "id": "D03",
+      "slug": "velvet",
+      "name": "天鹅绒区",
+      "english": "Velvet District",
+      "naming": "existing",
+      "tagline": "夜间劳动与互助的家",
+      "summary": "通宵咖啡馆、表演者、夜班工人与性少数互助网络汇集的地区。",
+      "atmosphere": "夜里的招牌与清晨尚未打烊的桌椅并存；互助住所的厨房、走廊和共同开支比单纯霓虹景观更重要。“天鹅绒区”为Velvet District的本次中文译名。",
+      "dailyLife": "有人结束夜班，有人寻找可以安全睡觉的地方。食物、床位、收入与彼此尊重，让这里拥有在PLP出现之前就存在的社会联系。",
+      "conflict": "警方骚扰与住房不稳定威胁日常。Simone的资助能够解决短期困难，但朋友们同样要求在互助机构中拥有决定权，不成为任何政党的附属。",
+      "arc": "M09的咖啡馆冲突与M10的互助住所开启独立的性别与公共生活问题；M40与M50把这一实践带进更广泛的运动讨论，地点关联不等于所有历史原型都发生在这里。",
+      "characterIds": ["C05", "C13"],
+      "storylineIds": ["SL01"],
+      "missionLinks": [
+        {
+          "missionId": "M03",
+          "kind": "explicit",
+          "note": "Simone与O’Connor在Velvet District吃饭并接触互助网络。"
+        },
+        {
+          "missionId": "M09",
+          "kind": "explicit",
+          "note": "通宵咖啡馆是任务明确场景。"
+        },
+        {
+          "missionId": "M10",
+          "kind": "explicit",
+          "note": "现有篇章设定将互助住所放在Velvet District。"
+        },
+        {
+          "missionId": "M40",
+          "kind": "thematic",
+          "note": "性少数互助与解放运动的延续，具体事件不全部落在此区。"
+        },
+        {
+          "missionId": "M50",
+          "kind": "thematic",
+          "note": "性别平等与组织民主讨论的实践关联。"
+        }
+      ],
+      "polygon": "55,495 300,495 300,700 55,700",
+      "label": [175, 590],
+      "eras": {
+        "streets": {
+          "condition": "pressure",
+          "title": "安全角落与警方骚扰",
+          "text": "咖啡馆和朋友网络提供支持，公共冲突也暴露其不稳定处境。"
+        },
+        "golden": {
+          "condition": "building",
+          "title": "互助拥有自己的规则",
+          "text": "住所与日常照护成为持续工作，其自治需求不从属于组织扩张。"
+        },
+        "rupture": {
+          "condition": "pressure",
+          "title": "扩大运动中的独立声音",
+          "text": "城市政治压力上升，居民仍需要收入、住房与不受歧视的生活空间。"
+        },
+        "dark": {
+          "condition": "building",
+          "title": "组织外也有共同体",
+          "text": "性少数互助继续发展，提醒Simone公共生活并不只存在于统一党组织内部。"
+        },
+        "commonwealth": {
+          "condition": "building",
+          "title": "平等进入公开讨论",
+          "text": "妇女与同性恋解放的支持必须回应住房、自治和实际参与问题。"
+        },
+        "aftermath": {
+          "condition": "legacy",
+          "title": "互助继续或受挫",
+          "text": "组织覆灭后，原有互助网络拥有自己的去向；不能默认全部随PLP消失。"
+        }
+      }
+    },
+    {
+      "id": "D04",
+      "slug": "little-italy",
+      "name": "小意大利",
+      "english": "Little Italy",
+      "naming": "existing",
+      "tagline": "街区商业与地方政治机器",
+      "summary": "Bellandi家族关系网络进入故事的地区，商业、工会、地产与地方政治在这里互相交错。",
+      "atmosphere": "商户、会面空间和运输生意构成叙事空间。家族关系是其中一部分，地区并不等同于家族所有物，更不应把居民族裔直接等同于犯罪。",
+      "dailyLife": "店铺希望安静营业，工人关心班次，租户关注房租。Bellandi家族的不同成员围绕港口、地产和政治传承拥有不同利益，承诺也不总能兑现。",
+      "conflict": "个人关系能打开资源通路，却可能把社区支持转化为私人债务。革命公共权力与Simone自身的政商影响力在这里逐渐分开。",
+      "arc": "M04建立与Anthony Bellandi Sr.的接触；M21把关系放进市政机器的变化，E06提供进入政商网络的候选个人结局，不能据此固定Simone必然成为掮客。",
+      "characterIds": ["C05", "C48", "C49", "C51", "C52"],
+      "storylineIds": ["SL06"],
+      "missionLinks": [
+        {
+          "missionId": "M04",
+          "kind": "explicit",
+          "note": "Simone被邀请到Little Italy会见Bellandi。"
+        },
+        {
+          "missionId": "M21",
+          "kind": "thematic",
+          "note": "家族与地方政治机器的发展，市政治理不限于本区。"
+        },
+        {
+          "missionId": "B08",
+          "kind": "thematic",
+          "note": "合作经济与地产、运输资本的冲突，仅R3路线。"
+        },
+        {
+          "missionId": "E06",
+          "kind": "thematic",
+          "note": "权力掮客为候选个人结局，不是固定归宿。"
+        }
+      ],
+      "polygon": "320,515 565,515 565,700 320,700",
+      "label": [442, 610],
+      "eras": {
+        "streets": {
+          "condition": "ordinary",
+          "title": "私人关系的门槛",
+          "text": "Simone初次进入Bellandi关系网络，学会区分不同成员能够兑现的资源。"
+        },
+        "golden": {
+          "condition": "ordinary",
+          "title": "合作与交换",
+          "text": "社区建设需要物资和运输，地方商业网络保有自身利益，不自动成为革命盟友。"
+        },
+        "rupture": {
+          "condition": "pressure",
+          "title": "家族与市政变化",
+          "text": "政治传承与地产利益对城市危机作出不同反应，家族内部也有分歧。"
+        },
+        "dark": {
+          "condition": "pressure",
+          "title": "公共与地下经济交错",
+          "text": "组织的犯罪化使金钱来源、承诺和居民信任之间的边界更难维持。"
+        },
+        "commonwealth": {
+          "condition": "pressure",
+          "title": "合作经济面对旧网络",
+          "text": "是否支持或抵制共同体改革，取决于具体成员、企业和路线，而非族裔归属。"
+        },
+        "aftermath": {
+          "condition": "legacy",
+          "title": "个人权力的另一条路",
+          "text": "E06可让Simone进入政商网络，但它只是候选社会身份，也可与不同法律结局组合。"
+        }
+      }
+    },
+    {
+      "id": "D05",
+      "slug": "civic-center",
+      "name": "市政中心",
+      "english": "Civic Center",
+      "naming": "planning",
+      "tagline": "谁有权代表整座城市",
+      "summary": "将已出现的市政厅、司法场景与公共集会组织为一个功能性叙事地区；其边界与设施邻接为新增草案。",
+      "atmosphere": "办公室、公共广场、听证与法庭构成制度生活。这里既有对抗，也有每天处理工资、供水和居民申请的普通工作人员。",
+      "dailyLife": "居民到这里办事、请愿和等待答复。政治胜利是否能够转化为持续公共服务，是比进入哪一间办公室更长久的问题。",
+      "conflict": "地方选举、市政权限、司法程序与州及联邦权力相互牵制。市长不是州长或FBI的共同上级，法院也不能只作为某位反派的私人房间。",
+      "arc": "Robert被否决的选举路线在R4重新获得实践机会；R5则出现双重权力与临时人民政府。两种市政结果互斥，地图不会将它们作为连续发生的统一历史。老兵营地在本区仅为规划落点。",
+      "characterIds": ["C02", "C05", "C37", "C49", "C16"],
+      "storylineIds": ["SL04", "SL05"],
+      "missionLinks": [
+        {
+          "missionId": "M37",
+          "kind": "thematic",
+          "note": "司法危机与地方机构的功能关联，法院地址未定。"
+        },
+        {
+          "missionId": "M46",
+          "kind": "thematic",
+          "note": "Robert审判相关地点未精确定位。"
+        },
+        {
+          "missionId": "M47",
+          "kind": "thematic",
+          "note": "Two Lines中的路线争议不据此固定在市政厅发生。"
+        },
+        {
+          "missionId": "M58",
+          "kind": "thematic",
+          "note": "老兵营地位置为本次空间规划草案。"
+        },
+        {
+          "missionId": "B12",
+          "kind": "explicit",
+          "note": "R4的City Hall进入市政治理。"
+        },
+        {
+          "missionId": "B17",
+          "kind": "explicit",
+          "note": "R5文本明确出现市政厅。"
+        }
+      ],
+      "polygon": "590,45 830,45 830,245 590,245",
+      "label": [710, 135],
+      "eras": {
+        "streets": {
+          "condition": "ordinary",
+          "title": "制度的入口",
+          "text": "民权与生活要求进入城市公共议程，居民对制度抱有不同程度的期待。"
+        },
+        "golden": {
+          "condition": "ordinary",
+          "title": "组织与地方机构相遇",
+          "text": "公共建设逐渐需要回应既有行政、财政和法律体系。"
+        },
+        "rupture": {
+          "condition": "pressure",
+          "title": "危机集中到公共权力",
+          "text": "罢工、骚乱、选举和灾后治理改变政治议程，但各机构的权力仍各自独立。"
+        },
+        "dark": {
+          "condition": "pressure",
+          "title": "法庭与组织责任",
+          "text": "追诉、履职危机与党内犯罪必须分别审视，不能只用政治迫害取消责任。"
+        },
+        "commonwealth": {
+          "condition": "pressure",
+          "title": "从路线争议到终章分流",
+          "text": "R4可能进入市政联合政府，R5可能出现临时政府；其他路线不自动拥有同等治理权。"
+        },
+        "aftermath": {
+          "condition": "legacy",
+          "title": "办公室易手之后",
+          "text": "改革、档案与公共服务的存续随路线变化，统一PLP的结束不等于城市停止运转。"
+        }
+      }
+    },
+    {
+      "id": "D06",
+      "slug": "university",
+      "name": "大学与医疗走廊",
+      "english": "University & Medical Corridor",
+      "naming": "planning",
+      "tagline": "从校门权利，到医学自主",
+      "summary": "围绕州立大学与医疗调查整理出的功能性地区。医疗机构是否紧邻校园尚未定稿。",
+      "atmosphere": "校园入口、教室、病历与档案阅读空间，把宏大的权利讨论还原为谁能入学、谁能接触资料、谁有资格解释患者经历。",
+      "dailyLife": "Vivian有自己的学业、专业判断与调查伙伴。学生、医护、患者和记者不只是Simone或PLP的资源，他们需要对研究与照护拥有自主决定权。",
+      "conflict": "教育平权与公共卫生的表面语言，可能掩盖排斥、保密和未经知情同意的研究。游戏中的医生和医学责任链为虚构，不能混同真实塔斯基吉人物与行为。",
+      "arc": "M01以Vivian入学开始，M23—M24推进医学调查，M51公开人体档案。M41借用校园枪击历史原型，但具体校园和州级行动地点不在本次地图中擅自定稿。",
+      "characterIds": ["C14", "C40", "C44", "C45", "C46"],
+      "storylineIds": ["SL02"],
+      "missionLinks": [
+        {
+          "missionId": "M01",
+          "kind": "explicit",
+          "note": "大学校门是任务明确场景。"
+        },
+        {
+          "missionId": "M17",
+          "kind": "thematic",
+          "note": "免费诊所与医学线相关，社区诊所并非都位于校园。"
+        },
+        {
+          "missionId": "M23",
+          "kind": "thematic",
+          "note": "医学调查机构的空间归类，不认定实验在校园内进行。"
+        },
+        {
+          "missionId": "M24",
+          "kind": "thematic",
+          "note": "患者与资料调查线，具体设施地址待定。"
+        },
+        {
+          "missionId": "M41",
+          "kind": "thematic",
+          "note": "校园枪击原型与学生运动的关联，非确定校区落点。"
+        },
+        {
+          "missionId": "M51",
+          "kind": "thematic",
+          "note": "医学调查公开汇合于此主题，不固定发布地点。"
+        }
+      ],
+      "polygon": "55,45 320,45 320,195 55,195",
+      "label": [188, 110],
+      "eras": {
+        "streets": {
+          "condition": "pressure",
+          "title": "校门前的制度冲突",
+          "text": "Vivian争取入学自主，联邦介入暂时打开一扇门，州级排斥并未因此消失。"
+        },
+        "golden": {
+          "condition": "building",
+          "title": "专业能力进入公共服务",
+          "text": "医疗实践扩大，专业自主与政治组织之间建立合作，也保留必要边界。"
+        },
+        "rupture": {
+          "condition": "pressure",
+          "title": "资料与患者的疑问",
+          "text": "医学调查深入机构，公众服务的承诺与被遮蔽的研究责任产生冲突。"
+        },
+        "dark": {
+          "condition": "pressure",
+          "title": "校园运动与调查压力",
+          "text": "学生和医疗盟友面对公共危机，校园枪击地点仍需后续剧本确认。"
+        },
+        "commonwealth": {
+          "condition": "building",
+          "title": "医学真相进入公共讨论",
+          "text": "Vivian与调查伙伴公开人体档案。曝光不等于司法责任和长期照护已经完成。"
+        },
+        "aftermath": {
+          "condition": "legacy",
+          "title": "专业与证据的遗产",
+          "text": "医疗档案、调查方法与患者诉求不随党组织覆灭自动结束。"
+        }
+      }
+    },
+    {
+      "id": "D07",
+      "slug": "harbor",
+      "name": "港口与工业带",
+      "english": "Harbor & Industry",
+      "naming": "planning",
+      "tagline": "城市靠什么运转",
+      "summary": "由现有港口、仓库、运输与工厂描写整理的功能性地区。它连接地方商业、劳工生活与越战经济。",
+      "atmosphere": "装卸班次、货车、仓库与工厂构成声音与节奏。城市的灯光和公共机构依靠看似不被看见的劳动持续运转。",
+      "dailyLife": "工人关心工资、班次和家庭开支，运输协调人需要处理商户、工会与政治关系。Leon参军是家庭经济选择，也与城市战争经济发生联系。",
+      "conflict": "合作生产与公共服务仍依赖外部运输、药品和能源，不能凭政治宣言实现完全自给。地方资本、工人和组织的利益既会冲突，也可能暂时协作。",
+      "arc": "M04建立运输网络，M07把Leon个人离开与港口军用物资放在同一视野。M25的市政工人罢工与这里属于劳工主题关联，并非将其改写成码头罢工。",
+      "characterIds": ["C16", "C52", "C05"],
+      "storylineIds": ["SL05", "SL06"],
+      "missionLinks": [
+        {
+          "missionId": "M04",
+          "kind": "explicit",
+          "note": "港口协调人、仓库和运输关系进入任务。"
+        },
+        {
+          "missionId": "M07",
+          "kind": "explicit",
+          "note": "Simone经过港口，见到军用物资货车。"
+        },
+        {
+          "missionId": "M22",
+          "kind": "thematic",
+          "note": "战争与城市经济线，不把越南战场放入本地地图。"
+        },
+        {
+          "missionId": "M25",
+          "kind": "thematic",
+          "note": "市政工人罢工的劳工主题关联，不改成码头工人罢工。"
+        },
+        {
+          "missionId": "B08",
+          "kind": "explicit",
+          "note": "R3文本明确提到合作运输需要旧港口体系。"
+        },
+        {
+          "missionId": "B19",
+          "kind": "thematic",
+          "note": "最高烈度路线的公共服务压力，不绘制军事行动部署。"
+        }
+      ],
+      "polygon": "590,270 830,270 850,700 590,700",
+      "label": [710, 440],
+      "eras": {
+        "streets": {
+          "condition": "ordinary",
+          "title": "班次与离开城市的机会",
+          "text": "劳动与运输塑造收入，战争征募和军用货运把个人选择与国家政策联系起来。"
+        },
+        "golden": {
+          "condition": "building",
+          "title": "物资变成公共生活",
+          "text": "社区建设需要食物、车辆与持续供应，互助开始面对真实物流条件。"
+        },
+        "rupture": {
+          "condition": "pressure",
+          "title": "战争经济与劳工压力",
+          "text": "城市生产、罢工及公共危机互相影响，不同劳动者的诉求不能被合并成一种立场。"
+        },
+        "dark": {
+          "condition": "pressure",
+          "title": "谁掌握资源通路",
+          "text": "地下经济与政治关系可能改变物资分配，受助居民需要可说明的公共账目。"
+        },
+        "commonwealth": {
+          "condition": "building",
+          "title": "共同体也需要外部交换",
+          "text": "合作经济尝试扩大，自主诉求仍受到能源、运输与供货关系的制约。"
+        },
+        "aftermath": {
+          "condition": "legacy",
+          "title": "劳动继续，联盟分化",
+          "text": "部分合作生产可延续，也可能被收购或关闭，结果取决于所选终章。"
+        }
+      }
+    },
+    {
+      "id": "D08",
+      "slug": "financial-center",
+      "name": "金融与地产中心",
+      "english": "Financial & Property Center",
+      "naming": "planning",
+      "tagline": "灯光背后的土地与资金",
+      "summary": "以早期剧情中远处金融中心的灯光为基础，整理银行、地产和城市资本的主题空间。具体企业与设施分布仍为草案。",
+      "atmosphere": "办公楼与会面空间形成另一种城市节奏：一份产权文件或融资决定，会在更远的居民区变成房租与住房处境的变化。",
+      "dailyLife": "这里有经营者、普通职员和寻求贷款的人。企业不是同一种立场，资本与市政机构也不天然共享所有目标。",
+      "conflict": "公共住房、合作经济和改革需要面对土地、债务和财政依赖。把某名商人打倒不能自动解决城市经济结构，个人关系也不能代替公开的制度约束。",
+      "arc": "M03从屋顶望见金融中心，将Simone最初的个人野心放进城市尺度。R3的两种经济、R4的公共改革与E06的个人网络在此相互照见，但它们不是必然连续发生的同一条道路。",
+      "characterIds": ["C05", "C51", "C53", "C54"],
+      "storylineIds": ["SL06", "SL04"],
+      "missionLinks": [
+        {
+          "missionId": "M03",
+          "kind": "explicit",
+          "note": "人物从屋顶看见远处金融中心；不表示任务进入此区。"
+        },
+        {
+          "missionId": "M21",
+          "kind": "thematic",
+          "note": "地方政商关系的主题关联。"
+        },
+        {
+          "missionId": "B08",
+          "kind": "thematic",
+          "note": "R3中土地、银行和交换约束。"
+        },
+        {
+          "missionId": "B13",
+          "kind": "thematic",
+          "note": "R4市政治理改革的财政与经济背景。"
+        },
+        {
+          "missionId": "E06",
+          "kind": "thematic",
+          "note": "候选掮客身份与政商影响力，不固定其办公地址。"
+        }
+      ],
+      "polygon": "345,45 565,45 565,195 345,195",
+      "label": [455, 110],
+      "eras": {
+        "streets": {
+          "condition": "ordinary",
+          "title": "远处的灯光",
+          "text": "金融中心首先作为Simone个人野心与城市阶层距离的视觉参照出现。"
+        },
+        "golden": {
+          "condition": "ordinary",
+          "title": "公共建设的外部条件",
+          "text": "合作实践仍在既有土地、资金和商业关系中发展。"
+        },
+        "rupture": {
+          "condition": "pressure",
+          "title": "危机改变利益预期",
+          "text": "政治动荡、地区繁荣与毁坏使不同资本参与者重新判断城市未来。"
+        },
+        "dark": {
+          "condition": "pressure",
+          "title": "债务与关系的代价",
+          "text": "快速获得资金并不等于建立了可持续、可追责的公共经济。"
+        },
+        "commonwealth": {
+          "condition": "pressure",
+          "title": "自治经济与旧体系交涉",
+          "text": "不同终章中改革或共同体需要面对各自的财政与产权边界。"
+        },
+        "aftermath": {
+          "condition": "legacy",
+          "title": "制度遗产与个人影响力",
+          "text": "留下的公共安排及Simone的个人网络各有去向，不能用同一种胜负解释。"
+        }
+      }
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "P01",
+      "districtId": "D01",
+      "name": "夜总会后间",
+      "kind": "everyday",
+      "x": 145,
+      "y": 305,
+      "summary": "M03中Simone处理街头事务的早期办公室；并非长期中央总部。",
+      "missionIds": ["M03"]
+    },
+    {
+      "id": "P02",
+      "districtId": "D01",
+      "name": "西区分部联络点",
+      "kind": "community",
+      "x": 220,
+      "y": 410,
+      "summary": "依据西区分部职务设置的规划节点，具体建筑未定。",
+      "missionIds": ["M13"]
+    },
+    {
+      "id": "P03",
+      "districtId": "D02",
+      "name": "合作商业与公共服务街面",
+      "kind": "community",
+      "x": 400,
+      "y": 300,
+      "summary": "以M30—M32的繁荣、毁坏和重建组织地区阅读，不把所有合作机构压成一栋建筑。",
+      "missionIds": ["M30", "M31", "M32"]
+    },
+    {
+      "id": "P04",
+      "districtId": "D02",
+      "name": "Franklin社区学校",
+      "kind": "community",
+      "x": 485,
+      "y": 425,
+      "summary": "E01告别行程中出现的学校；落在本区仅为本次地图草案。",
+      "missionIds": ["E01"]
+    },
+    {
+      "id": "P05",
+      "districtId": "D03",
+      "name": "通宵咖啡馆",
+      "kind": "everyday",
+      "x": 135,
+      "y": 555,
+      "summary": "夜班工人、表演者与性少数朋友的相遇空间，M09的明确场景。",
+      "missionIds": ["M09"]
+    },
+    {
+      "id": "P06",
+      "districtId": "D03",
+      "name": "互助住所",
+      "kind": "community",
+      "x": 225,
+      "y": 645,
+      "summary": "M10互助实践的阅读节点，关注床位、开支与住户自主。",
+      "missionIds": ["M10", "M40"]
+    },
+    {
+      "id": "P07",
+      "districtId": "D04",
+      "name": "Bellandi会面空间",
+      "kind": "everyday",
+      "x": 410,
+      "y": 575,
+      "summary": "代表M04家族初次接触；并未给家族宅邸或餐馆另定正式名称。",
+      "missionIds": ["M04"]
+    },
+    {
+      "id": "P08",
+      "districtId": "D05",
+      "name": "市政厅",
+      "kind": "institution",
+      "x": 680,
+      "y": 95,
+      "summary": "R4与R5都有不同市政剧情，二者互斥，不能作为统一时间线叠加。",
+      "missionIds": ["B12", "B17"]
+    },
+    {
+      "id": "P09",
+      "districtId": "D05",
+      "name": "司法机构节点",
+      "kind": "institution",
+      "x": 770,
+      "y": 190,
+      "summary": "审判与公共责任的功能性节点，法院与检察机关地址均未定。",
+      "missionIds": ["M37", "M46"]
+    },
+    {
+      "id": "P10",
+      "districtId": "D05",
+      "name": "老兵营地候选场址",
+      "kind": "community",
+      "x": 650,
+      "y": 205,
+      "summary": "M58营地在地图上的新增规划落点，不是原文已经确认的位置。",
+      "missionIds": ["M58"]
+    },
+    {
+      "id": "P11",
+      "districtId": "D06",
+      "name": "州立大学校门",
+      "kind": "institution",
+      "x": 125,
+      "y": 65,
+      "summary": "Vivian争取入学的明确剧情设施，大学名称与细部布局待深化。",
+      "missionIds": ["M01"]
+    },
+    {
+      "id": "P12",
+      "districtId": "D06",
+      "name": "医学资料阅读节点",
+      "kind": "institution",
+      "x": 255,
+      "y": 155,
+      "summary": "为了汇集医学线设置的示意节点，不宣称实验在校园内执行。",
+      "missionIds": ["M23", "M24", "M51"]
+    },
+    {
+      "id": "P13",
+      "districtId": "D07",
+      "name": "码头与仓库",
+      "kind": "everyday",
+      "x": 765,
+      "y": 350,
+      "summary": "货运、工会与Bellandi运输关系的空间参照。",
+      "missionIds": ["M04", "M07", "B08"]
+    },
+    {
+      "id": "P14",
+      "districtId": "D07",
+      "name": "工业运输通路",
+      "kind": "everyday",
+      "x": 690,
+      "y": 600,
+      "summary": "连接战争经济与社区供应的规划节点，不涉及军事部署路线。",
+      "missionIds": ["M07", "M22"]
+    },
+    {
+      "id": "P15",
+      "districtId": "D08",
+      "name": "地产与融资会面节点",
+      "kind": "institution",
+      "x": 445,
+      "y": 155,
+      "summary": "资本与公共改革的主题设施；不新增一家已定稿的银行或公司。",
+      "missionIds": ["B08", "B13", "E06"]
+    }
+  ]
+}

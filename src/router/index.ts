@@ -9,9 +9,30 @@ import {
   storylineBySlug,
   finalRouteById,
 } from "../data/archive";
+import { districtBySlug } from "../data/city";
 
 export const routes: RouteRecordRaw[] = [
   { path: "/", redirect: "/chapters" },
+  {
+    path: "/city",
+    component: () => import("../views/CityView.vue"),
+    meta: { title: "城市介绍" },
+  },
+  {
+    path: "/districts",
+    component: () => import("../views/DistrictsView.vue"),
+    meta: { title: "地区介绍" },
+  },
+  {
+    path: "/districts/:slug",
+    component: () => import("../views/DistrictView.vue"),
+    meta: { title: "地区档案" },
+  },
+  {
+    path: "/map",
+    component: () => import("../views/MapView.vue"),
+    meta: { title: "模拟城市地图" },
+  },
   {
     path: "/chapters",
     component: () => import("../views/ChaptersView.vue"),
@@ -100,13 +121,15 @@ export function createArchiveRouter(
     },
   });
   router.beforeEach((to) => {
-    const valid = to.path.startsWith("/chapters/")
-      ? chapterBySlug(String(to.params.slug))
-      : to.path.startsWith("/storylines/")
-        ? storylineBySlug(String(to.params.slug))
-        : to.path.startsWith("/routes/")
-          ? finalRouteById(String(to.params.id))
-          : true;
+    const valid = to.path.startsWith("/districts/")
+      ? districtBySlug(String(to.params.slug))
+      : to.path.startsWith("/chapters/")
+        ? chapterBySlug(String(to.params.slug))
+        : to.path.startsWith("/storylines/")
+          ? storylineBySlug(String(to.params.slug))
+          : to.path.startsWith("/routes/")
+            ? finalRouteById(String(to.params.id))
+            : true;
     if (!valid)
       return {
         name: "not-found",
@@ -115,13 +138,15 @@ export function createArchiveRouter(
       };
   });
   router.afterEach((to) => {
-    const title = to.path.startsWith("/chapters/")
-      ? chapterBySlug(String(to.params.slug))?.title
-      : to.path.startsWith("/storylines/")
-        ? storylineBySlug(String(to.params.slug))?.title
-        : to.path.startsWith("/routes/")
-          ? finalRouteById(String(to.params.id))?.title
-          : undefined;
+    const title = to.path.startsWith("/districts/")
+      ? districtBySlug(String(to.params.slug))?.name
+      : to.path.startsWith("/chapters/")
+        ? chapterBySlug(String(to.params.slug))?.title
+        : to.path.startsWith("/storylines/")
+          ? storylineBySlug(String(to.params.slug))?.title
+          : to.path.startsWith("/routes/")
+            ? finalRouteById(String(to.params.id))?.title
+            : undefined;
     document.title = `${title || String(to.meta.title || "叙事档案")} | ALL POWER V5.0`;
   });
   return router;

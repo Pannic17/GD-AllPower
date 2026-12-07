@@ -5,6 +5,9 @@ import DetailDialog from "./components/DetailDialog.vue";
 const route = useRoute();
 const navigation = [
   ["/chapters", "逐幕剧情", "00"],
+  ["/city", "城市介绍", "09"],
+  ["/districts", "地区介绍", "10"],
+  ["/map", "模拟城市地图", "11"],
   ["/storylines", "按故事线阅读", "08"],
   ["/missions", "任务档案", "01"],
   ["/overview", "故事与固定设定", "02"],

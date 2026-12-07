@@ -4,6 +4,7 @@ import { RouterLink } from "vue-router";
 import type { Mission } from "../types/narrative";
 import { archive, typeNames } from "../data/archive";
 import EntityLinks from "./EntityLinks.vue";
+import { districtsForMission } from "../data/city";
 const props = withDefaults(
   defineProps<{
     mission: Mission;
@@ -19,6 +20,7 @@ const intersections = computed(() =>
       l.id !== props.currentLine && props.mission.storylineIds.includes(l.id),
   ),
 );
+const places = computed(() => districtsForMission(props.mission.id));
 </script>
 <template>
   <article
@@ -37,8 +39,7 @@ const intersections = computed(() =>
       <p v-for="(paragraph, i) in mission.story" :key="i">{{ paragraph }}</p>
       <blockquote class="scene-dialogue">
         <p v-for="(line, i) in mission.dialogue" :key="i">
-          <strong>{{ line.speaker }}</strong
-          >：{{ line.text }}
+          <strong>{{ line.speaker }}</strong>：{{ line.text }}
         </p>
       </blockquote>
       <div class="narrative-aftermath">
@@ -60,6 +61,17 @@ const intersections = computed(() =>
         :ids="mission.historyIds"
         kind="history"
       />
+    </div>
+    <div v-if="places.length" class="mission-place-links">
+      <span>地点阅读 · 含主题关联</span
+      ><RouterLink
+        v-for="place in places"
+        :key="place.id"
+        :to="`/districts/${place.slug}`"
+        >{{ place.name }}</RouterLink
+      ><RouterLink :to="{ path: '/map', query: { district: places[0].slug } }"
+        >在地图上阅读 ↗</RouterLink
+      >
     </div>
     <div v-if="intersections.length" class="story-intersections">
       <span>同一任务 · 交汇故事线</span

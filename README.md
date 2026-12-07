@@ -78,3 +78,11 @@ Pages从`gh-pages`分支根目录发布，`main`保存源码。默认部署前�
 ```
 
 脚本先构建，再在临时目录检出并更新`gh-pages`；不强制推送、不覆盖源码分支。源码变更另行提交到`main`。GitHub自有Actions任务此前因账号账单问题无法启动，分支发布已验证可用；保留的手动工作流执行依赖安装、构建和测试。
+
+## 城市、地区与模拟地图
+
+- [城市介绍](https://pannic17.github.io/GD-AllPower/#/city)：城市生活、权力结构与六个年代阶段。
+- [地区介绍](https://pannic17.github.io/GD-AllPower/#/districts)：八个独立地区档案，包含景观、日常、矛盾、人物、故事线、设施与任务证据。
+- [模拟城市地图](https://pannic17.github.io/GD-AllPower/#/map)：生成式城市底图，叠加可点击地区、设施筛选、年代标注和缩放；可切换结构示意图。
+
+城市源数据维护于`content/city.json`；模拟地图原图为`public/maps/new-carthage-atlas.png`；生成提示词和资产说明见`docs/assets/New_Carthage_Map_Prompt.md`。本次使用内置图像生成工具，未使用API脚本。`docs/City_Atlas.md`及网站下载副本由构建器生成。新地理方位、区域边界和设施落点为规划草案，页面区分明确地点与主题关联，不改变原版剧情定案或历史映射。

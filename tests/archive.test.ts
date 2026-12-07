@@ -5,6 +5,7 @@ import App from "../src/App.vue";
 import { createArchiveRouter } from "../src/router";
 import { archive, chapters, chapterPath } from "../src/data/archive";
 import { legacyPages, normalizeLegacyHash } from "../src/router/legacy";
+import { city } from "../src/data/city";
 
 let wrapper: VueWrapper | undefined;
 beforeAll(() => {
@@ -34,6 +35,78 @@ async function open(path: string) {
 }
 
 describe("archive navigation and content", () => {
+  it("resolves city routes and rejects nonexistent district profiles", async () => {
+    const router = createArchiveRouter(createMemoryHistory());
+    for (const path of [
+      "/city",
+      "/districts",
+      "/map",
+      ...city.districts.map((d) => `/districts/${d.slug}`),
+    ]) {
+      await router.push(path);
+      expect(router.currentRoute.value.name).not.toBe("not-found");
+    }
+    await router.push("/districts/missing");
+    expect(router.currentRoute.value.name).toBe("not-found");
+  });
+  it("searches districts and opens an individual district profile", async () => {
+    const { app, router } = await open("/districts");
+    expect(app.findAll(".district-card")).toHaveLength(8);
+    await app.find('input[aria-label="搜索地区"]').setValue("Blackwood");
+    await flushPromises();
+    expect(app.findAll(".district-card")).toHaveLength(1);
+    await app.find(".district-card h2 a").trigger("click");
+    await vi.waitFor(() =>
+      expect(router.currentRoute.value.path).toBe("/districts/blackwood"),
+    );
+    await flushPromises();
+    expect(app.find("main").text()).toContain("M31");
+    expect(app.find("main").text()).toContain("明确地点");
+    expect(app.find("main").text()).toContain("新增");
+  });
+  it("restores map district and era, changes layers and filters landmarks", async () => {
+    const { app, router } = await open("/map?district=blackwood&era=rupture");
+    expect(app.find("svg image").attributes("href")).toContain(
+      "new-carthage-atlas.png",
+    );
+    expect(app.find(".map-inspector").text()).toContain("1969年断裂");
+    expect(app.findAll(".map-district")).toHaveLength(8);
+    expect(app.findAll(".map-place")).toHaveLength(15);
+    await app.find('select[aria-label="筛选地图设施"]').setValue("institution");
+    await flushPromises();
+    expect(app.findAll(".map-place")).toHaveLength(5);
+    await app.find('select[aria-label="选择地图视图"]').setValue("diagram");
+    await flushPromises();
+    expect(app.find("svg image").exists()).toBe(false);
+    expect(router.currentRoute.value.query.district).toBe("blackwood");
+    await app.find('select[aria-label="选择城市年代"]').setValue("aftermath");
+    await flushPromises();
+    expect(app.find(".map-inspector").text()).toContain("遗产不止一种");
+    expect(router.currentRoute.value.query.era).toBe("aftermath");
+  });
+  it("opens map facilities with the keyboard and links districts back to missions", async () => {
+    const { app, router } = await open("/map");
+    await app
+      .find('g[aria-label="查看设施：州立大学校门"]')
+      .trigger("keydown", { key: "Enter" });
+    await flushPromises();
+    expect(router.currentRoute.value.query.district).toBe("university");
+    expect(app.find(".map-active-place").text()).toContain("州立大学校门");
+    await app
+      .find('g[aria-label="选择黑木区地区"]')
+      .trigger("keydown", { key: "Enter" });
+    await flushPromises();
+    expect(router.currentRoute.value.query.district).toBe("blackwood");
+    const task = app
+      .findAll(".place-mission-list a")
+      .find((a) => a.text().startsWith("M31"))!;
+    await task.trigger("click");
+    await flushPromises();
+    await vi.waitFor(() =>
+      expect(router.currentRoute.value.path).toBe("/missions"),
+    );
+    expect(router.currentRoute.value.query.mission).toBe("M31");
+  });
   it("resolves every chapter, storyline and exclusive ending route", async () => {
     const router = createArchiveRouter(createMemoryHistory());
     for (const path of [

@@ -59,3 +59,9 @@ GitHub Pages没有应用路由回退规则，因此采用Hash路由：
 ## 依赖维护
 
 `package-lock.json`固定安装结果。`package.json`为测试工具传递依赖`glob`与`minimatch`指定了已修复的版本，保持Node.js 22.12兼容；更新测试工具后，先核对上游版本与`npm audit`结果，再决定是否移除覆盖。当前依赖检查为0项已知漏洞。
+
+## 城市图志模块
+
+`content/city.json`保存城市文案、八个地区、六个年代、十五个设施节点与逐条地点证据。`scripts/generate-city.mjs`检查角色／故事线／任务引用、地图坐标与状态，并生成`docs/City_Atlas.md`和可下载副本。地图原图随`public/maps`发布，采用内置图像生成结果，说明及提示词位于`docs/assets`。
+
+路由为`/city`、`/districts`、`/districts/:slug`及`/map`。地图的`district`、`era`、`layer`、`category`查询参数支持刷新恢复。地图组件使用SVG叠加原图，地区和设施同时提供鼠标、触摸与键盘入口，名称列表可替代图形操作。原图为综合空间草案，年代切换仅改变地区状态标注，不把互斥终章合为一条固定城市历史。
