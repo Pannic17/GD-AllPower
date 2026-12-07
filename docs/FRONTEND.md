@@ -91,3 +91,9 @@ SimoneSpotlight.vue在目录首屏和C05档案复用专属肖像，SimoneGallery
 人物顺序由content/people.json的factions数组决定；FBI单独使用fbi，联邦政府只保留总统、联邦司法与联邦军事人物。prepare-portraits.mjs从人物资料读取当前文件名，旧版肖像保留；C05专属肖像宽1000，其他肖像宽768。生成器检查四张主角图并将主角置于下载文档最前。
 
 人物关系在CharacterView.vue页面最后作为完整章节呈现，位于背景、剧情轨迹与历史参照之后，图中鼠标或键盘选择关联人物会进入其档案的关系章节，清空此前人物的局部筛选。所有关系筛选只匹配当前人物；群体筛选依据另一端人物的分组。Simone首屏、人物详情弹窗及个人页快捷入口均跳转该章节。
+
+## 其他势力（同页阅读）
+
+/factions为F栏唯一页面，content/factions.json保存八类势力的完整介绍、内部职责、资源、目标、权力边界、剧情阶段、人物及势力联系。q与kind查询参数保存搜索／分类，#faction-bellandi等片段在页内定位；跨势力链接清除筛选后跳至对应章节，不创建独立详情路由。人物链接和任务详情复用既有入口。
+
+generate-factions.mjs验证人物、任务、终章路线、势力互链与十六张专属WebP场景图，生成docs/Factions_Atlas.md与下载副本。专属场景图存于public/factions/，每类两张，统一加入现有键盘画廊；提示词见docs/assets/Faction_Art_Prompts.md。图片不复用城市图，建筑为环境草案，机构内部职责补充为草案；既有54人、29条人物关系及60/21/8任务结构不变。

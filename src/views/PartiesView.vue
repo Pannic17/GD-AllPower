@@ -287,8 +287,10 @@ const sections = [
                 :key="id"
                 class="linked"
                 :to="characterPath(id)"
-                >{{ characterById(id)?.name }}</RouterLink
-              ><EntityLinks :ids="organization.missionIds" kind="mission" />
+                >{{ characterById(id)?.name }}</RouterLink><EntityLinks
+                :ids="organization.missionIds"
+                kind="mission"
+              />
             </div>
             <a
               v-for="source in party.sources.filter((s) =>
@@ -355,6 +357,9 @@ const sections = [
       <p class="place-disclaimer">
         四幅组织场景均为原创生成概念图；画中匿名人物不对应固定角色，也不是历史现场的照片。新增制度细节为创作草案，V5.0固定人物与任务优先。
       </p>
+      <RouterLink to="/factions" class="place-button"
+        >继续阅读：其他势力 →</RouterLink
+      >
     </div>
   </div>
 </template>

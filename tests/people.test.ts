@@ -35,12 +35,13 @@ describe("character dossiers and historical people", () => {
   it("places characters after the map without a separate relationship section", async () => {
     const { app } = await open("/characters");
     const navigation = app.findAll("#nav a").map((a) => a.attributes("href"));
-    expect(navigation.slice(0, 6)).toEqual([
+    expect(navigation.slice(0, 7)).toEqual([
       "/city",
       "/districts",
       "/map",
       "/characters",
       "/parties",
+      "/factions",
       "/chapters",
     ]);
     expect(app.findAll(".person-card")).toHaveLength(53);

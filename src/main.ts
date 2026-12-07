@@ -11,6 +11,7 @@ import "./styles/theme.css";
 import "./styles/people.css";
 import "./styles/parties.css";
 import "./styles/simone.css";
+import "./styles/factions.css";
 
 const legacyPath = normalizeLegacyHash(location.hash);
 if (legacyPath)

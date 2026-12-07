@@ -1,0 +1,431 @@
+.factions-intro {
+  border-left: 3px solid var(--accent-fill);
+  background: var(--surface);
+  padding: 20px 25px;
+  margin: 25px 0;
+}
+.factions-intro > p {
+  font-size: 13px;
+  line-height: 1.9;
+  color: var(--muted);
+}
+.factions-intro-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+.factions-status {
+  font-size: 12px;
+  color: var(--muted);
+}
+.factions-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin: 20px 0;
+}
+.factions-jump a {
+  font-size: 12px;
+  text-decoration: none;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  color: var(--text);
+}
+.factions-jump a:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.factions-toolbar select {
+  max-width: 260px;
+}
+.faction-dossier {
+  padding: 45px 0 50px;
+  border-top: 2px solid var(--line);
+  margin-top: 45px;
+  scroll-margin-top: 24px;
+  min-width: 0;
+}
+.faction-dossier-heading h2 {
+  font: 800 clamp(29px, 3vw, 43px)/1.5 var(--serif);
+  margin: 12px 0;
+}
+.faction-dossier-heading .eyebrow {
+  font-size: 11px;
+}
+.faction-tagline {
+  font: 600 clamp(17px, 1.9vw, 23px)/1.7 var(--serif);
+  color: var(--muted);
+  margin-bottom: 30px;
+}
+.faction-overview {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  align-items: start;
+  margin: 30px 0 40px;
+}
+.faction-overview > .concept-figure {
+  margin: 0;
+}
+.faction-overview .concept-image {
+  transform: none;
+}
+.faction-overview .concept-image img {
+  aspect-ratio: 16/10;
+  object-fit: cover;
+  transform: none;
+}
+.faction-overview .concept-figure figcaption {
+  display: block;
+  font-size: 10px;
+  line-height: 1.8;
+}
+.faction-overview .concept-figure figcaption small {
+  display: none;
+}
+.faction-overview p {
+  font-size: 14px;
+  line-height: 1.95;
+  color: var(--muted);
+  margin: 0 0 16px;
+}
+.faction-overview .faction-summary {
+  font-size: 17px;
+  line-height: 1.8;
+  color: var(--text);
+}
+.faction-section-label {
+  margin: 30px 0 18px;
+}
+.faction-section-label h3,
+.faction-connections > h3 {
+  font: 700 24px/1.5 var(--serif);
+  margin: 10px 0;
+}
+.faction-section-label > p:last-child {
+  font-size: 12px;
+  color: var(--muted);
+}
+.faction-structure {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+.faction-structure > section {
+  border: 1px solid var(--line);
+  padding: 20px;
+  background: var(--surface);
+}
+.faction-structure h4,
+.faction-timeline h4 {
+  font: 700 18px/1.65 var(--serif);
+  margin: 0 0 12px;
+}
+.faction-structure p {
+  font-size: 13px;
+  line-height: 1.9;
+  color: var(--muted);
+}
+.faction-inline-people {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 15px;
+  margin-top: 15px;
+}
+.faction-inline-people a {
+  font-size: 11px;
+  color: var(--accent);
+  overflow-wrap: anywhere;
+}
+.faction-powers {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 28px 0;
+  margin: 30px 0;
+}
+.faction-powers h3 {
+  font: 700 20px/1.5 var(--serif);
+  margin: 12px 0;
+}
+.faction-powers ul {
+  padding-left: 18px;
+  margin: 0;
+}
+.faction-powers li {
+  font-size: 12px;
+  line-height: 1.95;
+  color: var(--muted);
+  margin: 12px 0;
+}
+.faction-timeline {
+  list-style: none;
+  padding: 0;
+  margin: 15px 0 30px;
+}
+.faction-timeline > li {
+  display: grid;
+  grid-template-columns: 130px minmax(0, 1fr);
+  gap: 20px;
+  padding: 22px 0;
+  border-bottom: 1px solid var(--line);
+}
+.faction-timeline > li > span {
+  font: 600 13px/1.8 var(--serif);
+  color: var(--accent);
+}
+.faction-timeline p {
+  font-size: 13px;
+  line-height: 1.95;
+  color: var(--muted);
+}
+.faction-timeline .linked {
+  font-size: 11px;
+}
+.faction-routes {
+  background: var(--surface);
+  padding: 20px;
+  margin-bottom: 30px;
+}
+.faction-routes > p:not(.eyebrow) {
+  font-size: 12px;
+  color: var(--muted);
+}
+.faction-routes .chip {
+  display: inline-block;
+  margin: 5px 8px 5px 0;
+}
+.faction-people {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.faction-person {
+  display: grid;
+  grid-template-columns: 80px minmax(0, 1fr);
+  min-width: 0;
+  text-decoration: none;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  align-items: start;
+}
+.faction-person:hover {
+  border-color: var(--accent);
+}
+.faction-person .character-portrait {
+  height: 100%;
+}
+.faction-person .character-portrait img {
+  height: 100%;
+  min-height: 140px;
+  object-fit: cover;
+}
+.faction-person > div {
+  padding: 16px 13px;
+}
+.faction-person strong {
+  font: 700 17px/1.45 var(--serif);
+  display: block;
+  overflow-wrap: anywhere;
+}
+.faction-person small {
+  font-size: 10px;
+  line-height: 1.8;
+  color: var(--muted);
+  display: block;
+  margin: 10px 0;
+}
+.faction-person span {
+  font-size: 10px;
+  color: var(--accent);
+}
+.faction-connections {
+  margin-top: 35px;
+}
+.faction-connections > div {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+.faction-connections a {
+  display: block;
+  padding: 20px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  text-decoration: none;
+}
+.faction-connections a:hover {
+  border-color: var(--accent);
+}
+.faction-connections span {
+  display: block;
+  font-size: 11px;
+  color: var(--accent);
+  margin-bottom: 12px;
+}
+.faction-connections strong {
+  font: 700 17px/1.7 var(--serif);
+}
+.faction-connections p {
+  font-size: 12px;
+  line-height: 1.9;
+  color: var(--muted);
+}
+.faction-boundary {
+  border-left: 2px solid var(--accent-fill);
+  padding: 10px 18px;
+  margin-top: 28px;
+  background: var(--surface);
+}
+.faction-boundary strong {
+  font-size: 12px;
+}
+.faction-boundary p,
+.faction-boundary a {
+  font-size: 11px;
+  line-height: 1.95;
+  color: var(--muted);
+}
+.faction-boundary a {
+  color: var(--accent);
+}
+.factions-end {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 25px 0;
+  border-top: 1px solid var(--line);
+}
+.factions-end a {
+  font-size: 13px;
+  color: var(--accent);
+}
+@media (max-width: 1050px) {
+  .faction-overview {
+    gap: 20px;
+    grid-template-columns: 0.85fr 1.15fr;
+  }
+  .faction-structure {
+    gap: 12px;
+  }
+  .faction-structure > section {
+    padding: 16px;
+  }
+  .faction-people {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .faction-connections > div {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 700px) {
+  .faction-overview,
+  .faction-structure,
+  .faction-powers,
+  .faction-connections > div {
+    grid-template-columns: 1fr;
+  }
+  .faction-overview .concept-image img {
+    aspect-ratio: 16/10;
+  }
+  .faction-powers {
+    gap: 18px;
+  }
+  .faction-powers > section + section {
+    border-top: 1px solid var(--line);
+    padding-top: 20px;
+  }
+  .faction-timeline > li {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .faction-people {
+    grid-template-columns: 1fr;
+  }
+  .faction-person {
+    grid-template-columns: 90px minmax(0, 1fr);
+  }
+  .faction-dossier {
+    padding-top: 30px;
+    margin-top: 35px;
+  }
+  .factions-intro {
+    padding: 18px;
+  }
+  .factions-intro-actions {
+    gap: 8px;
+  }
+  .factions-toolbar select {
+    max-width: 100%;
+    width: 100%;
+  }
+}
+@media print {
+  .factions-jump,
+  .factions-toolbar,
+  .factions-intro-actions,
+  .factions-end {
+    display: none;
+  }
+  .faction-dossier {
+    break-before: page;
+  }
+  .faction-structure,
+  .faction-powers {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .faction-person,
+  .faction-structure > section,
+  .faction-connections a {
+    break-inside: avoid;
+  }
+  .faction-timeline .linked {
+    border: 0;
+  }
+}
+
+.faction-art-spread {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  align-items: center;
+  gap: 30px;
+  margin: 40px 0;
+}
+.faction-art-spread .concept-figure {
+  margin: 0;
+}
+.faction-art-spread .concept-image {
+  transform: none;
+}
+.faction-art-spread .concept-image img {
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  transform: none;
+}
+.faction-art-spread h3 {
+  font: 700 clamp(22px, 2.5vw, 32px)/1.6 var(--serif);
+  margin: 12px 0 18px;
+}
+.faction-art-spread > div > p:last-child {
+  font-size: 14px;
+  line-height: 1.95;
+  color: var(--muted);
+}
+.faction-art-spread .concept-figure figcaption {
+  display: block;
+  font-size: 10px;
+  line-height: 1.8;
+}
+.faction-art-spread .concept-figure figcaption small {
+  display: none;
+}
+@media (max-width: 700px) {
+  .faction-art-spread {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}

@@ -5,6 +5,7 @@ import { thirdPartyNotices } from './third-party-notices.mjs';
 import { generateCity } from './generate-city.mjs';
 import { generatePeople } from './generate-people.mjs';
 import { generateParties } from './generate-parties.mjs';
+import { generateFactions } from './generate-factions.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const license = await readFile(path.join(root, 'LICENSE'), 'utf8');
@@ -125,4 +126,5 @@ await writeFile(path.join(root, 'public', 'THIRD_PARTY_NOTICES.txt'), await thir
 const cityStats = await generateCity(root, data, rightsNotice);
 const peopleStats = await generatePeople(root, data, rightsNotice);
 const partyStats = await generateParties(root, data, rightsNotice);
-console.log(JSON.stringify({main:counts[0],branches:counts[1],epilogues:counts[2],storylines:data.storylines.length,characters:data.characters.length,historicalMappings:data.histories.length,...cityStats,...peopleStats,...partyStats,status:'validated'}));
+const factionStats = await generateFactions(root, data, rightsNotice);
+console.log(JSON.stringify({main:counts[0],branches:counts[1],epilogues:counts[2],storylines:data.storylines.length,characters:data.characters.length,historicalMappings:data.histories.length,...cityStats,...peopleStats,...partyStats,...factionStats,status:'validated'}));

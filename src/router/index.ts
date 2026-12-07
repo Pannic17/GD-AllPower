@@ -48,6 +48,11 @@ export const routes: RouteRecordRaw[] = [
     meta: { title: "党派介绍" },
   },
   {
+    path: "/factions",
+    component: () => import("../views/FactionsView.vue"),
+    meta: { title: "其他势力" },
+  },
+  {
     path: "/chapters",
     component: () => import("../views/ChaptersView.vue"),
     meta: { title: "逐幕剧情" },

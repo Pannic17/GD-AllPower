@@ -1,0 +1,149 @@
+import { readFile, writeFile } from "node:fs/promises";
+import path from "node:path";
+export async function generateFactions(root, archive, rightsNotice) {
+  const data = JSON.parse(
+    await readFile(path.join(root, "content/factions.json"), "utf8"),
+  );
+  const ids = new Set(),
+    categories = new Set(data.categories.map((c) => c.id)),
+    artIds = new Set(),
+    artPaths = new Set();
+  const people = (id) => archive.characters.find((c) => c.id === id),
+    missions = (id) => archive.missions.find((m) => m.id === id);
+  const missionList = (values) =>
+    values.map((id) => `${id} ${missions(id).title}`).join("、");
+  function validate(value, key = "") {
+    if (Array.isArray(value)) {
+      if (key === "characterIds" && value.some((id) => !people(id)))
+        throw new Error("Unknown faction character");
+      if (key === "missionIds" && value.some((id) => !missions(id)))
+        throw new Error("Unknown faction mission");
+      if (
+        key === "routeIds" &&
+        value.some((id) => !archive.routes.some((r) => r.id === id))
+      )
+        throw new Error("Unknown faction route");
+      for (const v of value) validate(v);
+    } else if (value && typeof value === "object")
+      for (const [k, v] of Object.entries(value)) validate(v, k);
+  }
+  validate(data);
+  for (const e of data.entries) {
+    if (
+      ids.has(e.id) ||
+      !categories.has(e.category) ||
+      e.overview.length < 2 ||
+      e.structure.length < 3 ||
+      e.phases.length < 3 ||
+      !e.boundary ||
+      !e.characterIds.length ||
+      !e.scene?.title ||
+      !e.scene?.text
+    )
+      throw new Error("Incomplete faction entry: " + e.id);
+    ids.add(e.id);
+    if (
+      e.artworks.length !== 2 ||
+      e.artworks.map((a) => a.key).join(",") !== "exterior,interior"
+    )
+      throw new Error("Expected two distinct faction artworks: " + e.id);
+    for (const art of e.artworks) {
+      if (
+        artIds.has(art.id) ||
+        artPaths.has(art.src) ||
+        art.src !== `factions/${e.id}/${art.key}.webp` ||
+        !art.title ||
+        !art.alt ||
+        !art.caption ||
+        !art.year
+      )
+        throw new Error("Invalid faction artwork: " + art.id);
+      const bytes = await readFile(path.join(root, "public", art.src));
+      if (
+        bytes.length < 1024 ||
+        bytes.toString("ascii", 0, 4) !== "RIFF" ||
+        bytes.toString("ascii", 8, 12) !== "WEBP"
+      )
+        throw new Error("Invalid faction WebP: " + art.src);
+      artIds.add(art.id);
+      artPaths.add(art.src);
+    }
+  }
+  if (ids.size !== 8 || artIds.size !== 16)
+    throw new Error(
+      "Expected eight faction introductions and sixteen artworks",
+    );
+  for (const e of data.entries)
+    for (const c of e.connections)
+      if (!ids.has(c.targetId)) throw new Error("Invalid faction connection");
+  let doc =
+    rightsNotice +
+    "# ALL POWER · 其他势力图志\n\n" +
+    data.note +
+    "\n\n" +
+    data.visualNote +
+    "\n\n## 目录\n\n" +
+    data.entries.map((e) => `- ${e.name}`).join("\n") +
+    "\n\n";
+  for (const e of data.entries) {
+    doc += `## ${e.name} / ${e.english}\n\n**${e.tagline}**\n\n${e.summary}\n\n${e.overview.join("\n\n")}\n\n### 内部人物与职责\n\n`;
+    for (const part of e.structure)
+      doc += `#### ${part.title}\n\n${part.text}\n\n相关人物：${part.characterIds.map((id) => people(id).name).join("、")}\n\n`;
+    doc += `### ${e.scene.title}\n\n${e.scene.text}\n\n`;
+    for (const [title, key] of [
+      ["目标与诉求", "goals"],
+      ["掌握的资源", "resources"],
+      ["权力与设定边界", "limits"],
+    ])
+      doc += `### ${title}\n\n${e[key].map((t) => "- " + t).join("\n")}\n\n`;
+    doc += "### 剧情中的变化\n\n";
+    for (const phase of e.phases)
+      doc += `#### ${phase.title}（${phase.years}）\n\n${phase.text}\n\n对应任务：${missionList(phase.missionIds)}\n\n`;
+    doc +=
+      "### 相关人物\n\n" +
+      e.characterIds
+        .map((id) => `- **${people(id).name} / ${id}**：${people(id).role}`)
+        .join("\n") +
+      "\n\n";
+    doc +=
+      "### 与其他势力的联系\n\n" +
+      e.connections
+        .map(
+          (c) =>
+            `- **${data.entries.find((e) => e.id === c.targetId).name} · ${c.label}**：${c.text}`,
+        )
+        .join("\n") +
+      "\n\n";
+    if (e.routeIds.length)
+      doc +=
+        "### 互斥终章关联\n\n" +
+        e.routeIds
+          .map((id) => {
+            const r = archive.routes.find((r) => r.id === id);
+            return `- ${r.id} ${r.title}：${r.peak}`;
+          })
+          .join("\n") +
+        "\n\n";
+    doc +=
+      `### 历史与虚构\n\n${e.boundary}\n\n主要任务索引：${missionList(e.missionIds)}\n\n### 专属场景图\n\n` +
+      e.artworks
+        .map(
+          (a) =>
+            `- **${a.title}**：${a.year} / ${a.caption}。网页资产：public/${a.src}`,
+        )
+        .join("\n") +
+      "\n\n";
+  }
+  doc = doc.trimEnd() + "\n";
+  await writeFile(path.join(root, "docs/Factions_Atlas.md"), doc);
+  await writeFile(path.join(root, "public/ALL_POWER_Factions_Atlas.md"), doc);
+  await writeFile(
+    path.join(root, "src/generated/faction-art.json"),
+    JSON.stringify(
+      data.entries.flatMap((e) => e.artworks),
+      null,
+      2,
+    ) + "\n",
+  );
+  return { factionIntroductions: ids.size, factionArtworks: artIds.size };
+}

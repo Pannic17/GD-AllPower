@@ -50,6 +50,8 @@ Vite版使用开发／预览服务运行；旧的双击单文件方式已由应�
 |---|---|
 | `story-data.json` | 原版V5.0设定、人物职务、任务索引、历史映射与关系 |
 | `content/narrative-expansion.json` | 逐任务剧情、对白、收束 |
+| `content/factions.json` | 八类其他势力的同页完整介绍与关联索引 |
+| `docs/Factions_Atlas.md` | 自动生成的其他势力下载文档 |
 | `content/parties.json` | 党派与组织补全草案、原始资料引用和概念图 |
 | `docs/Party_Atlas.md` | 自动生成的完整党派设定文档 |
 | `content/storylines.json` | 七条故事线的阶段、任务顺序及交汇关系 |
@@ -94,13 +96,13 @@ Pages从`gh-pages`分支根目录发布，`main`保存源码。默认部署前�
 
 ## 场景概念图与图像叙事
 
-城市首页、地区目录与八个地区页采用大幅首屏、倾斜明信片、错落图片卡片与短标题编排。参考GTA VI官网的地区展示节奏，保留ALL POWER的复古工业城市背景和A—M导航。九张图片均为内置图像生成工具制作的原创概念，位于`public/concepts/`，提示词与来源说明见`docs/CONCEPT_ART_PROMPTS.md`。不使用Rockstar截图或角色素材。
+城市首页、地区目录与八个地区页采用大幅首屏、倾斜明信片、错落图片卡片与短标题编排。参考GTA VI官网的地区展示节奏，保留ALL POWER的复古工业城市背景和A—N导航。九张图片均为内置图像生成工具制作的原创概念，位于`public/concepts/`，提示词与来源说明见`docs/CONCEPT_ART_PROMPTS.md`。不使用Rockstar截图或角色素材。
 
 点击场景图片可进入画廊，支持上一张／下一张、左右方向键、Escape关闭；下方图片延迟加载。图中人物为环境角色，不是核心角色造型定案。Blackwood图表现1969年毁坏之前的社区繁荣；新增场景图不改变现有任务、年代分流或人物固定设定。
 
 ## 人物档案、关系与历史人物
 
-人物目录位于地图后的D栏，关系图及逐条说明整合到每个人物档案中；E为党派介绍，其余栏目顺延为F—M。
+人物目录位于地图后的D栏，关系图及逐条说明整合到每个人物档案中；E为党派介绍，F为其他势力，其余栏目顺延为G—N。
 
 - `/characters`：54张生成式肖像，按九类组织与社会群体分组，可搜索和筛选重点人物。
 - `/characters/simone-carter` 等：54个人物独立地址，29位重点人物扩写，分列背景、动机、矛盾、关联任务、关系与真实原型。
@@ -118,3 +120,9 @@ Pages从`gh-pages`分支根目录发布，`main`保存源码。默认部署前�
 content/simone.json维护主角展示文案及四张图；图片和提示词见docs/assets/Simone_Character_Art_Prompts.md。FBI从联邦政府中拆出为独立阅读分组，O'Connor仍保留党内公开身份。
 
 Audrey的关系网络：与Trey长期思想交流，与Robert密切合作处理司法及组织责任，与Vivian形成大学师友联系。L27—L29在双方人物页展示，背景、相关任务和下载文档同步；Audrey保有独立身份。
+
+## 其他势力
+
+F栏/factions紧接党派介绍，八类势力合在同一页：Bellandi家族、FBI、学校与教育、医学机构与社区医生、联邦政府、哥伦比亚州与地方司法、工业金融资本、独立社会组织与联合阵线。支持页内目录、搜索和类型筛选。每节完整列出人物分工、目标、资源、权力边界、剧情阶段和相互联系，可下载完整Markdown；不设各势力独立详情页。
+
+其他势力页的八类势力各有两张专属新生成场景图，共十六张，保存于public/factions/；原图在本地art/factions。内置生成提示词和逐图记录见docs/assets/Faction_Art_Prompts.md。
