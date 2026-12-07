@@ -1,1 +1,0 @@
-import{G as e,L as t,R as n}from"./index-Cq989NJ3.js";function r(r,i=``){let a=t(),o=n();return e({get:()=>String(a.query[r]||i),set:e=>{o.replace({path:a.path,hash:a.hash,query:{...a.query,[r]:e||void 0}})}})}export{r as t};

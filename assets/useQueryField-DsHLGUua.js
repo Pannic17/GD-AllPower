@@ -1,0 +1,1 @@
+import{B as e,q as t,z as n}from"./index-zKbPKa11.js";function r(r,i=``){let a=n(),o=e();return t({get:()=>String(a.query[r]||i),set:e=>{o.replace({path:a.path,hash:a.hash,query:{...a.query,[r]:e||void 0}})}})}export{r as t};
