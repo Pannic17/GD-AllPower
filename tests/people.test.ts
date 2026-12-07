@@ -42,7 +42,7 @@ describe("character dossiers and historical people", () => {
       "/characters",
       "/parties",
       "/factions",
-      "/chapters",
+      "/overview",
     ]);
     expect(app.findAll(".person-card")).toHaveLength(53);
     expect(app.findAll(".faction-section")).toHaveLength(9);

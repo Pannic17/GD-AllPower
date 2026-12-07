@@ -37,32 +37,43 @@ async function open(path: string) {
 }
 
 describe("archive navigation and content", () => {
-  it("preserves the complete story settings inside foundations and redirects the old page", async () => {
+  it("keeps illustrated settings separate from city content and redirects the former merged anchor", async () => {
     const { app, router } = await open("/overview?mission=M51");
-    expect(router.currentRoute.value.path).toBe("/city");
-    expect(router.currentRoute.value.hash).toBe("#story-settings");
+    expect(router.currentRoute.value.path).toBe("/overview");
     expect(router.currentRoute.value.query.mission).toBe("M51");
     expect(app.find("h1").text()).toContain("基础设定");
-    expect(app.findAll("#story-settings .rule-list li")).toHaveLength(
+    expect(app.findAll(".setting-rule,.settings-unresolved li")).toHaveLength(
       archive.fixedRules.length + archive.unresolved.length,
     );
-    expect(app.findAll("#story-settings tbody tr")).toHaveLength(
+    expect(app.findAll(".settings-closure-card")).toHaveLength(
       archive.closures.length,
     );
+    expect(app.findAll(".setting-rule img")).toHaveLength(
+      archive.fixedRules.length,
+    );
+    expect(app.findAll(".setting-rule-links a").length).toBeGreaterThan(
+      archive.fixedRules.length,
+    );
+    await router.push("/city#story-settings");
+    expect(router.currentRoute.value.path).toBe("/overview");
+    await router.push("/city");
+    await flushPromises();
     expect(app.find("#city-life").exists()).toBe(true);
+    expect(app.find(".setting-rule").exists()).toBe(false);
     expect(app.findAll("#nav a").map((a) => a.text())).toEqual([
-      "A基础设定",
+      "A城市介绍",
       "B地区介绍",
       "C城市地图",
       "D人物档案",
       "E党派介绍",
       "F其他势力",
-      "G逐幕剧情",
-      "H不同故事线",
-      "I任务档案",
-      "J终章与尾声",
-      "K历史映射",
-      "L完整剧情文档",
+      "G基础设定",
+      "H逐幕剧情",
+      "I不同故事线",
+      "J任务档案",
+      "K终章与尾声",
+      "L历史映射",
+      "M完整剧情文档",
     ]);
   });
   it("preserves leadership stages and all ownership rows inside the party introduction", async () => {

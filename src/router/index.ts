@@ -25,7 +25,7 @@ export const routes: RouteRecordRaw[] = [
   {
     path: "/city",
     component: () => import("../views/CityView.vue"),
-    meta: { title: "基础设定" },
+    meta: { title: "城市介绍" },
   },
   {
     path: "/districts",
@@ -114,11 +114,8 @@ export const routes: RouteRecordRaw[] = [
   },
   {
     path: "/overview",
-    redirect: (to) => ({
-      path: "/city",
-      query: to.query,
-      hash: "#story-settings",
-    }),
+    component: () => import("../views/OverviewView.vue"),
+    meta: { title: "基础设定" },
   },
   {
     path: "/leadership",
@@ -166,6 +163,8 @@ export function createArchiveRouter(
     },
   });
   router.beforeEach((to) => {
+    if (to.path === "/city" && to.hash === "#story-settings")
+      return { path: "/overview", query: to.query, hash: "#story-settings" };
     const valid = to.path.startsWith("/characters/")
       ? profileBySlug(String(to.params.slug))
       : to.path.startsWith("/districts/")

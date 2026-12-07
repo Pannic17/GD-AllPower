@@ -61,7 +61,7 @@ describe("party introduction and family classification", () => {
         .findAll("#nav a")
         .slice(4, 7)
         .map((a) => a.text()),
-    ).toEqual(["E党派介绍", "F其他势力", "G逐幕剧情"]);
+    ).toEqual(["E党派介绍", "F其他势力", "G基础设定"]);
     expect(app.find("h1").text()).toContain("黑豹解放党");
     expect(app.findAll(".party-platform article")).toHaveLength(10);
     expect(app.findAll(".party-offices tbody tr")).toHaveLength(12);

@@ -1,0 +1,252 @@
+.settings-intro,
+.settings-section {
+  padding: 48px 0;
+  scroll-margin-top: 24px;
+}
+.settings-intro > h2 {
+  font: 800 clamp(32px, 5vw, 64px)/1.35 var(--serif);
+  margin: 18px 0;
+}
+.settings-intro > p:not(.place-kicker) {
+  max-width: 780px;
+  font-size: 16px;
+  line-height: 2;
+  color: var(--muted);
+}
+.settings-entry-links {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 26px;
+}
+.settings-entry-links a,
+.setting-rule-links a {
+  font-size: 12px;
+  color: var(--accent);
+}
+.settings-section {
+  border-top: 1px solid var(--line);
+}
+.settings-section-heading {
+  max-width: 850px;
+  margin-bottom: 32px;
+}
+.settings-section-heading h2 {
+  font: 800 clamp(28px, 3.5vw, 44px)/1.5 var(--serif);
+  margin: 12px 0;
+}
+.settings-section-heading > p:last-child {
+  font-size: 14px;
+  line-height: 1.95;
+  color: var(--muted);
+}
+.settings-rule-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+}
+.setting-rule {
+  min-width: 0;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+}
+.setting-rule .concept-figure {
+  margin: 0;
+}
+.setting-rule .concept-image,
+.setting-rule .concept-image img {
+  transform: none;
+}
+.setting-rule .concept-image img {
+  aspect-ratio: 16/9;
+  object-fit: cover;
+}
+.setting-rule .concept-figure figcaption {
+  padding: 10px 22px;
+  font-size: 10px;
+  line-height: 1.7;
+  display: block;
+}
+.setting-rule .concept-figure figcaption small {
+  display: none;
+}
+.setting-rule-copy {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.setting-rule-copy > .place-kicker b {
+  font-size: 21px;
+  margin-right: 8px;
+}
+.setting-rule h3 {
+  font: 700 clamp(21px, 2.2vw, 28px)/1.5 var(--serif);
+  margin: 14px 0;
+}
+.setting-rule-text {
+  font-size: 14px;
+  line-height: 2;
+  margin: 0 0 24px;
+}
+.setting-rule-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  margin-top: auto;
+}
+.setting-rule-missions {
+  margin-top: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.setting-rule-missions .linked {
+  font-size: 11px;
+}
+.settings-person-image {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  background: var(--surface);
+}
+.settings-person-image .character-portrait {
+  width: 100%;
+  aspect-ratio: 16/9;
+  overflow: hidden;
+}
+.settings-person-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 25%;
+}
+.settings-person-image > span {
+  position: absolute;
+  bottom: 14px;
+  right: 18px;
+  background: var(--page);
+  padding: 7px 12px;
+  color: var(--text);
+  font-size: 11px;
+}
+.settings-unresolved ol {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 25px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 28px;
+}
+.settings-unresolved li {
+  display: flex;
+  gap: 18px;
+  border-top: 1px solid var(--line);
+  padding: 20px 0;
+}
+.settings-unresolved li > span {
+  font: 700 20px var(--serif);
+  color: var(--accent);
+  padding-top: 5px;
+}
+.settings-unresolved li > p {
+  font-size: 13px;
+  line-height: 1.95;
+  margin: 0;
+  color: var(--muted);
+}
+.settings-closure-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+.settings-closure-card {
+  min-width: 0;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  padding: 24px;
+}
+.settings-closure-person {
+  display: grid;
+  grid-template-columns: 80px minmax(0, 1fr);
+  gap: 20px;
+  text-decoration: none;
+  align-items: center;
+  color: var(--text);
+}
+.settings-closure-person .character-portrait {
+  width: 80px;
+}
+.settings-closure-person h3 {
+  font: 700 22px/1.5 var(--serif);
+  margin: 8px 0;
+  overflow-wrap: anywhere;
+}
+.settings-closure-person small {
+  font-size: 11px;
+  line-height: 1.8;
+  color: var(--muted);
+}
+.settings-closure-card dl {
+  border-top: 1px solid var(--line);
+  padding-top: 20px;
+  margin-top: 24px;
+}
+.settings-closure-card dt {
+  font-size: 10px;
+  color: var(--accent);
+  margin: 18px 0 8px;
+}
+.settings-closure-card dd {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.9;
+}
+.settings-closure-card > a:last-child {
+  font-size: 11px;
+}
+.settings-footer {
+  padding: 40px 0;
+  border-top: 1px solid var(--line);
+}
+.settings-footer > p {
+  font-size: 12px;
+  line-height: 1.9;
+  color: var(--muted);
+  margin-bottom: 25px;
+}
+@media (max-width: 700px) {
+  .settings-rule-grid,
+  .settings-closure-grid,
+  .settings-unresolved ol {
+    grid-template-columns: 1fr;
+  }
+  .setting-rule-copy,
+  .settings-closure-card {
+    padding: 20px;
+  }
+  .settings-intro,
+  .settings-section {
+    padding: 32px 0;
+  }
+  .settings-entry-links {
+    gap: 16px;
+  }
+  .settings-closure-person {
+    gap: 14px;
+  }
+  .settings-rule-grid {
+    gap: 22px;
+  }
+}
+@media print {
+  .setting-rule,
+  .settings-closure-card {
+    break-inside: avoid;
+  }
+  .settings-page .party-navigation {
+    display: none;
+  }
+}

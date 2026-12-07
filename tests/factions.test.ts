@@ -59,7 +59,7 @@ describe("single-page introduction to other powers", () => {
         .findAll("#nav a")
         .slice(4, 7)
         .map((a) => a.text()),
-    ).toEqual(["E党派介绍", "F其他势力", "G逐幕剧情"]);
+    ).toEqual(["E党派介绍", "F其他势力", "G基础设定"]);
     expect(
       app
         .findAll(".faction-dossier")
