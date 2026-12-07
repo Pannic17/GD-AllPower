@@ -1,1 +1,0 @@
-import{B as e,J as t,V as n}from"./index-CAjaTPP3.js";function r(r,i=``){let a=e(),o=n();return t({get:()=>String(a.query[r]||i),set:e=>{o.replace({path:a.path,hash:a.hash,query:{...a.query,[r]:e||void 0}})}})}export{r as t};
