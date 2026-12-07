@@ -74,13 +74,13 @@ GitHub Pages没有应用路由回退规则，因此采用Hash路由：
 
 ## 人物模块
 
-`src/data/people.ts`访问独立虚构档案与真实人物资料，不把历史职务混入角色事实。`CharacterView.vue`复用54个合法slug，路由守卫拒绝未知人物。`RelationshipsView.vue`以网址保存筛选，全部关系使用`person=all`，避免与默认中心C05混淆。`MissionHistoricalPeople.vue`按角色与历史事件分别解释参照关系。
+`src/data/people.ts`访问独立虚构档案与真实人物资料，不把历史职务混入角色事实。`CharacterView.vue`复用54个合法slug，路由守卫拒绝未知人物。`CharacterRelations.vue`在各人物页面中渲染本人的关系图与完整记录，以relationType、relationFaction、relationQ保存筛选。旧/relationships按person编号跳转人物页的#relationships；all或无效编号跳转人物目录，不再有独立关系页。`MissionHistoricalPeople.vue`按角色与历史事件分别解释参照关系。
 
 `generate-people.mjs`验证54份档案、唯一slug、完整WebP和历史引用，再生成人物图志。新增网页肖像需同步`content/people.json`与`public/portraits/`；全部底图来自内置image_gen。`prepare-portraits.mjs`只做网页格式优化及本地原图归档，背景创作使用图像生成编辑工具。网页卡片不随派系改变底色。
 
 ## 党派与组织模块
 
-content/parties.json保存PLP组织介绍、补全草案、历史对照和四张组织概念图。/parties位于F栏，line=C02等查询参数保存当前党内路线；局部章节使用网址片段定位。generate-parties.mjs验证关联任务、人物和WebP图片，生成docs/Party_Atlas.md及公开下载副本。组织图位于public/organizations，原始生成记录见docs/assets/Party_Concept_Art_Prompts.md。
+content/parties.json保存PLP组织介绍、补全草案、历史对照和四张组织概念图。/parties位于E栏，line=C02等查询参数保存当前党内路线；局部章节使用网址片段定位。generate-parties.mjs验证关联任务、人物和WebP图片，生成docs/Party_Atlas.md及公开下载副本。组织图位于public/organizations，原始生成记录见docs/assets/Party_Concept_Art_Prompts.md。
 
 人物分组新增family：C14、C15、C16；movements保留九名独立盟友，显示为“社会与关联组织”。分类用于阅读，不等于党籍、血缘或政治命令链。肖像背景分色，卡片维持统一主题。
 
@@ -89,3 +89,5 @@ content/parties.json保存PLP组织介绍、补全草案、历史对照和四张
 SimoneSpotlight.vue在目录首屏和C05档案复用专属肖像，SimoneGallery.vue展示三张生活场景，独立档案增加场景文字。主角匹配当前搜索／筛选时独立展示，其他分组排除C05以避免重复；54人总数保持不变。src/data/gallery.ts在原有13张图后追加四张主角图，支持键盘浏览。
 
 人物顺序由content/people.json的factions数组决定；FBI单独使用fbi，联邦政府只保留总统、联邦司法与联邦军事人物。prepare-portraits.mjs从人物资料读取当前文件名，旧版肖像保留；C05专属肖像宽1000，其他肖像宽768。生成器检查四张主角图并将主角置于下载文档最前。
+
+人物关系在CharacterView.vue内作为完整章节呈现，图中鼠标或键盘选择关联人物会进入其档案的关系章节，清空此前人物的局部筛选。所有关系筛选只匹配当前人物；群体筛选依据另一端人物的分组。Simone首屏、人物详情弹窗及个人页快捷入口均跳转该章节。

@@ -46,22 +46,22 @@ describe("party introduction and family classification", () => {
     await flushPromises();
     expect(app.findAll(".person-card")).toHaveLength(9);
     expect(app.find("main").text()).toContain("社会与关联组织");
-    await router.push("/relationships?person=all&faction=family");
+    await router.push("/characters/simone-carter#relationships");
     await flushPromises();
     expect(
       app
-        .find('select[aria-label="筛选关系派系"] option[value="family"]')
+        .find('select[aria-label="筛选关联人物派系"] option[value="family"]')
         .exists(),
     ).toBe(true);
   });
-  it("presents the party between relationships and chapters with explicit historical boundaries", async () => {
+  it("presents the party between characters and chapters with explicit historical boundaries", async () => {
     const { app } = await open("/parties");
     expect(
       app
         .findAll("#nav a")
-        .slice(4, 7)
+        .slice(3, 6)
         .map((a) => a.text()),
-    ).toEqual(["E人物关系", "F党派介绍", "G逐幕剧情"]);
+    ).toEqual(["D人物档案", "E党派介绍", "F逐幕剧情"]);
     expect(app.find("h1").text()).toContain("黑豹解放党");
     expect(app.findAll(".party-platform article")).toHaveLength(10);
     expect(app.findAll(".party-offices tbody tr")).toHaveLength(12);

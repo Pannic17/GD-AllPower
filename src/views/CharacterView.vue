@@ -9,12 +9,12 @@ import {
 } from "../data/archive";
 import {
   profileBySlug,
-  profileById,
   peopleData,
   relationsFor,
-  characterPath,
+  characterRelationsPath,
   historicalById,
 } from "../data/people";
+import CharacterRelations from "../components/CharacterRelations.vue";
 import SimoneSpotlight from "../components/SimoneSpotlight.vue";
 import SimoneGallery from "../components/SimoneGallery.vue";
 import CharacterPortrait from "../components/CharacterPortrait.vue";
@@ -47,8 +47,6 @@ const timelineGroups = computed(() => [
   { title: "互斥终章分支", missions: branches.value },
   { title: "尾声候选", missions: epilogues.value },
 ]);
-const otherId = (r: { from: string; to: string }) =>
-  r.from === person.value.id ? r.to : r.from;
 </script>
 <template>
   <div class="character-page" :data-faction="profile.factionId">
@@ -73,9 +71,7 @@ const otherId = (r: { from: string; to: string }) =>
           <span v-for="tag in profile.tags" :key="tag">{{ tag }}</span>
         </div>
         <p>{{ person.description }}</p>
-        <RouterLink
-          class="chip"
-          :to="{ path: '/relationships', query: { person: person.id } }"
+        <RouterLink class="chip" :to="characterRelationsPath(person.id)"
           >查看人物关系 ↗</RouterLink
         ><RouterLink
           class="chip"
@@ -85,9 +81,10 @@ const otherId = (r: { from: string; to: string }) =>
       </div>
     </header>
     <SimoneGallery v-if="person.id === 'C05'" expanded />
+    <CharacterRelations :key="person.id" :person-id="person.id" />
     <div class="person-dossier-layout">
       <div>
-        <section class="person-background">
+        <section id="background" class="person-background">
           <p class="eyebrow">FICTIONAL BACKGROUND</p>
           <h2>人物背景</h2>
           <p class="people-draft-note">
@@ -118,7 +115,7 @@ const otherId = (r: { from: string; to: string }) =>
           >
         </section>
         <section>
-          <h2 class="section-head">剧情轨迹</h2>
+          <h2 id="timeline" class="section-head">剧情轨迹</h2>
           <p>
             沿用现有任务归属，可能包含回忆或后续影响，不代表每项任务中本人均直接出场。分支和尾声是候选内容，不能串成一条全部发生的经历。
           </p>
@@ -162,26 +159,16 @@ const otherId = (r: { from: string; to: string }) =>
         </div>
       </div>
       <aside class="person-sidebar">
-        <h2>人物关系</h2>
-        <article
-          v-for="relation in relations"
-          :key="relation.id"
-          class="person-related"
-        >
-          <RouterLink :to="characterPath(otherId(relation))"
-            ><CharacterPortrait :id="otherId(relation)" /><span
-              >{{ characterById(otherId(relation))?.name
-              }}<small>{{ relation.label }}</small></span
-            ></RouterLink
+        <h2>档案导航</h2>
+        <nav class="person-page-navigation" aria-label="人物页章节">
+          <RouterLink :to="{ path: route.path, hash: '#relationships' }"
+            >人物关系 {{ relations.length }}</RouterLink
+          ><RouterLink :to="{ path: route.path, hash: '#background' }"
+            >人物背景</RouterLink
+          ><RouterLink :to="{ path: route.path, hash: '#timeline' }"
+            >剧情轨迹</RouterLink
           >
-          <p>{{ relation.note }}</p>
-        </article>
-        <p v-if="!relations.length">现有V5.0关系表尚未为该人物建立固定连线。</p>
-        <RouterLink
-          :to="{ path: '/relationships', query: { person: person.id } }"
-          class="person-read"
-          >在关系页继续阅读 →</RouterLink
-        >
+        </nav>
         <h3>关联任务编号</h3>
         <EntityLinks :ids="person.missionIds" kind="mission" />
       </aside>

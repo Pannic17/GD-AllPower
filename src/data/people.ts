@@ -11,6 +11,10 @@ export const profileBySlug = (slug: string) =>
   peopleData.characters.find((p) => p.slug === slug);
 export const characterPath = (id: string) =>
   `/characters/${profileById(id)?.slug || id}`;
+export const characterRelationsPath = (id: string) => ({
+  path: characterPath(id),
+  hash: "#relationships",
+});
 export const historicalById = (id: string) =>
   historicalData.people.find((p) => p.id === id);
 export const relationshipTypes: Record<string, string> = {

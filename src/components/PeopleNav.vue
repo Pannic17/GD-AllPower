@@ -6,8 +6,5 @@ import { RouterLink } from "vue-router";
     <RouterLink to="/characters" class="chip" active-class="active"
       >人物档案</RouterLink
     >
-    <RouterLink to="/relationships" class="chip" active-class="active"
-      >人物关系</RouterLink
-    >
   </nav>
 </template>

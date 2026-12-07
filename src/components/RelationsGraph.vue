@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed } from "vue";
+import { computed, ref, onMounted, watch, nextTick } from "vue";
 import { characterById, assetUrl } from "../data/archive";
 import { profileById, relationshipTypes } from "../data/people";
 import type { NarrativeData } from "../types/narrative";
@@ -7,6 +7,16 @@ const props = defineProps<{
   personId: string;
   relations: NarrativeData["relationships"];
 }>();
+const graphViewport = ref<HTMLDivElement>();
+async function centerGraph() {
+  await nextTick();
+  const el = graphViewport.value;
+  if (el) el.scrollLeft = Math.max(0, (el.scrollWidth - el.clientWidth) / 2);
+}
+onMounted(centerGraph);
+watch([() => props.personId, () => props.relations], centerGraph, {
+  flush: "post",
+});
 const emit = defineEmits<{ select: [id: string] }>();
 const neighbors = computed(() =>
   [
@@ -40,6 +50,7 @@ function names(name: string) {
 </script>
 <template>
   <div
+    ref="graphViewport"
     class="relations-graph-scroll"
     tabindex="0"
     aria-label="可横向滚动的人物关系图"
@@ -52,7 +63,7 @@ function names(name: string) {
     >
       <title>{{ center.person.name }}的局部关系图</title>
       <desc>
-        选择外围人物可以切换中心。关系类型和说明在图下方以文字完整列出。
+        选择外围人物可进入对方的人物档案与关系。关系类型和说明在图下方以文字完整列出。
       </desc>
       <defs>
         <clipPath id="relation-center-clip">
@@ -84,7 +95,7 @@ function names(name: string) {
         :data-faction="node.profile.factionId"
         role="button"
         tabindex="0"
-        :aria-label="`以${node.person.name}为中心查看关系`"
+        :aria-label="`阅读${node.person.name}的人物档案与关系`"
         @click="emit('select', node.id)"
         @keydown.enter.prevent="emit('select', node.id)"
         @keydown.space.prevent="emit('select', node.id)"

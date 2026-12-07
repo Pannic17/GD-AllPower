@@ -11,7 +11,7 @@ import {
 } from "../data/archive";
 import { useDetail } from "../composables/useDetail";
 import CharacterPortrait from "./CharacterPortrait.vue";
-import { characterPath } from "../data/people";
+import { characterPath, characterRelationsPath } from "../data/people";
 import MissionArticle from "./MissionArticle.vue";
 import EntityLinks from "./EntityLinks.vue";
 const { selected, close, open } = useDetail();
@@ -87,9 +87,7 @@ function backdrop(event: MouseEvent) {
       <div class="character-quick-links">
         <RouterLink class="linked" :to="characterPath(person.id)"
           >阅读完整人物档案 ↗</RouterLink
-        ><RouterLink
-          class="linked"
-          :to="{ path: '/relationships', query: { person: person.id } }"
+        ><RouterLink class="linked" :to="characterRelationsPath(person.id)"
           >人物关系 {{ relations.length }} ↗</RouterLink
         >
       </div>

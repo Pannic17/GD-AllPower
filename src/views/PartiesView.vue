@@ -32,7 +32,7 @@ const sections = [
   <div class="place-page party-page">
     <PlaceHero
       :art="partyArt('founding-hall')"
-      eyebrow="F / POLITICAL ORGANIZATIONS"
+      eyebrow="E / POLITICAL ORGANIZATIONS"
       :title="party.identity.name"
       :english="party.identity.english"
       intro="从街头的保护关系，到共同生活的政治制度。"

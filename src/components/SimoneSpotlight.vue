@@ -2,7 +2,7 @@
 import { RouterLink } from "vue-router";
 import { simone, simoneArt } from "../data/simone";
 import { assetUrl } from "../data/archive";
-import { characterPath } from "../data/people";
+import { characterPath, characterRelationsPath } from "../data/people";
 import { useConceptGallery } from "../composables/useConceptGallery";
 defineProps<{ detail?: boolean }>();
 const { open } = useConceptGallery();
@@ -34,7 +34,7 @@ const portrait = simoneArt("signature");
           :to="characterPath('C05')"
           class="simone-primary"
           >阅读完整人物档案 ↗</RouterLink
-        ><RouterLink :to="{ path: '/relationships', query: { person: 'C05' } }"
+        ><RouterLink :to="characterRelationsPath('C05')"
           >她与其他人的关系 ↗</RouterLink
         ><RouterLink v-if="detail" to="/storylines/revolution"
           >沿革命故事线阅读 ↗</RouterLink

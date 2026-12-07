@@ -32,15 +32,14 @@ async function open(path: string) {
   return { router, app: wrapper };
 }
 describe("character dossiers and historical people", () => {
-  it("places separate character and relationship pages immediately after the map", async () => {
+  it("places characters after the map without a separate relationship section", async () => {
     const { app } = await open("/characters");
     const navigation = app.findAll("#nav a").map((a) => a.attributes("href"));
-    expect(navigation.slice(0, 7)).toEqual([
+    expect(navigation.slice(0, 6)).toEqual([
       "/city",
       "/districts",
       "/map",
       "/characters",
-      "/relationships",
       "/parties",
       "/chapters",
     ]);
@@ -90,26 +89,62 @@ describe("character dossiers and historical people", () => {
     await router.push("/characters/does-not-exist");
     expect(router.currentRoute.value.name).toBe("not-found");
   });
-  it("filters relationships, switches the graph center by keyboard, and opens all records", async () => {
+  it("embeds scoped relationships and navigates to another character by keyboard", async () => {
     const { app, router } = await open(
       "/relationships?person=C06&type=betrayal",
     );
+    expect(router.currentRoute.value.path).toBe(characterPath("C06"));
+    expect(router.currentRoute.value.hash).toBe("#relationships");
+    expect(router.currentRoute.value.query.relationType).toBe("betrayal");
+    expect(app.find("h1").text()).toBe("William O'Connor");
     expect(app.findAll(".relationship-record")).toHaveLength(2);
+    expect(
+      app
+        .findAll("#nav a")
+        .some((a) => a.attributes("href")?.startsWith("/relationships")),
+    ).toBe(false);
     await app
-      .find('g[aria-label="以Simone Carter为中心查看关系"]')
+      .find('g[aria-label="阅读Simone Carter的人物档案与关系"]')
       .trigger("keydown", { key: "Enter" });
     await flushPromises();
-    expect(router.currentRoute.value.query.person).toBe("C05");
-    expect(app.findAll(".relationship-record")).toHaveLength(1);
-    await app.find('select[aria-label="选择关系中心人物"]').setValue("all");
-    await flushPromises();
-    await app.find('select[aria-label="筛选关系类型"]').setValue("");
-    await flushPromises();
-    expect(router.currentRoute.value.query.person).toBe("all");
+    expect(router.currentRoute.value.path).toBe(characterPath("C05"));
+    expect(router.currentRoute.value.query.relationType).toBeUndefined();
     expect(app.findAll(".relationship-record")).toHaveLength(
-      archive.relationships.length,
+      archive.relationships.filter((r) => r.from === "C05" || r.to === "C05")
+        .length,
     );
-    expect(app.find(".relations-overview").exists()).toBe(true);
+    expect(app.find(".person-relations h2").text()).toContain("Simone Carter");
+  });
+  it("clears all relationship filters together and keeps records local to the profile", async () => {
+    const { app, router } = await open(
+      characterPath("C06") +
+        "?relationType=betrayal&relationFaction=family&relationQ=missing#relationships",
+    );
+    expect(app.findAll(".relationship-record")).toHaveLength(0);
+    await app.find("#relationships button.reset").trigger("click");
+    await flushPromises();
+    expect(router.currentRoute.value.query).toEqual({});
+    expect(app.findAll(".relationship-record")).toHaveLength(
+      archive.relationships.filter((r) => r.from === "C06" || r.to === "C06")
+        .length,
+    );
+    await app.find('input[aria-label="搜索本人人物关系"]').setValue("Franklin");
+    await flushPromises();
+    expect(app.findAll(".relationship-record")).toHaveLength(1);
+    expect(app.find(".relationship-record").text()).toContain(
+      "Franklin Humphrey",
+    );
+  });
+  it("shows an explicit empty relationship section and redirects old overview bookmarks", async () => {
+    const { app, router } = await open(characterPath("C54") + "#relationships");
+    expect(app.find("#relationships").exists()).toBe(true);
+    expect(app.find(".person-relations-empty").text()).toContain("尚未");
+    expect(app.find(".relations-graph").exists()).toBe(false);
+    await router.push("/relationships?person=all");
+    await flushPromises();
+    expect(router.currentRoute.value.path).toBe("/characters");
+    await router.push("/relationships?person=unknown");
+    expect(router.currentRoute.value.path).toBe("/characters");
   });
   it("keeps actual people and sourced context separate inside fictional mission details", async () => {
     const { app, router } = await open("/missions?mission=M01");

@@ -10,7 +10,11 @@ import {
   finalRouteById,
 } from "../data/archive";
 import { characterById } from "../data/archive";
-import { profileBySlug } from "../data/people";
+import {
+  characterRelationsPath,
+  profileById,
+  profileBySlug,
+} from "../data/people";
 import { districtBySlug } from "../data/city";
 
 const archiveCharacterName = (slug: string) =>
@@ -85,8 +89,18 @@ export const routes: RouteRecordRaw[] = [
   },
   {
     path: "/relationships",
-    component: () => import("../views/RelationshipsView.vue"),
-    meta: { title: "人物关系" },
+    redirect: (to) => {
+      const id = String(to.query.person || "C05");
+      if (id === "all" || !profileById(id)) return "/characters";
+      return {
+        ...characterRelationsPath(id),
+        query: {
+          relationType: to.query.type,
+          relationFaction: to.query.faction,
+          relationQ: to.query.q,
+        },
+      };
+    },
   },
   {
     path: "/history",
