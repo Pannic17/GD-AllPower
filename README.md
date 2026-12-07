@@ -92,3 +92,16 @@ Pages从`gh-pages`分支根目录发布，`main`保存源码。默认部署前�
 城市首页、地区目录与八个地区页采用大幅首屏、倾斜明信片、错落图片卡片与短标题编排。参考GTA VI官网的地区展示节奏，保留ALL POWER的复古工业城市背景和A—L导航。九张图片均为内置图像生成工具制作的原创概念，位于`public/concepts/`，提示词与来源说明见`docs/CONCEPT_ART_PROMPTS.md`。不使用Rockstar截图或角色素材。
 
 点击场景图片可进入画廊，支持上一张／下一张、左右方向键、Escape关闭；下方图片延迟加载。图中人物为环境角色，不是核心角色造型定案。Blackwood图表现1969年毁坏之前的社区繁荣；新增场景图不改变现有任务、年代分流或人物固定设定。
+
+## 人物档案、关系与历史人物
+
+人物与关系分别位于地图后的D、E栏目，其他栏目顺延为F—M。
+
+- `/characters`：54张生成式肖像，按七类组织与社会群体分组，可搜索和筛选重点人物。
+- `/characters/simone-carter` 等：54个人物独立地址，29位重点人物扩写，分列背景、动机、矛盾、关联任务、关系与真实原型。
+- `/relationships`：26条原版关系，按中心人物、类型和群体筛选；图谱支持键盘切换中心，`person=all`查看全部记录。
+- 任务全文及详情内可展开真实历史人物简介、改编边界与来源；历史页另有42名真实人物的可检索索引。
+- `content/people.json`保存虚构人物扩写和肖像元数据，`content/historical-people.json`保存真实人物资料与任务背景映射。
+- `public/portraits/`为54张网页WebP，选定原始PNG在本地`art/portraits/`（忽略Git）；内置图像生成与背景编辑提示词见`docs/assets/Character_Portrait_Prompts.md`。
+- 肖像画面背景按群体分色；网页卡片与信息区保持统一炭黑主题。
+- `docs/People_Atlas.md`与网站下载的`ALL_POWER_People_Atlas.md`由构建生成，不改动原版60/21/8任务与43条事件索引。新增背景及外观为创作草案，V5.0固定设定优先。

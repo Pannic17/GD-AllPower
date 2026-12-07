@@ -9,7 +9,12 @@ import {
   storylineBySlug,
   finalRouteById,
 } from "../data/archive";
+import { characterById } from "../data/archive";
+import { profileBySlug } from "../data/people";
 import { districtBySlug } from "../data/city";
+
+const archiveCharacterName = (slug: string) =>
+  characterById(profileBySlug(slug)?.id || "")?.name;
 
 export const routes: RouteRecordRaw[] = [
   { path: "/", redirect: "/chapters" },
@@ -66,7 +71,17 @@ export const routes: RouteRecordRaw[] = [
   {
     path: "/characters",
     component: () => import("../views/CharactersView.vue"),
-    meta: { title: "人物与关系" },
+    meta: { title: "人物档案" },
+  },
+  {
+    path: "/characters/:slug",
+    component: () => import("../views/CharacterView.vue"),
+    meta: { title: "人物档案" },
+  },
+  {
+    path: "/relationships",
+    component: () => import("../views/RelationshipsView.vue"),
+    meta: { title: "人物关系" },
   },
   {
     path: "/history",
@@ -121,15 +136,17 @@ export function createArchiveRouter(
     },
   });
   router.beforeEach((to) => {
-    const valid = to.path.startsWith("/districts/")
-      ? districtBySlug(String(to.params.slug))
-      : to.path.startsWith("/chapters/")
-        ? chapterBySlug(String(to.params.slug))
-        : to.path.startsWith("/storylines/")
-          ? storylineBySlug(String(to.params.slug))
-          : to.path.startsWith("/routes/")
-            ? finalRouteById(String(to.params.id))
-            : true;
+    const valid = to.path.startsWith("/characters/")
+      ? profileBySlug(String(to.params.slug))
+      : to.path.startsWith("/districts/")
+        ? districtBySlug(String(to.params.slug))
+        : to.path.startsWith("/chapters/")
+          ? chapterBySlug(String(to.params.slug))
+          : to.path.startsWith("/storylines/")
+            ? storylineBySlug(String(to.params.slug))
+            : to.path.startsWith("/routes/")
+              ? finalRouteById(String(to.params.id))
+              : true;
     if (!valid)
       return {
         name: "not-found",
@@ -138,15 +155,17 @@ export function createArchiveRouter(
       };
   });
   router.afterEach((to) => {
-    const title = to.path.startsWith("/districts/")
-      ? districtBySlug(String(to.params.slug))?.name
-      : to.path.startsWith("/chapters/")
-        ? chapterBySlug(String(to.params.slug))?.title
-        : to.path.startsWith("/storylines/")
-          ? storylineBySlug(String(to.params.slug))?.title
-          : to.path.startsWith("/routes/")
-            ? finalRouteById(String(to.params.id))?.title
-            : undefined;
+    const title = to.path.startsWith("/characters/")
+      ? archiveCharacterName(String(to.params.slug))
+      : to.path.startsWith("/districts/")
+        ? districtBySlug(String(to.params.slug))?.name
+        : to.path.startsWith("/chapters/")
+          ? chapterBySlug(String(to.params.slug))?.title
+          : to.path.startsWith("/storylines/")
+            ? storylineBySlug(String(to.params.slug))?.title
+            : to.path.startsWith("/routes/")
+              ? finalRouteById(String(to.params.id))?.title
+              : undefined;
     document.title = `${title || String(to.meta.title || "叙事档案")} | ALL POWER V5.0`;
   });
   return router;

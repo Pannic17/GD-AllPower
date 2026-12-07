@@ -3,11 +3,20 @@ import { computed } from "vue";
 import { archive, normalize } from "../data/archive";
 import { useDetail } from "../composables/useDetail";
 import { useQueryField } from "../composables/useQueryField";
+import { historicalData } from "../data/people";
+import HistoricalPersonCard from "../components/HistoricalPersonCard.vue";
 import SectionHeading from "../components/SectionHeading.vue";
 import EntityLinks from "../components/EntityLinks.vue";
 const q = useQueryField("q"),
   adaptation = useQueryField("adaptation");
 const { open } = useDetail();
+const realPeople = computed(() =>
+  historicalData.people.filter((p) =>
+    normalize([p.name, p.nameZh, p.summary].join(" ")).includes(
+      normalize(q.value.trim()),
+    ),
+  ),
+);
 const adaptations = [...new Set(archive.histories.map((h) => h.adaptation))];
 const events = computed(() =>
   archive.histories.filter(
@@ -71,4 +80,20 @@ const events = computed(() =>
     </table>
   </div>
   <div v-if="!events.length" class="empty">没有符合条件的历史映射。</div>
+  <section class="historical-people-index">
+    <h2 class="section-head">
+      真实历史人物 · {{ realPeople.length }} /
+      {{ historicalData.people.length }}
+    </h2>
+    <p>与上方虚构任务映射分开阅读。简介附有出处；百科链接标明为资料索引。</p>
+    <div class="historical-person-grid">
+      <HistoricalPersonCard
+        v-for="person in realPeople"
+        :key="person.id"
+        :person="person"
+        anchored
+      />
+    </div>
+    <p v-if="!realPeople.length">没有符合搜索条件的历史人物。</p>
+  </section>
 </template>

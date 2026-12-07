@@ -1,0 +1,1405 @@
+{
+  "version": "1.0",
+  "note": "所有游戏人物均为虚构或综合改编。下列背景和肖像为新增人物扩写及外观草案，V5.0固定事实优先；未写定的出生资料、亲属关系和结局不由历史原型自动补齐。",
+  "factions": [
+    {
+      "id": "party",
+      "title": "黑豹解放党",
+      "english": "THE PARTY",
+      "description": "中央干部、社区工作者与基层组织者。职务不同，路线与责任也不同。"
+    },
+    {
+      "id": "movements",
+      "title": "家庭、独立盟友与社会运动",
+      "english": "PEOPLE & MOVEMENTS",
+      "description": "家人、老兵、教师与社会运动组织者；独立盟友不自动属于党的领导体系。"
+    },
+    {
+      "id": "federal",
+      "title": "总统与联邦机构",
+      "english": "FEDERAL POWER",
+      "description": "总统、联邦调查机构及军事指挥官。共同分类不代表共享同一条命令链。"
+    },
+    {
+      "id": "state",
+      "title": "州政府、执法与司法",
+      "english": "STATE & JUSTICE",
+      "description": "哥伦比亚州行政、州武装、地方警务与司法人物，各自拥有不同权限。"
+    },
+    {
+      "id": "medicine",
+      "title": "公共卫生、学术与报道",
+      "english": "MEDICINE & THE RECORD",
+      "description": "研究机构、社区医生、举报人与记者；同处医学线，并不意味着政治立场相同。"
+    },
+    {
+      "id": "bellandi",
+      "title": "Bellandi家族与地方机器",
+      "english": "THE LOCAL MACHINE",
+      "description": "政党组织、市政关系、港口生意与地产利益交错，家族内部也存在分歧。"
+    },
+    {
+      "id": "capital",
+      "title": "工业、金融与地产资本",
+      "english": "CAPITAL & INDUSTRY",
+      "description": "影响就业、战争订单、融资与城市土地的企业人物。"
+    }
+  ],
+  "characters": [
+    {
+      "id": "C01",
+      "slug": "trey-maxwell",
+      "factionId": "party",
+      "featured": true,
+      "tagline": "共同体的理想，领袖的限度",
+      "tags": [
+        "组织建设",
+        "政治理论",
+        "共同体"
+      ],
+      "background": [
+        "Trey的政治起点，是对街区生活中反复出现的不平等提出完整解释。他认为自卫不能只意味着一次街头胜利；居民还必须拥有吃饭、看病、受教育和参与公共决策的能力。组织成立后，他把这些要求转化为共同的语言，也成为人们寄托希望的精神象征。",
+        "四方合作时期，他依赖Robert维持组织、Franklin落实公共财政、Ed提供行动力量。这个结构能够迅速扩大运动，也把分歧暂时隐藏在领袖威望之后。M19的入狱让组织第一次必须回答：没有Trey在场，谁有权解释革命？",
+        "获释、访华与回城之后，他驱逐Ed，推动第二共同体重建，并公开讨论妇女与同性恋解放。重建带来希望，却无法自动消除组织中央与居民自治之间的矛盾。他既要求群众掌握权力，也必须面对自己已经成为权力中心的事实。",
+        "M55中，他死于街头犯罪相关事件，不能默认归因于Hale。这个死亡使尚未解决的城市矛盾留在故事内部；最后的整合由Robert承担，Simone继续推动具体行动。"
+      ],
+      "motivation": "让革命成为可以共同生活的制度。",
+      "conflict": "个人威望与居民自治之间的张力。",
+      "historicalIds": [
+        "HP01"
+      ],
+      "portrait": {
+        "src": "portraits/c01.webp",
+        "alt": "Trey Maxwell的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C02",
+      "slug": "robert-shaw",
+      "factionId": "party",
+      "featured": true,
+      "tagline": "两次接管，一个无法挽回的组织",
+      "tags": [
+        "组织行政",
+        "选举路线",
+        "历史记录"
+      ],
+      "background": [
+        "Robert首先是把承诺变成日常工作的组织者。会议、人员分工、物资去向与公共责任，是他理解政治的方式。他与Trey共同创党，却从不把精神号召视为可以代替制度的东西；这种严谨既保护组织，也让他显得不够激进。",
+        "Trey入狱后，他第一次接管最高领导权。Franklin的群众权威、Ed的行动网络与中央行政彼此牵制，司法追诉又使组织责任落到具体个人身上。他必须承认真实党内犯罪，同时反对把整个运动都定义为犯罪。",
+        "Two Lines中，他提出选举与改革路线，却遭到否决。他淡出核心、整理记录并开始写作，仍然留在新迦太基。他的退后不是已经离城，也不是对旧同志失去全部关切，而是寻找一种不依靠争夺主席位置来保存经验的方式。",
+        "Trey死亡后，Simone与其他干部请他第二次接管。最后革命可能给他的政治方案一次实践机会，也可能只留下寻找幸存者的责任。统一组织在所有路线覆灭；他此后才赴好莱坞发展电影编剧事业。这个归宿属于虚构Robert，不是Bobby Seale的真实履历。"
+      ],
+      "motivation": "让理想经得起组织责任、公开程序与时间。",
+      "conflict": "维护统一的需要与承认路线失败的能力。",
+      "historicalIds": [
+        "HP02"
+      ],
+      "portrait": {
+        "src": "portraits/c02.webp",
+        "alt": "Robert Shaw的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C03",
+      "slug": "franklin-humphrey",
+      "factionId": "party",
+      "featured": true,
+      "tagline": "让群众联盟拥有一张餐桌",
+      "tags": [
+        "社区财政",
+        "公共服务",
+        "彩虹联盟"
+      ],
+      "background": [
+        "Franklin相信，一个组织是否属于人民，可以从它怎样分配食物、空间和时间看出来。他擅长倾听居民在会议结束后才敢说出的困难，再把私人问题转化为能够持续运作的公共项目。早餐、学校、合作商铺与社区财政因此成为他的政治语言。",
+        "这种实践带来群众支持，也形成与Robert行政权威并存的另一种权力。两人的冲突不必被写成个人嫉妒：谁筹集并管理公共资源、谁向居民负责、中央可以要求社区承担什么，都是实质问题。",
+        "Blackwood毁坏后，他把救援推进为跨社区的联盟建设，与José、Walter等独立组织者协作。联盟不是由他单方面授予其他群体位置，而是承认不同社区可以带着自己的利益共同谈判。",
+        "M34的遇害摧毁了一个具体的人和一套正在形成的信任。O’Connor的背叛直到M52才获得确认；后来的证据可以揭露责任，却不能让Franklin回来。"
+      ],
+      "motivation": "把公共资源和政治发言权交到居民手中。",
+      "conflict": "群众权威、财政自主与中央领导之间的冲突。",
+      "historicalIds": [
+        "HP03"
+      ],
+      "portrait": {
+        "src": "portraits/c03.webp",
+        "alt": "Franklin Humphrey的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C04",
+      "slug": "ed-crawford",
+      "factionId": "party",
+      "featured": true,
+      "tagline": "行动力量怎样吞噬政治目标",
+      "tags": [
+        "地下经济",
+        "行动网络",
+        "路线冲突"
+      ],
+      "background": [
+        "Ed带入组织的是街头政治的另一种经验：对手不会因为正确的道理而停止施压，组织必须拥有可以立即动员的力量。他重视忠诚、速度与威慑，也愿意承担其他干部不愿公开接近的地下事务。",
+        "黄金时代，这种能力是四方合作的一部分。Trey入狱、Franklin遇害与Robert的司法危机使权力失衡之后，他把临时手段逐渐变成稳定收入和组织控制的来源。玩家会亲历这一阶段，而不是只从旁白得知组织变坏。",
+        "地下经济使少数人获得资源，也让居民把组织与勒索、恐惧和交易联系起来。Ed可以把每一次妥协解释为生存需要，却越来越难回答谁在为这种生存付出代价。",
+        "M45中，归来的Trey将他驱逐。终章中他可能哀悼旧友，但哀悼不自动等于复职，更不能抹去犯罪化时期的责任。"
+      ],
+      "motivation": "用可以立即兑现的力量守住组织。",
+      "conflict": "生存手段不断改写原本要保护的人与目标。",
+      "historicalIds": [
+        "HP04"
+      ],
+      "portrait": {
+        "src": "portraits/c04.webp",
+        "alt": "Ed Crawford的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C05",
+      "slug": "simone-carter",
+      "factionId": "party",
+      "featured": true,
+      "tagline": "从保护身边的人，到承担公共责任",
+      "tags": [
+        "行动事务",
+        "社区建设",
+        "街头经验"
+      ],
+      "background": [
+        "Simone是非裔美国跨性别女性，1963年21岁，已经完成社会性别转换。她最初依靠街头经验、人情和反应速度保护自己与身边的人。对她而言，安全首先是一件具体的事情：妹妹能否走进校门、朋友能否回家、一间住所能否继续开门。",
+        "O’Connor是早年的街头伙伴，Leon是童年好友，Vivian则始终拥有独立于姐姐的判断。Simone进入Bellandi关系网络后，学会在地方政治、地下生意与私人承诺之间周旋；这些能力后来被带进组织，也不断受到公共责任的检验。",
+        "成为行动事务部长之后，她在四位领导人的不同路线之间推动实际工作。早餐、医疗、住房与灾后救援让她逐渐发现：亲自替人解决问题，与建立让居民共同决定的制度，并不是同一件事。她推动建设，但不取代Trey的最高精神领袖位置。",
+        "Franklin之死与O’Connor的曝光把政治迫害带入最亲密的信任关系。她可以决定怎样处理证据与背叛者，却不能撤销已经发生的损失；也不能为了党内利益替Vivian决定医学调查的边界。",
+        "最后革命由她与再次接管的Robert共同主持。统一组织在所有路线结束，她在所有路线必然存活。逃亡、服刑、特赦、独立生活或进入Bellandi网络是不同处境与身份的候选组合，不是同时发生的唯一人生。"
+      ],
+      "motivation": "让身边的人拥有安全、尊严与持续生活的条件。",
+      "conflict": "私人忠诚、公共责任与个人权力之间的选择。",
+      "historicalIds": [],
+      "portrait": {
+        "src": "portraits/c05.webp",
+        "alt": "Simone Carter的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C06",
+      "slug": "william-oconnor",
+      "factionId": "party",
+      "featured": true,
+      "tagline": "一个共同生活过的背叛者",
+      "tags": [
+        "安全事务",
+        "线人渗透",
+        "私人信任"
+      ],
+      "background": [
+        "O’Connor首先以街头伙伴进入Simone的生活。他熟悉街区的规矩，也知道怎样让紧张的场面重新变成朋友之间的玩笑。组织成立后，这种熟人网络和实用判断让他进入安全工作；他不是一个从第一幕起就写在脸上的敌人。",
+        "M05中的被捕与获释埋下线索，但当时的Simone与玩家都不掌握完整证据。他的秘密身份是FBI有偿线人，直接联系人是Raymond Mitchell；这条联络线与PLP内部的安全职务属于两套不同关系。",
+        "他参与街头生活、组织成立、社区建设和Franklin葬礼，也继续留在Ed时期的组织内部。那些共同经历既增加背叛的伤害，也使他无法用一句受到压力就让过去失去道德重量。M34与遇害有关的事实到M52才被确认。",
+        "M53应当是有情感重量的对峙。他可以作证、受审、离城或拒绝合作，具体结局尚待确定；任何一种结局都不能让Franklin复生。不要把他简化为一次战斗之后便被解决的Boss。"
+      ],
+      "motivation": "在压力、自保与利益中维持已经无法自洽的生活。",
+      "conflict": "共同经历的真实情感与持续背叛之间的裂缝。",
+      "historicalIds": [
+        "HP05"
+      ],
+      "portrait": {
+        "src": "portraits/c06.webp",
+        "alt": "William O’Connor的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C07",
+      "slug": "daniel-hollis",
+      "factionId": "party",
+      "featured": false,
+      "tagline": "维持组织日常的人",
+      "tags": [
+        "参谋协调",
+        "干部工作"
+      ],
+      "background": [
+        "Daniel负责让中央委员会的决定找到具体执行者：安排会议、核对联络、协调各部门之间的工作。他不靠最响亮的演讲建立位置，而靠别人知道交给他的事情会被继续处理。",
+        "M57的最后整合使这些日常能力成为政治责任。人员流失后，他面对的不是恢复旧名册，而是哪些共同规则仍值得幸存者遵守。具体个人出身与结局仍为扩写空间。"
+      ],
+      "motivation": "让组织能够运作。",
+      "conflict": "行政连续性与政治路线变化。",
+      "historicalIds": [
+        "HP06"
+      ],
+      "portrait": {
+        "src": "portraits/c07.webp",
+        "alt": "Daniel Hollis的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C08",
+      "slug": "katherine-crawford",
+      "factionId": "party",
+      "featured": false,
+      "tagline": "谁来保存组织的声音",
+      "tags": [
+        "党报",
+        "媒体",
+        "新闻工作"
+      ],
+      "background": [
+        "Katherine把零散见闻整理为可以传播的公共记录。她关心照片怎样被选择、声明由谁署名、居民的经验会不会在宏大的政治口号中消失；新闻部长因此不仅是宣传职务，也是组织记忆的管理位置。",
+        "她需要在对外防御与内部诚实之间保持判断。角色尚无固定独立任务，新的采访、党报与档案场景属于后续写作草案，不因历史原型而自动继承婚姻或生平。"
+      ],
+      "motivation": "让居民的经验进入公共叙述。",
+      "conflict": "宣传需要与记录真实性。",
+      "historicalIds": [
+        "HP07"
+      ],
+      "portrait": {
+        "src": "portraits/c08.webp",
+        "alt": "Katherine Crawford的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C09",
+      "slug": "evelyn-hayes",
+      "factionId": "party",
+      "featured": false,
+      "tagline": "学校必须在会议之后开门",
+      "tags": [
+        "教育",
+        "妇女组织"
+      ],
+      "background": [
+        "Evelyn把社区教育理解为长期的共同劳动。课程安排、照料孩子与让成年人重新进入学习，都需要稳定的人手和可预期的空间。她在组织中代表那些不能只用行动规模来衡量的建设成果。",
+        "她参与妇女组织，也会要求照料工作成为公开的组织责任。具体独立场景与命运未定，不把历史Ericka Huggins的经历直接套为该人物的全部人生。"
+      ],
+      "motivation": "维持可以持续的教育生活。",
+      "conflict": "资源紧缺与教育的长期性。",
+      "historicalIds": [
+        "HP08"
+      ],
+      "portrait": {
+        "src": "portraits/c09.webp",
+        "alt": "Evelyn Hayes的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C10",
+      "slug": "eleanor-brooks",
+      "factionId": "party",
+      "featured": false,
+      "tagline": "文化不是动员后的装饰",
+      "tags": [
+        "文化",
+        "政治教育"
+      ],
+      "background": [
+        "Eleanor关心居民怎样理解自己：一首歌、一次讨论、一张画作都可能使被排除的人获得表达的位置。文化事务把思想带进日常，也让组织面对自己是否真正允许不同的声音。",
+        "她的作用可以连接党内政治教育与独立社区创作。尚未指定她成为最高领导人，也不因Elaine Brown的历史地位而擅自改写现有领导权顺序。"
+      ],
+      "motivation": "让共同生活拥有自己的语言。",
+      "conflict": "统一口径与文化自主。",
+      "historicalIds": [
+        "HP09"
+      ],
+      "portrait": {
+        "src": "portraits/c10.webp",
+        "alt": "Eleanor Brooks的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C11",
+      "slug": "bernard-coleman",
+      "factionId": "party",
+      "featured": false,
+      "tagline": "从街头边界到社区组织",
+      "tags": [
+        "基层组织",
+        "街头转型"
+      ],
+      "background": [
+        "Bernard熟悉西区的私人保护关系，也明白它们怎样限制年轻人的出路。分部主席让他必须把熟人忠诚转化为可以解释的公共规则，而不是仅仅替旧网络换一面旗帜。",
+        "他适合承担基层动员和街头帮派转型的观察角度。具体入党经过及独立任务仍未定稿，不能默认复制Bunchy Carter的死亡与组织经历。"
+      ],
+      "motivation": "让街区青年拥有不同的归属。",
+      "conflict": "旧忠诚与公共纪律。",
+      "historicalIds": [
+        "HP10"
+      ],
+      "portrait": {
+        "src": "portraits/c11.webp",
+        "alt": "Bernard Coleman的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C12",
+      "slug": "billy-hudson",
+      "factionId": "party",
+      "featured": false,
+      "tagline": "最年轻的一批承诺",
+      "tags": [
+        "青年成员",
+        "早期组织"
+      ],
+      "background": [
+        "Billy加入早期组织时，许多政治概念还必须通过具体工作来理解。他代表年轻成员怎样从领袖的语言中获得方向，也怎样承担远大承诺所带来的实际风险。",
+        "他的青年视角可以呈现学习、行动与恐惧。现有版本尚未固定独立任务和最终命运，不能根据Bobby Hutton的真实经历直接写定他的死亡。"
+      ],
+      "motivation": "寻找值得参与的共同事业。",
+      "conflict": "青年热情与组织保护责任。",
+      "historicalIds": [
+        "HP11"
+      ],
+      "portrait": {
+        "src": "portraits/c12.webp",
+        "alt": "Billy Hudson的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C13",
+      "slug": "audrey-dawson",
+      "factionId": "movements",
+      "featured": true,
+      "tagline": "站在组织身旁，保留独立判断",
+      "tags": [
+        "独立社会主义",
+        "教学",
+        "司法权利"
+      ],
+      "background": [
+        "Audrey的政治工作从大学课堂延伸到社会运动。她关心谁能参与讨论、哪些经验被视为知识，以及种族、阶级与性别怎样共同决定人们面对制度的处境。与PLP合作并不使她成为中央委员会成员。",
+        "司法危机让她的主张面对实际考验。她反对政治性追诉，也要求组织承认真实的内部伤害；公众支持不能代替对具体事实的判断。M42的争取释放连接大学、社区和独立政治力量。",
+        "妇女及同性恋解放不是她替党争取形象的附加议题，而是共同权力必须回答的问题。到最后整合时，她仍保留自身的思想和组织边界。"
+      ],
+      "motivation": "维护解放政治内部的平等与批判。",
+      "conflict": "独立原则与联盟合作的需要。",
+      "historicalIds": [
+        "HP12"
+      ],
+      "portrait": {
+        "src": "portraits/c13.webp",
+        "alt": "Audrey Dawson的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C14",
+      "slug": "vivian-carter",
+      "factionId": "movements",
+      "featured": true,
+      "tagline": "让证据不再替权力保持沉默",
+      "tags": [
+        "公共卫生",
+        "医学调查",
+        "患者权利"
+      ],
+      "background": [
+        "Vivian从争取进入大学开始走向公共卫生研究。她是Simone的妹妹，却不是等待姐姐替自己完成理想的人。校门事件让她知道学术机构能够提供机会，也能够把不平等包装成秩序与资格。",
+        "一次家庭晚餐中，Isaiah的医疗登记卡把宏观制度变成可追问的记录。她起初只有疑问，随后在资料缺口、项目解释与患者经验之间发现矛盾。从研究助理到独立调查者，她学习的不只是找到证据，还包括怎样不让患者再次成为被使用的材料。",
+        "Peter Whitman提供内部线索，Jane Harlow承担独立报道，两人与她形成合作而非由党指挥的宣传小组。医学机构不能以科研价值剥夺患者权利，组织也不能以政治时机要求她隐瞒调查。",
+        "M51的公开揭露是医学线的高潮。Caldwell的责任通过记录、证词、听证与调查展开；实验的历史边界与游戏阴谋必须分开，不能把塔斯基吉写成主动感染实验。"
+      ],
+      "motivation": "让患者知道发生了什么，并能参与决定自己的处境。",
+      "conflict": "机构权威、政治合作与研究独立性。",
+      "historicalIds": [
+        "HP13"
+      ],
+      "portrait": {
+        "src": "portraits/c14.webp",
+        "alt": "Vivian Carter的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C15",
+      "slug": "isaiah-walker",
+      "factionId": "movements",
+      "featured": true,
+      "tagline": "不是一张被找到的医疗记录",
+      "tags": [
+        "患者证词",
+        "劳动生活"
+      ],
+      "background": [
+        "Isaiah早年做过农业劳动，后来成为汽车修理工，退休后仍习惯用具体手艺判断一个人是否可靠。他与Carter家人的关系使医疗问题首先出现在饭桌上，而不是只出现在秘密档案里。",
+        "他曾把长期检查理解为受到照顾。真相公开后，他需要拥有愤怒、疑问、拒绝或决定发言的空间；结局应当让他成为有主体性的证人，而不是仅供主角发现的受害者符号。"
+      ],
+      "motivation": "理解自己的经历并决定怎样讲述。",
+      "conflict": "多年信任与制度性伤害。",
+      "historicalIds": [],
+      "portrait": {
+        "src": "portraits/c15.webp",
+        "alt": "Isaiah Walker的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C16",
+      "slug": "leon-brooks",
+      "factionId": "movements",
+      "featured": true,
+      "tagline": "从参军的希望，到返乡的责任",
+      "tags": [
+        "越战老兵",
+        "反战",
+        "互助组织"
+      ],
+      "background": [
+        "Leon与Simone一起长大。参军时，他期待工资、技能与离开街区的机会，家庭聚餐中的讨论也仍然围绕下一段生活怎样开始。越战对他首先不是已经写好的政治立场，而是一次改变人生的选择。",
+        "返乡之后，他必须面对战争经验与城市日常之间的距离。互助工作让他逐渐把个人创伤转化为对其他老兵的责任，也重新思考忠诚究竟指向政府、战友还是共同生活的人。",
+        "M58的第二次补偿金进军把老兵营地与城市运动连接起来。它融合1932年的Bonus Army和1971年Dewey Canyon III的历史意象，具体事件发生于游戏1972年；营地清除后的危机不能使每位老兵都成为同一政治立场的工具。"
+      ],
+      "motivation": "让归来的老兵拥有生活与被听见的权利。",
+      "conflict": "爱国承诺、战争经验与国家暴力。",
+      "historicalIds": [],
+      "portrait": {
+        "src": "portraits/c16.webp",
+        "alt": "Leon Brooks的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C17",
+      "slug": "marcus-k",
+      "factionId": "movements",
+      "featured": true,
+      "tagline": "把困境说成可以追问的问题",
+      "tags": [
+        "黑人政治思想",
+        "独立演讲"
+      ],
+      "background": [
+        "Marcus的演讲让街头的不满获得政治语言。他强调黑人必须拥有解释自身处境和组织自身生活的能力，促使Simone重新理解私人保护关系的限度。",
+        "M08的最后演讲与遇刺构成其关键叙事位置。其独立思想脉络、组织背景及更早生活仍需深化，不把Malcolm X的全部经历直接移植到新迦太基。"
+      ],
+      "motivation": "使被排除的人获得政治自我解释。",
+      "conflict": "思想唤醒与现实中的脆弱处境。",
+      "historicalIds": [
+        "HP14"
+      ],
+      "portrait": {
+        "src": "portraits/c17.webp",
+        "alt": "Marcus K的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C18",
+      "slug": "michael-kingwood",
+      "factionId": "movements",
+      "featured": true,
+      "tagline": "尊严必须进入劳动与城市生活",
+      "tags": [
+        "牧师",
+        "民权",
+        "劳动尊严"
+      ],
+      "background": [
+        "Michael把民权理解为劳动者日常的尊严。环卫工人的工作条件与家庭生活，让权利不再只是法律上的抽象承认，也成为谁能得到工资、安全和公共尊重的问题。",
+        "M25至M26连接罢工、他的遇刺与城市悲痛。后续人物怎样处理愤怒是各自的选择，不能把牧师的死亡写成对所有暴力行动的预先授权。"
+      ],
+      "motivation": "让平等在劳动和公共生活中兑现。",
+      "conflict": "非暴力理想与遭遇的制度性压迫。",
+      "historicalIds": [
+        "HP15"
+      ],
+      "portrait": {
+        "src": "portraits/c18.webp",
+        "alt": "Michael Kingwood的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C19",
+      "slug": "sterling-caldwell",
+      "factionId": "movements",
+      "featured": false,
+      "tagline": "学生运动中的另一种声音",
+      "tags": [
+        "学生运动",
+        "黑人权力"
+      ],
+      "background": [
+        "Sterling关注学生组织怎样从抗议进入社区政治。他的语言比机构能够接受的改革承诺更直接，也要求讨论者面对种族权力本身。",
+        "独立任务尚未确定；后续场景可以讨论动员方式和跨群体联盟的条件，不把历史Stokely Carmichael的组织转向自动写成该角色的定案。"
+      ],
+      "motivation": "争取自主组织与明确的政治声音。",
+      "conflict": "激进动员与联盟策略。",
+      "historicalIds": [
+        "HP16"
+      ],
+      "portrait": {
+        "src": "portraits/c19.webp",
+        "alt": "Sterling Caldwell的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C20",
+      "slug": "james-beaumont",
+      "factionId": "movements",
+      "featured": false,
+      "tagline": "文字保留政治没有解决的生活",
+      "tags": [
+        "写作",
+        "公共知识"
+      ],
+      "background": [
+        "James擅长把公共争论重新放回人与人的关系中。他关注愤怒背后的羞耻、亲密关系中的权力，以及政治语言不能完全容纳的个人生活。",
+        "他的独立场景尚未固定，可作为讨论和记录城市变化的视角。作家的批判不等于为某一条党内路线背书，也不直接复制James Baldwin的作品与生平。"
+      ],
+      "motivation": "让个体经验免于被口号抹去。",
+      "conflict": "公共立场与复杂的私人生活。",
+      "historicalIds": [
+        "HP17"
+      ],
+      "portrait": {
+        "src": "portraits/c20.webp",
+        "alt": "James Beaumont的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C21",
+      "slug": "martha-jackson",
+      "factionId": "movements",
+      "featured": false,
+      "tagline": "互助首先是一处可以过夜的地方",
+      "tags": [
+        "性少数解放",
+        "街头互助"
+      ],
+      "background": [
+        "Martha以日常照料参与解放运动。对被家庭、工作或住房拒之门外的人，她关心食物、过夜空间和能否安全走回住所；这些问题需要组织能力，也需要承认当事人自己的决定。",
+        "M40与M50使她的互助经验与更广泛的平等讨论交汇。她拥有独立的社群责任，不只是Simone故事中的象征性盟友。"
+      ],
+      "motivation": "让被排除的人能够共同生存。",
+      "conflict": "公共动员与最迫切的照料需求。",
+      "historicalIds": [
+        "HP18"
+      ],
+      "portrait": {
+        "src": "portraits/c21.webp",
+        "alt": "Martha Jackson的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C22",
+      "slug": "sofia-ramirez",
+      "factionId": "movements",
+      "featured": false,
+      "tagline": "在没有住所的生活中建立组织",
+      "tags": [
+        "互助住房",
+        "街头组织"
+      ],
+      "background": [
+        "Sofia从街头互助经验出发理解政治。她会追问谁能参加一场运动、谁在会议结束后仍然无处可去，以及公开的解放语言是否包含最容易再次被排除的人。",
+        "她与Martha共同构成独立互助网络。住房与街头组织的场景可以与PLP合作，也必须保留自己的利益和判断；不能把真实石墙事件中有争议的细节作为角色的固定履历。"
+      ],
+      "motivation": "让解放承诺包含最脆弱的成员。",
+      "conflict": "联盟中的可见性与真正的参与权。",
+      "historicalIds": [
+        "HP19"
+      ],
+      "portrait": {
+        "src": "portraits/c22.webp",
+        "alt": "Sofia Ramírez的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C23",
+      "slug": "jose-mendoza",
+      "factionId": "movements",
+      "featured": false,
+      "tagline": "联盟意味着带着自身利益坐下来",
+      "tags": [
+        "拉丁裔社区",
+        "彩虹联盟"
+      ],
+      "background": [
+        "José代表拉丁裔社区参与联盟。他带来的不是可供大组织动员的人数，而是住房、公共服务与社区自决的要求。",
+        "M33中，跨社区合作必须建立在互相承认上。他与Franklin合作，并不意味着自己的组织成为PLP的下属。"
+      ],
+      "motivation": "以独立组织身份参与共同争取。",
+      "conflict": "共同目标与社区自主。",
+      "historicalIds": [
+        "HP20"
+      ],
+      "portrait": {
+        "src": "portraits/c23.webp",
+        "alt": "José Mendoza的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C24",
+      "slug": "walter-freeman",
+      "factionId": "movements",
+      "featured": false,
+      "tagline": "贫困不是隔绝彼此的理由",
+      "tags": [
+        "白人工人社区",
+        "彩虹联盟"
+      ],
+      "background": [
+        "Walter组织白人工人社区，把就业、住房与公共资源的争夺放进更大的城市关系中。他需要面对种族偏见如何阻碍本可以共同提出的社会要求。",
+        "M33中的联盟并不抹平不同社区的经历。信任需要具体合作，而不是宣称所有人的问题完全相同。"
+      ],
+      "motivation": "让劳动与贫困问题形成跨社区合作。",
+      "conflict": "共同利益与继承的种族隔阂。",
+      "historicalIds": [
+        "HP21"
+      ],
+      "portrait": {
+        "src": "portraits/c24.webp",
+        "alt": "Walter Freeman的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C25",
+      "slug": "jonathan-f-kessler",
+      "factionId": "federal",
+      "featured": true,
+      "tagline": "校门前的联邦承诺",
+      "tags": [
+        "总统",
+        "教育平权"
+      ],
+      "background": [
+        "Jonathan在序章以联邦行政权力支持大学废除隔离。对Vivian而言，总统首先通过电报、公共讲话与实际介入成为一个能够改变入学条件的制度位置。",
+        "1963年的遇刺使尚未完成的改革蒙上阴影。他不是反派；后续国家暴力也不能倒推为他参与了Black Winter。其形象和姓名属于虚构。"
+      ],
+      "motivation": "推进在序章中作出的平权承诺。",
+      "conflict": "政治承诺的力量与脆弱性。",
+      "historicalIds": [
+        "HP22"
+      ],
+      "portrait": {
+        "src": "portraits/c25.webp",
+        "alt": "Jonathan F. Kessler的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C26",
+      "slug": "lawrence-b-jefferson",
+      "factionId": "federal",
+      "featured": true,
+      "tagline": "改革与战争在同一届政府中扩张",
+      "tags": [
+        "总统",
+        "民权改革",
+        "越战"
+      ],
+      "background": [
+        "Lawrence继承了民权改革，也代表不断升级的战争。他把联邦政策带入学校、家庭收入与征募，使城市人物无法把国内改革和海外战争完全分开理解。",
+        "游戏通过不同人物的生活呈现这种矛盾，而非简单把他归入单一善恶阵营。他与研究机构或反情报体系的具体责任，仍须依实际剧情证据逐项书写。"
+      ],
+      "motivation": "维持改革与国家政治目标。",
+      "conflict": "民权进展与战争扩大同时发生。",
+      "historicalIds": [
+        "HP23"
+      ],
+      "portrait": {
+        "src": "portraits/c26.webp",
+        "alt": "Lawrence B. Jefferson的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C27",
+      "slug": "richard-noland",
+      "factionId": "federal",
+      "featured": true,
+      "tagline": "从秩序语言，到终章的全国讲话",
+      "tags": [
+        "总统",
+        "联邦行政权",
+        "最高烈度路线"
+      ],
+      "background": [
+        "Noland在1968年胜选、1969年就任。对一座经历罢工、城市暴力与战争争论的城市，他以法律与秩序的语言争取支持；这种语言既回应真实恐惧，也会把广泛社会诉求压缩为治安问题。",
+        "他主要通过新闻、政府文件和联邦立场进入前期叙事。地方FBI、州政府、军队与医疗机构有各自的权限和利益，不能因为他处于总统职位便推断每个行动都由他亲自策划。",
+        "R5中，他发表全国讲话，拒绝承认临时政权，使城市危机进入国家层面的直接对抗。对Black Winter的知情程度与军事干预授权过程仍待确定；游戏中的总统不是对Richard Nixon全部真实行为的等同描述。"
+      ],
+      "motivation": "维护联邦政府所主张的政治秩序。",
+      "conflict": "秩序、合法性与地方自治诉求的正面冲突。",
+      "historicalIds": [
+        "HP24"
+      ],
+      "portrait": {
+        "src": "portraits/c27.webp",
+        "alt": "Richard Noland的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C28",
+      "slug": "robert-f-kessler",
+      "factionId": "federal",
+      "featured": false,
+      "tagline": "改革希望再次遭到打断",
+      "tags": [
+        "联邦司法",
+        "参议员",
+        "总统竞选"
+      ],
+      "background": [
+        "Robert F. Kessler通过联邦司法、民权改革与总统竞选成为城市人物关注的全国政治人物。他代表制度内部可能存在的改革空间。",
+        "M28中的遇刺使另一种政治期待遭到打断。此角色与Robert Shaw不是同一个人，二者的姓名相似不能混用其职务或经历。"
+      ],
+      "motivation": "在制度内部推动政治改变。",
+      "conflict": "公众期待与反复发生的政治暴力。",
+      "historicalIds": [
+        "HP25"
+      ],
+      "portrait": {
+        "src": "portraits/c28.webp",
+        "alt": "Robert F. Kessler的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C29",
+      "slug": "j-edward-harwood",
+      "factionId": "federal",
+      "featured": true,
+      "tagline": "跨越总统任期的机构权力",
+      "tags": [
+        "FBI局长",
+        "反情报体系"
+      ],
+      "background": [
+        "Harwood把社会运动视为联邦调查与反情报体系长期面对的对象。他的影响通过文件、预算、会议与下级执行延伸到城市，而不必依赖每次亲自出场。",
+        "Black Winter曝光使机构如何保存、解释或否认记录成为对抗的一部分。他是Hale的联邦支持者，不是州长、军队或医院的统一上级。最终命运不能自动套用J. Edgar Hoover的真实死亡年份。"
+      ],
+      "motivation": "维持调查体系对政治运动的控制。",
+      "conflict": "机构自我保护与公开问责。",
+      "historicalIds": [
+        "HP26"
+      ],
+      "portrait": {
+        "src": "portraits/c29.webp",
+        "alt": "J. Edward Harwood的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C30",
+      "slug": "richard-hale",
+      "factionId": "federal",
+      "featured": true,
+      "tagline": "地方执行者，也有权力的边界",
+      "tags": [
+        "FBI地方负责人",
+        "Black Winter"
+      ],
+      "background": [
+        "Hale最初通过对犯罪网络的调查进入Simone的生活。他的克制与信息优势使有限合作显得可能，也使玩家看到政治调查如何从普通的执法关系中逐渐伸展。",
+        "随着组织发展，他成为Black Winter在新迦太基的主要协调执行者。Mitchell负责线人联络，地方盟友提供各自的资源；合作建立在利益和权限交叉上，而不是所有人都听从Hale。",
+        "医学调查威胁扩大后，他与Caldwell的掩盖利益形成交集。M54以及不同终章路线可以揭露这张网络，却不能把Trey的街头死亡也默认写成他的安排。其个人结局仍可变化。"
+      ],
+      "motivation": "维持地方反情报行动的有效性与可否认空间。",
+      "conflict": "控制他人所需的合作与无法完全支配的利益网络。",
+      "historicalIds": [],
+      "portrait": {
+        "src": "portraits/c30.webp",
+        "alt": "Richard Hale的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C31",
+      "slug": "raymond-mitchell",
+      "factionId": "federal",
+      "featured": true,
+      "tagline": "把背叛变成一项日常联络",
+      "tags": [
+        "特别探员",
+        "线人管理"
+      ],
+      "background": [
+        "Mitchell是O’Connor的直接联系人。他把接触安排、信息交换与压力管理变成看似例行的工作，使跨越私人信任的行为进入制度化流程。",
+        "M52至M53的证据使这种流程重新显露为具体选择与责任。调查可以追问他如何管理线人，但游戏事实不能直接作为历史Roy Mitchell犯罪责任的证明。"
+      ],
+      "motivation": "让线人持续提供可用信息。",
+      "conflict": "办案程序与被卷入者的个人代价。",
+      "historicalIds": [
+        "HP27"
+      ],
+      "portrait": {
+        "src": "portraits/c31.webp",
+        "alt": "Raymond Mitchell的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C32",
+      "slug": "douglas-mercer",
+      "factionId": "federal",
+      "featured": true,
+      "tagline": "国家级冲突中的军事执行者",
+      "tags": [
+        "联邦军事",
+        "R5限定"
+      ],
+      "background": [
+        "Mercer只在最高烈度的终章中直接承担联邦军事干预职责。他进入故事时，城市已经从地方组织危机走向临时政权与国家承认的冲突。",
+        "他与Hargrove存在行动协同，但两者不能默认属于一条未加说明的命令链。干预授权、法律程序与其个人最终命运仍待确定；不是所有路线都有联邦军队进城。"
+      ],
+      "motivation": "执行R5中的联邦军事任务。",
+      "conflict": "军事命令、政治合法性与城市居民的处境。",
+      "historicalIds": [],
+      "portrait": {
+        "src": "portraits/c32.webp",
+        "alt": "General Douglas Mercer的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C33",
+      "slug": "george-whitmore",
+      "factionId": "state",
+      "featured": true,
+      "tagline": "把校门当作政治舞台",
+      "tags": [
+        "种族隔离主义",
+        "州长"
+      ],
+      "background": [
+        "Whitmore以种族隔离主义立场维持政治支持。他在校门前阻拦Vivian，使教育资格成为州权与联邦平权冲突的公开舞台。",
+        "序章中的失败不必意味着政治生涯结束。1968年，他可以在全国性竞选中继续利用恐惧与身份动员；对抗以政治斗争展开，不需要设置一次消灭他的Boss战。"
+      ],
+      "motivation": "维持隔离制度与其政治支持。",
+      "conflict": "平权要求对旧秩序合法性的挑战。",
+      "historicalIds": [
+        "HP28"
+      ],
+      "portrait": {
+        "src": "portraits/c33.webp",
+        "alt": "George Whitmore的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C34",
+      "slug": "james-r-rhodeson",
+      "factionId": "state",
+      "featured": true,
+      "tagline": "以治安定义社会危机",
+      "tags": [
+        "州政府",
+        "强硬政策"
+      ],
+      "background": [
+        "Rhodeson于1967年起担任州长。他把街头自卫、群众运动与自治要求放在州级秩序框架下处理，使州政府成为组织无法绕过的权力中心。",
+        "不同终章中，他可能实施紧急措施、反对联合市政府或参与对自治共同体的施压。具体政治问责与继续执政均非统一必然结局，也不能简单等同James Rhodes或Ronald Reagan的真实履历。"
+      ],
+      "motivation": "维护州政府对城市政治的主导。",
+      "conflict": "治安权力与居民自治之间的冲突。",
+      "historicalIds": [
+        "HP29",
+        "HP30"
+      ],
+      "portrait": {
+        "src": "portraits/c34.webp",
+        "alt": "James R. Rhodeson的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C35",
+      "slug": "charles-r-hargrove",
+      "factionId": "state",
+      "featured": true,
+      "tagline": "让偏见获得武装执行能力",
+      "tags": [
+        "州国民警卫队",
+        "国家暴力"
+      ],
+      "background": [
+        "Hargrove以州武装高级指挥官身份进入大学、Blackwood、校园枪击与终章危机。他把社会运动理解为军事化治安问题；种族偏见与对秩序的狭窄理解共同影响其判断。",
+        "Blackwood的毁坏是本作架空情节，不能用他的人物设定证明1969年发生过相同的真实联邦轰炸。真实事件只提供跨年代意象和结构参照，具体命令与责任属于游戏写作。",
+        "他可以面对调查、卸任或终章冲突，而不是必须在最终战中被消灭。州武装、联邦军队和普通士兵之间的关系需要分别说明；他的立场不代表全体士兵。"
+      ],
+      "motivation": "以武装力量维持其理解的社会秩序。",
+      "conflict": "偏见、军事治安观与公共问责。",
+      "historicalIds": [],
+      "portrait": {
+        "src": "portraits/c35.webp",
+        "alt": "Major General Charles R. Hargrove的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C36",
+      "slug": "thomas-k-brennan",
+      "factionId": "state",
+      "featured": false,
+      "tagline": "巡逻、清场与城市日常",
+      "tags": [
+        "地方警务",
+        "警察局长"
+      ],
+      "background": [
+        "Brennan把地方警察机构带进街头、夜间生活与抗议场景。对居民而言，警务权力不是远处的一份文件，而是一次盘查、一次清场以及公共空间能否继续使用。",
+        "M09、M13与M40提供其主要关联。具体个人履历和最终责任尚待展开，不能把每一名警员都写成接受同一秘密命令的复制品。"
+      ],
+      "motivation": "维持地方警务所定义的秩序。",
+      "conflict": "执法机构与居民使用城市空间的权利。",
+      "historicalIds": [],
+      "portrait": {
+        "src": "portraits/c36.webp",
+        "alt": "Thomas K. Brennan的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C37",
+      "slug": "edward-harrington",
+      "factionId": "state",
+      "featured": true,
+      "tagline": "法庭上不能被省略的事实",
+      "tags": [
+        "检察官",
+        "政治司法"
+      ],
+      "background": [
+        "Harrington善于把刑事追诉组织为公共叙述。他既可能利用政治恐惧扩大打击，也会面对党内确实发生的犯罪；这种混合使Robert与Audrey无法只靠一句所有指控都是阴谋来回应。",
+        "M37与M46分属前后不同的司法危机，不能合并成同一次审判。他的收束可以是调查、职务受损或继续掌权，具体程序细节仍待剧本深化。"
+      ],
+      "motivation": "用司法追诉塑造政治局势。",
+      "conflict": "真实犯罪、程序正义与选择性执法的交织。",
+      "historicalIds": [
+        "HP31"
+      ],
+      "portrait": {
+        "src": "portraits/c37.webp",
+        "alt": "Edward Harrington的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C38",
+      "slug": "victor-langford",
+      "factionId": "state",
+      "featured": false,
+      "tagline": "州级法律立场的组织者",
+      "tags": [
+        "州检察长",
+        "法律权力"
+      ],
+      "background": [
+        "Langford处于州政府与司法机构之间，负责把行政立场翻译为法律主张。与地方检察官不同，他代表的是州级法律议程与机构权限。",
+        "独立任务尚未固定。他适合出现在权力边界与程序争议中，但不能在没有情节证据时自动成为Black Winter核心成员。"
+      ],
+      "motivation": "维护州级法律议程。",
+      "conflict": "法律专业与行政政治压力。",
+      "historicalIds": [],
+      "portrait": {
+        "src": "portraits/c38.webp",
+        "alt": "Victor Langford的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C39",
+      "slug": "harold-mercer",
+      "factionId": "state",
+      "featured": false,
+      "tagline": "司法程序中的裁判位置",
+      "tags": [
+        "州法院",
+        "法官"
+      ],
+      "background": [
+        "Harold Mercer以州法院法官身份代表程序中的裁判位置。证据是否被接纳、被告怎样被听见、权力如何受到约束，都是法庭戏应当面对的问题。",
+        "他与联邦指挥官Douglas Mercer是两个不同人物。具体案件分工与最终命运尚未确定，不能仅凭姓氏相同推断亲属或政治同盟。"
+      ],
+      "motivation": "履行案件中的裁判职责。",
+      "conflict": "司法独立与政治环境的压力。",
+      "historicalIds": [],
+      "portrait": {
+        "src": "portraits/c39.webp",
+        "alt": "Judge Harold Mercer的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C40",
+      "slug": "john-caldwell",
+      "factionId": "medicine",
+      "featured": true,
+      "tagline": "以科学的名义剥夺选择",
+      "tags": [
+        "研究权威",
+        "医学伦理",
+        "调查追责"
+      ],
+      "background": [
+        "Caldwell把研究的连续性与资料价值置于患者知情和治疗权利之上。他习惯用项目语言讨论人，也相信机构资历能使外部质疑显得不够专业。这种权威感比脸谱化的残忍更能解释伤害怎样长期持续。",
+        "Vivian的调查从记录缺口进入制度责任。随着内部举报与独立报道形成合作，Caldwell不能再把问题限制在学术机构内部；他与Hale的掩盖合作，是在调查威胁出现后形成的利益交集。",
+        "本作对他的主要对抗是证词、档案、伦理审查、听证及司法追责。原型涉及John Charles Cutler及其他研究负责人，但塔斯基吉与危地马拉实验必须严格区分：前者是隐瞒病情、阻碍治疗的未治疗研究，不能写成主动感染实验。"
+      ],
+      "motivation": "保住研究项目、机构权威与个人声誉。",
+      "conflict": "科研价值辩护与患者作为人的自主权。",
+      "historicalIds": [
+        "HP32"
+      ],
+      "portrait": {
+        "src": "portraits/c40.webp",
+        "alt": "Dr. John Caldwell的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C41",
+      "slug": "raymond-voss",
+      "factionId": "medicine",
+      "featured": false,
+      "tagline": "早期决定留下的长期后果",
+      "tags": [
+        "早期公共卫生研究",
+        "机构延续"
+      ],
+      "background": [
+        "Voss代表研究项目早期形成的机构逻辑。即使负责人不再亲自执行，每一份旧报告、批准与通信仍会影响后来的人如何为项目辩护。",
+        "M51可以通过档案和证词追问早期责任。具体负责年份与个人处境尚未写定，不能直接把Raymond Vonderlehr的每一个真实行政任期套入。"
+      ],
+      "motivation": "保存早期研究形成的专业权威。",
+      "conflict": "历史责任能否被机构交接掩盖。",
+      "historicalIds": [
+        "HP33"
+      ],
+      "portrait": {
+        "src": "portraits/c41.webp",
+        "alt": "Dr. Raymond Voss的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C42",
+      "slug": "william-bradford",
+      "factionId": "medicine",
+      "featured": false,
+      "tagline": "让项目持续运转的行政层",
+      "tags": [
+        "公共卫生行政",
+        "项目管理"
+      ],
+      "background": [
+        "Bradford处于研究与行政资源之间。项目怎样继续获得支持、报告如何上呈、什么问题被定义为内部事项，体现了伤害不只依赖一位医生的个人选择。",
+        "M51的公开调查可以区分行政职责与临床执行。其具体知情范围与责任仍须依据剧本证据展开，不把复合原型当作已核实的个人罪责。"
+      ],
+      "motivation": "维持项目的行政连续性。",
+      "conflict": "机构利益与公开责任。",
+      "historicalIds": [
+        "HP34"
+      ],
+      "portrait": {
+        "src": "portraits/c42.webp",
+        "alt": "Dr. William Bradford的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C43",
+      "slug": "evelyn-reed",
+      "factionId": "medicine",
+      "featured": false,
+      "tagline": "长期执行者的记忆与责任",
+      "tags": [
+        "项目护理",
+        "日常接触"
+      ],
+      "background": [
+        "Evelyn Reed长期与研究参与者接触。熟悉姓名、按时通知检查和安慰病人，可以形成真实的人际关系，却不能自动使制度中的伤害消失。",
+        "M51应当给她说明自身知情、选择与局限的空间。角色综合执行人员经历，不把她当作所有护士的代表，也不在缺乏证据时替她洗去或确定具体责任。"
+      ],
+      "motivation": "理解自己多年工作的意义。",
+      "conflict": "照料关系与有害制度的共同存在。",
+      "historicalIds": [],
+      "portrait": {
+        "src": "portraits/c43.webp",
+        "alt": "Nurse Evelyn Reed的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C44",
+      "slug": "peter-whitman",
+      "factionId": "medicine",
+      "featured": true,
+      "tagline": "从内部疑问，到公开证据",
+      "tags": [
+        "内部举报",
+        "公共卫生调查"
+      ],
+      "background": [
+        "Peter熟悉机构的语言，也知道一份报告在流程中可能怎样被搁置。他的转变在于不再把提出异议视为已经尽到全部责任，而开始寻找能够使证据被公众听见的途径。",
+        "与Vivian合作时，他提供内部线索，与Jane合作则必须接受独立核查。M51的公开结果来自多方工作，不是单个英雄偶然发现了全部真相。"
+      ],
+      "motivation": "使被机构搁置的问题得到公开回应。",
+      "conflict": "职业归属、个人风险与举报责任。",
+      "historicalIds": [
+        "HP35"
+      ],
+      "portrait": {
+        "src": "portraits/c44.webp",
+        "alt": "Peter Whitman的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C45",
+      "slug": "jane-harlow",
+      "factionId": "medicine",
+      "featured": true,
+      "tagline": "报道不是替任何组织写声明",
+      "tags": [
+        "调查记者",
+        "独立核查"
+      ],
+      "background": [
+        "Jane以独立报道进入医学线。她需要确认材料从哪里来、谁能证明记录的意义，以及患者是否同意自己的经历被公开；一个有利于运动的故事也必须经得起核查。",
+        "她与Vivian、Peter合作，但不成为PLP宣传部门的一部分。M51的报道使医学机构与政治权力都失去独占解释的机会。"
+      ],
+      "motivation": "让经过核实的公共事实进入公众视野。",
+      "conflict": "报道速度、消息保护与事实核验。",
+      "historicalIds": [
+        "HP36"
+      ],
+      "portrait": {
+        "src": "portraits/c45.webp",
+        "alt": "Jane Harlow的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C46",
+      "slug": "samuel-bennett",
+      "factionId": "medicine",
+      "featured": false,
+      "tagline": "学术空间可以提供什么保护",
+      "tags": [
+        "公共卫生教学",
+        "研究支持"
+      ],
+      "background": [
+        "Samuel在大学中提供知识与研究方法，也见证机构怎样决定哪些疑问值得被认真对待。他的教师位置使Vivian能够把直觉转化为可检查的研究路径。",
+        "具体介入调查的程度与个人经历仍待确定。导师可以提供资源，却不代替Vivian作出研究判断，也不把大学整体写成单一立场。"
+      ],
+      "motivation": "支持能够接受质疑的公共卫生研究。",
+      "conflict": "学术资源与机构自我保护。",
+      "historicalIds": [],
+      "portrait": {
+        "src": "portraits/c46.webp",
+        "alt": "Professor Samuel Bennett的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C47",
+      "slug": "helen-morris",
+      "factionId": "medicine",
+      "featured": false,
+      "tagline": "诊所首先对患者负责",
+      "tags": [
+        "社区医疗",
+        "独立医生"
+      ],
+      "background": [
+        "Helen负责社区诊所的医学工作。她与居民组织合作，也坚持诊疗判断、患者隐私和医疗记录不能成为党内管理的附属工具。",
+        "早餐与诊所共同构成生存计划的基础，但医疗独立性必须在资源紧缺和政治压力中被持续维护。具体独立任务与结局尚未固定。"
+      ],
+      "motivation": "让社区居民获得可信赖的医疗。",
+      "conflict": "政治合作与专业独立。",
+      "historicalIds": [],
+      "portrait": {
+        "src": "portraits/c47.webp",
+        "alt": "Dr. Helen Morris的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C48",
+      "slug": "anthony-bellandi-sr",
+      "factionId": "bellandi",
+      "featured": true,
+      "tagline": "一通电话背后的地方政治",
+      "tags": [
+        "前市长",
+        "地方机器"
+      ],
+      "background": [
+        "Anthony Sr.把地方政治理解为长期积累的关系：谁会接电话、谁记得一项帮助、谁能协调看似互不相干的机构。这使他成为Simone早期认识城市权力的重要入口。",
+        "家族可以与社区建设合作，也会维护自己的政治资源。它不是统一反派阵营；Bellandi家族的地下交易与腐败属于虚构，不应转嫁给D’Alesandro家族。"
+      ],
+      "motivation": "维持地方政治网络的延续。",
+      "conflict": "人情协调与公共权力应当接受的监督。",
+      "historicalIds": [
+        "HP37"
+      ],
+      "portrait": {
+        "src": "portraits/c48.webp",
+        "alt": "Anthony Bellandi Sr.的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C49",
+      "slug": "anthony-bellandi-jr",
+      "factionId": "bellandi",
+      "featured": true,
+      "tagline": "继承机器之后怎样治理城市",
+      "tags": [
+        "市长",
+        "市政改革"
+      ],
+      "background": [
+        "Anthony Jr.继承了父辈的人脉，也面对一座要求公共服务和权力改变的城市。他可以希望走出旧式交易，却不能假装自己的治理资源从未由那些关系提供。",
+        "M21中，Simone与他维持有限市政合作。联盟与改革的结果取决于具体路线；他不必对家族每个成员的商业行为拥有完整控制。"
+      ],
+      "motivation": "让市政府在继承的网络中实现治理。",
+      "conflict": "改革意愿与旧有支持结构。",
+      "historicalIds": [
+        "HP38"
+      ],
+      "portrait": {
+        "src": "portraits/c49.webp",
+        "alt": "Anthony Bellandi Jr.的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C50",
+      "slug": "elizabeth-bellandi",
+      "factionId": "bellandi",
+      "featured": true,
+      "tagline": "家族关系中的独立政治工作",
+      "tags": [
+        "地方政党组织",
+        "政治联络"
+      ],
+      "background": [
+        "Elizabeth的工作在正式会议之外持续发生：维持联系、了解不同群体的要求，并判断哪些政治交换仍有余地。家族身份提供入口，却不代表她与所有男性亲属共享同样的利益。",
+        "她与Simone的长期联系可能影响政治和解或E06，但不使特赦成为必然结果。其虚构政商关系、地下网络与Nancy Pelosi的真实经历分开。"
+      ],
+      "motivation": "在地方政治变化中维持协商空间。",
+      "conflict": "家族资源、个人判断与公共责任。",
+      "historicalIds": [
+        "HP39"
+      ],
+      "portrait": {
+        "src": "portraits/c50.webp",
+        "alt": "Elizabeth Bellandi的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C51",
+      "slug": "vincent-bellandi",
+      "factionId": "bellandi",
+      "featured": false,
+      "tagline": "建筑、土地与谁能留下来",
+      "tags": [
+        "地产",
+        "建筑企业"
+      ],
+      "background": [
+        "Vincent从土地、合同与建筑项目理解城市。社区自治和公共住房会改变土地收益，也使他的商业判断直接进入政治冲突。",
+        "他可以代表Bellandi家族中的强硬利益，但不能因此把整个家族都合并为同一反派。具体违法行为和结局需由相应任务确定。"
+      ],
+      "motivation": "保住并扩大地产与建筑利益。",
+      "conflict": "私人投资回报与居民的城市权利。",
+      "historicalIds": [],
+      "portrait": {
+        "src": "portraits/c51.webp",
+        "alt": "Vincent Bellandi的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C52",
+      "slug": "frank-bellandi",
+      "factionId": "bellandi",
+      "featured": false,
+      "tagline": "港口关系中的协调与交换",
+      "tags": [
+        "港口商业",
+        "工会事务"
+      ],
+      "background": [
+        "Frank往来于港口商业与工会关系之间。一次运输安排、一次劳资谈判或一份临时承诺，都可能改变城市组织获得资源的方式。",
+        "他与工人组织的接触不意味着代表所有工会，也不证明每笔交易都是犯罪。后续场景应明确合作对象、条件与代价。"
+      ],
+      "motivation": "维持港口网络中的合作与影响力。",
+      "conflict": "商业协调与劳动者自主利益。",
+      "historicalIds": [],
+      "portrait": {
+        "src": "portraits/c52.webp",
+        "alt": "Frank Bellandi的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C53",
+      "slug": "charles-whitaker",
+      "factionId": "capital",
+      "featured": false,
+      "tagline": "战争订单如何进入一座城市",
+      "tags": [
+        "军工产业",
+        "就业与利润"
+      ],
+      "background": [
+        "Whitaker的企业把战争订单转化为本地岗位、供应链与政治影响。对居民而言，反战不只是远处战场的道德立场，也会触及工资和工厂未来。",
+        "该角色用于呈现军工利益与城市经济的关系。具体责任通过合同与政策展开，不把所有工厂工人都等同为企业的政治同盟。"
+      ],
+      "motivation": "维持战争经济中的企业利益。",
+      "conflict": "工作机会与战争持续之间的关系。",
+      "historicalIds": [],
+      "portrait": {
+        "src": "portraits/c53.webp",
+        "alt": "Charles Whitaker的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    },
+    {
+      "id": "C54",
+      "slug": "arthur-rosenfeld",
+      "factionId": "capital",
+      "featured": false,
+      "tagline": "融资决定哪些城市计划能够发生",
+      "tags": [
+        "银行",
+        "地产投资"
+      ],
+      "background": [
+        "Rosenfeld以贷款、信用与土地投资影响城市变化。他不必直接指挥政治行动，融资条件本身就能决定一项公共计划能否延续。",
+        "共同体与地方政府的经济自主会与资本约束发生摩擦。具体商业行为尚待任务深化；人物设定不得依姓名引申族裔、宗教或金融阴谋刻板印象。"
+      ],
+      "motivation": "维护金融与地产投资的回报及影响。",
+      "conflict": "资本条件与城市公共需要。",
+      "historicalIds": [],
+      "portrait": {
+        "src": "portraits/c54.webp",
+        "alt": "Arthur Rosenfeld的原创生成角色肖像，虚构人物外观概念。",
+        "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
+      }
+    }
+  ]
+}

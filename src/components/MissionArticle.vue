@@ -3,6 +3,7 @@ import { computed } from "vue";
 import { RouterLink } from "vue-router";
 import type { Mission } from "../types/narrative";
 import { archive, typeNames } from "../data/archive";
+import MissionHistoricalPeople from "./MissionHistoricalPeople.vue";
 import EntityLinks from "./EntityLinks.vue";
 import { districtsForMission } from "../data/city";
 const props = withDefaults(
@@ -56,6 +57,7 @@ const places = computed(() => districtsForMission(props.mission.id));
         >
       </dd>
     </dl>
+    <MissionHistoricalPeople :mission="mission" />
     <div class="chapter-links">
       <EntityLinks :ids="mission.characterIds" kind="character" /><EntityLinks
         :ids="mission.historyIds"

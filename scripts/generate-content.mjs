@@ -3,6 +3,7 @@ import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { thirdPartyNotices } from './third-party-notices.mjs';
 import { generateCity } from './generate-city.mjs';
+import { generatePeople } from './generate-people.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const license = await readFile(path.join(root, 'LICENSE'), 'utf8');
@@ -121,4 +122,5 @@ await writeFile(path.join(root, 'public', 'LICENSE.txt'), license);
 await writeFile(path.join(root, 'public', '.nojekyll'), '');
 await writeFile(path.join(root, 'public', 'THIRD_PARTY_NOTICES.txt'), await thirdPartyNotices(root));
 const cityStats = await generateCity(root, data, rightsNotice);
-console.log(JSON.stringify({main:counts[0],branches:counts[1],epilogues:counts[2],storylines:data.storylines.length,characters:data.characters.length,historicalMappings:data.histories.length,...cityStats,status:'validated'}));
+const peopleStats = await generatePeople(root, data, rightsNotice);
+console.log(JSON.stringify({main:counts[0],branches:counts[1],epilogues:counts[2],storylines:data.storylines.length,characters:data.characters.length,historicalMappings:data.histories.length,...cityStats,...peopleStats,status:'validated'}));

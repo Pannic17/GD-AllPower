@@ -1,0 +1,713 @@
+{
+  "people": [
+    {
+      "id": "HP01",
+      "nameZh": "休伊·P.牛顿",
+      "name": "Huey P. Newton",
+      "summary": "1966年与Bobby Seale在奥克兰共同创建黑豹党，历史职务为国防部长。",
+      "boundary": "Trey的最高主席职务、1972年死亡和新迦太基经历属于虚构；Newton实际于1989年遇害。",
+      "sources": [
+        {
+          "title": "美国国家档案馆：Newton",
+          "url": "https://www.archives.gov/research/african-americans/individuals/huey-newton"
+        }
+      ]
+    },
+    {
+      "id": "HP02",
+      "nameZh": "鲍比·西尔",
+      "name": "Bobby Seale",
+      "summary": "黑豹党联合创始人，担任主席；组织创立于1966年的奥克兰。",
+      "boundary": "Robert的两次接管与赴好莱坞编剧是游戏设定，不是Seale的真实归宿。",
+      "sources": [
+        {
+          "title": "美国国家档案馆：黑豹党",
+          "url": "https://www.archives.gov/research/african-americans/black-power/black-panthers"
+        }
+      ]
+    },
+    {
+      "id": "HP03",
+      "nameZh": "弗雷德·汉普顿",
+      "name": "Fred Hampton",
+      "summary": "伊利诺伊州黑豹党领导人，推动免费早餐、社区组织与跨群体合作，1969年12月在芝加哥警方突袭中遇害。",
+      "boundary": "Franklin在架空城市的财政职务及Blackwood经历不等同真实履历。",
+      "sources": [
+        {
+          "title": "美国国家档案馆：Hampton",
+          "url": "https://www.archives.gov/research/african-americans/individuals/fred-hampton"
+        }
+      ]
+    },
+    {
+      "id": "HP04",
+      "nameZh": "埃尔德里奇·克利弗",
+      "name": "Eldridge Cleaver",
+      "summary": "作家、黑豹党领导人物，《Soul on Ice》作者；其政治经历与党内路线冲突有重要联系。",
+      "boundary": "Ed的国防部长职务、地下经济剧情与驱逐过程是综合改编。",
+      "sources": [
+        {
+          "title": "美国国家档案馆：Cleaver",
+          "url": "https://www.archives.gov/research/african-americans/individuals/eldridge-cleaver"
+        }
+      ]
+    },
+    {
+      "id": "HP05",
+      "nameZh": "威廉·奥尼尔",
+      "name": "William O’Neal",
+      "summary": "被FBI用于渗透伊利诺伊州黑豹党的线人，其活动与Fred Hampton遭突袭的历史密切相关。",
+      "boundary": "O’Connor与Simone的街头友谊、M52揭露时点及候选结局属于游戏。",
+      "sources": [
+        {
+          "title": "美国国家档案馆：Hampton与线人背景",
+          "url": "https://www.archives.gov/research/african-americans/individuals/fred-hampton"
+        }
+      ]
+    },
+    {
+      "id": "HP06",
+      "nameZh": "戴维·希利亚德",
+      "name": "David Hilliard",
+      "summary": "黑豹党早期领导成员，曾担任参谋长，参与组织的日常运作。",
+      "boundary": "Daniel的具体人生与终章职务履行仍依游戏文本，不自动继承原型经历。",
+      "sources": [
+        {
+          "title": "人物资料：David Hilliard（百科索引）",
+          "url": "https://en.wikipedia.org/wiki/David_Hilliard"
+        }
+      ]
+    },
+    {
+      "id": "HP07",
+      "nameZh": "凯瑟琳·克利弗",
+      "name": "Kathleen Cleaver",
+      "summary": "黑豹党活动家，参与组织传播与公共工作；后成为法律学者，其档案由埃默里大学收藏。",
+      "boundary": "Katherine的游戏职务和人际关系独立于真实人物的婚姻与生平。",
+      "sources": [
+        {
+          "title": "埃默里大学：个人档案介绍",
+          "url": "https://news.emory.edu/stories/2020/08/emory-acquires-papers-black-panther-party-activist-kathleen-cleaver"
+        }
+      ]
+    },
+    {
+      "id": "HP08",
+      "nameZh": "埃里卡·哈金斯",
+      "name": "Ericka Huggins",
+      "summary": "黑豹党组织者与教育工作者，参与社区建设；美国国会图书馆保存其民权口述史。",
+      "boundary": "Evelyn的教育部长职务与尚未写定的结局不直接等同历史。",
+      "sources": [
+        {
+          "title": "美国国会图书馆：口述史",
+          "url": "https://www.loc.gov/item/2016655435/"
+        }
+      ]
+    },
+    {
+      "id": "HP09",
+      "nameZh": "伊莱恩·布朗",
+      "name": "Elaine Brown",
+      "summary": "黑豹党领导人，1974年起在Newton离美期间领导该党，也从事文化与政治工作。",
+      "boundary": "Eleanor的文化事务职务不改变本作既定的五阶段领导权顺序。",
+      "sources": [
+        {
+          "title": "美国国家档案馆：Brown",
+          "url": "https://rediscovering-black-history.blogs.archives.gov/2016/09/27/elaine-brown-leader-and-activist/"
+        }
+      ]
+    },
+    {
+      "id": "HP10",
+      "nameZh": "班奇·卡特",
+      "name": "Bunchy Carter",
+      "summary": "黑豹党南加州组织的重要领导成员，其经历涉及街头组织向政治活动的转变。",
+      "boundary": "Bernard的西区分部与个人命运为虚构，未直接复制历史死亡事件。",
+      "sources": [
+        {
+          "title": "人物资料：Bunchy Carter（百科索引）",
+          "url": "https://en.wikipedia.org/wiki/Bunchy_Carter"
+        }
+      ]
+    },
+    {
+      "id": "HP11",
+      "nameZh": "鲍比·赫顿",
+      "name": "Bobby Hutton",
+      "summary": "黑豹党早期青年成员与首任财务负责人，1968年在与警方冲突后身亡。",
+      "boundary": "Billy的独立任务与结局尚未固定，原型死亡不自动成为游戏定案。",
+      "sources": [
+        {
+          "title": "人物资料：Bobby Hutton（百科索引）",
+          "url": "https://en.wikipedia.org/wiki/Bobby_Hutton"
+        }
+      ]
+    },
+    {
+      "id": "HP12",
+      "nameZh": "安吉拉·戴维斯",
+      "name": "Angela Davis",
+      "summary": "学者与政治活动家，长期讨论种族、阶级、性别和监禁制度；曾任加州大学圣克鲁兹分校教授。",
+      "boundary": "Audrey是独立政治盟友，其案件细节与游戏组织归属单独书写。",
+      "sources": [
+        {
+          "title": "加州大学圣克鲁兹分校：学术简介",
+          "url": "https://directory.ucsc.edu/cd_detail?guid=G000122719"
+        }
+      ]
+    },
+    {
+      "id": "HP13",
+      "nameZh": "薇薇安·马龙",
+      "name": "Vivian Malone",
+      "summary": "1963年与James Hood进入阿拉巴马大学就读，成为该校废除种族隔离历史的重要人物。",
+      "boundary": "Vivian Carter仅在入学意象上部分致敬；医学调查、家庭关系为原创。",
+      "sources": [
+        {
+          "title": "阿拉巴马大学：废除隔离历史",
+          "url": "https://www.ua.edu/about/history/desegregation/"
+        }
+      ]
+    },
+    {
+      "id": "HP14",
+      "nameZh": "马尔科姆·X",
+      "name": "Malcolm X",
+      "summary": "黑人政治思想家与运动领袖，其民族主义、自决与解放思想影响了1960年代的政治讨论，1965年遇刺。",
+      "boundary": "Marcus K是虚构思想家，具体演讲与新迦太基人物关系不是历史原文。",
+      "sources": [
+        {
+          "title": "斯坦福大学King研究所：Malcolm X",
+          "url": "https://kinginstitute.stanford.edu/malcolm-x"
+        }
+      ]
+    },
+    {
+      "id": "HP15",
+      "nameZh": "马丁·路德·金",
+      "name": "Martin Luther King Jr.",
+      "summary": "牧师、民权运动领袖，倡导非暴力直接行动；1968年支持孟菲斯环卫工人罢工期间遇刺。",
+      "boundary": "Michael Kingwood的架空城市场景与后续角色反应属于剧情创作。",
+      "sources": [
+        {
+          "title": "斯坦福大学King研究所：孟菲斯环卫工人罢工",
+          "url": "https://kinginstitute.stanford.edu/memphis-sanitation-workers-strike"
+        }
+      ]
+    },
+    {
+      "id": "HP16",
+      "nameZh": "斯托克利·卡迈克尔",
+      "name": "Stokely Carmichael / Kwame Ture",
+      "summary": "学生非暴力协调委员会领导人，因推动Black Power主张而具有重要影响，后来改名Kwame Ture。",
+      "boundary": "Sterling的具体组织转向和结局仍未固定。",
+      "sources": [
+        {
+          "title": "斯坦福大学King研究所：Carmichael",
+          "url": "https://kinginstitute.stanford.edu/carmichael-stokely"
+        }
+      ]
+    },
+    {
+      "id": "HP17",
+      "nameZh": "詹姆斯·鲍德温",
+      "name": "James Baldwin",
+      "summary": "美国作家与公共知识分子，以小说和散文探讨种族、身份、亲密关系及美国社会。",
+      "boundary": "James Beaumont的作品、对白和城市经历为原创，不引用原型长篇文本。",
+      "sources": [
+        {
+          "title": "美国国会图书馆：Baldwin",
+          "url": "https://www.loc.gov/item/n79076619/james-baldwin/"
+        }
+      ]
+    },
+    {
+      "id": "HP18",
+      "nameZh": "玛莎·P.约翰逊",
+      "name": "Marsha P. Johnson",
+      "summary": "纽约性少数解放与街头互助活动家，与Sylvia Rivera共同参与STAR及互助住房工作。",
+      "boundary": "不把有争议的石墙起始细节或“第一块砖”说法写成确定事实。",
+      "sources": [
+        {
+          "title": "纽约州公共历史：Johnson与Rivera",
+          "url": "https://empirestateplaza.ny.gov/node/3961"
+        }
+      ]
+    },
+    {
+      "id": "HP19",
+      "nameZh": "西尔维娅·里维拉",
+      "name": "Sylvia Rivera",
+      "summary": "性少数解放与街头互助组织者，与Marsha P. Johnson共同参与STAR，为边缘青年争取生存空间。",
+      "boundary": "Sofia的个人经历属于虚构；STAR互助与石墙的具体细节应分别核对。",
+      "sources": [
+        {
+          "title": "纽约州公共历史：Johnson与Rivera",
+          "url": "https://empirestateplaza.ny.gov/node/3961"
+        }
+      ]
+    },
+    {
+      "id": "HP20",
+      "nameZh": "何塞·希门尼斯",
+      "name": "José “Cha Cha” Jiménez",
+      "summary": "Young Lords领导人，推动波多黎各裔社区政治组织与城市社区诉求。",
+      "boundary": "José Mendoza的组织、任务与联盟谈判为虚构，不等同真实个人全部活动。",
+      "sources": [
+        {
+          "title": "德保罗大学：Young Lords报纸档案",
+          "url": "https://digicol.lib.depaul.edu/digital/collection/younglords"
+        }
+      ]
+    },
+    {
+      "id": "HP21",
+      "nameZh": "威廉·费斯珀曼",
+      "name": "William “Preacherman” Fesperman",
+      "summary": "Young Patriots Organization的组织者及field secretary，参与白人工人社区政治工作。",
+      "boundary": "Walter Freeman是综合改编角色；联盟中的具体对白与行动不是历史记录。",
+      "sources": [
+        {
+          "title": "Fesperman作者资料与本人文章",
+          "url": "https://viewpointmag.com/author/william-preacherman-fesperman/"
+        }
+      ]
+    },
+    {
+      "id": "HP22",
+      "nameZh": "约翰·F.肯尼迪",
+      "name": "John F. Kennedy",
+      "summary": "美国第35任总统，任期1961—1963年，1963年遇刺；联邦介入大学废除隔离构成序章背景。",
+      "boundary": "Jonathan F. Kessler为虚构总统，不是本作反派。",
+      "sources": [
+        {
+          "title": "美国国会图书馆：总统任期索引",
+          "url": "https://guides.loc.gov/presidents-portraits/chronological"
+        }
+      ]
+    },
+    {
+      "id": "HP23",
+      "nameZh": "林登·B.约翰逊",
+      "name": "Lyndon B. Johnson",
+      "summary": "美国第36任总统，任期1963—1969年；其政府的民权改革与越战升级构成同时期背景。",
+      "boundary": "Lawrence B. Jefferson的具体剧情责任不能由真实职务直接推定。",
+      "sources": [
+        {
+          "title": "美国国会图书馆：总统任期索引",
+          "url": "https://guides.loc.gov/presidents-portraits/chronological"
+        },
+        {
+          "title": "LBJ总统图书馆：传记",
+          "url": "https://lbjlibrary.org/life-and-legacy/the-man-himself/biography"
+        }
+      ]
+    },
+    {
+      "id": "HP24",
+      "nameZh": "理查德·尼克松",
+      "name": "Richard Nixon",
+      "summary": "美国第37任总统，1968年胜选，1969—1974年在任。其总统任期与本作后半段的真实时代背景重叠。",
+      "boundary": "Noland对架空Black Winter的知情及R5军事干预不是对Nixon真实行为的陈述。",
+      "sources": [
+        {
+          "title": "美国国会图书馆：总统任期索引",
+          "url": "https://guides.loc.gov/presidents-portraits/chronological"
+        }
+      ]
+    },
+    {
+      "id": "HP25",
+      "nameZh": "罗伯特·F.肯尼迪",
+      "name": "Robert F. Kennedy",
+      "summary": "曾任美国司法部长，后任纽约州参议员，1968年参加总统竞选期间遇刺。",
+      "boundary": "Robert F. Kessler与Robert Shaw是不同的虚构人物。",
+      "sources": [
+        {
+          "title": "美国司法部：历史司法部长传记",
+          "url": "https://www.justice.gov/ag/bio/kennedy-robert-francis"
+        }
+      ]
+    },
+    {
+      "id": "HP26",
+      "nameZh": "J.埃德加·胡佛",
+      "name": "J. Edgar Hoover",
+      "summary": "自1924年起领导联邦调查机构，1972年去世；其任内的联邦反情报活动是本作制度参照之一。",
+      "boundary": "Harwood的游戏命运不自动等同Hoover的真实死亡与全部机构责任。",
+      "sources": [
+        {
+          "title": "FBI：历任局长Hoover",
+          "url": "https://www.fbi.gov/history/directors/j-edgar-hoover"
+        }
+      ]
+    },
+    {
+      "id": "HP27",
+      "nameZh": "罗伊·米切尔",
+      "name": "Roy Mitchell",
+      "summary": "FBI芝加哥办事处探员，曾是线人William O’Neal的联络与管理人员。",
+      "boundary": "Raymond Mitchell的具体指令、责任与结局属于游戏，需要独立情节证据。",
+      "sources": [
+        {
+          "title": "伊利诺伊州历史保护档案：黑豹党专题",
+          "url": "https://dnrhistoric.illinois.gov/content/dam/soi/en/web/dnrhistoric/documents/Update_Illinois%20Chapter%20of%20the%20Black%20Panther%20Party%20MPD%20reduced.pdf"
+        }
+      ]
+    },
+    {
+      "id": "HP28",
+      "nameZh": "乔治·华莱士",
+      "name": "George Wallace",
+      "summary": "阿拉巴马州州长、种族隔离主义政治人物，1963年曾试图阻拦黑人学生在阿拉巴马大学注册。",
+      "boundary": "本作把事件移置至虚构哥伦比亚州，Whitmore的后续政治剧情是综合改编。",
+      "sources": [
+        {
+          "title": "阿拉巴马大学：废除隔离历史",
+          "url": "https://www.ua.edu/about/history/desegregation/"
+        }
+      ]
+    },
+    {
+      "id": "HP29",
+      "nameZh": "詹姆斯·罗兹",
+      "name": "James A. Rhodes",
+      "summary": "俄亥俄州州长；1970年肯特大学危机中州政府与国民警卫队的角色是历史研究主题。",
+      "boundary": "Rhodeson还融合其他政治人物特征，不代表真实Rhodes参与Blackwood架空事件。",
+      "sources": [
+        {
+          "title": "肯特大学：1970年5月4日档案",
+          "url": "https://www.library.kent.edu/special-collections-and-archives/kent-state-shootings-may-4-collection"
+        }
+      ]
+    },
+    {
+      "id": "HP30",
+      "nameZh": "罗纳德·里根",
+      "name": "Ronald Reagan",
+      "summary": "曾任加州州长与美国总统；其加州州长时期的治安政治属于Rhodeson的部分综合参照。",
+      "boundary": "这里只讨论1960年代的参照，不将后来的总统任期移到游戏时代。",
+      "sources": [
+        {
+          "title": "人物资料：Ronald Reagan（百科索引）",
+          "url": "https://en.wikipedia.org/wiki/Ronald_Reagan"
+        }
+      ]
+    },
+    {
+      "id": "HP31",
+      "nameZh": "爱德华·汉拉汉",
+      "name": "Edward Hanrahan",
+      "summary": "伊利诺伊州库克县检察官，与1969年Fred Hampton遇害后的司法争议相关。",
+      "boundary": "Harrington是综合虚构检察官；游戏中的新案件和责任不能转归历史人物。",
+      "sources": [
+        {
+          "title": "人物资料：Edward Hanrahan（百科索引）",
+          "url": "https://en.wikipedia.org/wiki/Edward_Hanrahan"
+        }
+      ]
+    },
+    {
+      "id": "HP32",
+      "nameZh": "约翰·查尔斯·卡特勒",
+      "name": "John Charles Cutler",
+      "summary": "美国公共卫生医生，参与危地马拉性病接种实验，也与塔斯基吉研究有关。相关档案已公开。",
+      "boundary": "危地马拉的主动感染与塔斯基吉隐瞒病情、阻碍治疗的研究不同；Caldwell为综合反派。",
+      "sources": [
+        {
+          "title": "美国国家档案馆：Cutler档案公开",
+          "url": "https://www.archives.gov/press/press-releases/2011-170"
+        }
+      ]
+    },
+    {
+      "id": "HP33",
+      "nameZh": "雷蒙德·冯德莱尔",
+      "name": "Raymond A. Vonderlehr",
+      "summary": "参与塔斯基吉研究的早期公共卫生研究者，CDC时间线列有其相关研究文献。",
+      "boundary": "Voss的任职时段与个人责任须由游戏文本具体确定。",
+      "sources": [
+        {
+          "title": "CDC：研究时间线与参考文献",
+          "url": "https://www.cdc.gov/tuskegee/about/timeline.html"
+        }
+      ]
+    },
+    {
+      "id": "HP34",
+      "nameZh": "威廉·布朗",
+      "name": "William Brown",
+      "summary": "塔斯基吉研究相关公共卫生行政材料中的部门负责人；内部文件记录了对研究状态的讨论。",
+      "boundary": "Bradford是综合虚构行政角色；部门文件不等于全部个人责任已经得到裁定。",
+      "sources": [
+        {
+          "title": "美国国家医学图书馆：研究内部材料",
+          "url": "https://digirepo.nlm.nih.gov/ext/mm/2934097RX75/PDF/2934097RX75.pdf"
+        }
+      ]
+    },
+    {
+      "id": "HP35",
+      "nameZh": "彼得·巴克斯顿",
+      "name": "Peter Buxtun",
+      "summary": "公共卫生系统内部举报人，对塔斯基吉研究提出异议，其线索推动了1972年的公开揭露。",
+      "boundary": "Peter Whitman与Vivian的具体协作及新迦太基事件属于虚构。",
+      "sources": [
+        {
+          "title": "CDC博物馆：研究与举报背景",
+          "url": "https://www.cdc.gov/museum/online/story-of-cdc/tuskegee/index.html"
+        }
+      ]
+    },
+    {
+      "id": "HP36",
+      "nameZh": "珍·海勒",
+      "name": "Jean Heller",
+      "summary": "美联社调查记者，1972年报道塔斯基吉研究，使该事件受到广泛公众关注。",
+      "boundary": "Jane Harlow的调查场景和地方政治关系为原创，不等同真实报道全过程。",
+      "sources": [
+        {
+          "title": "美国国会记录：1972年转载报道",
+          "url": "https://www.congress.gov/92/crecb/1972/08/01/GPO-CRECB-1972-pt20-5-2.pdf"
+        }
+      ]
+    },
+    {
+      "id": "HP37",
+      "nameZh": "托马斯·达历山德罗二世",
+      "name": "Thomas D’Alesandro Jr.",
+      "summary": "曾任巴尔的摩市长与美国众议员，其地方政治活动的档案由巴尔的摩大学收藏。",
+      "boundary": "Bellandi的腐败、地下交易与犯罪网络完全属于虚构，不指控真实家族。",
+      "sources": [
+        {
+          "title": "巴尔的摩大学：D’Alesandro档案",
+          "url": "https://archivesspace.ubalt.edu/repositories/2/resources/34"
+        }
+      ]
+    },
+    {
+      "id": "HP38",
+      "nameZh": "托马斯·达历山德罗三世",
+      "name": "Thomas D’Alesandro III",
+      "summary": "律师与地方政治人物，1967—1971年担任巴尔的摩市长。",
+      "boundary": "Anthony Jr.的新迦太基治理、家族利益与地下关系为虚构。",
+      "sources": [
+        {
+          "title": "马里兰历史与文化中心：人物档案",
+          "url": "https://mdhistory.libraryhost.com/agents/people/3948"
+        }
+      ]
+    },
+    {
+      "id": "HP39",
+      "nameZh": "南希·佩洛西",
+      "name": "Nancy Pelosi",
+      "summary": "美国政治人物，出生于巴尔的摩的D’Alesandro家族，后在加州发展政治生涯并担任众议院议长。",
+      "boundary": "Elizabeth的1960年代地方活动、政商网络和E06关系属于虚构，不能当作真实Pelosi经历。",
+      "sources": [
+        {
+          "title": "美国众议院：历史与个人简介",
+          "url": "https://pelosi.house.gov/biography"
+        }
+      ]
+    },
+    {
+      "id": "HP40",
+      "nameZh": "亚历克斯·拉克利",
+      "name": "Alex Rackley",
+      "summary": "黑豹党成员，1969年因被怀疑为线人而遭当地党员杀害；案件引发纽黑文审判与政治争议。",
+      "boundary": "真实党内犯罪与后来针对不同被告的司法结论必须区分；M36的具体虚构人物与责任不能简单替代历史。",
+      "sources": [
+        {
+          "title": "耶鲁大学：纽黑文审判时间线",
+          "url": "https://aap68.yale.edu/sites/default/files/new_haven_black_panther_trials_and_may_day_at_yale.pdf"
+        }
+      ]
+    },
+    {
+      "id": "HP41",
+      "nameZh": "沃尔特·W.沃特斯",
+      "name": "Walter W. Waters",
+      "summary": "1932年Bonus Army的重要组织者，带领一战退伍军人赴华盛顿争取提前支付补偿金。",
+      "boundary": "本作把1932年运动与1971年越战老兵活动融合于1972年，不把Waters写成游戏时代人物。",
+      "sources": [
+        {
+          "title": "美国国家公园管理局：1932 Bonus Army",
+          "url": "https://www.nps.gov/articles/the-1932-bonus-army.htm"
+        }
+      ]
+    },
+    {
+      "id": "HP42",
+      "nameZh": "约翰·克里",
+      "name": "John Kerry",
+      "summary": "越战退伍军人与反战活动参与者，1971年4月22日代表Vietnam Veterans Against the War在参议院作证。",
+      "boundary": "用于理解越战老兵运动背景；Leon并非Kerry传记改名，1932与1971年的运动也不是同一事件。",
+      "sources": [
+        {
+          "title": "美国国会记录：1971年作证文本",
+          "url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1971-pt10/pdf/GPO-CRECB-1971-pt10-5-3.pdf"
+        }
+      ]
+    }
+  ],
+  "eventPeople": {
+    "H03": [
+      "HP32",
+      "HP33",
+      "HP34",
+      "HP35",
+      "HP36"
+    ],
+    "H04": [
+      "HP37",
+      "HP38",
+      "HP39"
+    ],
+    "H05": [
+      "HP26",
+      "HP05",
+      "HP27"
+    ],
+    "H06": [
+      "HP28",
+      "HP22",
+      "HP13"
+    ],
+    "H07": [
+      "HP22"
+    ],
+    "H08": [
+      "HP14"
+    ],
+    "H09": [
+      "HP23",
+      "HP24"
+    ],
+    "H11": [
+      "HP01",
+      "HP02"
+    ],
+    "H12": [
+      "HP01",
+      "HP02"
+    ],
+    "H13": [
+      "HP01",
+      "HP02"
+    ],
+    "H14": [
+      "HP02",
+      "HP30"
+    ],
+    "H15": [
+      "HP01"
+    ],
+    "H16": [
+      "HP38"
+    ],
+    "H17": [
+      "HP15"
+    ],
+    "H18": [
+      "HP15"
+    ],
+    "H19": [
+      "HP25"
+    ],
+    "H20": [
+      "HP24",
+      "HP28"
+    ],
+    "H21": [
+      "HP01",
+      "HP02",
+      "HP03"
+    ],
+    "H22": [
+      "HP03",
+      "HP20",
+      "HP21"
+    ],
+    "H23": [
+      "HP03",
+      "HP05",
+      "HP27",
+      "HP31"
+    ],
+    "H24": [
+      "HP05",
+      "HP27",
+      "HP03"
+    ],
+    "H26": [
+      "HP02",
+      "HP08",
+      "HP40"
+    ],
+    "H27": [
+      "HP18",
+      "HP19"
+    ],
+    "H28": [
+      "HP01"
+    ],
+    "H29": [
+      "HP29"
+    ],
+    "H30": [
+      "HP12"
+    ],
+    "H31": [
+      "HP18",
+      "HP19"
+    ],
+    "H32": [
+      "HP01"
+    ],
+    "H33": [
+      "HP01"
+    ],
+    "H34": [
+      "HP01",
+      "HP04"
+    ],
+    "H35": [
+      "HP01"
+    ],
+    "H36": [
+      "HP26"
+    ],
+    "H38": [
+      "HP35",
+      "HP36"
+    ],
+    "H39": [
+      "HP02",
+      "HP09"
+    ],
+    "H40": [
+      "HP02"
+    ],
+    "H43": [
+      "HP01"
+    ],
+    "H25": [
+      "HP40"
+    ],
+    "H02": [
+      "HP41"
+    ],
+    "H37": [
+      "HP42"
+    ]
+  },
+  "eventLinks": {
+    "H10": [
+      {
+        "title": "GLBT历史学会：重建康普顿咖啡馆骚乱的档案",
+        "url": "https://www.glbthistory.org/newsletter-blog-2020/08-feature"
+      }
+    ]
+  }
+}

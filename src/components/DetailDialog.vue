@@ -10,6 +10,8 @@ import {
   typeNames,
 } from "../data/archive";
 import { useDetail } from "../composables/useDetail";
+import CharacterPortrait from "./CharacterPortrait.vue";
+import { characterPath } from "../data/people";
 import MissionArticle from "./MissionArticle.vue";
 import EntityLinks from "./EntityLinks.vue";
 const { selected, close, open } = useDetail();
@@ -33,19 +35,6 @@ const relations = computed(() =>
   archive.relationships.filter(
     (r) => r.from === person.value?.id || r.to === person.value?.id,
   ),
-);
-const nodes = computed(() =>
-  relations.value.slice(0, 8).map((relation, i, all) => {
-    const angle = (i * Math.PI * 2) / all.length - Math.PI / 2;
-    const id = relation.from === person.value?.id ? relation.to : relation.from;
-    return {
-      ...relation,
-      id,
-      name: characterById(id)?.name,
-      x: 320 + Math.cos(angle) * 225,
-      y: 190 + Math.sin(angle) * 140,
-    };
-  }),
 );
 watch(
   selected,
@@ -95,6 +84,16 @@ function backdrop(event: MouseEvent) {
         {{ person.id }} / 虚构人物 / {{ person.faction }}
       </div>
       <h2 id="detail-title">{{ person.name }}</h2>
+      <div class="character-quick-links">
+        <RouterLink class="linked" :to="characterPath(person.id)"
+          >阅读完整人物档案 ↗</RouterLink
+        ><RouterLink
+          class="linked"
+          :to="{ path: '/relationships', query: { person: person.id } }"
+          >人物关系 {{ relations.length }} ↗</RouterLink
+        >
+      </div>
+      <CharacterPortrait class="character-quick-portrait" :id="person.id" />
       <dl class="facts">
         <dt>游戏职务</dt>
         <dd>{{ person.role }}</dd>
@@ -105,50 +104,6 @@ function backdrop(event: MouseEvent) {
       <div class="note">
         该人物为虚构或综合改编；游戏职务、行为与责任不等于历史原型的真实经历。
       </div>
-      <svg
-        v-if="nodes.length"
-        class="relation-svg"
-        viewBox="0 0 640 380"
-        role="img"
-        :aria-label="`${person.name}的人物关系图`"
-      >
-        <g v-for="node in nodes" :key="node.id">
-          <line x1="320" y1="190" :x2="node.x" :y2="node.y" />
-          <text
-            class="edge-label"
-            :x="(320 + node.x) / 2"
-            :y="(190 + node.y) / 2 - 8"
-            text-anchor="middle"
-          >
-            {{ node.label }}
-          </text>
-          <g
-            role="button"
-            tabindex="0"
-            :aria-label="`查看${node.name}`"
-            @click="open('character', node.id)"
-            @keydown.enter="open('character', node.id)"
-            @keydown.space.prevent="open('character', node.id)"
-          >
-            <circle :cx="node.x" :cy="node.y" r="26" />
-            <text :x="node.x" :y="node.y + 43" text-anchor="middle">
-              {{ node.name }}
-            </text>
-          </g>
-        </g>
-        <circle class="center" cx="320" cy="190" r="37" />
-        <text x="320" y="244" text-anchor="middle">{{ person.name }}</text>
-      </svg>
-      <ul class="relation-list">
-        <li v-for="relation in relations" :key="relation.id">
-          <EntityLinks
-            :ids="[relation.from === person.id ? relation.to : relation.from]"
-            kind="character"
-          />
-          · {{ relation.label }}
-          <p>{{ relation.note }}</p>
-        </li>
-      </ul>
       <h3>关联任务</h3>
       <EntityLinks :ids="person.missionIds" kind="mission" />
     </template>

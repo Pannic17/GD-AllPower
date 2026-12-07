@@ -68,6 +68,12 @@ GitHub Pages没有应用路由回退规则，因此采用Hash路由：
 
 ## 介绍页视觉与概念画廊
 
-`content/city.json`中的`art`记录图片路径、替代文本、年代及说明；各地区的`accent`定义点缀色。`PlaceHero.vue`提供大幅首屏，`ConceptImage.vue`提供可放大的明信片图片，`ConceptLightbox.vue`与`useConceptGallery.ts`管理九张图的键盘切换与关闭。路由切换会关闭画廊，缩略图片使用延迟加载。`styles/places.css`仅作用于城市与地区介绍，不改变任务档案和地图的阅读样式。
+`content/city.json`中的`art`记录图片路径、替代文本、年代及说明；各地区的`accent`保留为历史设计数据，页面目前使用统一暗红强调色。`PlaceHero.vue`提供大幅首屏，`ConceptImage.vue`提供可放大的明信片图片，`ConceptLightbox.vue`与`useConceptGallery.ts`管理九张图的键盘切换与关闭。路由切换会关闭画廊，缩略图片使用延迟加载。`styles/places.css`管理城市、地区与地图的图像叙事布局；全站颜色由`styles/theme.css`统一。
 
 构建器验证图片路径、唯一ID和PNG文件签名，并在城市图志中列出九张图的元数据。提示词见`docs/CONCEPT_ART_PROMPTS.md`；素材位于`public/concepts/`，必须随Pages发布。维护新图片时同步修改替代文本与概念场景年代，避免将图片氛围当作任务发生日期或人物造型定案。
+
+## 人物模块
+
+`src/data/people.ts`访问独立虚构档案与真实人物资料，不把历史职务混入角色事实。`CharacterView.vue`复用54个合法slug，路由守卫拒绝未知人物。`RelationshipsView.vue`以网址保存筛选，全部关系使用`person=all`，避免与默认中心C05混淆。`MissionHistoricalPeople.vue`按角色与历史事件分别解释参照关系。
+
+`generate-people.mjs`验证54份档案、唯一slug、完整WebP和历史引用，再生成人物图志。新增网页肖像需同步`content/people.json`与`public/portraits/`；全部底图来自内置image_gen。`prepare-portraits.mjs`只做网页格式优化及本地原图归档，背景创作使用图像生成编辑工具。网页卡片不随派系改变底色。

@@ -12,3 +12,5 @@ public/THIRD_PARTY_NOTICES.txt
 .env.*
 !.env.example
 public/ALL_POWER_City_Atlas.md
+/art/portraits/
+/public/ALL_POWER_People_Atlas.md
