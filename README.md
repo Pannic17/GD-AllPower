@@ -4,7 +4,9 @@
 
 - 60个主线任务、21个终章分支、8个尾声候选。
 - 54名虚构人物、26条人物关系、43条历史事件映射。
-- 任务关键词搜索、篇章/人物/历史事件筛选、详情联动、人物关系图、领导权更迭、五路线对照、全文阅读与Markdown下载。
+- 序章、七幕、尾声各有独立HTML页面；第七幕为可缩放、可选路线、可点任务的分支图。
+- 89个任务均有完整剧情、对白与收束，新增约4.4万字；保留关键词搜索、人物关系、历史映射、领导权更迭、全文阅读与Markdown下载。
+- 新增“按故事线阅读”：7条人物／主题线及5条终章路线各有独立页面，提供阶段时间线、连续全文、剧情走向视图和交汇任务跳转。
 - 中文界面，响应式布局，键盘操作、减少动态效果和打印样式。
 
 ## 打开
@@ -26,12 +28,21 @@ python -m http.server 5081 --bind 127.0.0.1 --directory dist
 | `ALL_POWER_Narrative_Bible_V5.md` | 完整人物职务、剧情、60主线、21分支、8尾声及历史索引 |
 | `story-data.json` | 可维护的结构化内容数据，页面组件不硬编码剧情 |
 | `dist/index.html` | 交互网页入口 |
+| `dist/storylines.html` | 按故事线阅读目录 |
+| `dist/storyline-*.html` | 7条人物与主题线的独立页面 |
+| `dist/route-r1.html`—`dist/route-r5.html` | 5条终章路线的独立页面，包含共用前情、专属分支、M60及尾声候选 |
+| `content/storylines.json` | 每条线的阶段、顺序、人物、衔接说明及最终去向 |
+| `docs/storylines/*.md` | 自动生成的故事线与路线阅读文档 |
+| `dist/storylines.js` | 故事线阅读视图与交汇导航 |
 | `dist/app.js` | 导航、检索、筛选、关系图与详情逻辑 |
 | `dist/styles.css` | 档案视觉、手机布局与打印样式 |
-| `build.mjs` | 校验索引并生成网页数据与单文件网页 |
+| `content/narrative-expansion.json` | 89个任务的逐项剧情扩写，包含连续叙事、对白、收束 |
+| `docs/chapters/*.md` | 自动生成的9篇独立章节文档 |
+| `dist/prologue.html`、`dist/act-1.html`—`dist/act-7.html`、`dist/epilogue.html` | 真实独立篇章页面，可直接打开或收藏 |
+| `build.mjs` | 校验索引与剧情完整性，生成分幕页面、章节文档、完整文档附录及单文件网页 |
 | `.openai/hosting.json` | Sites项目标识与静态目录 |
 
-修改剧情时同步维护Markdown与结构化数据，然后运行：
+原版设定与索引维护于 `story-data.json`，逐任务扩写维护于 `content/narrative-expansion.json`。完整剧情附录与 `docs/chapters` 为自动生成内容，修改扩写后运行：
 
 ```powershell
 node build.mjs
@@ -48,3 +59,27 @@ Simone为非裔美国跨性别女性，所有路线存活，不直接继承Trey�
 21个终章分支分属五条互斥路线，并非单次全部经历。8个尾声是候选记录；法律处境与社会身份可组合。未编造分支数值门槛，未补定凶手或总统知情程度。
 
 本项目于2026-12-07依据用户提供的最终V5.0及补齐内容整理。新增B01—B21稳定索引、分支中文译名、关系和直接任务关联用于查阅，不替代尚未确定的剧本细节。
+
+## 本次扩写依据
+
+参考用户给出的共享V1.0叙事方式，以及已读取的V4.0与V5.0内容。新增连续场景和对白是本次创作草案，并非对V1.0—V4.0全部原文的逐字恢复。旧版Elijah、Marcus X、1971年终章及Simone可能死亡等内容不覆盖最新V5.0。
+
+网页保留本地离线用法，并按用户于2026-12-07的要求配置 GitHub Pages。
+
+## 按故事线阅读
+
+从 `dist/storylines.html` 打开七条人物／主题线：Simone与四位领导人、Vivian与Caldwell、Franklin与O’Connor、Robert与Harrington、Leon与Hargrove、Simone与Bellandi家族、Trey与Hale。每条线按阶段串联原有完整任务，通过同一任务下方的交汇链接可切到其他线的对应位置。
+
+五条终章路线各自从M55—M59的共用前情开始，接本路线专属分支，汇入M60与尾声。人物线允许交叉，终章五路线互斥；候选尾声按条件选择或组合。单文件网页也包含这些阅读视图。
+
+修改阅读编排请维护 `content/storylines.json`，修改任务正文仍维护 `content/narrative-expansion.json`，然后运行 `node build.mjs`。生成文档不需要手动重复修改。
+
+## GitHub Pages
+
+远端仓库：https://github.com/Pannic17/GD-AllPower
+
+发布入口（Pages启用并完成首次部署后生效）：https://pannic17.github.io/GD-AllPower/
+
+推送到 main 后，GitHub Actions 自动执行 node build.mjs，校验剧情数据并发布 dist 目录。也可以在 Actions 中手动运行 Deploy All Power to GitHub Pages。仓库的 Pages 发布源应选择 GitHub Actions。
+
+网页路径采用相对地址，支持项目子路径；源码、内容文件与构建工具不作为网站根目录发布。
