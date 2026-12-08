@@ -37,26 +37,20 @@ async function open(path: string) {
 }
 
 describe("archive navigation and content", () => {
-  it("shows both civic flags with accessible artwork, downloads and reference context", async () => {
-    const { app, router } = await open("/city");
-    const jump =
-      app.findAll(".place-hero a").find((a) => a.text() === "市旗与州旗") ??
-      app.findAll("a").find((a) => a.text() === "市旗与州旗")!;
-    await jump.trigger("click");
-    await flushPromises();
-    expect(router.currentRoute.value.hash).toBe("#civic-symbols");
+  it("uses civic flags as illustrations without design or download controls", async () => {
+    const { app } = await open("/city#civic-symbols");
     const section = app.find("#civic-symbols");
-    expect(section.findAll(".civic-flag")).toHaveLength(2);
-    expect(section.findAll("a[download]")).toHaveLength(4);
+    expect(section.findAll("figure")).toHaveLength(2);
+    expect(section.findAll("a,button,details")).toHaveLength(0);
     for (const flag of city.symbols.flags) {
-      const image = section.find('img[alt="' + flag.alt + '"]');
-      expect(image.attributes("src")).toContain(flag.src);
-      expect(section.text()).toContain(flag.name);
       expect(
-        section.find('a[download="' + flag.id + '.png"]').attributes("href"),
-      ).toContain(flag.png);
+        section.find('img[alt="' + flag.name + '"]').attributes("src"),
+      ).toContain(flag.src);
+      expect(section.text()).toContain(flag.name);
+      expect(section.text()).not.toContain(flag.description);
     }
-    expect(section.text()).toContain("2024");
+    expect(section.text()).not.toContain("下载");
+    expect(section.text()).not.toContain("设计参考");
     expect(app.find("#city-life").exists()).toBe(true);
   });
   it("keeps illustrated settings separate from city content and redirects the former merged anchor", async () => {

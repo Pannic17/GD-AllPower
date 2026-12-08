@@ -19,10 +19,6 @@ import ConceptImage from "../components/ConceptImage.vue";
         >走进八个地区 ↗</RouterLink
       ><RouterLink to="/map" class="place-button subtle"
         >展开城市地图</RouterLink
-      ><RouterLink
-        :to="{ path: '/city', hash: '#civic-symbols' }"
-        class="place-button subtle"
-        >市旗与州旗</RouterLink
       ></PlaceHero
     >
     <div class="place-inner">

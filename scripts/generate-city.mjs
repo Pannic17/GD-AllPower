@@ -142,49 +142,13 @@ export async function generateCity(root, narrative, rightsNotice) {
   let md = `# ALL POWER · 新迦太基城市与地区图志\n\n${rightsNotice}> ${city.boundary}\n\n## 城市介绍\n\n${city.introduction.join("\n\n")}\n\n`;
   for (const item of city.foundations)
     md += `### ${item.title}\n\n${item.text}\n\n`;
-  md +=
-    "## " +
-    city.symbols.title +
-    "\n\n" +
-    city.symbols.intro +
-    "\n\n" +
-    city.symbols.note +
-    "\n\n";
+  md += "## 市旗与州旗\n\n";
   for (const flag of flags) {
     const url = "https://pannic17.github.io/GD-AllPower/";
     md +=
-      "### " +
-      flag.name +
-      " / " +
-      flag.english +
-      "\n\n" +
-      "![" +
-      flag.alt +
-      "](" +
-      url +
-      flag.src +
-      ")\n\n" +
-      flag.description +
-      "\n\n比例：" +
-      flag.ratio +
-      "（高:宽）。\n\n" +
-      flag.meanings.map((m) => "- **" + m.title + "**：" + m.text).join("\n") +
-      "\n\n" +
-      flag.usage +
-      "\n\n" +
-      "[下载 SVG](" +
-      url +
-      flag.src +
-      ") · [下载高清 PNG](" +
-      url +
-      flag.png +
-      ")\n\n" +
-      "设计参考：\n\n" +
-      flag.references
-        .map((r) => "- [" + r.label + "](" + r.url + ")：" + r.note)
-        .join("\n") +
-      "\n\n";
+      "![" + flag.name + "](" + url + flag.src + ")\n\n" + flag.name + "\n\n";
   }
+
   md +=
     "## 城市的年代\n\n" +
     city.eras
