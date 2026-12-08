@@ -306,7 +306,8 @@ describe("rainbow coalition introduction", () => {
     const interlocutors = people.find('[data-category="interlocutors"]');
     expect(interlocutors.findAll(".coalition-person")).toHaveLength(1);
     expect(interlocutors.text()).toContain("Clarence 'Clay' Redmond");
-    expect(interlocutors.text()).toContain("Bellandi政治机器的黑人社区联络人");
+    expect(interlocutors.text()).toContain("独立的黑人建制派网络");
+    expect(interlocutors.text()).toContain("不隶属于家族");
   });
 
   it("keeps reconstruction, founding, and Franklin's death in order and resolves epilogue mission links", async () => {

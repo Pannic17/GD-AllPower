@@ -43,7 +43,7 @@ const directoryIds = (app: VueWrapper) =>
     .map((card) => card.attributes("data-institution"));
 
 describe("other powers directory and independent dossiers", () => {
-  it("offers nine concise illustrated destinations without embedding the full dossiers or the former jump row", async () => {
+  it("offers concise illustrated destinations without embedding the full dossiers or the former jump row", async () => {
     const { app } = await open("/factions");
     expect(directoryIds(app)).toEqual(
       factionAtlas.entries.map((entry) => entry.id),
@@ -65,7 +65,7 @@ describe("other powers directory and independent dossiers", () => {
       covers.add(cover!);
       expect(card.attributes("href")).toBe(factionPath(entry.id));
     }
-    expect(covers.size).toBe(9);
+    expect(covers.size).toBe(factionAtlas.entries.length);
     expect(app.find("main a[download]").attributes("href")).toContain(
       "ALL_POWER_Factions_Atlas.md",
     );
@@ -75,6 +75,55 @@ describe("other powers directory and independent dossiers", () => {
         .slice(6, 8)
         .map((link) => link.text()),
     ).toEqual(["C1党派介绍", "C2其他势力"]);
+  });
+
+  it("presents the Black establishment as an independent network with reciprocal political cooperation rather than Bellandi membership", async () => {
+    const family = factionAtlas.entries.find(
+      (entry) => entry.id === "bellandi",
+    )!;
+    const establishment = factionAtlas.entries.find(
+      (entry) => entry.id === "black-establishment",
+    )!;
+    expect(establishment.name).toBe("黑人建制派网络");
+    expect(family.characterIds).not.toContain("C59");
+    expect(establishment.characterIds).toContain("C59");
+    expect(establishment.characterIds).not.toContain("C48");
+    const { app, router } = await open("/factions/bellandi");
+    expect(
+      app.find(`.faction-people a[href="${characterPath("C59")}"]`).exists(),
+    ).toBe(false);
+    expect(app.find(".faction-political-network").exists()).toBe(false);
+    const partnership = app.find(
+      '.faction-connections a[href="/factions/black-establishment"]',
+    );
+    expect(partnership.exists()).toBe(true);
+    expect(partnership.text()).toContain("合作");
+    await partnership.trigger("click");
+    await flushPromises();
+    expect(router.currentRoute.value.path).toBe(
+      "/factions/black-establishment",
+    );
+    expect(app.find("main h1").text()).toBe(establishment.name);
+    expect(app.find(".faction-overview").text()).toContain("独立");
+    expect(
+      app
+        .findAll(".faction-people a.faction-person")
+        .map((link) => link.attributes("href")),
+    ).toEqual(establishment.characterIds.map(characterPath));
+    expect(
+      app.find('.faction-connections a[href="/factions/bellandi"]').exists(),
+    ).toBe(true);
+    expect(
+      app
+        .find('.faction-quick-navigation [aria-current="page"]')
+        .attributes("href"),
+    ).toBe("/factions/black-establishment");
+    for (const art of establishment.artworks)
+      expect(
+        app
+          .findAll(".faction-postcard img")
+          .some((image) => image.attributes("src")?.includes(art.src)),
+      ).toBe(true);
   });
 
   it("keeps content-wide search and type filters when entering a dossier and returning to the directory", async () => {
@@ -129,7 +178,7 @@ describe("other powers directory and independent dossiers", () => {
     expect(directoryIds(app)).toEqual([]);
     await app.find("main button.reset").trigger("click");
     await flushPromises();
-    expect(directoryIds(app)).toHaveLength(9);
+    expect(directoryIds(app)).toHaveLength(factionAtlas.entries.length);
     await app.find('input[aria-label="搜索势力"]').setValue("HOLC");
     await flushPromises();
     expect(directoryIds(app)).toEqual(["capital"]);
@@ -201,7 +250,7 @@ describe("other powers directory and independent dossiers", () => {
     expect(app.find(".person-background").text()).toContain("M54");
   });
 
-  it("preserves the nine unified dossiers and their sourced comparisons while keeping subordinate reference records out of the page presentation", async () => {
+  it("preserves the unified dossiers and their sourced comparisons while keeping subordinate reference records out of the page presentation", async () => {
     const { app, router } = await open("/factions/bellandi");
     let dossierCount = 0;
     let historyCount = 0;
@@ -244,9 +293,7 @@ describe("other powers directory and independent dossiers", () => {
         expect(card.text()).not.toContain("undefined");
       }
       const postcards = app.findAll(".faction-postcard[data-scroll-scene]");
-      expect(postcards).toHaveLength(
-        entry.artworks.length + (entry.politicalNetwork?.artworks.length || 0),
-      );
+      expect(postcards).toHaveLength(entry.artworks.length);
       for (const postcard of postcards) {
         expect(postcard.find("img").exists()).toBe(true);
         expect(postcard.find("button").attributes("aria-label")).toContain(
@@ -272,9 +319,6 @@ describe("other powers directory and independent dossiers", () => {
             topic.realWorld,
             topic.adaptation,
           ]),
-          ...(item.politicalNetwork
-            ? [item.politicalNetwork.intro, ...item.politicalNetwork.paragraphs]
-            : []),
         ];
         for (const paragraph of paragraphs)
           expect(dossier.text()).toContain(paragraph);
@@ -313,7 +357,13 @@ describe("other powers directory and independent dossiers", () => {
         0,
       ),
     );
-    expect(artworks.size).toBe(20);
+    expect(artworks.size).toBe(
+      new Set(
+        factionAtlas.entries.flatMap((entry) =>
+          entry.artworks.map((art) => art.src),
+        ),
+      ).size,
+    );
     const stateReferences = factionAtlas.entries.find(
       (entry) => entry.id === "state",
     )!.institutions!;
@@ -329,7 +379,6 @@ describe("other powers directory and independent dossiers", () => {
     }
     const retainedArtworks = factionAtlas.entries.flatMap((entry) => [
       ...entry.artworks,
-      ...(entry.politicalNetwork?.artworks || []),
       ...(entry.institutions || []).flatMap(
         (institution) => institution.artworks,
       ),
@@ -559,7 +608,7 @@ describe("other powers directory and independent dossiers", () => {
     expect(router.currentRoute.value.name).toBe("not-found");
   });
 
-  it("provides an active nine-item submenu and sequential dossier navigation without promoting subordinate police", async () => {
+  it("provides an active data-driven submenu and sequential dossier navigation without promoting subordinate police", async () => {
     const { app, router } = await open("/factions/medicine?kind=knowledge");
     const submenu = app.find(".faction-quick-navigation");
     expect(submenu.attributes()).toHaveProperty("open");
@@ -607,10 +656,12 @@ describe("other powers directory and independent dossiers", () => {
         .find('.faction-quick-navigation [aria-current="page"]')
         .attributes("href"),
     ).toBe("/factions/ncpd");
-    await router.push("/factions/bellandi");
+    await router.push(factionPath(factionAtlas.entries[0]!.id));
     await flushPromises();
     expect(app.find(".faction-detail-previous").exists()).toBe(false);
-    await router.push("/factions/community");
+    await router.push(
+      factionPath(factionAtlas.entries[factionAtlas.entries.length - 1]!.id),
+    );
     await flushPromises();
     expect(app.find(".faction-detail-next").exists()).toBe(false);
   });

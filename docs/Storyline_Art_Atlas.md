@@ -168,11 +168,11 @@
 
 ### 先认识能接电话的人
 
-![先认识能接电话的人：Simone先进入Clarence的社区服务网络，再逐步看见背后的Bellandi机器。](https://pannic17.github.io/GD-AllPower/storylines/bellandi/first-phone-call.webp)
+![先认识能接电话的人：Simone先进入Clarence的独立社区服务网络，再逐步认识他与Bellandi家族的合作关系。](https://pannic17.github.io/GD-AllPower/storylines/bellandi/first-phone-call.webp)
 
 1965—1967 / 虚构故事线氛围 / 原创场景概念
 
-Simone先进入Clarence的社区服务网络，再逐步看见背后的Bellandi机器。
+Simone先进入Clarence的独立社区服务网络，再逐步认识他与Bellandi家族的合作关系。
 
 阅读阶段：先认识能接电话的人；关联任务：M04。
 

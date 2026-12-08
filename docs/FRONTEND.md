@@ -122,9 +122,9 @@ content/city.json的symbols保存两面旗的图、寓意、配色和现实参�
 
 人物目录使用people.directoryGroups分组及筛选，directoryGroupFor兼容机构旧查询并返回合并后的目录类别。人物factionId继续作为机构归属供势力关联与关系筛选使用；人物图志与网页使用相同目录分组。
 
-Redmond人物与任务扩写来源为story-data.json、content/people.json及content/narrative-expansion.json；HP43与真实来源存于historical-people.json。人物归Bellandi，势力条目的politicalNetwork内嵌两张图并纳入同一画廊。现为59名游戏人物、43名历史人物、11个顶层其他势力、24张势力图；主线及分支数量保持。
+Redmond人物与任务扩写来源为story-data.json、content/people.json及content/narrative-expansion.json；HP43与真实来源存于historical-people.json。C59归black-establishment，与bellandi独立；两者在directoryGroups的local-politics下统一展示为地方政治势力。其他势力中的黑人建制派为独立条目，迁移原两图和相关资料，不再使用politicalNetwork嵌套结构。现为59名游戏人物、43名历史人物、10个顶层其他势力、24张势力图；主线及分支数量保持。
 
-州政府条目的institutions保存州警与县警的完整历史资料记录，供检索、旧链接及场景图归档使用，不再递归展示。FactionDossier统一只呈现一套势力正文；警务简述合入州政府structure，anchorIds保留两机构的旧faction/history锚点。势力图志同样只生成九组主档案；网页使用20张图，24张原始势力图及其画廊元数据继续保留。
+州政府条目的institutions保存州警与县警的完整历史资料记录，供检索、旧链接及场景图归档使用，不再递归展示。FactionDossier统一只呈现一套势力正文；警务简述合入州政府structure，anchorIds保留两机构的旧faction/history锚点。势力图志同样只生成十组主档案；网页使用20张图，24张原始势力图及其画廊元数据继续保留。
 
 CitySymbols仅渲染旗帜图片与名称，无旗帜链接、下载或设计说明。civic-symbols锚点保留以兼容旧链接；城市图志同样不输出旗帜设计说明和下载链接。
 
@@ -138,9 +138,9 @@ content/chapter-art.json保存9组章节图，类型与读取位于types/chapter
 
 ## 2026-12-08：其他势力目录与详情路由
 
-/factions为简洁封面目录，q与kind查询继续搜索完整资料并恢复筛选；/factions/:id使用九个顶层稳定ID读取完整FactionDossier。factionPageEntry解析顶层归属，factionPath统一生成详情及附属机构锚点，topFactionById负责顶层路由校验。侧栏C2的势力快捷入口仅列九项，详情页自动展开，当前项高亮；未知ID进入404。
+/factions为简洁封面目录，q与kind查询继续搜索完整资料并恢复筛选；/factions/:id使用数据中的顶层稳定ID读取完整FactionDossier。factionPageEntry解析顶层归属，factionPath统一生成详情及附属机构锚点，topFactionById负责顶层路由校验。侧栏C2的势力快捷入口按数据列出十项，详情页自动展开，当前项高亮；未知ID进入404。
 
-旧/factions#faction-id与#history-id链接保留查询并跳到所属详情；state-police、county-police直达归入state页面的警务简述。跨势力联系改为详情直达。FactionDossier的pageHeading将根标题提升为h1，每个详情页只呈现一组势力介绍。目录可下载与九组网页正文一致的Factions_Atlas。
+旧/factions#faction-id与#history-id链接保留查询并跳到所属详情；state-police、county-police直达归入state页面的警务简述。跨势力联系改为详情直达。FactionDossier的pageHeading将根标题提升为h1，每个详情页只呈现一组势力介绍。目录可下载与十组网页正文一致的Factions_Atlas。
 
 ### 彩虹联盟关系图
 
@@ -155,3 +155,10 @@ FactionPeople.vue位于每个FactionDossier根标题之后、内部职责及配�
 FactionDossier以useScrollScenes绑定本页root，.faction-postcard[data-scroll-scene]用于图文，.faction-note用于说明卡。只对图片按钮施加转正、缩放和平移，图注与正文不倾斜。root.motion-enabled控制自动动效，不提供暂停开关；系统减弱动态效果和无API时呈现静态全文。路由切换通过详情root的key重建观察范围，复用既有清理逻辑与ConceptLightbox。
 
 FactionHistory根据sections.length展示，生成器允许任意条数和空列表，有内容时继续校验原型、人物、任务和来源。医学合并主题以空行保留分段，网页用pre-line阅读；大学混合事件拆分，历史主题数由数据决定。
+
+
+### 独立黑人建制派与地方政治势力
+
+/factions/black-establishment使用普通FactionDossier，与/factions/bellandi并列，双方通过connections表达合作。原两张black-network图片沿用历史路径和ID以兼容画廊，生成器只对这两项迁移路径作精确许可，不把路径当作当代归属。每组仍为两图，总量24张、网页20张；生成器按记录验证唯一性和数量关系，不再锁定九组上限。
+
+人物展示组local-politics包含两个独立factionIds，当前黑人建制派具名人物仅C59。后续可在同一数据结构新增角色，不用把网络当作Clarence个人或Bellandi的下属。旧人物分组和底层分组锚点由CharactersView保留别名，原查询参数映射继续有效。

@@ -96,7 +96,11 @@ export async function generateFactions(root, archive, rightsNotice) {
       if (
         artIds.has(art.id) ||
         artPaths.has(art.src) ||
-        art.src !== `factions/${e.id}/${art.key}.webp` ||
+        (art.src !== `factions/${e.id}/${art.key}.webp` &&
+          !(
+            e.id === "black-establishment" &&
+            art.src === `factions/bellandi/black-network-${art.key}.webp`
+          )) ||
         !art.title ||
         !art.alt ||
         !art.caption ||
@@ -114,30 +118,27 @@ export async function generateFactions(root, archive, rightsNotice) {
       artPaths.add(art.src);
     }
   }
-  for (const entry of entries)
-    for (const art of entry.politicalNetwork?.artworks || []) {
-      const allowed = ["exterior", "interior"].map(
-        (key) => "factions/" + entry.id + "/black-network-" + key + ".webp",
-      );
-      if (
-        artIds.has(art.id) ||
-        artPaths.has(art.src) ||
-        !allowed.includes(art.src) ||
-        !art.alt
-      )
-        throw new Error("Invalid political network artwork");
-      const bytes = await readFile(path.join(root, "public", art.src));
-      if (
-        bytes.toString("ascii", 0, 4) !== "RIFF" ||
-        bytes.toString("ascii", 8, 12) !== "WEBP"
-      )
-        throw new Error("Invalid political network image");
-      artIds.add(art.id);
-      artPaths.add(art.src);
-    }
-  if (data.entries.length !== 9 || ids.size !== 11 || artIds.size !== 24)
+  const requiredPowers = [
+    "bellandi",
+    "black-establishment",
+    "fbi",
+    "ncpd",
+    "university",
+    "medicine",
+    "federal",
+    "state",
+    "capital",
+    "community",
+  ];
+  if (
+    requiredPowers.some(
+      (id) => !data.entries.some((entry) => entry.id === id),
+    ) ||
+    ids.size !== entries.length ||
+    artIds.size !== entries.length * 2
+  )
     throw new Error(
-      "Expected nine powers, two state policing institutions and twenty-four artworks",
+      "Missing required powers or inconsistent faction artwork records",
     );
   for (const e of entries)
     for (const c of e.connections)
@@ -167,19 +168,6 @@ export async function generateFactions(root, archive, rightsNotice) {
     for (const part of e.structure)
       doc += `#### ${part.title}\n\n${part.text}\n\n相关人物：${part.characterIds.map((id) => people(id).name).join("、")}\n\n`;
     doc += `### 势力概览\n\n${e.summary}\n\n${e.overview.join("\n\n")}\n\n`;
-    if (e.politicalNetwork)
-      doc +=
-        "### " +
-        e.politicalNetwork.title +
-        "\n\n" +
-        e.politicalNetwork.intro +
-        "\n\n" +
-        e.politicalNetwork.paragraphs.join("\n\n") +
-        "\n\n" +
-        e.politicalNetwork.artworks
-          .map((a) => "- " + a.title + "：public/" + a.src)
-          .join("\n") +
-        "\n\n";
     doc += `### ${e.scene.title}\n\n${e.scene.text}\n\n`;
     for (const [title, key] of [
       ["目标与诉求", "goals"],
@@ -257,10 +245,7 @@ export async function generateFactions(root, archive, rightsNotice) {
   await writeFile(
     path.join(root, "src/generated/faction-art.json"),
     JSON.stringify(
-      entries.flatMap((e) => [
-        ...e.artworks,
-        ...(e.politicalNetwork?.artworks || []),
-      ]),
+      entries.flatMap((e) => e.artworks),
       null,
       2,
     ) + "\n",

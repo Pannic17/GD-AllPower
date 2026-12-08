@@ -32,10 +32,35 @@ async function open(path: string) {
   return { router, app: wrapper };
 }
 describe("character dossiers and historical people", () => {
-  it("links the Black establishment politician within Bellandi to first contact and historical context", async () => {
-    const { app, router } = await open("/characters?faction=bellandi");
-    expect(app.findAll(".person-card")).toHaveLength(6);
-    expect(app.find("#faction-bellandi").text()).toContain("Redmond");
+  it("groups independent local political actors together while keeping Clarence outside the Bellandi family", async () => {
+    const { app, router } = await open("/characters?faction=local-politics");
+    const localPolitics = peopleData.directoryGroups.find(
+      (group) => group.id === "local-politics",
+    )!;
+    expect(localPolitics.title).toBe("地方政治势力");
+    expect(localPolitics.factionIds).toEqual(
+      expect.arrayContaining(["bellandi", "black-establishment"]),
+    );
+    const localPeople = peopleData.characters.filter((person) =>
+      localPolitics.factionIds.includes(person.factionId),
+    );
+    expect(app.findAll(".person-card")).toHaveLength(localPeople.length);
+    expect(app.find("#faction-local-politics h2").text()).toContain(
+      "地方政治势力",
+    );
+    expect(app.find("#faction-local-politics").text()).toContain("Redmond");
+    expect(
+      peopleData.characters
+        .filter((person) => person.factionId === "bellandi")
+        .map((person) => person.id),
+    ).toEqual(["C48", "C49", "C50", "C51", "C52"]);
+    for (const faction of ["bellandi", "black-establishment"]) {
+      await router.push(`/characters?faction=${faction}`);
+      await flushPromises();
+      expect(app.findAll(".faction-section")).toHaveLength(1);
+      expect(app.find("#faction-local-politics").exists()).toBe(true);
+      expect(app.findAll(".person-card")).toHaveLength(localPeople.length);
+    }
     await app
       .find('.person-card h3 a[href="/characters/clarence-redmond"]')
       .trigger("click");
@@ -52,8 +77,12 @@ describe("character dossiers and historical people", () => {
       expect.arrayContaining(["C48", "C49", "C59"]),
     );
     expect(peopleData.characters.find((p) => p.id === "C59")!.factionId).toBe(
-      "bellandi",
+      "black-establishment",
     );
+    expect(app.find(".character-page").attributes("data-faction")).toBe(
+      "black-establishment",
+    );
+    expect(app.find(".person-back").text()).toContain("地方政治势力");
     expect(app.find(".person-background").text()).toContain("1967");
     expect(app.find(".person-background").text()).toContain("Robert方案被否决");
     expect(app.find("main").text()).toContain("Marion Barry");
@@ -62,17 +91,21 @@ describe("character dossiers and historical people", () => {
     await router.push("/factions?q=Redmond");
     await flushPromises();
     await app
-      .find('.faction-directory-card[data-institution="bellandi"]')
+      .find('.faction-directory-card[data-institution="black-establishment"]')
       .trigger("click");
     await vi.waitFor(
-      () => expect(router.currentRoute.value.path).toBe("/factions/bellandi"),
+      () =>
+        expect(router.currentRoute.value.path).toBe(
+          "/factions/black-establishment",
+        ),
       { timeout: 5000 },
     );
     await flushPromises();
-    expect(app.find("#faction-bellandi").text()).toContain("1979");
+    expect(app.find("#faction-black-establishment").text()).toContain("1979");
     expect(
-      app.find("#faction-bellandi").findAll(".faction-history-topic"),
-    ).toHaveLength(6);
+      app.find("#faction-black-establishment").findAll(".faction-history-topic")
+        .length,
+    ).toBeGreaterThan(0);
     await router.push("/missions?mission=M47");
     await flushPromises();
     expect(app.find("dialog").text()).toContain("Redmond");

@@ -47,7 +47,7 @@ describe("protagonist presentation and institution ordering", () => {
       "party",
       "family",
       "movements",
-      "bellandi",
+      "local-politics",
       "law-enforcement",
       "state",
       "federal",

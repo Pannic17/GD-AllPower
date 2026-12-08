@@ -126,6 +126,13 @@ const groups = computed(() =>
     class="faction-section"
     :data-faction="group.id"
   >
+    <span
+      v-for="id in group.factionIds.filter((id) => id !== group.id)"
+      :id="`faction-${id}`"
+      :key="id"
+      class="directory-faction-anchor"
+      aria-hidden="true"
+    ></span>
     <header>
       <p class="eyebrow">{{ group.english }}</p>
       <h2>
@@ -174,3 +181,14 @@ const groups = computed(() =>
     没有符合条件的人物。<button class="reset" @click="reset">清除筛选</button>
   </div>
 </template>
+
+<style scoped>
+.faction-section {
+  position: relative;
+}
+.directory-faction-anchor {
+  position: absolute;
+  top: 0;
+  scroll-margin-top: 24px;
+}
+</style>

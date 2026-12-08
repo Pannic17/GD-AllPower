@@ -1126,9 +1126,9 @@
       "id": "C59",
       "name": "Clarence 'Clay' Redmond",
       "prototype": "Marion Barry的民权运动、青年就业组织与地方选举政治经历；原创综合改编",
-      "role": "Bellandi政治机器的黑人社区联络人，1967年起任市议员",
-      "description": "Simone最初接触Bellandi势力的引路人，从黑人社区组织者成为市议员。他以就业、学校和选民服务连接黑人居民与家族机器，保有自己的支持基础，也承担政治交换和公共问责的代价。",
-      "faction": "Bellandi地方政治机器中的黑人建制派",
+      "role": "黑人建制派社区领袖、BCPC负责人，1967年起任市议员",
+      "description": "独立黑人建制派网络的主要组织者，从社区服务进入市议会。Simone先与他建立联系，再经其引介接触Bellandi家族；他与家族保持密切政治合作，以自身选民基础争取就业、学校和公共服务，并承担政治交换和公共问责的代价。",
+      "faction": "黑人建制派网络",
       "fiction": "fictional_character",
       "missionIds": [
         "M04",
@@ -1218,7 +1218,7 @@
       "id": "M04",
       "titleEn": "The Family Business",
       "title": "家族生意",
-      "summary": "Simone首先通过黑人社区联络人Clarence接触Bellandi政治机器，处理商业与街头纠纷，逐渐认识合法生意、选民服务和家族权力的联系。",
+      "summary": "Simone先接触Clarence的独立黑人社区服务网络，通过其与Bellandi家族的合作渠道处理商业与街头纠纷，逐渐认识选民服务、合法生意和地方政治之间的联系。",
       "historicalNote": "D'Alesandro家族、地方政治机器",
       "type": "main",
       "actId": "I",
@@ -3975,7 +3975,7 @@
       "to": "C05",
       "label": "居民服务与政治交换",
       "type": "political",
-      "note": "M04中Clarence是Simone进入Bellandi机器的第一位联系人。后续社区服务与政治交换使两人既合作，也不断追问谁能决定资源的条件。"
+      "note": "M04中Clarence以独立社区组织者身份与Simone建立联系，M21再引介她接触Bellandi家族。后续社区服务与政治交换使两人既合作，也不断追问谁能决定资源的条件。"
     },
     {
       "id": "L49",
@@ -3989,9 +3989,9 @@
       "id": "L50",
       "from": "C59",
       "to": "C49",
-      "label": "家族机器内部的合作与议价",
+      "label": "独立网络之间的政治合作与议价",
       "type": "political",
-      "note": "Clarence是Bellandi机器中的黑人社区支点，与市长协调选票、学校和就业资源；他不是血亲，也保留独立社会支持与问责压力。"
+      "note": "Clarence依靠BCPC及其黑人社区支持基础，与Bellandi家族和市长协调选票、学校及就业资源。双方保持密切政治合作，但组织各自独立、没有隶属关系，也分别承担公共问责。"
     },
     {
       "id": "L51",

@@ -99,32 +99,6 @@ const categoryName = (id: string) =>
         <p v-for="text in entry.overview" :key="text">{{ text }}</p>
       </div>
     </div>
-    <section v-if="entry.politicalNetwork" class="faction-political-network">
-      <div class="faction-section-label">
-        <p class="eyebrow">THE FIRST POINT OF CONTACT</p>
-        <h3>{{ entry.politicalNetwork.title }}</h3>
-        <p>{{ entry.politicalNetwork.intro }}</p>
-      </div>
-      <div
-        v-for="(art, index) in entry.politicalNetwork.artworks"
-        :key="art.id"
-        class="faction-network-spread faction-postcard"
-        :class="{ reverse: index % 2, 'scene-reverse': index % 2 }"
-        data-scroll-scene
-      >
-        <div class="faction-postcard-media">
-          <ConceptImage :art="art" />
-        </div>
-        <div class="faction-postcard-copy">
-          <h4>{{ art.title }}</h4>
-          <p>{{ entry.politicalNetwork.paragraphs[index] }}</p>
-          <RouterLink :to="characterPath('C59')" class="place-text-link"
-            >阅读Clarence的人物档案 ↗</RouterLink
-          >
-        </div>
-      </div>
-      <p>{{ entry.politicalNetwork.paragraphs[2] }}</p>
-    </section>
     <div
       class="faction-art-spread faction-postcard scene-reverse"
       data-scroll-scene
