@@ -1,0 +1,29 @@
+[
+  {
+    "id": "coalition-hall",
+    "key": "hall",
+    "title": "从不同街区走到同一张桌前",
+    "alt": "1969年新迦太基的虚构联盟协商场景：不同社区的匿名居民在社区会堂共同讨论。",
+    "caption": "1969游戏氛围 / 跨社区协商，匿名人物不对应固定角色",
+    "year": "1969游戏氛围",
+    "src": "coalition/coalition-hall.webp"
+  },
+  {
+    "id": "coalition-mutual-aid",
+    "key": "aid",
+    "title": "合作发生在每一天的生活里",
+    "alt": "不同社区的匿名志愿者在共享厨房和街区互助中共同运送食品。",
+    "caption": "1969—1970游戏氛围 / 独立组织之间的互助合作",
+    "year": "1969—1970游戏氛围",
+    "src": "coalition/mutual-aid.webp"
+  },
+  {
+    "id": "coalition-delegates",
+    "key": "delegates",
+    "title": "共同决定，也保留各自的声音",
+    "alt": "1972年的虚构跨组织代表协商：工人、学生、老兵和社区居民围桌讨论共同生活。",
+    "caption": "1972游戏氛围 / 代表协商，不补定正式机构编制",
+    "year": "1972游戏氛围",
+    "src": "coalition/delegates.webp"
+  }
+]

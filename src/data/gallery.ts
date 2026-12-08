@@ -4,7 +4,9 @@ import { simone } from "./simone";
 import factionArt from "../generated/faction-art.json";
 import { chapterConceptGallery } from "./chapter-art";
 import { storylineConceptGallery } from "./storyline-art";
+import coalitionArt from "../../content/rainbow-art.json";
 export const conceptGallery = [
+  ...coalitionArt,
   ...cityGallery,
   ...party.artworks,
   ...simone.artworks,

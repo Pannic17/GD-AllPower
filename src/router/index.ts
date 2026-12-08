@@ -53,6 +53,11 @@ export const routes: RouteRecordRaw[] = [
     meta: { title: "其他势力" },
   },
   {
+    path: "/rainbow-coalition",
+    component: () => import("../views/RainbowCoalitionView.vue"),
+    meta: { title: "彩虹联盟" },
+  },
+  {
     path: "/chapters",
     component: () => import("../views/ChaptersView.vue"),
     meta: { title: "逐幕剧情" },

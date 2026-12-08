@@ -34,6 +34,7 @@ export const navigationGroups: NavigationGroup[] = [
     items: [
       { id: "C1", label: "党派介绍", path: "/parties" },
       { id: "C2", label: "其他势力", path: "/factions" },
+      { id: "C3", label: "彩虹联盟", path: "/rainbow-coalition" },
     ],
   },
   {

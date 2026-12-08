@@ -129,3 +129,9 @@ Redmond人物与任务扩写来源为story-data.json、content/people.json及con
 CitySymbols仅渲染旗帜图片与名称，无旗帜链接、下载或设计说明。civic-symbols锚点保留以兼容旧链接；城市图志同样不输出旗帜设计说明和下载链接。
 
 content/chapter-art.json保存9组章节图，类型与读取位于types/chapter-art.ts、data/chapter-art.ts。ChapterConcepts复用ConceptImage和全局画廊；第七幕普通区只读共同前奏，BranchGraph内的路线图区随当前任务／选择筛选。逐幕目录使用本组首图；generate-chapter-art.mjs校验资产、章节与任务／路线映射，并生成图集。
+
+## 2026-12-08：C3彩虹联盟
+
+/rainbow-coalition为独立全宽栏目，C3位于C1党派介绍、C2其他势力之后。正文数据在content/rainbow-coalition.json，三张专属概念图元数据在content/rainbow-art.json；页面及交互由RainbowCoalitionView.vue维护。community选择社会基础，ending选择五条互斥终章预览，查询更新保留当前锚点和阅读位置，未知值回到有效默认项。
+
+群体、人物和历史参照读取既有ID，不创建新党籍、职位、任务或路线门槛。generate-rainbow.mjs校验人物、任务、路线、来源与图片，生成docs/Rainbow_Coalition.md及公开下载ALL_POWER_Rainbow_Coalition.md。专图接入共享ConceptLightbox；原始PNG只作本地创作存档，公开使用public/coalition中的WebP。历史和创作取舍见docs/Rainbow_Coalition_Sources.md，完整图片提示词见docs/Rainbow_Art_Prompts.md。

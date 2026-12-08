@@ -86,6 +86,7 @@ describe("archive navigation and content", () => {
       "B2角色档案",
       "C1党派介绍",
       "C2其他势力",
+      "C3彩虹联盟",
       "D1逐幕剧情",
       "D2不同故事线",
       "D3终章与结尾",

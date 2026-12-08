@@ -25,7 +25,7 @@ async function open(path: string) {
 }
 
 describe("grouped archive navigation", () => {
-  it("groups all fourteen destinations and keeps chapter and finale routes in their parent sections", async () => {
+  it("groups all fifteen destinations and keeps chapter and finale routes in their parent sections", async () => {
     const { app, router } = await open("/chapters/act-2");
     expect(
       app.find(".nav-item.active").attributes("data-navigation-item"),
@@ -48,6 +48,7 @@ describe("grouped archive navigation", () => {
       "B2",
       "C1",
       "C2",
+      "C3",
       "D1",
       "D2",
       "D3",
@@ -83,6 +84,23 @@ describe("grouped archive navigation", () => {
     ).toBe("B1");
     await router.push("/characters#protagonist");
     expect(router.currentRoute.value.path).toBe("/protagonist");
+    await router.push(
+      "/rainbow-coalition?community=white-workers#coalition-communities",
+    );
+    await flushPromises();
+    expect(router.currentRoute.value.path).toBe("/rainbow-coalition");
+    expect(router.currentRoute.value.query.community).toBe("white-workers");
+    expect(router.currentRoute.value.hash).toBe("#coalition-communities");
+    expect(
+      app.find(".nav-item.active").attributes("data-navigation-item"),
+    ).toBe("C3");
+    expect(app.find('.nav-item[data-navigation-item="C3"]').text()).toBe(
+      "C3彩虹联盟",
+    );
+    expect(document.title).toBe("彩虹联盟 | ALL POWER V5.0");
+    expect(app.find(".mobile-current-section").text()).toContain(
+      "C3 · 彩虹联盟",
+    );
   });
 
   it("closes the mobile menu on Escape and navigation and reopens the current group", async () => {

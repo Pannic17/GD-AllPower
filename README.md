@@ -41,7 +41,8 @@ Vite版使用开发／预览服务运行；旧的双击单文件方式已由应�
 - 任务、人物与历史详情支持网址直达；故事线可切换全文／剧情走向并跳到交汇任务。
 - 完整Markdown下载、打印、响应式页面、专有许可和第三方许可入口。
 
-- E栏党派介绍：黑豹解放党的政治主张、12名党内人物的职务与职责、六项生存计划、四条内部路线、六阶段历程及历史／虚构对照，配四张原创概念图和独立Markdown下载。
+- C1党派介绍：黑豹解放党的政治主张、12名党内人物的职务与职责、六项生存计划、四条内部路线、六段历程与Blackwood关键转折，以及历史／虚构对照和独立Markdown下载。
+- [C3彩虹联盟](https://pannic17.github.io/GD-AllPower/#/rainbow-coalition)：八类社区与协作网络、十一位相关人物、八段联盟历程、五条互斥终章预览和历史人物映射；配三张专属原创概念图及完整设定下载。游戏UPF与1969年芝加哥历史原型分开说明。
 - 人物分为九组；家庭与亲友肖像使用暖灰棕背景，社会与关联组织使用墨绿背景，网页卡片保持统一炭黑。
 
 ## 内容维护
@@ -54,6 +55,9 @@ Vite版使用开发／预览服务运行；旧的双击单文件方式已由应�
 | `docs/Factions_Atlas.md` | 自动生成的其他势力下载文档 |
 | `content/parties.json` | 党派与组织补全草案、原始资料引用和概念图 |
 | `docs/Party_Atlas.md` | 自动生成的完整党派设定文档 |
+| `content/rainbow-coalition.json`、`content/rainbow-art.json` | C3彩虹联盟正文、社区选择、人物、历程、历史来源与专属配图 |
+| `docs/Rainbow_Coalition.md` | 自动生成的完整联盟设定文档 |
+| `docs/Rainbow_Coalition_Sources.md`、`docs/Rainbow_Art_Prompts.md` | 旧对话与现行设定的取舍、历史核对及配图提示词 |
 | `docs/FOUNDATIONS.md` | 前序对话整理、版本取舍及现行设计基线 |
 | `docs/GAMEPLAY_SYSTEMS.md` | 金钱、关系、声望、通缉、监视、司法与建设系统讨论稿 |
 | `content/storylines.json` | 七条故事线的阶段、任务顺序及交汇关系 |

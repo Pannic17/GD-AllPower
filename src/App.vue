@@ -23,6 +23,7 @@ const route = useRoute();
         route.path.startsWith('/districts') ||
         route.path === '/map' ||
         route.path === '/parties' ||
+        route.path === '/rainbow-coalition' ||
         route.path === '/overview',
     }"
   >

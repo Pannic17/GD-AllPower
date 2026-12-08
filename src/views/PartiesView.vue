@@ -179,6 +179,9 @@ const sections = [
             <p>
               UPF保留各社区的独立声音。民主党与共和党则作为真实时代背景另列，不据历史原型推定每名虚构角色的党籍。
             </p>
+            <RouterLink to="/rainbow-coalition" class="place-text-link"
+              >走进C3彩虹联盟 →</RouterLink
+            >
           </div>
           <ConceptImage :art="partyArt('people-assembly')" />
         </div>

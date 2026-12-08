@@ -29,6 +29,7 @@ import "./styles/black-panther-history.css";
 import "./styles/party-dynamics.css";
 import "./styles/party-power.css";
 import "./styles/party-votes.css";
+import "./styles/rainbow-coalition.css";
 
 const legacyPath = normalizeLegacyHash(location.hash);
 if (legacyPath)
