@@ -17,8 +17,12 @@ const current = computed(
     party.currents.find((c) => c.characterId === line.value) ||
     party.currents[0]!,
 );
-const selectedIndex = computed(() => party.currents.indexOf(current.value));
-const numerals = ["I", "II", "III", "IV"];
+const leaderInitials: Record<string, string> = {
+  C01: "TM",
+  C02: "RS",
+  C03: "FH",
+  C04: "EC",
+};
 const { available, enabled, toggle } = useScrollScenes(root);
 
 async function navigate(event: KeyboardEvent, index: number) {
@@ -84,8 +88,8 @@ async function navigate(event: KeyboardEvent, index: number) {
       >
         <div class="party-current-image">
           <CharacterPortrait :id="item.characterId" />
-          <span class="party-current-roman" aria-hidden="true">{{
-            numerals[index]
+          <span class="party-current-initials" aria-hidden="true">{{
+            leaderInitials[item.characterId]
           }}</span>
           <span class="party-current-read" aria-hidden="true"
             >{{
@@ -117,7 +121,9 @@ async function navigate(event: KeyboardEvent, index: number) {
         <article :key="current.characterId" class="party-current-detail">
           <div class="party-current-feature-portrait">
             <CharacterPortrait :id="current.characterId" />
-            <span aria-hidden="true">{{ numerals[selectedIndex] }} / IV</span>
+            <span aria-hidden="true">{{
+              leaderInitials[current.characterId]
+            }}</span>
           </div>
           <div class="party-current-argument">
             <header>

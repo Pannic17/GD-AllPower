@@ -225,7 +225,7 @@
   .party-current-image {
   border-color: var(--accent);
 }
-.party-current-roman {
+.party-current-initials {
   position: absolute;
   left: 14px;
   bottom: 15px;
@@ -522,7 +522,7 @@
     margin-top: 9px;
     font-size: 9px;
   }
-  .party-current-roman {
+  .party-current-initials {
     font-size: 36px;
     left: 10px;
     bottom: 12px;
