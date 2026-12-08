@@ -26,3 +26,11 @@ Cinematic hand-painted realistic oil concept art for ALL POWER, original fiction
 内置image_gen背景编辑。Image 1为Clarence原始虚构肖像，Image 2仅取Bellandi Jr.背景颜色。Change only the backdrop to muted dark gray-plum #54445D matching the Bellandi group; preserve the exact Black facial identity, skin tone, glasses, hairstyle, suit, ochre tie, pose and oil-painted realism. Do not copy the reference person.
 
 正式资产：public/portraits/c59-redmond-bellandi.webp；原始选定PNG：art/portraits/c59-redmond-bellandi.png。首版烟金棕仅为已替代的创作过程记录。
+
+## 当前正式肖像：丰满体态编辑
+
+2026-12-08，按用户要求使用内置image_gen编辑既有Clarence肖像，保留人物身份与Bellandi灰紫背景。前述肖像已由本版替代。
+
+Use case: precise-object-edit / identity-preserve. Edit the supplied portrait of original fictional Black politician Clarence 'Clay' Redmond. Make him visibly heavier and comfortably stout, not merely a broader crop: rounder fuller cheeks, a softer fuller jawline with a modest double chin, thicker neck, broader and heavier shoulders and chest, and a subtly fuller upper torso under the jacket. The resulting man should look distinctly plump but proportionate and dignified, about the same late-30s/early-40s age. Preserve his recognizable facial identity, dark brown skin tone, nose, eyes, thin gold rectangular glasses, short natural hair, clean-shaven face, restrained confident half smile, head angle, brown-olive 1960s suit, ivory shirt, ochre tie, small lapel pin, realistic hand-painted oil finish, lighting and muted gray-plum Bellandi background #54445D. Keep vertical 3:4 chest-up framing with full head visible; no comical exaggeration, aging, new person, text, watermark or extra objects. Change body fullness only; retain the existing visual identity.
+
+输入：public/portraits/c59-redmond-bellandi.webp。正式资产：public/portraits/c59-redmond-stout.webp。选定原始PNG：art/portraits/c59-redmond-stout.png。原始生成文件：C:/Users/panjiangyun/.codex/generated_images/01a24f33-0150-7163-b3f4-bc032e71bca7/exec-8169eaa6-45e5-40b1-85cd-ddfde74ffea5.png。网页副本仅作等比例缩放与WebP压缩。
