@@ -12,6 +12,8 @@ html.party-era-static {
 }
 .party-history {
   position: relative;
+  --era-gutter: clamp(46px, 4vw, 70px);
+  --era-axis: 24px;
 }
 .party-history-anchor {
   position: absolute;
@@ -139,14 +141,37 @@ html.party-era-static {
   min-height: inherit;
   padding: 0;
   overflow: clip;
-  background: #292827;
-  border-bottom: 1px solid #ab77674d;
+  background: #2c2c2c;
+  border: 0;
+}
+.party-history-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--era-axis);
+  width: 2px;
+  z-index: 0;
+  background: #a97a74;
+  box-shadow: 0 0 0 1px #2c2c2c88;
+  pointer-events: none;
+}
+.is-current .party-history-card::before {
+  background: var(--accent);
 }
 .party-history-art {
   position: absolute;
   inset: 0;
   z-index: -1;
   margin: 0;
+}
+.party-history-art::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(270deg, #2c2c2c, #2c2c2c00 14%);
 }
 .party-history-art::after {
   content: "";
@@ -155,13 +180,19 @@ html.party-era-static {
   pointer-events: none;
   background:
     linear-gradient(
-      90deg,
-      #252423f5 0%,
-      #252423ed 27%,
-      #252423b5 52%,
-      #25242330 82%
+      180deg,
+      #2c2c2c 0%,
+      #2c2c2c00 16%,
+      #2c2c2c00 78%,
+      #2c2c2c 100%
     ),
-    linear-gradient(0deg, #252423d9, transparent 35%);
+    linear-gradient(
+      90deg,
+      #2c2c2cf5 0%,
+      #2c2c2ced 27%,
+      #2c2c2cb5 52%,
+      #2c2c2c30 82%
+    );
 }
 .party-history-art button {
   position: absolute;
@@ -210,11 +241,41 @@ html.party-era-static {
 }
 .party-era-copy {
   position: relative;
+  z-index: 1;
   width: min(69%, 790px);
-  padding: clamp(40px, 7vh, 96px) clamp(26px, 4vw, 70px) 108px;
+  padding: clamp(40px, 7vh, 96px) var(--era-gutter) 108px;
 }
 .party-history-time {
+  position: relative;
   padding: 0;
+}
+.party-history-time::before {
+  content: "";
+  position: absolute;
+  left: calc(var(--era-axis) - var(--era-gutter));
+  top: 2px;
+  width: 13px;
+  height: 13px;
+  border: 2px solid #bc8b82;
+  border-radius: 50%;
+  background: #2c2c2c;
+  transform: translateX(-50%);
+  box-shadow: 0 0 0 4px #2c2c2c;
+}
+.party-history-time::after {
+  content: "";
+  position: absolute;
+  left: calc(var(--era-axis) - var(--era-gutter) + 8px);
+  top: 8px;
+  width: max(0px, calc(var(--era-gutter) - var(--era-axis) - 17px));
+  height: 1px;
+  background: #bc8b8277;
+}
+.is-current .party-history-time::before {
+  background: var(--accent);
+  box-shadow:
+    0 0 0 4px #2c2c2c,
+    0 0 0 5px #cf918b66;
 }
 .party-history-step {
   display: block;
@@ -301,6 +362,53 @@ html.party-era-static {
   margin: 24px 0 17px;
   font-size: 11px;
 }
+.party-history-handoff {
+  margin: 24px 0 20px;
+  padding: 18px 20px;
+  border-left: 2px solid var(--accent-fill);
+  background: linear-gradient(90deg, #2c2c2cdd, #2c2c2c77);
+}
+.party-handoff-pair {
+  display: flex;
+  align-items: baseline;
+  gap: 7px 12px;
+  flex-wrap: wrap;
+  color: #cab6a7;
+  font-size: 10px;
+  line-height: 1.8;
+}
+.party-handoff-pair strong {
+  color: var(--accent);
+  font-size: 11px;
+}
+.party-history-handoff h4 {
+  margin: 13px 0;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #e4d6c7;
+}
+.party-history-handoff p {
+  margin: 0 0 12px;
+  color: #cbbeb0;
+  font-size: 12px;
+  line-height: 1.9;
+}
+.party-history-handoff p > span {
+  display: inline-block;
+  margin-right: 10px;
+  color: var(--accent);
+  font-size: 10px;
+}
+.party-history .party-handoff-missions .linked {
+  margin: 4px 5px 0 0;
+  padding: 4px 7px;
+  background: #2c2c2c99;
+  font-size: 9px;
+}
+.party-era-continuity {
+  color: #c9b6a8;
+  font-size: 11px;
+}
 .party-history-record summary {
   display: flex;
   justify-content: space-between;
@@ -333,7 +441,8 @@ html.party-era-static {
 }
 .party-era-next {
   position: absolute;
-  left: clamp(26px, 4vw, 70px);
+  left: var(--era-gutter);
+  z-index: 1;
   bottom: 26px;
   display: flex;
   align-items: center;
@@ -354,12 +463,18 @@ html.party-era-static {
   color: #f2e8dc;
 }
 .party-era-screen.is-turning-point {
-  border-left: 3px solid var(--accent-fill);
+  border-left: 0;
 }
 .is-turning-point .party-history-art::after {
   background:
-    linear-gradient(90deg, #2c2524f5, #2c2524df 45%, #2c252450),
-    linear-gradient(0deg, #2c2524ed, transparent);
+    linear-gradient(
+      180deg,
+      #2c2c2c 0%,
+      #2c2c2c00 16%,
+      #2c2c2c00 78%,
+      #2c2c2c 100%
+    ),
+    linear-gradient(90deg, #302726f5, #302726df 45%, #30272650);
 }
 .party-era-disaster {
   width: min(86%, 1120px);
@@ -566,6 +681,10 @@ html.party-era-static {
   }
 }
 @media (max-width: 760px) {
+  .party-history {
+    --era-gutter: 28px;
+    --era-axis: 8px;
+  }
   .party-history .party-history-heading {
     align-items: start;
     gap: 15px;
@@ -601,13 +720,15 @@ html.party-era-static {
     min-height: calc(100svh - 60px);
   }
   .party-history-art::after {
-    background: linear-gradient(
-      0deg,
-      #252423 4%,
-      #252423f5 54%,
-      #25242370 79%,
-      #25242315
-    );
+    background:
+      linear-gradient(
+        180deg,
+        #2c2c2c,
+        transparent 15%,
+        transparent 82%,
+        #2c2c2c
+      ),
+      linear-gradient(0deg, #2c2c2c 4%, #2c2c2cf5 65%, #2c2c2c70 85%, #2c2c2c15);
   }
   .party-history-art img {
     object-position: 64% 20%;
@@ -625,7 +746,7 @@ html.party-era-static {
   }
   .party-era-copy {
     width: 100%;
-    padding: max(180px, 27svh) 24px 100px;
+    padding: max(180px, 27svh) var(--era-gutter) 100px;
   }
   .party-history-date {
     font-size: 46px;
@@ -652,13 +773,30 @@ html.party-era-static {
     font-size: 9px;
   }
   .party-era-next {
-    left: 24px;
+    left: var(--era-gutter);
     bottom: 27px;
     gap: 15px;
     font-size: 10px;
   }
   .is-turning-point .party-history-art::after {
-    background: linear-gradient(0deg, #2c2524 4%, #2c2524f5 66%, #2c252430);
+    background:
+      linear-gradient(
+        180deg,
+        #2c2c2c,
+        transparent 15%,
+        transparent 82%,
+        #2c2c2c
+      ),
+      linear-gradient(0deg, #2c2c2c 4%, #302726f5 66%, #30272630);
+  }
+  .party-history-handoff {
+    padding: 15px;
+  }
+  .party-history-handoff h4 {
+    font-size: 14px;
+  }
+  .party-history-handoff p {
+    font-size: 11px;
   }
   .party-era-disaster {
     padding-top: max(170px, 24svh);
@@ -734,5 +872,10 @@ html.party-era-static {
   }
   .party-history-art {
     opacity: 0.15;
+  }
+  .party-history-card::before,
+  .party-history-time::before,
+  .party-history-time::after {
+    display: none;
   }
 }

@@ -3,36 +3,84 @@
     "phaseId": "golden",
     "leadershipMissions": "M11—M19",
     "artId": "chapter-act-2-organizing-room",
-    "tag": "共同创党"
+    "tag": "共同创党",
+    "handoff": {
+      "from": "分散的街区自卫与互助网络",
+      "to": "Trey Maxwell与Robert Shaw（创党分工）",
+      "title": "共同创党，形成最初分工",
+      "cause": "M11中，街区自卫、互助需求与政治讨论促成创党。Trey与Robert将分散的联系组织起来，Franklin和Ed分别带入社区、财政与行动资源。",
+      "change": "Trey负责政治方向，Robert承担行政与党务；Franklin、Ed各有分工，Simone连接现场执行。这是最初的合作结构，尚未发生单一领袖退出后的接管。",
+      "missionIds": ["M11", "M18"]
+    }
   },
   {
     "phaseId": "empty",
     "leadershipMissions": "M20—M37",
     "artId": "chapter-act-3-empty-chair",
-    "tag": "第一次接管"
+    "tag": "第一次接管",
+    "handoff": {
+      "from": "Trey Maxwell（最高主席）",
+      "to": "Robert Shaw（第一次接管）",
+      "title": "Trey入狱，Robert接下日常领导",
+      "cause": "M19中Trey因与警方有关的严重事件被捕，无法继续主持日常工作。法律援助与声援运动展开的同时，诊所、厨房和各部门仍需要有人协调。",
+      "change": "Robert以执行主席身份接下党务与行政责任，M20进入第一次接管。Trey在狱中仍是精神象征，Franklin的群众财政基础与Ed的行动网络开始争取更大权力。",
+      "missionIds": ["M19", "M20"]
+    }
   },
   {
     "phaseId": "dark",
     "leadershipMissions": "M38—M45",
     "artId": "chapter-act-4-blood-money",
-    "tag": "实际领导"
+    "tag": "实际领导",
+    "handoff": {
+      "from": "Robert Shaw（行政领导）",
+      "to": "Ed Crawford（实际领导）",
+      "title": "司法危机留下空缺，Ed扩大实际控制",
+      "cause": "M34失去Franklin后，党内争论失去缓冲。M36的错误指控导致党员遇害，Harrington在M37借真实犯罪与政治调查追诉Robert，使他无法正常履职。",
+      "change": "Ed先接手紧急事务，各部门逐渐绕过原有审批，转向行动网络获取资源；M38由此掌握实际领导权。此时的履职危机与M46的再次被捕及获释分属两个阶段。",
+      "missionIds": ["M34", "M36", "M37", "M38"]
+    }
   },
   {
     "phaseId": "return",
     "leadershipMissions": "M45—M55",
     "artId": "chapter-act-6-commonwealth-courtyard",
-    "tag": "重建共同体"
+    "tag": "重建共同体",
+    "handoff": {
+      "from": "Ed Crawford（实际领导）",
+      "to": "Trey Maxwell（第二次领导）",
+      "title": "获释、访华与驱逐Ed，重建政治方向",
+      "cause": "M43获释后，Trey看见Ed时期地下利益扩张与群众流失，重新统一尚未完成。M44访华归来，他在M45要求整顿财政与行动部门，并与Ed公开决裂。",
+      "change": "Ed被驱逐后，Trey重新掌握组织方向并推动共同体重建，原有四方平衡已无法恢复。Robert随后在M46再次被捕及获释，M47路线被否决后仍留在城中。",
+      "missionIds": ["M43", "M44", "M45", "M46", "M47"]
+    }
   },
   {
     "phaseId": "last",
     "leadershipMissions": "M57—M60",
     "artId": "chapter-act-7-last-gathering",
-    "tag": "第二次接管"
+    "tag": "第二次接管",
+    "handoff": {
+      "from": "Trey Maxwell（最高主席）",
+      "to": "Robert Shaw（最后接管）",
+      "title": "Trey死亡，幸存干部邀请Robert重返领导层",
+      "cause": "Trey在M55死于与街头犯罪势力有关的事件，最高领导位置再次空缺。M56葬礼后，Simone与幸存干部请仍留城的Robert承担最后协调责任。",
+      "change": "M57中央委员会与Simone正式邀请，Robert临时接管行政与政治整合。他没有继承Trey同样的精神权威，Simone成为主要行动与建设伙伴，UPF仍保有独立性。",
+      "missionIds": ["M55", "M56", "M57"]
+    }
   },
   {
     "phaseId": "after",
     "leadershipMissions": "E01—E08",
     "artId": "chapter-epilogue-open-door",
-    "tag": "组织之后"
+    "tag": "组织之后",
+    "handoff": {
+      "from": "Robert Shaw（最后接管）",
+      "to": "统一组织终结，无继任者",
+      "title": "五条路线汇入覆灭，中央不再延续",
+      "cause": "五条终章分别经历司法清洗、联盟瓦解、自治分离、联合政府倒台或临时政权被镇压，最终都汇入M60。统一领导体系与共同政治行动无法继续。",
+      "change": "中央不再能够代表所有旧成员，合作社、居民组织与街头派系各走自己的道路。Robert完成最后责任后在E01离城，Simone存活；社会遗产的延续不等于旧党恢复。",
+      "missionIds": ["M59", "M60", "E01", "E08"]
+    }
   }
 ]

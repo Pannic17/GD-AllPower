@@ -280,16 +280,20 @@ const closingArt = coalitionArt("delegates");
         <header class="coalition-section-heading">
           <p class="place-kicker">1969—1972 / THE COALITION IN TIME</p>
           <h2>建立合作，<br /><em>也承受分裂。</em></h2>
+          <p>
+            {{ coalition.timelineIntro }}
+          </p>
         </header>
-        <ol class="coalition-timeline">
+        <ol class="coalition-timeline" aria-label="彩虹联盟发展时间线">
           <li
             v-for="(stage, index) in coalition.timeline"
             :key="stage.id"
             :data-coalition-stage="stage.id"
           >
-            <div>
-              <span>{{ String(index + 1).padStart(2, "0") }}</span
-              ><strong>{{ stage.years }}</strong>
+            <div class="coalition-time-stamp">
+              <span>{{ String(index + 1).padStart(2, "0") }}</span><strong>{{
+                stage.years
+              }}</strong>
             </div>
             <article>
               <h3>{{ stage.title }}</h3>
@@ -325,8 +329,7 @@ const closingArt = coalitionArt("delegates");
             aria-controls="coalition-ending-detail"
             @click="endingQuery = ending.routeId"
           >
-            <span>{{ ending.routeId }}</span
-            >{{ ending.title }}
+            <span>{{ ending.routeId }}</span>{{ ending.title }}
           </button>
         </div>
         <article
@@ -410,8 +413,7 @@ const closingArt = coalitionArt("delegates");
             <li v-for="source in coalition.sources" :key="source.id">
               <a :href="source.url" target="_blank" rel="noopener noreferrer">{{
                 source.title
-              }}</a
-              ><small>{{ source.org }}</small>
+              }}</a><small>{{ source.org }}</small>
             </li>
           </ol>
         </details>

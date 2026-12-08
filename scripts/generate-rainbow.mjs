@@ -97,6 +97,7 @@ export async function generateRainbowCoalition(root, archive, rightsNotice) {
     text(ending.title, "ending.title");
     text(ending.text, "ending.text");
   }
+  text(data.timelineIntro, "timelineIntro");
   text(data.history.title, "history.title");
   text(data.history.boundary, "history.boundary");
   for (const paragraph of data.history.paragraphs) {
@@ -199,7 +200,7 @@ export async function generateRainbowCoalition(root, archive, rightsNotice) {
       doc += `#### ${character.name}\n\n**既有职位／身份：** ${character.role}\n\n**联盟相关作用：** ${person.label}\n\n${person.text}\n\n`;
     }
   }
-  doc += "## 联盟历程\n\n";
+  doc += `## 联盟历程\n\n${data.timelineIntro}\n\n`;
   for (const stage of data.timeline)
     doc += `### ${stage.years} · ${stage.title}\n\n${stage.text}\n\n相关人物：${stage.characterIds.map(personName).join("、")}\n\n关联任务：${missionNames(stage.missionIds)}\n\n`;
   doc +=

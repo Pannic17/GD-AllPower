@@ -351,6 +351,29 @@
   margin-top: 65px;
   text-align: left;
 }
+.party-page > .place-hero .place-hero-shade::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    #2c2c2c 0%,
+    #2c2c2c00 18%,
+    #2c2c2c00 82%,
+    #2c2c2c 100%
+  );
+}
+.party-image-spread .concept-image {
+  border: 0;
+  background: transparent;
+}
+.party-image-spread .concept-image img {
+  mask-image:
+    linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent),
+    linear-gradient(180deg, transparent, #000 8%, #000 92%, transparent);
+  mask-composite: intersect;
+}
 .party-afterword .place-hero-copy {
   max-width: 1120px;
 }

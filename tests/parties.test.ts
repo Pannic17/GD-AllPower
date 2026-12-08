@@ -227,7 +227,9 @@ describe("party introduction and family classification", () => {
       for (const id of phase.leaderIds)
         expect(leader.text()).toContain(characterById(id)!.role);
       expect(
-        stage.findAll(".linked").map((button) => button.text().split(" · ")[0]),
+        stage
+          .findAll(".party-history-missions .linked")
+          .map((button) => button.text().split(" · ")[0]),
       ).toEqual(phase.missionIds);
     }
     expect(history.findAll(".party-history-events")).toHaveLength(2);
@@ -249,7 +251,7 @@ describe("party introduction and family classification", () => {
     );
     expect(
       last
-        .findAll(".linked")
+        .findAll(".party-history-missions .linked")
         .some((button) => button.text().startsWith("M55 ·")),
     ).toBe(true);
     const after = history.find('[data-phase-id="after"] .party-history-leader');
@@ -258,6 +260,62 @@ describe("party introduction and family classification", () => {
     expect(
       history.findAll('.party-final-routes a[href*="/routes/"]'),
     ).toHaveLength(5);
+  });
+  it("explains each transfer of power without hiding its causes inside the tenure record", async () => {
+    const { app } = await open("/parties#leadership");
+    const history = app.find("#leadership");
+    expect(history.findAll(".party-history-handoff")).toHaveLength(6);
+    for (const entry of partyTimeline) {
+      const stage = history.find(`[data-phase-id="${entry.phaseId}"]`);
+      const handoff = stage.find(".party-history-handoff");
+      expect(handoff.isVisible()).toBe(true);
+      expect(handoff.find("h4").text()).toBe(entry.handoff.title);
+      const pair = handoff.find(".party-handoff-pair");
+      expect(pair.text()).toContain(entry.handoff.from);
+      expect(pair.text()).toContain(entry.handoff.to);
+      const paragraphs = handoff.findAll("p");
+      for (const explanation of [entry.handoff.cause, entry.handoff.change]) {
+        const paragraph = paragraphs.find((item) =>
+          item.text().includes(explanation),
+        );
+        expect(paragraph?.isVisible()).toBe(true);
+      }
+      expect(
+        stage.find(".party-history-record").attributes("open"),
+      ).toBeUndefined();
+      expect(
+        handoff
+          .findAll(".party-handoff-missions .linked")
+          .map((button) => button.text().split(" · ")[0]),
+      ).toEqual(entry.handoff.missionIds);
+    }
+  });
+  it("distinguishes the judicial vacuum behind Ed's rule from Trey's later release and restoration", async () => {
+    const { app } = await open("/parties#leadership");
+    const ed = partyTimeline.find((entry) => entry.phaseId === "dark")!;
+    expect(ed.handoff.from).toContain("Robert Shaw");
+    expect(ed.handoff.to).toContain("Ed Crawford");
+    expect(ed.handoff.missionIds).toEqual(["M34", "M36", "M37", "M38"]);
+    expect(ed.leadership.missions).toBe("M38—M45");
+    const edCard = app.find('[data-phase-id="dark"] .party-history-handoff');
+    expect(edCard.text()).toContain("M37");
+    expect(edCard.text()).toContain("Robert");
+    expect(edCard.text()).toMatch(/履职/);
+
+    const restored = partyTimeline.find((entry) => entry.phaseId === "return")!;
+    expect(restored.handoff.from).toContain("Ed Crawford");
+    expect(restored.handoff.to).toContain("Trey Maxwell");
+    expect(restored.handoff.missionIds.slice(0, 3)).toEqual([
+      "M43",
+      "M44",
+      "M45",
+    ]);
+    expect(restored.leadership.missions).toBe("M45—M55");
+    expect(
+      app.find('[data-phase-id="return"] .party-history-date').text(),
+    ).toContain("1971—1972");
+    expect(app.findAll("[data-era-screen]")).toHaveLength(7);
+    expect(app.findAll("[data-phase-id]")).toHaveLength(6);
   });
   it("gives the bombing its own era between Robert's first term and Ed's rule without inventing another leadership period", async () => {
     const { app } = await open("/parties#leadership");

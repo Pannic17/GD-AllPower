@@ -100,6 +100,19 @@ export async function generateParties(root, archive, rightsNotice) {
     requireText(entry.tag, "timeline." + entry.phaseId + ".tag");
     if (!phase || !leadership || !art)
       throw new Error("Invalid party timeline entry: " + entry.phaseId);
+    const handoff = entry.handoff;
+    for (const key of ["from", "to", "title", "cause", "change"])
+      requireText(
+        handoff?.[key],
+        "timeline." + entry.phaseId + ".handoff." + key,
+      );
+    if (
+      !Array.isArray(handoff?.missionIds) ||
+      !handoff.missionIds.length ||
+      new Set(handoff.missionIds).size !== handoff.missionIds.length ||
+      handoff.missionIds.some((id) => !missionIds.has(id))
+    )
+      throw new Error("Invalid party handoff missions: " + entry.phaseId);
     if (
       phase.leaderIds.some(
         (id) =>
@@ -108,7 +121,7 @@ export async function generateParties(root, archive, rightsNotice) {
       )
     )
       throw new Error("Party timeline leader mismatch: " + entry.phaseId);
-    return { phase, leadership, art };
+    return { phase, leadership, art, handoff };
   });
   const eraEventSource = JSON.parse(
     await readFile(path.join(root, "content/party-era-events.json"), "utf8"),
@@ -244,10 +257,11 @@ export async function generateParties(root, archive, rightsNotice) {
     interactionLab.markdown +
     "\n\n" +
     "## 组织历程与领导权时间轴\n\n保留六个领导与组织阶段，重大事件在所属阶段之后独立展开，不新增领导任期；跨任期的相关事件另列跨度，场景图为游戏原创概念图。\n\n";
-  for (const { phase, leadership, art } of timeline) {
+  for (const { phase, leadership, art, handoff } of timeline) {
     doc += `### ${leadership.years} · ${phase.title}\n\n**${phase.leaderIds.length ? "阶段领导" : "组织状态"}：** ${leadership.leader}\n\n**${phase.leaderIds.length ? "领导阶段" : "尾声范围"}：** ${leadership.missions}\n\n`;
     if (phase.years !== leadership.years)
       doc += `**事件跨度：** ${phase.years}\n\n`;
+    doc += `#### 权力变化：${handoff.title}\n\n**从：** ${handoff.from}\n\n**到：** ${handoff.to}\n\n**触发原因：** ${handoff.cause}\n\n**权力怎样变化：** ${handoff.change}\n\n交接相关任务：${missionNames(handoff.missionIds)}\n\n`;
     doc += `${phase.text}\n\n**任期记录：** ${leadership.note}\n\n场景图：${art.title}（${art.src}）\n\n关联任务：${missionNames(phase.missionIds)}\n\n`;
     for (const { event, art: eventArt } of timelineEvents.filter(
       (entry) => entry.event.afterPhaseId === phase.id,

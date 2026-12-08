@@ -51,7 +51,7 @@ function next(index: number) {
         <p class="place-kicker">THE PARTY IN TIME / WHO HOLDS POWER</p>
         <h2>组织历程与领导权更迭</h2>
         <p>
-          从共同创党，到统一组织的终结。六个时代，一场改变走向的轰炸。向下滚动，逐屏走进组织的兴衰。
+          从共同创党，到统一组织的终结。沿着贯通的年代轴，读清每一次权力转向的原因。向下滚动，逐屏走进六个时代与Blackwood轰炸。
         </p>
       </div>
       <span class="party-history-period"
@@ -183,6 +183,25 @@ function next(index: number) {
               </header>
               <div class="party-history-story">
                 <p>{{ screen.entry.phase.text }}</p>
+                <section
+                  class="party-history-handoff"
+                  aria-label="这一阶段的权力变化"
+                >
+                  <div class="party-handoff-pair">
+                    <span>{{ screen.entry.handoff.from }}</span
+                    ><span aria-hidden="true">→</span
+                    ><strong>{{ screen.entry.handoff.to }}</strong>
+                  </div>
+                  <h4>{{ screen.entry.handoff.title }}</h4>
+                  <p><span>缘由</span>{{ screen.entry.handoff.cause }}</p>
+                  <p><span>变化</span>{{ screen.entry.handoff.change }}</p>
+                  <div class="party-handoff-missions">
+                    <EntityLinks
+                      :ids="screen.entry.handoff.missionIds"
+                      kind="mission"
+                    />
+                  </div>
+                </section>
                 <details class="party-history-record">
                   <summary>
                     <span
@@ -213,6 +232,7 @@ function next(index: number) {
               </div>
               <header class="party-history-card-heading">
                 <p class="party-era-event-label">THE BLACKWOOD TURNING POINT</p>
+                <p class="party-era-continuity">Robert第一次接管期间 · M31</p>
                 <h3>{{ screen.event.title }}</h3>
                 <p class="party-era-subtitle">{{ screen.event.subtitle }}</p>
               </header>
