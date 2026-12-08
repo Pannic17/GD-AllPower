@@ -446,9 +446,17 @@ const closingArt = coalitionArt("delegates");
         <p class="place-hero-intro">
           联盟的历史也属于保住诊所的人、继续办学的人，以及重新组织邻里生活的人。
         </p>
-        <RouterLink to="/chapters/epilogue" class="place-button"
-          >走进革命之后 →</RouterLink
-        >
+        <div class="place-hero-actions">
+          <RouterLink to="/chapters/epilogue" class="place-button"
+            >走进革命之后 →</RouterLink
+          >
+          <RouterLink to="/parties" class="place-button"
+            >黑豹党介绍 →</RouterLink
+          >
+          <RouterLink to="/factions" class="place-button"
+            >其他势力 →</RouterLink
+          >
+        </div>
       </div>
       <button
         class="hero-image-open"
@@ -461,15 +469,5 @@ const closingArt = coalitionArt("delegates");
         >{{ closingArt.year }} · 原创生成概念图</span
       >
     </section>
-    <div class="place-inner coalition-footer">
-      <p class="place-disclaimer">
-        本页配图均为虚构场景的原创生成概念图，匿名人物不对应固定角色，也不是历史现场照片。新增合作原则为设定补全，现有任务与人物定稿优先。
-      </p>
-      <RouterLink to="/parties" class="place-button subtle"
-        >黑豹党介绍 →</RouterLink
-      ><RouterLink to="/factions" class="place-text-link"
-        >其他势力 →</RouterLink
-      >
-    </div>
   </div>
 </template>
