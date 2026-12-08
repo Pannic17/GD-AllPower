@@ -2,6 +2,7 @@
 import { computed, ref } from "vue";
 import { archive, missionById } from "../data/archive";
 import MissionArticle from "./MissionArticle.vue";
+import ChapterConcepts from "./ChapterConcepts.vue";
 import type { Mission } from "../types/narrative";
 const selected = ref("M55");
 const activeRoute = ref("");
@@ -160,6 +161,12 @@ function selectRoute(id: string) {
       </g>
     </svg>
   </div>
+  <ChapterConcepts
+    chapter-id="VII"
+    routes
+    :route-id="current.routeId || activeRoute"
+    @select-route="selectRoute"
+  />
   <section
     ref="reader"
     class="graph-reader"

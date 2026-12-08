@@ -6,6 +6,7 @@ import SectionHeading from "../components/SectionHeading.vue";
 import ChapterNav from "../components/ChapterNav.vue";
 import MissionArticle from "../components/MissionArticle.vue";
 import BranchGraph from "../components/BranchGraph.vue";
+import ChapterConcepts from "../components/ChapterConcepts.vue";
 const route = useRoute();
 const chapter = computed(() => chapterBySlug(String(route.params.slug))!);
 const tasks = computed(() =>
@@ -20,7 +21,8 @@ const tasks = computed(() =>
     :title="chapter.title"
     :english="chapter.titleEn"
     :intro="chapter.synopsis"
-  /><ChapterNav /><template v-if="chapter.id === 'VII'"
+  /><ChapterNav /><ChapterConcepts :chapter-id="chapter.id" /><template
+    v-if="chapter.id === 'VII'"
     ><BranchGraph :key="chapter.id" /></template
   ><template v-else
     ><div v-if="chapter.id === 'E'" class="note">

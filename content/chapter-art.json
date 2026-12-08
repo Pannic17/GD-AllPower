@@ -1,0 +1,436 @@
+{
+  "version": "1.0",
+  "note": "原创虚构剧情概念图，用于呈现本幕的空间、生活与情绪；不是历史照片，不确定核心人物外貌或关卡布局。第七幕五条路线互斥，尾声画面按人物处境理解。",
+  "chapters": [
+    {
+      "chapterId": "P",
+      "slug": "prologue",
+      "title": "校门内外",
+      "artworks": [
+        {
+          "id": "chapter-prologue-schoolhouse-door",
+          "title": "校门与一道门槛",
+          "src": "chapters/prologue/schoolhouse-door.webp",
+          "year": "1963",
+          "missionIds": [
+            "M01"
+          ],
+          "alt": "校门与一道门槛：新迦太基的虚构剧情氛围概念图。",
+          "caption": "虚构剧情氛围 / 人物与空间概念"
+        },
+        {
+          "id": "chapter-prologue-waiting-room",
+          "title": "等待入学的人",
+          "src": "chapters/prologue/waiting-room.webp",
+          "year": "1963",
+          "missionIds": [
+            "M01"
+          ],
+          "alt": "等待入学的人：新迦太基的虚构剧情氛围概念图。",
+          "caption": "虚构剧情氛围 / 人物与空间概念"
+        },
+        {
+          "id": "chapter-prologue-silent-broadcast",
+          "title": "广播忽然沉默",
+          "src": "chapters/prologue/silent-broadcast.webp",
+          "year": "1963",
+          "missionIds": [
+            "M02"
+          ],
+          "alt": "广播忽然沉默：新迦太基的虚构剧情氛围概念图。",
+          "caption": "虚构剧情氛围 / 人物与空间概念"
+        }
+      ]
+    },
+    {
+      "chapterId": "I",
+      "slug": "act-1",
+      "title": "街角与归属",
+      "artworks": [
+        {
+          "id": "chapter-act-1-west-end-night",
+          "title": "西区的夜与街角",
+          "src": "chapters/act-1/west-end-night.webp",
+          "year": "1965—1966",
+          "missionIds": [
+            "M03"
+          ],
+          "alt": "西区的夜与街角：新迦太基的虚构剧情氛围概念图。",
+          "caption": "虚构剧情氛围 / 人物与空间概念"
+        },
+        {
+          "id": "chapter-act-1-clarence-office",
+          "title": "先认识能接电话的人",
+          "src": "chapters/act-1/clarence-office.webp",
+          "year": "1965—1966",
+          "missionIds": [
+            "M04"
+          ],
+          "alt": "先认识能接电话的人：新迦太基的虚构剧情氛围概念图。",
+          "caption": "虚构剧情氛围 / 人物与空间概念"
+        },
+        {
+          "id": "chapter-act-1-velvet-home",
+          "title": "共同生活的房间",
+          "src": "chapters/act-1/velvet-home.webp",
+          "year": "1965—1966",
+          "missionIds": [
+            "M09",
+            "M10"
+          ],
+          "alt": "共同生活的房间：新迦太基的虚构剧情氛围概念图。",
+          "caption": "虚构剧情氛围 / 人物与空间概念"
+        }
+      ]
+    },
+    {
+      "chapterId": "II",
+      "slug": "act-2",
+      "title": "把理想建成日常",
+      "artworks": [
+        {
+          "id": "chapter-act-2-morning-table",
+          "title": "清晨先有一顿饭",
+          "src": "chapters/act-2/morning-table.webp",
+          "year": "1966—1967",
+          "missionIds": [
+            "M15",
+            "M16"
+          ],
+          "alt": "清晨先有一顿饭：新迦太基的虚构剧情氛围概念图。",
+          "caption": "虚构剧情氛围 / 人物与空间概念"
+        },
+        {
+          "id": "chapter-act-2-community-clinic",
+          "title": "诊所亮起的灯",
+          "src": "chapters/act-2/community-clinic.webp",
+          "year": "1966—1967",
+          "missionIds": [
+            "M17"
+          ],
+          "alt": "诊所亮起的灯：新迦太基的虚构剧情氛围概念图。",
+          "caption": "虚构剧情氛围 / 人物与空间概念"
+        },
+        {
+          "id": "chapter-act-2-organizing-room",
+          "title": "把理想写成公共生活",
+          "src": "chapters/act-2/organizing-room.webp",
+          "year": "1966—1967",
+          "missionIds": [
+            "M11",
+            "M12",
+            "M18"
+          ],
+          "alt": "把理想写成公共生活：新迦太基的虚构剧情氛围概念图。",
+          "caption": "虚构剧情氛围 / 人物与空间概念"
+        }
+      ]
+    },
+    {
+      "chapterId": "III",
+      "slug": "act-3",
+      "title": "繁荣与断裂",
+      "artworks": [
+        {
+          "id": "chapter-act-3-empty-chair",
+          "title": "桌首空了一个位置",
+          "src": "chapters/act-3/empty-chair.webp",
+          "year": "1967—1969",
+          "missionIds": [
+            "M20",
+            "M21"
+          ],
+          "alt": "桌首空了一个位置：新迦太基的虚构剧情氛围概念图。",
+          "caption": "虚构剧情氛围 / 人物与空间概念"
+        },
+        {
+          "id": "chapter-act-3-blackwood-before",
+          "title": "黑木区曾经的清晨",
+          "src": "chapters/act-3/blackwood-before.webp",
+          "year": "1967—1969",
+          "missionIds": [
+            "M30"
+          ],
+          "alt": "黑木区曾经的清晨：新迦太基的虚构剧情氛围概念图。",
+          "caption": "虚构剧情氛围 / 人物与空间概念"
+        },
+        {
+          "id": "chapter-act-3-blackwood-after",
+          "title": "繁荣之后的废墟",
+          "src": "chapters/act-3/blackwood-after.webp",
+          "year": "1967—1969",
+          "missionIds": [
+            "M31"
+          ],
+          "alt": "繁荣之后的废墟：新迦太基的虚构剧情氛围概念图。",
+          "caption": "虚构剧情氛围 / 人物与空间概念"
+        }
+      ]
+    },
+    {
+      "chapterId": "IV",
+      "slug": "act-4",
+      "title": "联盟、恐惧与失信",
+      "artworks": [
+        {
+          "id": "chapter-act-4-rainbow-relief",
+          "title": "废墟中的联盟",
+          "src": "chapters/act-4/rainbow-relief.webp",
+          "year": "1969—1970",
+          "missionIds": [
+            "M32",
+            "M33"
+          ],
+          "alt": "废墟中的联盟：新迦太基的虚构剧情氛围概念图。",
+          "caption": "虚构剧情氛围 / 人物与空间概念"
+        },
+        {
+          "id": "chapter-act-4-mourning-hall",
+          "title": "葬礼之后的空房间",
+          "src": "chapters/act-4/mourning-hall.webp",
+          "year": "1969—1970",
+          "missionIds": [
+            "M34",
+            "M35"
+          ],
+          "alt": "葬礼之后的空房间：新迦太基的虚构剧情氛围概念图。",
+          "caption": "虚构剧情氛围 / 人物与空间概念"
+        },
+        {
+          "id": "chapter-act-4-blood-money",
+          "title": "信任从柜台前流失",
+          "src": "chapters/act-4/blood-money.webp",
+          "year": "1969—1970",
+          "missionIds": [
+            "M38",
+            "M39"
+          ],
+          "alt": "信任从柜台前流失：新迦太基的虚构剧情氛围概念图。",
+          "caption": "虚构剧情氛围 / 人物与空间概念"
+        }
+      ]
+    },
+    {
+      "chapterId": "V",
+      "slug": "act-5",
+      "title": "重返组织的门槛",
+      "artworks": [
+        {
+          "id": "chapter-act-5-return-to-streets",
+          "title": "归来的领袖与旧街区",
+          "src": "chapters/act-5/return-to-streets.webp",
+          "year": "1970—1971",
+          "missionIds": [
+            "M43",
+            "M45"
+          ],
+          "alt": "归来的领袖与旧街区：新迦太基的虚构剧情氛围概念图。",
+          "caption": "虚构剧情氛围 / 人物与空间概念"
+        },
+        {
+          "id": "chapter-act-5-two-lines",
+          "title": "同一张桌上的两条路线",
+          "src": "chapters/act-5/two-lines.webp",
+          "year": "1970—1971",
+          "missionIds": [
+            "M47"
+          ],
+          "alt": "同一张桌上的两条路线：新迦太基的虚构剧情氛围概念图。",
+          "caption": "虚构剧情氛围 / 人物与空间概念"
+        },
+        {
+          "id": "chapter-act-5-local-writer",
+          "title": "仍在新迦太基的写作者",
+          "src": "chapters/act-5/local-writer.webp",
+          "year": "1970—1971",
+          "missionIds": [
+            "M48"
+          ],
+          "alt": "仍在新迦太基的写作者：新迦太基的虚构剧情氛围概念图。",
+          "caption": "虚构剧情氛围 / 人物与空间概念"
+        }
+      ]
+    },
+    {
+      "chapterId": "VI",
+      "slug": "act-6",
+      "title": "重建之后，真相到来",
+      "artworks": [
+        {
+          "id": "chapter-act-6-commonwealth-courtyard",
+          "title": "第二共同体的一天",
+          "src": "chapters/act-6/commonwealth-courtyard.webp",
+          "year": "1971—1972",
+          "missionIds": [
+            "M49",
+            "M50"
+          ],
+          "alt": "第二共同体的一天：新迦太基的虚构剧情氛围概念图。",
+          "caption": "虚构剧情氛围 / 人物与空间概念"
+        },
+        {
+          "id": "chapter-act-6-human-files",
+          "title": "人体档案里的证词",
+          "src": "chapters/act-6/human-files.webp",
+          "year": "1971—1972",
+          "missionIds": [
+            "M51"
+          ],
+          "alt": "人体档案里的证词：新迦太基的虚构剧情氛围概念图。",
+          "caption": "虚构剧情氛围 / 人物与空间概念"
+        },
+        {
+          "id": "chapter-act-6-winter-records",
+          "title": "寒冬中的档案",
+          "src": "chapters/act-6/winter-records.webp",
+          "year": "1971—1972",
+          "missionIds": [
+            "M52",
+            "M53",
+            "M54"
+          ],
+          "alt": "寒冬中的档案：新迦太基的虚构剧情氛围概念图。",
+          "caption": "虚构剧情氛围 / 人物与空间概念"
+        }
+      ]
+    },
+    {
+      "chapterId": "VII",
+      "slug": "act-7",
+      "title": "共同前奏与五条路",
+      "artworks": [
+        {
+          "id": "chapter-act-7-last-gathering",
+          "title": "最后一次共同集结",
+          "src": "chapters/act-7/last-gathering.webp",
+          "year": "1972",
+          "missionIds": [
+            "M55",
+            "M56",
+            "M57",
+            "M58"
+          ],
+          "alt": "最后一次共同集结：新迦太基的虚构剧情氛围概念图。",
+          "caption": "虚构剧情氛围 / 人物与空间概念"
+        },
+        {
+          "id": "chapter-act-7-route-purge",
+          "title": "R1 · 大清洗",
+          "src": "chapters/act-7/route-purge.webp",
+          "year": "1972",
+          "missionIds": [
+            "B01",
+            "B02",
+            "B03"
+          ],
+          "routeId": "R1",
+          "alt": "R1 · 大清洗：新迦太基的虚构剧情氛围概念图。",
+          "caption": "互斥终章路线的虚构场景"
+        },
+        {
+          "id": "chapter-act-7-route-rainbow",
+          "title": "R2 · 破碎的彩虹",
+          "src": "chapters/act-7/route-rainbow.webp",
+          "year": "1972",
+          "missionIds": [
+            "B04",
+            "B05",
+            "B06"
+          ],
+          "routeId": "R2",
+          "alt": "R2 · 破碎的彩虹：新迦太基的虚构剧情氛围概念图。",
+          "caption": "互斥终章路线的虚构场景"
+        },
+        {
+          "id": "chapter-act-7-route-commune",
+          "title": "R3 · 最后的公社",
+          "src": "chapters/act-7/route-commune.webp",
+          "year": "1972",
+          "missionIds": [
+            "B07",
+            "B08",
+            "B09",
+            "B10"
+          ],
+          "routeId": "R3",
+          "alt": "R3 · 最后的公社：新迦太基的虚构剧情氛围概念图。",
+          "caption": "互斥终章路线的虚构场景"
+        },
+        {
+          "id": "chapter-act-7-route-government",
+          "title": "R4 · 人民政府",
+          "src": "chapters/act-7/route-government.webp",
+          "year": "1972",
+          "missionIds": [
+            "B11",
+            "B12",
+            "B13",
+            "B14",
+            "B15"
+          ],
+          "routeId": "R4",
+          "alt": "R4 · 人民政府：新迦太基的虚构剧情氛围概念图。",
+          "caption": "互斥终章路线的虚构场景"
+        },
+        {
+          "id": "chapter-act-7-route-republic",
+          "title": "R5 · 共和国之殇",
+          "src": "chapters/act-7/route-republic.webp",
+          "year": "1972",
+          "missionIds": [
+            "B16",
+            "B17",
+            "B18",
+            "B19",
+            "B20",
+            "B21"
+          ],
+          "routeId": "R5",
+          "alt": "R5 · 共和国之殇：新迦太基的虚构剧情氛围概念图。",
+          "caption": "互斥终章路线的虚构场景"
+        }
+      ]
+    },
+    {
+      "chapterId": "E",
+      "slug": "epilogue",
+      "title": "仍在继续的生活",
+      "artworks": [
+        {
+          "id": "chapter-epilogue-fade-out",
+          "title": "带走的是记录",
+          "src": "chapters/epilogue/fade-out.webp",
+          "year": "1972及以后",
+          "missionIds": [
+            "E01"
+          ],
+          "alt": "带走的是记录：新迦太基的虚构剧情氛围概念图。",
+          "caption": "虚构剧情氛围 / 人物与空间概念"
+        },
+        {
+          "id": "chapter-epilogue-surviving-streets",
+          "title": "街道上的幸存者",
+          "src": "chapters/epilogue/surviving-streets.webp",
+          "year": "1972及以后",
+          "missionIds": [
+            "E07",
+            "E08"
+          ],
+          "alt": "街道上的幸存者：新迦太基的虚构剧情氛围概念图。",
+          "caption": "虚构剧情氛围 / 人物与空间概念"
+        },
+        {
+          "id": "chapter-epilogue-open-door",
+          "title": "革命之后仍有人开门",
+          "src": "chapters/epilogue/open-door.webp",
+          "year": "1972及以后",
+          "missionIds": [
+            "E08"
+          ],
+          "alt": "革命之后仍有人开门：新迦太基的虚构剧情氛围概念图。",
+          "caption": "虚构剧情氛围 / 人物与空间概念"
+        }
+      ]
+    }
+  ]
+}

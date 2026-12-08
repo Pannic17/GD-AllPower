@@ -469,3 +469,14 @@ PLP最终覆灭后，Redmond收到Simone保存公共服务档案和协助受影�
 > **Simone：** 包括哪些东西，从来就不该属于党部。
 
 **收束：** 统一组织固定覆灭，Robert完成最后责任后进入E01，Simone的法律身份与社会归宿进入候选尾声。
+
+## 本幕主题概念图
+
+原创虚构剧情概念图，用于呈现本幕的空间、生活与情绪；不是历史照片，不确定核心人物外貌或关卡布局。第七幕五条路线互斥，尾声画面按人物处境理解。
+
+- **最后一次共同集结**：1972。资产：public/chapters/act-7/last-gathering.webp。
+- **R1 · 大清洗**：1972。R1互斥路线；资产：public/chapters/act-7/route-purge.webp。
+- **R2 · 破碎的彩虹**：1972。R2互斥路线；资产：public/chapters/act-7/route-rainbow.webp。
+- **R3 · 最后的公社**：1972。R3互斥路线；资产：public/chapters/act-7/route-commune.webp。
+- **R4 · 人民政府**：1972。R4互斥路线；资产：public/chapters/act-7/route-government.webp。
+- **R5 · 共和国之殇**：1972。R5互斥路线；资产：public/chapters/act-7/route-republic.webp。

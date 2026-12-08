@@ -6,6 +6,7 @@ import { generateCity } from './generate-city.mjs';
 import { generatePeople } from './generate-people.mjs';
 import { generateParties } from './generate-parties.mjs';
 import { generateFactions } from './generate-factions.mjs';
+import { generateChapterArt } from './generate-chapter-art.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const license = await readFile(path.join(root, 'LICENSE'), 'utf8');
@@ -127,4 +128,5 @@ const cityStats = await generateCity(root, data, rightsNotice);
 const peopleStats = await generatePeople(root, data, rightsNotice);
 const partyStats = await generateParties(root, data, rightsNotice);
 const factionStats = await generateFactions(root, data, rightsNotice);
-console.log(JSON.stringify({main:counts[0],branches:counts[1],epilogues:counts[2],storylines:data.storylines.length,characters:data.characters.length,historicalMappings:data.histories.length,...cityStats,...peopleStats,...partyStats,...factionStats,status:'validated'}));
+const chapterArtStats = await generateChapterArt(root, data, rightsNotice);
+console.log(JSON.stringify({main:counts[0],branches:counts[1],epilogues:counts[2],storylines:data.storylines.length,characters:data.characters.length,historicalMappings:data.histories.length,...cityStats,...peopleStats,...partyStats,...factionStats,...chapterArtStats,status:'validated'}));

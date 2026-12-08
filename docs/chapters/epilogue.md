@@ -143,3 +143,11 @@ Vivian的研究与患者权利工作、Leon的老兵组织以及Robert寄来的�
 > **Simone：** 来过。那时候门还没修好。
 
 **收束：** E08回到革命之后的城市，保留制度遗产、派系裂化与人物继续生活的空间；Simone始终存活。
+
+## 本幕主题概念图
+
+原创虚构剧情概念图，用于呈现本幕的空间、生活与情绪；不是历史照片，不确定核心人物外貌或关卡布局。第七幕五条路线互斥，尾声画面按人物处境理解。
+
+- **带走的是记录**：1972及以后。资产：public/chapters/epilogue/fade-out.webp。
+- **街道上的幸存者**：1972及以后。资产：public/chapters/epilogue/surviving-streets.webp。
+- **革命之后仍有人开门**：1972及以后。资产：public/chapters/epilogue/open-door.webp。

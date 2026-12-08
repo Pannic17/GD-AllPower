@@ -41,3 +41,11 @@ Simone并不像妹妹那样相信一位总统能够改变生活。她走访夜�
 > **Simone：** 至少明天你还要去上课。我们先把明天守住。
 
 **收束：** Jefferson继任。民权改革与国家安全的不同面向进入日常叙事，不将总统遇刺强行归因于Black Winter。
+
+## 本幕主题概念图
+
+原创虚构剧情概念图，用于呈现本幕的空间、生活与情绪；不是历史照片，不确定核心人物外貌或关卡布局。第七幕五条路线互斥，尾声画面按人物处境理解。
+
+- **校门与一道门槛**：1963。资产：public/chapters/prologue/schoolhouse-door.webp。
+- **等待入学的人**：1963。资产：public/chapters/prologue/waiting-room.webp。
+- **广播忽然沉默**：1963。资产：public/chapters/prologue/silent-broadcast.webp。

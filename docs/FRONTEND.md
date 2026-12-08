@@ -127,3 +127,5 @@ Redmond人物与任务扩写来源为story-data.json、content/people.json及con
 州政府条目的institutions保存州警与县警完整内容，FactionDossier递归呈现。allFactionEntries供旧锚点和机构关系查询使用；检索匹配包含内嵌内容的顶层势力。势力图志将附属机构放在州政府章节内，画廊继续收录24张图。
 
 CitySymbols仅渲染旗帜图片与名称，无旗帜链接、下载或设计说明。civic-symbols锚点保留以兼容旧链接；城市图志同样不输出旗帜设计说明和下载链接。
+
+content/chapter-art.json保存9组章节图，类型与读取位于types/chapter-art.ts、data/chapter-art.ts。ChapterConcepts复用ConceptImage和全局画廊；第七幕普通区只读共同前奏，BranchGraph内的路线图区随当前任务／选择筛选。逐幕目录使用本组首图；generate-chapter-art.mjs校验资产、章节与任务／路线映射，并生成图集。
