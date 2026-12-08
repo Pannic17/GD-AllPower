@@ -11,6 +11,7 @@ import ConceptImage from "../components/ConceptImage.vue";
 import CharacterPortrait from "../components/CharacterPortrait.vue";
 import EntityLinks from "../components/EntityLinks.vue";
 import CoalitionPoliticalField from "../components/CoalitionPoliticalField.vue";
+import CoalitionRelationshipMap from "../components/CoalitionRelationshipMap.vue";
 
 const route = useRoute();
 const { open } = useConceptGallery();
@@ -142,28 +143,10 @@ const closingArt = coalitionArt("delegates");
             选择一个社区或协作网络，了解它带来的力量、坚持的诉求，以及合作中仍然存在的分歧。
           </p>
         </header>
-        <div class="coalition-assembly">
-          <div class="coalition-assembly-centre">
-            <span>UPF</span><strong>联合人民阵线</strong
-            ><small>共同协商 · 各自自主</small>
-          </div>
-          <div class="coalition-group-selector" aria-label="选择联盟社会基础">
-            <button
-              v-for="group in coalition.groups"
-              :key="group.id"
-              type="button"
-              :style="{ '--bloc-color': group.color }"
-              :aria-pressed="selectedGroup.id === group.id"
-              aria-controls="coalition-group-detail"
-              @click="groupQuery = group.id"
-            >
-              <span class="coalition-bloc-dot" aria-hidden="true"></span
-              ><strong>{{ group.name }}</strong
-              ><small>{{ group.kind }}</small
-              ><span aria-hidden="true">↗</span>
-            </button>
-          </div>
-        </div>
+        <CoalitionRelationshipMap
+          :model-value="selectedGroup.id"
+          @update:model-value="groupQuery = $event"
+        />
         <article
           id="coalition-group-detail"
           class="coalition-group-detail"
@@ -174,6 +157,7 @@ const closingArt = coalitionArt("delegates");
           <header>
             <p class="place-kicker">{{ selectedGroup.english }}</p>
             <h3>{{ selectedGroup.name }}</h3>
+            <p>{{ selectedGroup.kind }}</p>
             <p class="coalition-group-status">{{ selectedGroup.status }}</p>
           </header>
           <div class="coalition-group-priorities">

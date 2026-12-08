@@ -137,13 +137,19 @@ describe("rainbow coalition introduction", () => {
     const { app, router } = await open(
       "/rainbow-coalition?community=unknown&ending=R4&note=retained#coalition-communities",
     );
-    const controls = app.findAll(".coalition-group-selector button");
+    const controls = app.findAll(".coalition-map-nodes button");
     expect(controls).toHaveLength(8);
     expect(controls[0]!.attributes("aria-pressed")).toBe("true");
     expect(app.find("#coalition-group-detail h3").text()).toBe(
       coalition.groups[0]!.name,
     );
     for (const [index, group] of coalition.groups.entries()) {
+      expect(controls[index]!.attributes("data-coalition-group")).toBe(
+        group.id,
+      );
+      expect(controls[index]!.attributes("aria-controls")).toBe(
+        "coalition-group-detail",
+      );
       await controls[index]!.trigger("click");
       await flushPromises();
       expect(router.currentRoute.value.query.community).toBe(group.id);
@@ -155,6 +161,13 @@ describe("rainbow coalition introduction", () => {
           (control) => control.attributes("aria-pressed") === "true",
         ),
       ).toHaveLength(1);
+      const selectedConnections = app.findAll(
+        ".coalition-relationship-map line.is-selected[data-coalition-connection]",
+      );
+      expect(selectedConnections).toHaveLength(1);
+      expect(
+        selectedConnections[0]!.attributes("data-coalition-connection"),
+      ).toBe(group.id);
       const detail = app.find("#coalition-group-detail");
       expect(detail.find("h3").text()).toBe(group.name);
       expect(detail.text()).toContain(group.contribution);
@@ -163,6 +176,62 @@ describe("rainbow coalition introduction", () => {
         detail.findAll(".coalition-group-priorities li").map((li) => li.text()),
       ).toEqual(group.priorities);
     }
+  });
+
+  it("presents the eight independent networks around UPF and restores the selected relationship from a direct link", async () => {
+    const { app, router } = await open(
+      "/rainbow-coalition?community=veterans&ending=R5#coalition-communities",
+    );
+    const diagram = app.find("figure.coalition-relationship-map");
+    expect(diagram.exists()).toBe(true);
+    const centre = diagram.find(".coalition-map-centre");
+    expect(centre.text()).toContain(coalition.identity.name);
+    expect(centre.text()).toContain(coalition.identity.formalName);
+    expect(centre.text()).toContain(coalition.identity.acronym);
+    const controls = diagram.findAll(".coalition-map-nodes button");
+    expect(controls).toHaveLength(coalition.groups.length);
+    expect(
+      diagram
+        .findAll("line[data-coalition-connection]")
+        .map((line) => line.attributes("data-coalition-connection")),
+    ).toEqual(coalition.groups.map((group) => group.id));
+    for (const [index, group] of coalition.groups.entries()) {
+      expect(controls[index]!.text()).toContain(group.name);
+      expect(controls[index]!.text()).toContain(group.english);
+    }
+    expect(diagram.find("figcaption").text()).toMatch(/连线.*协作/);
+    expect(diagram.find("figcaption").text()).toMatch(/游戏.*扩展/);
+    expect(diagram.find("figcaption").text()).toMatch(/历史.*正式组织结构/);
+    expect(
+      diagram
+        .find('button[data-coalition-group="veterans"]')
+        .attributes("aria-pressed"),
+    ).toBe("true");
+    expect(
+      diagram
+        .find("line.is-selected[data-coalition-connection]")
+        .attributes("data-coalition-connection"),
+    ).toBe("veterans");
+    expect(app.find("#coalition-group-detail h3").text()).toBe(
+      coalition.groups.find((group) => group.id === "veterans")!.name,
+    );
+    await router.push(
+      "/rainbow-coalition?community=latino-community&ending=R5#coalition-communities",
+    );
+    await flushPromises();
+    expect(
+      diagram
+        .find('button[data-coalition-group="latino-community"]')
+        .attributes("aria-pressed"),
+    ).toBe("true");
+    expect(
+      diagram
+        .find("line.is-selected[data-coalition-connection]")
+        .attributes("data-coalition-connection"),
+    ).toBe("latino-community");
+    expect(app.find("#coalition-group-detail h3").text()).toBe(
+      coalition.groups.find((group) => group.id === "latino-community")!.name,
+    );
   });
 
   it("previews one ending at a time while every route still converges on M60", async () => {

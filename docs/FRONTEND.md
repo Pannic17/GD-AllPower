@@ -141,3 +141,9 @@ content/chapter-art.json保存9组章节图，类型与读取位于types/chapter
 /factions为简洁封面目录，q与kind查询继续搜索完整资料并恢复筛选；/factions/:id使用九个顶层稳定ID读取完整FactionDossier。factionPageEntry解析顶层归属，factionPath统一生成详情及附属机构锚点，topFactionById负责顶层路由校验。侧栏C2的势力快捷入口仅列九项，详情页自动展开，当前项高亮；未知ID进入404。
 
 旧/factions#faction-id与#history-id链接保留查询并跳到所属详情；state-police、county-police直达归入state页面。跨势力联系改为详情直达，州政府内机构仍用同页锚点。FactionDossier的pageHeading只将根标题提升为h1，嵌套机构保持h2，正文、历史映射和24幅专属图完整保留。目录可下载完整Factions_Atlas。
+
+### 彩虹联盟关系图
+
+CoalitionRelationshipMap.vue接收modelValue与update:modelValue，复用coalition.groups的八组名称、颜色、类别及ID，在社会基础区域替换原卡片选择网格。SVG负责宽屏无箭头连线，HTML原生按钮负责选择与键盘操作；aria-pressed、aria-controls和对应连线同步。父页传入已处理未知参数回退的selectedGroup.id，community查询更新继续保留其他参数及页内锚点。
+
+组件使用局部容器查询：内容宽于790px采用放射图，450—790px使用双列协作连线，更窄时纵向排列；文字不会随整张图缩小。中央UPF及图注说明协作边界，不添加正式议会或成员资格。节点及详情复用原数据，不引入图表依赖或修改历史资料、人物职务与任务。
