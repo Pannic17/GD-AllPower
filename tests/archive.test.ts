@@ -76,20 +76,21 @@ describe("archive navigation and content", () => {
     await flushPromises();
     expect(app.find("#city-life").exists()).toBe(true);
     expect(app.find(".setting-rule").exists()).toBe(false);
-    expect(app.findAll("#nav a").map((a) => a.text())).toEqual([
-      "A城市介绍",
-      "B地区介绍",
-      "C城市地图",
-      "D人物档案",
-      "E党派介绍",
-      "F其他势力",
-      "G基础设定",
-      "H逐幕剧情",
-      "I不同故事线",
-      "J任务档案",
-      "K终章与尾声",
-      "L历史映射",
-      "M完整剧情文档",
+    expect(app.findAll("#nav .nav-item").map((a) => a.text())).toEqual([
+      "A1城市介绍",
+      "A2地区介绍",
+      "A3城市地图",
+      "A4基础设定",
+      "B1主角介绍",
+      "B2角色档案",
+      "C1党派介绍",
+      "C2其他势力",
+      "D1逐幕剧情",
+      "D2不同故事线",
+      "D3终章与结尾",
+      "D4任务档案",
+      "E1历史映射",
+      "E2剧情文档",
     ]);
   });
   it("preserves leadership stages and all ownership rows inside the party introduction", async () => {

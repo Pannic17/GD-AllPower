@@ -10,7 +10,7 @@ import NarrativePostcard from "../components/NarrativePostcard.vue";
     eyebrow="STORY THREADS / 不同故事线"
     title="同一座城市，七条道路"
     english="Storylines"
-    number="08"
+    number="D2"
     intro="跟随人物与主题跨越篇章，连续阅读每条线的起因、转折和最终去向。"
   />
   <div class="note">

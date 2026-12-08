@@ -18,6 +18,8 @@ import "./styles/civic-symbols.css";
 import "./styles/chapter-art.css";
 import "./styles/storyline-art.css";
 import "./styles/narrative-postcards.css";
+import "./styles/navigation.css";
+import "./styles/protagonist.css";
 
 const legacyPath = normalizeLegacyHash(location.hash);
 if (legacyPath)

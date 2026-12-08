@@ -6,10 +6,10 @@ import MissionCard from "../components/MissionCard.vue";
 </script>
 <template>
   <SectionHeading
-    eyebrow="THE LAST REVOLUTION / 终章与尾声"
+    eyebrow="THE LAST REVOLUTION / 终章与结尾"
     title="革命能走多远"
     english="Five Revolutionary Peaks"
-    number="06"
+    number="D3"
     intro="M59分流至五条路线之一，再回到M60。革命高点可变，统一组织覆灭固定。"
   /><RouteCards />
   <div class="note">

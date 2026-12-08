@@ -149,10 +149,10 @@ describe("single-page introduction to other powers", () => {
     const { app, router } = await open("/factions");
     expect(
       app
-        .findAll("#nav a")
-        .slice(4, 7)
+        .findAll("#nav .nav-item")
+        .slice(6, 8)
         .map((a) => a.text()),
-    ).toEqual(["E党派介绍", "F其他势力", "G基础设定"]);
+    ).toEqual(["C1党派介绍", "C2其他势力"]);
     expect(
       app
         .findAll(".faction-dossier")

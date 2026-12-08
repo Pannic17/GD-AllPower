@@ -13,7 +13,7 @@ const districts = computed(() => filterDistricts(query.value));
     <div class="place-inner">
       <CityNav />
       <header class="district-index-heading">
-        <p class="place-kicker">B / ONLY IN NEW CARTHAGE</p>
+        <p class="place-kicker">A2 / ONLY IN NEW CARTHAGE</p>
         <h1>
           EVERY BLOCK.<br /><em>ANOTHER STORY.</em
           ><span>八个地区，交错的人生</span>

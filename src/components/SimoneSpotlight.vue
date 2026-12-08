@@ -17,7 +17,7 @@ const portrait = simoneArt("signature");
   >
     <div class="simone-copy">
       <p class="eyebrow">
-        {{ detail ? "C05 / CHARACTER DOSSIER" : simone.eyebrow }}
+        {{ simone.eyebrow }}
       </p>
       <p class="simone-role-label">主角 / THE PLAYER CHARACTER</p>
       <h1 id="simone-title">

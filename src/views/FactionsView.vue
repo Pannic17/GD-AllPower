@@ -20,10 +20,10 @@ function reset() {
 </script>
 <template>
   <SectionHeading
-    eyebrow="F / THE OTHER POWERS"
+    eyebrow="C2 / THE OTHER POWERS"
     title="城市中的其他力量"
     english="Power Beyond the Party"
-    number="F"
+    number="C2"
     intro="从家族餐桌到联邦档案，从大学课堂到社区诊所。不同势力，在同一座城市中争取不同的未来。"
   />
   <div class="factions-intro">

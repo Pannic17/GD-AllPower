@@ -83,14 +83,27 @@ export const routes: RouteRecordRaw[] = [
     meta: { title: "任务档案" },
   },
   {
+    path: "/protagonist",
+    component: () => import("../views/ProtagonistView.vue"),
+    meta: { title: "主角介绍 · Simone Carter" },
+  },
+  {
+    path: "/characters/simone-carter",
+    redirect: (to) => ({
+      path: "/protagonist",
+      query: to.query,
+      hash: to.hash,
+    }),
+  },
+  {
     path: "/characters",
     component: () => import("../views/CharactersView.vue"),
-    meta: { title: "人物档案" },
+    meta: { title: "角色档案" },
   },
   {
     path: "/characters/:slug",
     component: () => import("../views/CharacterView.vue"),
-    meta: { title: "人物档案" },
+    meta: { title: "角色档案" },
   },
   {
     path: "/relationships",
@@ -128,13 +141,13 @@ export const routes: RouteRecordRaw[] = [
   {
     path: "/endings",
     component: () => import("../views/EndingsView.vue"),
-    meta: { title: "终章与尾声" },
+    meta: { title: "终章与结尾" },
   },
   {
     path: "/document",
     component: () => import("../views/DocumentView.vue"),
     alias: "/story",
-    meta: { title: "完整剧情文档" },
+    meta: { title: "剧情文档" },
   },
   {
     path: "/license",
@@ -163,6 +176,8 @@ export function createArchiveRouter(
     },
   });
   router.beforeEach((to) => {
+    if (to.path === "/characters" && to.hash === "#protagonist")
+      return { path: "/protagonist", query: to.query, hash: "#protagonist" };
     if (to.path === "/city" && to.hash === "#story-settings")
       return { path: "/overview", query: to.query, hash: "#story-settings" };
     const valid = to.path.startsWith("/characters/")

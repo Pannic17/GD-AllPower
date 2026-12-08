@@ -33,7 +33,7 @@ const events = computed(() =>
     eyebrow="HISTORY & FICTION / 历史映射"
     title="真实历史，虚构重组"
     english="History & Adaptation"
-    number="05"
+    number="E1"
     intro="43条原版索引全部保留，真实事件、实际年份和剧情移置分列。"
   />
   <div class="note">

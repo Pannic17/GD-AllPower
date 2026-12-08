@@ -33,16 +33,11 @@ async function open(path: string) {
   return { app: wrapper, router };
 }
 describe("protagonist presentation and institution ordering", () => {
-  it("leads with Simone exactly once and follows the requested institution order", async () => {
+  it("separates Simone from the character directory and preserves institution order", async () => {
     const { app } = await open("/characters");
-    expect(
-      app.find("main").findAll("section")[0]!.attributes("data-character"),
-    ).toBe("C05");
-    expect(app.find("h1").text()).toContain("Simone Carter");
-    expect(app.find(".simone-signature img").attributes("src")).toContain(
-      "c05-special.webp",
-    );
-    expect(app.findAll(".simone-scenes article")).toHaveLength(3);
+    expect(app.find(".simone-spotlight").exists()).toBe(false);
+    expect(app.find("h1").text()).toContain("角色档案");
+    expect(app.find('a[href="/protagonist"]').exists()).toBe(true);
     expect(app.findAll(".person-card")).toHaveLength(58);
     expect(
       app.findAll(".faction-section").map((s) => s.attributes("data-faction")),
@@ -60,11 +55,11 @@ describe("protagonist presentation and institution ordering", () => {
     expect(app.find("#faction-party").findAll(".person-card")).toHaveLength(11);
     expect(app.find("#faction-party").text()).not.toContain("Simone Carter");
   });
-  it("keeps search complete and never shows an unrelated protagonist in filtered results", async () => {
+  it("keeps directory search scoped to the other 58 characters and retains faction filters", async () => {
     const { app, router } = await open("/characters?q=Simone%20Carter");
-    expect(app.find(".simone-spotlight").exists()).toBe(true);
+    expect(app.find(".simone-spotlight").exists()).toBe(false);
     expect(app.findAll(".person-card")).toHaveLength(0);
-    expect(app.find("[role=status]").text()).toContain("1 / 59");
+    expect(app.find("[role=status]").text()).toContain("0 / 58");
     await router.push("/characters?faction=fbi");
     await flushPromises();
     expect(app.find(".simone-spotlight").exists()).toBe(false);
@@ -81,7 +76,12 @@ describe("protagonist presentation and institution ordering", () => {
     );
   });
   it("opens the special portrait and navigates to the matching scene images by keyboard", async () => {
-    const { app, router } = await open("/characters");
+    const { app, router } = await open("/protagonist");
+    expect(app.findAll(".simone-signature")).toHaveLength(1);
+    expect(app.findAll(".simone-scenes article")).toHaveLength(3);
+    expect(app.findAll(".simone-biography-chapter")).toHaveLength(7);
+    expect(app.findAll(".simone-arc > li")).toHaveLength(7);
+    expect(app.find("#simone-open-questions").text()).toContain("生日");
     await app.find(".simone-signature button").trigger("click");
     await flushPromises();
     const gallery = app.find(".concept-lightbox");
@@ -92,7 +92,10 @@ describe("protagonist presentation and institution ordering", () => {
     expect(gallery.find("img").attributes("src")).toContain(
       "/simone/street.webp",
     );
-    await router.push(characterPath("C05"));
+    await router.push("/characters");
+    await flushPromises();
+    expect(gallery.attributes("open")).toBeUndefined();
+    await router.push("/characters/simone-carter");
     await flushPromises();
     expect(gallery.attributes("open")).toBeUndefined();
     expect(app.find(".simone-gallery-expanded").exists()).toBe(true);

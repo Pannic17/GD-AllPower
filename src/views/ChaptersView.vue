@@ -10,7 +10,7 @@ import NarrativePostcard from "../components/NarrativePostcard.vue";
     eyebrow="THE COMPLETE STORY / 逐幕剧情"
     title="从街头，到最后的革命"
     english="Chapters & Narrative"
-    number="00"
+    number="D1"
     intro="序章、七幕与尾声各有独立地址。89个候选任务均含完整剧情、对白与收束。"
   /><ArchiveStats />
   <div class="note">

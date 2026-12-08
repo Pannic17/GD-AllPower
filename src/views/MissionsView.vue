@@ -63,7 +63,7 @@ function clear() {
     eyebrow="THE MISSION FILES / 任务总档"
     title="任务档案"
     english="The Mission Files"
-    number="01"
+    number="D4"
     intro="搜索任务、人物、历史事件或剧情关键词；筛选条件可随网址分享和恢复。"
   /><ArchiveStats />
   <div class="toolbar">

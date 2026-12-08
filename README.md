@@ -142,3 +142,9 @@ F栏/factions紧接党派介绍，十一类势力合在同一页：Bellandi家�
 FOUNDATIONS与GAMEPLAY_SYSTEMS由构建完整纳入主Narrative Bible，基础设定页提供锚点，完整文档页提供独立下载。资源机制仍为讨论稿，不更改60/21/8任务及任何固定人物命运；路线数值阈值仍待确定。
 
 原始聊天只保存在本地references/chatgpt-local，README为索引；包含读取接口返回的5组问答、V1.0共享回复完整可见正文及用户补充的V5后半部。三条长回复有明确截断标记，V2及更早未返回部分仍缺失。该目录忽略Git，不复制进网站，不把推理或内部工具记录加入原文档案。
+
+## 分级导航与主角介绍
+
+侧栏按A游戏设定、B人物档案、C势力介绍、D剧情介绍、E资料参考分组，14项二级入口由src/data/navigation.ts维护；组标题可收起，D1内保留罗马数字章节快捷入口。手机端以浏览栏目按钮展开，选页后收起。
+
+B1主角介绍为/protagonist，完整展示Simone身份、背景、性格、行动职责、七阶段成长与现有四张图，人物关系仍在页面最后。B2角色档案只列其他58名角色。旧Simone地址与关系锚点保留跳转；完整人物总数59不变。主角资料维护于content/simone.json，独立文档由scripts/generate-protagonist.mjs生成至docs/Protagonist_Atlas.md及网站下载；新增背景明确为创作扩写。

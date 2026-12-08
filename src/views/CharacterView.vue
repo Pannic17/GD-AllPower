@@ -6,9 +6,11 @@ import {
   characterById,
   missionById,
   typeNames,
+  assetUrl,
 } from "../data/archive";
 import {
   profileBySlug,
+  profileById,
   directoryGroupFor,
   peopleData,
   relationsFor,
@@ -16,14 +18,20 @@ import {
   historicalById,
 } from "../data/people";
 import CharacterRelations from "../components/CharacterRelations.vue";
+import ProtagonistBiography from "../components/ProtagonistBiography.vue";
 import SimoneSpotlight from "../components/SimoneSpotlight.vue";
 import SimoneGallery from "../components/SimoneGallery.vue";
 import CharacterPortrait from "../components/CharacterPortrait.vue";
 import PeopleNav from "../components/PeopleNav.vue";
 import HistoricalPersonCard from "../components/HistoricalPersonCard.vue";
 import EntityLinks from "../components/EntityLinks.vue";
+const props = defineProps<{ protagonist?: boolean }>();
 const route = useRoute();
-const profile = computed(() => profileBySlug(String(route.params.slug))!);
+const profile = computed(() =>
+  props.protagonist
+    ? profileById("C05")!
+    : profileBySlug(String(route.params.slug))!,
+);
 const person = computed(() => characterById(profile.value.id)!);
 const faction = computed(() => directoryGroupFor(profile.value.factionId)!);
 const relations = computed(() => relationsFor(person.value.id));
@@ -53,7 +61,7 @@ const timelineGroups = computed(() => [
     <RouterLink
       class="person-back"
       :to="{ path: '/characters', query: { faction: faction.id } }"
-      >← {{ faction.title }}</RouterLink
+      >← {{ props.protagonist ? "角色档案" : faction.title }}</RouterLink
     >
     <SimoneSpotlight v-if="person.id === 'C05'" detail />
     <header v-else class="person-hero">
@@ -91,6 +99,7 @@ const timelineGroups = computed(() => [
           <p v-for="(paragraph, index) in profile.background" :key="index">
             {{ paragraph }}
           </p>
+          <ProtagonistBiography v-if="props.protagonist" />
         </section>
         <div class="person-motives">
           <article>
@@ -120,7 +129,7 @@ const timelineGroups = computed(() => [
           <details
             v-for="{ title, missions } in timelineGroups"
             :key="title"
-            :open="title === '主线任务'"
+            :open="title === '主线任务' && !props.protagonist"
             class="person-timeline"
           >
             <summary>{{ title }} · {{ missions.length }}</summary>
@@ -157,7 +166,7 @@ const timelineGroups = computed(() => [
         </div>
       </div>
       <aside class="person-sidebar">
-        <h2>档案导航</h2>
+        <h2>{{ props.protagonist ? "主角档案导航" : "档案导航" }}</h2>
         <nav class="person-page-navigation" aria-label="人物页章节">
           <RouterLink :to="{ path: route.path, hash: '#relationships' }"
             >人物关系 {{ relations.length }}</RouterLink
@@ -165,8 +174,26 @@ const timelineGroups = computed(() => [
             >人物背景</RouterLink
           ><RouterLink :to="{ path: route.path, hash: '#timeline' }"
             >剧情轨迹</RouterLink
-          >
+          ><template v-if="props.protagonist">
+            <RouterLink to="/protagonist#simone-identity"
+              >身份与设定</RouterLink
+            >
+            <RouterLink to="/protagonist#simone-background"
+              >背景故事</RouterLink
+            >
+            <RouterLink to="/protagonist#simone-arc">人物成长</RouterLink>
+            <RouterLink to="/protagonist#simone-open-questions"
+              >尚未确定</RouterLink
+            >
+          </template>
         </nav>
+        <a
+          v-if="props.protagonist"
+          class="linked"
+          :href="assetUrl('ALL_POWER_Protagonist_Atlas.md')"
+          download
+          >下载完整主角介绍 ↓</a
+        >
         <h3>关联任务编号</h3>
         <EntityLinks :ids="person.missionIds" kind="mission" />
       </aside>

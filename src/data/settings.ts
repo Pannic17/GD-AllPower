@@ -32,7 +32,7 @@ export const settingGuides: SettingGuide[] = [
     label: "THE PROTAGONIST",
     art: simoneArt("street"),
     links: [
-      { label: "Simone的人物档案", to: "/characters/simone-carter" },
+      { label: "Simone的主角介绍", to: "/protagonist" },
       { label: "革命故事线", to: "/storylines/revolution" },
     ],
     missionIds: ["E08"],
@@ -63,7 +63,7 @@ export const settingGuides: SettingGuide[] = [
     art: partyArt("after-the-party"),
     links: [
       { label: "党派介绍", to: "/parties" },
-      { label: "终章与尾声", to: "/endings" },
+      { label: "终章与结尾", to: "/endings" },
     ],
     missionIds: ["M34", "M55", "M60"],
   },

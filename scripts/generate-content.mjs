@@ -9,6 +9,7 @@ import { generateFactions } from './generate-factions.mjs';
 import { generateChapterArt } from './generate-chapter-art.mjs';
 import { generateStorylineArt } from './generate-storyline-art.mjs';
 import { includeFoundations } from './include-foundations.mjs';
+import { generateProtagonist } from './generate-protagonist.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const license = await readFile(path.join(root, 'LICENSE'), 'utf8');
@@ -129,8 +130,9 @@ await writeFile(path.join(root, 'public', '.nojekyll'), '');
 await writeFile(path.join(root, 'public', 'THIRD_PARTY_NOTICES.txt'), await thirdPartyNotices(root));
 const cityStats = await generateCity(root, data, rightsNotice);
 const peopleStats = await generatePeople(root, data, rightsNotice);
+const protagonistStats = await generateProtagonist(root, data, rightsNotice);
 const partyStats = await generateParties(root, data, rightsNotice);
 const factionStats = await generateFactions(root, data, rightsNotice);
 const chapterArtStats = await generateChapterArt(root, data, rightsNotice);
 const storylineArtStats = await generateStorylineArt(root, data, rightsNotice);
-console.log(JSON.stringify({main:counts[0],branches:counts[1],epilogues:counts[2],storylines:data.storylines.length,characters:data.characters.length,historicalMappings:data.histories.length,...cityStats,...peopleStats,...partyStats,...factionStats,...chapterArtStats,...storylineArtStats,status:'validated'}));
+console.log(JSON.stringify({main:counts[0],branches:counts[1],epilogues:counts[2],storylines:data.storylines.length,characters:data.characters.length,historicalMappings:data.histories.length,...cityStats,...peopleStats,...protagonistStats,...partyStats,...factionStats,...chapterArtStats,...storylineArtStats,status:'validated'}));

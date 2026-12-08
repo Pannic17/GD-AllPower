@@ -9,7 +9,7 @@ import { assetUrl } from "../data/archive";
   <div class="place-page settings-page">
     <PlaceHero
       :art="partyArt('people-assembly')"
-      eyebrow="G / THE FOUNDATIONS"
+      eyebrow="A4 / THE FOUNDATIONS"
       title="基础设定"
       english="Foundations"
       intro="一座城市，一场革命。先认识故事的边界，再走进每个人的选择。"

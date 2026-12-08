@@ -17,9 +17,9 @@ function print() {
 <template>
   <SectionHeading
     eyebrow="THE NARRATIVE BIBLE / 完整叙事"
-    title="完整剧情文档"
+    title="剧情文档"
     english="Narrative Bible V5.0"
-    number="07"
+    number="E2"
     intro="完整人物设定、89个候选任务、逐任务剧情扩写与历史索引。"
   />
   <div class="filter-row">

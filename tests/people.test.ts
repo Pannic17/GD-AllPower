@@ -106,17 +106,20 @@ describe("character dossiers and historical people", () => {
     expect(app.findAll(".person-card")).toHaveLength(1);
     expect(app.find(".person-role").text()).toContain("NCPD");
   });
-  it("places characters after the map without a separate relationship section", async () => {
+  it("places the protagonist and character directory in the people group without a separate relationship section", async () => {
     const { app } = await open("/characters");
-    const navigation = app.findAll("#nav a").map((a) => a.attributes("href"));
-    expect(navigation.slice(0, 7)).toEqual([
+    const navigation = app
+      .findAll("#nav .nav-item")
+      .map((a) => a.attributes("href"));
+    expect(navigation.slice(0, 8)).toEqual([
       "/city",
       "/districts",
       "/map",
+      "/overview",
+      "/protagonist",
       "/characters",
       "/parties",
       "/factions",
-      "/overview",
     ]);
     expect(app.findAll(".person-card")).toHaveLength(58);
     expect(app.findAll(".faction-section")).toHaveLength(9);

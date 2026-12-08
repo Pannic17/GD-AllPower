@@ -1,0 +1,106 @@
+.simone-dossier-section {
+  margin: 2.6rem 0;
+  scroll-margin-top: 24px;
+}
+.simone-dossier-section > h3 {
+  font: 700 1.45rem/1.6 var(--serif);
+  margin: 0 0 1.4rem;
+  color: var(--text);
+}
+.simone-identity-grid,
+.simone-trait-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+.simone-identity-grid > div,
+.simone-trait-grid > article {
+  background: var(--surface);
+  border: 1px solid var(--border-soft);
+  padding: 1.2rem;
+}
+.simone-identity-grid dt {
+  color: var(--accent);
+  font-size: 0.72rem;
+  margin-bottom: 0.6rem;
+}
+.simone-identity-grid dd {
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.9;
+}
+.simone-identity-grid dd p {
+  color: var(--text-muted);
+  font-size: 0.78rem;
+  margin: 0.5rem 0 0;
+}
+.simone-biography-chapter {
+  padding: 1.5rem 0;
+  border-top: 1px solid var(--border-soft);
+}
+.simone-biography-chapter h4,
+.simone-trait-grid h4,
+.simone-responsibility h4,
+.simone-arc h4 {
+  font: 700 1.08rem/1.7 var(--serif);
+  margin: 0.4rem 0 0.8rem;
+}
+.protagonist-biography p {
+  line-height: 1.95;
+}
+.simone-trait-grid p {
+  font-size: 0.82rem;
+}
+.simone-tension {
+  color: var(--text-muted);
+  padding-top: 0.8rem;
+  border-top: 1px solid var(--border-soft);
+}
+.simone-responsibility {
+  border-left: 2px solid var(--accent-fill);
+  padding-left: 1rem;
+  margin: 1.4rem 0;
+}
+.simone-arc {
+  list-style: none;
+  padding: 0 0 0 1.4rem;
+  border-left: 1px solid var(--border);
+}
+.simone-arc > li {
+  position: relative;
+  padding: 0 0 2rem;
+}
+.simone-arc > li::before {
+  content: "";
+  position: absolute;
+  left: -1.7rem;
+  top: 0.35rem;
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 50%;
+  background: var(--accent-fill);
+}
+.simone-unwritten {
+  border: 1px solid var(--border);
+  padding: 1.3rem;
+  background: var(--surface);
+}
+.simone-unwritten li {
+  margin: 0.5rem 0;
+  color: var(--text-muted);
+  font-size: 0.82rem;
+  line-height: 1.8;
+}
+@media (max-width: 650px) {
+  .simone-identity-grid,
+  .simone-trait-grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media print {
+  .simone-identity-grid > div,
+  .simone-trait-grid > article,
+  .simone-biography-chapter {
+    break-inside: avoid;
+  }
+}
