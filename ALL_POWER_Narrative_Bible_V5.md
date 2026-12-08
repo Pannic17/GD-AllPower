@@ -151,13 +151,13 @@ Robert完成最后责任后离城写作。Simone在所有路线存活，法律�
 | C26 | Lawrence B. Jefferson | Lyndon B. Johnson | 美国第36任总统 | 详见下方核心人物弧光 |
 | C27 | Richard Noland | Richard Nixon | 美国第37任总统 | 详见下方核心人物弧光 |
 | C28 | Robert F. Kessler | Robert F. Kennedy | 联邦司法部长、后任参议员 | 民权改革、总统竞选、1968年遇刺 |
-| C32 | General Douglas Mercer | 综合虚构 | 联邦军队高级指挥官 | 最严重终章中的军事干预负责人 |
+| C32 | Gen. Douglas Mercer | 综合虚构 | 联邦军队高级指挥官 | 最严重终章中的军事干预负责人 |
 
 ### FBI
 
 | ID | 游戏人物 | 历史原型 / 灵感 | 游戏职务或公共身份 | 主要职责 |
 |---|---|---|---|---|
-| C29 | J. Edward Harwood | J. Edgar Hoover | FBI局长 | 详见下方核心人物弧光 |
+| C29 | J. Edward Harrod | J. Edgar Hoover | FBI局长 | 详见下方核心人物弧光 |
 | C30 | Richard Hale | 原创，融合FBI反情报官员特征 | FBI地方办事处负责人 | 详见下方核心人物弧光 |
 | C31 | Raymond Mitchell | Roy Mitchell | FBI特别探员 | O'Connor的直接联系人 |
 
@@ -166,11 +166,11 @@ Robert完成最后责任后离城写作。Simone在所有路线存活，法律�
 | ID | 游戏人物 | 历史原型 / 灵感 | 游戏职务或公共身份 | 主要职责 |
 |---|---|---|---|---|
 | C33 | George Whitmore | George Wallace | 1963—1967年州长，种族隔离主义政治家 | 详见下方核心人物弧光 |
-| C34 | James R. Rhodeson | James Rhodes，部分融合Ronald Reagan | 1967年起州长，强硬治安政策推动者 | 待剧本深化 |
-| C35 | Major General Charles R. Hargrove | 综合虚构的国民警卫队高级军官 | 州国民警卫队司令、州军务长官 | 详见下方核心人物弧光 |
+| C34 | Jame R. Rhode | James Rhodes，部分融合Ronald Reagan | 1967年起州长，强硬治安政策推动者 | 待剧本深化 |
+| C35 | Maj. Gen. Charles R. Hargrove | 综合虚构的国民警卫队高级军官 | 州国民警卫队司令、州军务长官 | 详见下方核心人物弧光 |
 | C37 | Edward Harrington | Edward Hanrahan | 地方检察官 | 详见下方核心人物弧光 |
 | C38 | Victor Langford | 综合虚构 | 州检察长 | 待剧本深化 |
-| C39 | Judge Harold Mercer | 综合虚构 | 州法院法官 | 待剧本深化 |
+| C39 | Judge Harold Lindberg | 综合虚构 | 州法院法官 | 待剧本深化 |
 
 ### 医疗与学术机构
 
@@ -195,7 +195,7 @@ Robert完成最后责任后离城写作。Simone在所有路线存活，法律�
 | C51 | Vincent Bellandi | 原创 | 地产及建筑企业负责人 | 待剧本深化 |
 | C52 | Frank Bellandi | 原创 | 港口商业与工会事务协调者 | 待剧本深化 |
 | C53 | Charles Whitaker | 综合虚构 | 军工企业集团董事长 | 待剧本深化 |
-| C54 | Arthur Rosenfeld | 综合虚构 | 地方银行及地产投资集团负责人 | 待剧本深化 |
+| C54 | Arthur Ramsfield | 综合虚构 | 地方银行及地产投资集团负责人 | 待剧本深化 |
 
 ### 核心人物弧光
 
@@ -249,7 +249,7 @@ FBI地方办事处负责人，Black Winter在New Carthage的主要协调执行�
 
 综合多名研究者经历的虚构反派。以科研价值为剥夺患者权利辩护；与Hale的掩盖合作形成于调查威胁出现后。主要对抗为证词、伦理调查和司法追责。
 
-#### Major General Charles R. Hargrove
+#### Maj. Gen. Charles R. Hargrove
 
 州国民警卫队司令、州军务长官。种族偏见与军事治安观为原创设定，参与大学、Blackwood、校园枪击及终章危机，不代表全体士兵。
 
@@ -261,7 +261,7 @@ FBI地方办事处负责人，Black Winter在New Carthage的主要协调执行�
 
 地方检察官，将真实刑事案件与政治性追诉混合。Robert与Audrey司法线的重要对手，不能把党内所有犯罪都写成伪造。
 
-#### J. Edward Harwood
+#### J. Edward Harrod
 
 FBI局长，Black Winter的联邦支持者。跨总统任期发挥影响，通过文件、会议和听证出场；游戏命运不自动套用历史原型。
 
@@ -283,7 +283,7 @@ Kessler通过大学平权与遇刺进入序章；Jefferson以民权改革、反�
 
 ### 职务与历史原型的区别
 
-真实黑豹党的早期Newton与Seale职务不能用游戏的“最高主席 / 执行主席”直接替代；Hampton的分部领导经历被扩写为全党社区事务与财政部长。Audrey不属于党中央，Helen Morris保持医疗专业性。Harold Mercer是法官，Douglas Mercer是联邦军队高级指挥官，二者不可混淆。John Caldwell是医生，Sterling Caldwell是学生运动人物，不能因同姓合并。
+真实黑豹党的早期Newton与Seale职务不能用游戏的“最高主席 / 执行主席”直接替代；Hampton的分部领导经历被扩写为全党社区事务与财政部长。Audrey不属于党中央，Helen Morris保持医疗专业性。Harold Lindberg是法官，Douglas Mercer是联邦军队高级指挥官，二者不可混淆。John Caldwell是医生，Sterling Caldwell是学生运动人物，不能因同姓合并。
 
 
 ### FBI与警察中的独立机构
@@ -294,9 +294,9 @@ Brennan、Donnelly及Ellis归NCPD；Kincaid归县警；Vance归州警。FBI原�
 |---|---|---|---|---|
 | C36 | Thomas K. Brennan | 原创综合虚构警务人物，无单一历史原型 | NCPD局长，负责新迦太基全市警务 | 专业化、机构声誉与公共监督。身世与具体行为为用户确认的游戏设定；结局依路线变化。 |
 | C55 | Nathaniel 'Nate' Ellis | 原创综合虚构警务人物，无单一历史原型 | NCPD西区分局巡警，后期可晋升警佐 | 警徽、社区与自己签过的报告。身世与具体行为为用户确认的游戏设定；结局依路线变化。 |
-| C56 | Captain Patrick Donnelly | 原创综合虚构警务人物，无单一历史原型 | NCPD西区分局长，警衔上尉 | 熟人、人情与选择性执法。身世与具体行为为用户确认的游戏设定；结局依路线变化。 |
+| C56 | Capt. Patrick Donnelly | 原创综合虚构警务人物，无单一历史原型 | NCPD西区分局长，警衔上尉 | 熟人、人情与选择性执法。身世与具体行为为用户确认的游戏设定；结局依路线变化。 |
 | C57 | Sheriff Calvin D. Kincaid | 原创综合虚构警务人物，无单一历史原型 | 新迦太基所在县的民选县警长，县名未定 | 县域选票与拘留设施之外的等待。身世与具体行为为用户确认的游戏设定；结局依路线变化。 |
-| C58 | Superintendent Russell V. Vance | 原创综合虚构警务人物，无单一历史原型 | 哥伦比亚州警总监，上校警衔 | 把政治判断写成执行程序。身世与具体行为为用户确认的游戏设定；结局依路线变化。 |
+| C58 | Supt. Russell V. Vance | 原创综合虚构警务人物，无单一历史原型 | 哥伦比亚州警总监，上校警衔 | 把政治判断写成执行程序。身世与具体行为为用户确认的游戏设定；结局依路线变化。 |
 
 ### 3.1 警务人物与机构归属（2026-12-08确认）
 
@@ -320,7 +320,7 @@ M54中，他提供亲历的执法记录，也承认早年的虚假报告。基�
 
 终局可留任参与有限改革，或在作证后离开警队。即使进入人民政府路线，他也不会因为帮助Simone就直接成为新局长。他最终需要面对的，是自己愿意在真实记录上留下怎样的名字。
 
-#### Captain Patrick Donnelly / C56
+#### Capt. Patrick Donnelly / C56
 
 **职务：** NCPD西区分局长，警衔上尉
 
@@ -356,7 +356,7 @@ M54中，县警保存的押送、接触与协作记录进入调查。他声称�
 
 结局可连任、败选，或在拘留设施与滥权调查中受到追责。其政治命运与县域社会变化联系，不因新迦太基市政权力更替就自动结束。
 
-#### Superintendent Russell V. Vance / C58
+#### Supt. Russell V. Vance / C58
 
 **职务：** 哥伦比亚州警总监，上校警衔
 
@@ -368,7 +368,7 @@ M14中，他承担州级警务增援和现场秩序，将政治诉求逐步压�
 
 事后争议集中于州警何时得知现场恶化、怎样处理伤者通行、哪些警告未进入公开报告。他不能指挥所有机构，却必须回答自己掌握的信息和决定。Hargrove认为他迟疑，他则认为军队缺少处理平民现场的经验。
 
-他与Rhodeson合作，却担忧州长为了政治宣传提出无法执行的要求；与Brennan争夺危机指挥和责任归属；同Hale交换部分情报，又保护州警自己的记录与机构地位。合作不形成由FBI统领的统一命令链。
+他与Rhode合作，却担忧州长为了政治宣传提出无法执行的要求；与Brennan争夺危机指挥和责任归属；同Hale交换部分情报，又保护州警自己的记录与机构地位。合作不形成由FBI统领的统一命令链。
 
 M54公开材料使所谓纯技术措施显露政治判断，他保存的文件既能证明别人责任，也会指向自己。M58中，他参与营地清除及州级增援；R4中执行州政府与市政改革冲突下的警务措施，R5中与Hargrove、Mercer分别承担警务、州武装和联邦军事职责。
 
@@ -416,7 +416,7 @@ Whitmore是玩家在序章遇到的第一个政治反派。他公开反对黑人
 
 最终，Whitmore不一定需要死亡。他甚至可能在黑豹党覆灭之后继续从事政治活动。
 
-### 2. Major General Charles Hargrove——军事镇压者
+### 2. Maj. Gen. Charles Hargrove——军事镇压者
 
 原创人物，融合1960年代美国国内军事镇压的历史背景。
 
@@ -476,13 +476,13 @@ Harrington代表黑豹党所面对的司法体系。
 
 他是Robert和Audrey司法剧情中的主要对手。
 
-### 5. J. Edward Harwood——联邦反情报体系的最高负责人
+### 5. J. Edward Harrod——联邦反情报体系的最高负责人
 
 历史原型：J. Edgar Hoover。
 
 **职务：FBI局长。**
 
-Harwood并不长期出现在New Carthage，而是通过新闻采访、内部文件、国会听证和与Hale的会议参与剧情。
+Harrod并不长期出现在New Carthage，而是通过新闻采访、内部文件、国会听证和与Hale的会议参与剧情。
 
 他经历三届总统任期，拥有独立于地方政府和短期选举周期的政治影响力。
 
@@ -510,7 +510,7 @@ Hale与其他反派的区别在于：
 | Hargrove | 军事干预的合作方 |
 | Caldwell | 医疗丑闻掩盖中的利益关联者 |
 | Harrington | 司法调查及政治案件的合作方 |
-| Harwood | 上级与政治支持者 |
+| Harrod | 上级与政治支持者 |
 | Raymond Mitchell | 直接参与反情报工作的下属 |
 | O'Connor | 通过Mitchell与FBI建立秘密联系的线人 |
 | Bellandi家族 | 合作与冲突并存的地方权力集团 |
@@ -592,7 +592,7 @@ Robert第二次接管是组织责任的回归，不是重新成为Trey式精神�
 
 | ID | 任务名称 | 任务简介 | 历史原型 / 创作性质 | 关联人物 | 历史索引 |
 |---|---|---|---|---|---|
-| M01 | **The Schoolhouse Door** 校门之前 | Simone陪妹妹Vivian前往大学，遭遇州长Whitmore组织的入学阻拦。Hargrove代表州武装力量首次出现。联邦政府最终介入，Vivian成功入学。 | 华莱士阻止黑人入学，1963 | Simone Carter、Vivian Carter、Jonathan F. Kessler、George Whitmore、Major General Charles R. Hargrove | H06 |
+| M01 | **The Schoolhouse Door** 校门之前 | Simone陪妹妹Vivian前往大学，遭遇州长Whitmore组织的入学阻拦。Hargrove代表州武装力量首次出现。联邦政府最终介入，Vivian成功入学。 | 华莱士阻止黑人入学，1963 | Simone Carter、Vivian Carter、Jonathan F. Kessler、George Whitmore、Maj. Gen. Charles R. Hargrove | H06 |
 | M02 | **A Nation in Mourning** 举国哀悼 | 总统Kessler遇刺。Carter一家通过广播得知消息。Vivian担心民权改革的未来，副总统Jefferson继任。 | JFK遇刺，1963 | Simone Carter、Vivian Carter、Jonathan F. Kessler、Lawrence B. Jefferson | H07 |
 
 ### 第一幕 — The Streets / 街头岁月（1965—1966）
@@ -619,7 +619,7 @@ Trey、Robert、Franklin、Ed 形成四方合作，Simone 在各部门之间推�
 | M11 | **The Panthers** 黑豹 | Trey与Robert成立黑豹解放党，Franklin、Ed、Simone等人进入核心组织。 | 黑豹党成立，1966 | Simone Carter、Trey Maxwell、Robert Shaw、Franklin Humphrey、Ed Crawford | H11 |
 | M12 | **Ten Points** 十点纲领 | 领导层共同制定政治纲领，讨论住房、就业、教育、医疗及政治自主权。 | 黑豹党《十大纲领》 | Simone Carter、Trey Maxwell、Robert Shaw、Franklin Humphrey、Ed Crawford | H12 |
 | M13 | **The People's Guard** 人民的卫队 | 党开始公开监督警察执法。O'Connor参与安全事务，逐渐获得Trey和Robert的认可。 | 黑豹党早期自卫活动 | Simone Carter、William O'Connor、Trey Maxwell、Robert Shaw、Thomas K. Brennan | H13、H24 |
-| M14 | **At the Capitol** 州议会 | 州政府提出限制黑豹党公开活动的新法案，Robert组织抗议。黑豹党首次成为全国性新闻。 | 萨克拉门托议会抗议、《马尔福德法案》，1967 | Simone Carter、Robert Shaw、James R. Rhodeson | H14 |
+| M14 | **At the Capitol** 州议会 | 州政府提出限制黑豹党公开活动的新法案，Robert组织抗议。黑豹党首次成为全国性新闻。 | 萨克拉门托议会抗议、《马尔福德法案》，1967 | Simone Carter、Robert Shaw、Jame R. Rhode | H14 |
 | M15 | **Survival Pending Revolution** 革命之前的生存 | Franklin与Simone建立食品、医疗和住房互助体系，开始将街头收入转向社区建设。 | 黑豹党生存计划，主要发展于1969年以后 | Simone Carter、Franklin Humphrey、Ed Crawford、Robert Shaw | H21 |
 | M16 | **Breakfast for the People** 人民的早餐 | 第一所免费早餐中心正式运营。四位领导人共同庆祝组织取得的成果。 | 免费儿童早餐计划 | Simone Carter、Franklin Humphrey、Trey Maxwell、Robert Shaw、Ed Crawford | H21 |
 | M17 | **Medicine for the People** 人民的医疗 | Simone建立社区诊所。Vivian参与医疗志愿工作，Audrey连接大学师生与社区讨论，Caldwell以大学医学专家的身份登场。 | 黑豹党免费医疗诊所 | Simone Carter、Vivian Carter、Dr. John Caldwell、Dr. Helen Morris、Audrey Dawson | H03、H28 |
@@ -641,9 +641,9 @@ Robert 维护中央秩序，Franklin 掌握公共财政与群众支持，Ed 控�
 | M26 | **The City Burns** 燃烧的城市 | Kingwood遇刺，引发全城骚乱。Robert、Franklin与Ed对党的应对方向产生严重分歧。 | MLK遇刺与1968年城市骚乱 | Simone Carter、Michael Kingwood、Robert Shaw、Franklin Humphrey、Ed Crawford | H18 |
 | M27 | **Coming Home** 回家 | Leon从越南归来，面临就业困难与战争创伤。Simone帮助他重新融入社区。 | 越战老兵返乡 | Simone Carter、Leon Brooks | H09 |
 | M28 | **Another Kennedy** 另一个Kessler | 前司法部长Robert F. Kessler竞选总统，希望推动民权与反贫困政策，却在竞选期间遇刺。 | Robert F. Kennedy遇刺，1968 | Simone Carter、Robert F. Kessler | H19 |
-| M29 | **Law and Order** 法律与秩序 | Whitmore参与总统竞选，Noland最终赢得选举。Hargrove和Hale在新的政治环境下获得更大影响力。 | 1968年美国总统选举 | Simone Carter、George Whitmore、Richard Noland、Major General Charles R. Hargrove、Richard Hale | H20 |
+| M29 | **Law and Order** 法律与秩序 | Whitmore参与总统竞选，Noland最终赢得选举。Hargrove和Hale在新的政治环境下获得更大影响力。 | 1968年美国总统选举 | Simone Carter、George Whitmore、Richard Noland、Maj. Gen. Charles R. Hargrove、Richard Hale | H20 |
 | M30 | **The Promised Land** 应许之地 | Blackwood达到第一次繁荣高点。Franklin的群众支持不断上升，Robert与Ed均感受到领导权压力。 | 黑人社区经济建设、Black Wall Street意象 | Simone Carter、Franklin Humphrey、Robert Shaw、Ed Crawford | H01 |
-| M31 | **Blackwood Massacre** 黑木区大屠杀 | Black Winter推动联邦军事行动，Blackwood遭到轰炸。Simone投入救援，社区建设遭到严重破坏。 | 塔尔萨大屠杀，1921；MOVE轰炸，1985 | Simone Carter、Richard Hale、Major General Charles R. Hargrove、Richard Noland | H01、H42 |
+| M31 | **Blackwood Massacre** 黑木区大屠杀 | Black Winter推动联邦军事行动，Blackwood遭到轰炸。Simone投入救援，社区建设遭到严重破坏。 | 塔尔萨大屠杀，1921；MOVE轰炸，1985 | Simone Carter、Richard Hale、Maj. Gen. Charles R. Hargrove、Richard Noland | H01、H42 |
 
 ### 第四幕 — The Dark Age / 黑暗时代（1969—1970）
 
@@ -660,7 +660,7 @@ Franklin 从灾后救援中重建跨族裔联盟，却因渗透与背叛遭到�
 | M38 | **King of the Panthers** 黑豹之王 | Ed接管实际领导权，大幅扩大地下经济。Simone重新处理毒品、博彩、夜总会及帮派事务。 | 黑豹党内部暴力与后期犯罪问题的架空融合 | Simone Carter、Ed Crawford、William O'Connor | 纯虚构 / 主题背景 |
 | M39 | **Blood Money** 血钱 | Ed时期的犯罪活动开始伤害曾经受到黑豹党帮助的居民。合作社、商户与工会逐渐疏远组织。 | 革命组织犯罪化，架空剧情 | Simone Carter、Ed Crawford、Franklin Humphrey | 纯虚构 / 主题背景 |
 | M40 | **Stonewall** 石墙 | Velvet District再次发生针对性少数群体的警方冲突。Martha Jackson与Sofia Ramírez建立独立解放组织。 | 石墙骚乱，1969 | Simone Carter、Martha Jackson、Sofia Ramírez、Thomas K. Brennan | H27、H31 |
-| M41 | **Four Dead in North Hill** 北山大学的四名死者 | Noland政府扩大越战范围后，大学爆发反战示威。Hargrove领导的州国民警卫队卷入校园枪击事件，Simone寻找Vivian。 | 肯特大学枪击事件，1970 | Simone Carter、Vivian Carter、Major General Charles R. Hargrove、Richard Noland | H29 |
+| M41 | **Four Dead in North Hill** 北山大学的四名死者 | Noland政府扩大越战范围后，大学爆发反战示威。Hargrove领导的州国民警卫队卷入校园枪击事件，Simone寻找Vivian。 | 肯特大学枪击事件，1970 | Simone Carter、Vivian Carter、Maj. Gen. Charles R. Hargrove、Richard Noland | H29 |
 | M42 | **Free Audrey** 释放奥德丽 | Audrey遭到司法追诉与逮捕。Vivian沿既有大学联系发起声援，Simone协调社区力量，Trey与Robert通过书信及法律联络支持她，Leon扩大老兵互助。 | Angela Davis案件，1970—1972 | Simone Carter、Audrey Dawson、Vivian Carter、Leon Brooks、Edward Harrington、Trey Maxwell、Robert Shaw | H30 |
 
 ### 第五幕 — The Return / 领袖归来（1970—1971）
@@ -687,7 +687,7 @@ Simone 推动合作经济、公共医疗与居民自治。Vivian 独立完成医
 | M51 | **The Human Files** 人体档案 | Vivian与Peter Whitman、记者Jane Harlow共同完成医学调查。Caldwell参与的秘密梅毒实验被公开。 | 塔斯基吉梅毒实验曝光，1972 | Simone Carter、Vivian Carter、Dr. John Caldwell、Dr. Raymond Voss、Dr. William Bradford、Nurse Evelyn Reed、Peter Whitman、Jane Harlow、Isaiah Walker | H03、H38 |
 | M52 | **The Informant** 告密者 | Black Winter相关档案逐渐曝光，Simone终于发现O'Connor是FBI线人，并确认其与Franklin遇害存在关联。 | COINTELPRO曝光及O'Neal身份 | Simone Carter、William O'Connor、Raymond Mitchell、Richard Hale | H05、H24、H36 |
 | M53 | **The Price of Betrayal** 背叛的代价 | Simone与O'Connor发生最终对峙。O'Connor解释自己的过去，玩家决定如何处理两人的关系及相关证据。 | 架空人物剧情 | Simone Carter、William O'Connor、Raymond Mitchell | H05、H24 |
-| M54 | **Black Winter** 黑色寒冬 | Hale、Harwood、Harrington、医学机构与部分地方政治人物的秘密关系逐渐公开，New Carthage陷入政治危机。 | COINTELPRO曝光，1971 | Simone Carter、Richard Hale、J. Edward Harwood、Edward Harrington、Vivian Carter、Audrey Dawson、Dr. John Caldwell | H05、H36 |
+| M54 | **Black Winter** 黑色寒冬 | Hale、Harrod、Harrington、医学机构与部分地方政治人物的秘密关系逐渐公开，New Carthage陷入政治危机。 | COINTELPRO曝光，1971 | Simone Carter、Richard Hale、J. Edward Harrod、Edward Harrington、Vivian Carter、Audrey Dawson、Dr. John Caldwell | H05、H36 |
 
 ### 第七幕 — All Power / 最后的革命（1972）
 
@@ -698,8 +698,8 @@ Trey 死于街头犯罪相关事件，Robert 在葬礼后第二次接掌领导�
 | M55 | **Death of a Panther** 黑豹之死 | Trey在一起与街头犯罪势力有关的事件中被杀。他的死亡促成党内最后一次团结。 | Huey Newton于1989年被杀，架空提前 | Simone Carter、Trey Maxwell | H43 |
 | M56 | **The People's Funeral** 人民的葬礼 | 全城举行Trey的葬礼。Robert重返组织核心，Ed可能表达哀悼，幸存同志重新聚集。 | 革命领袖葬礼与群众运动 | Simone Carter、Robert Shaw、Ed Crawford | 纯虚构 / 主题背景 |
 | M57 | **The Last Chairman** 最后的主席 | Robert在Simone及其他干部邀请下重新接管党内领导权，主持最后一次政治整合。 | 架空剧情 | Simone Carter、Robert Shaw、Daniel Hollis、Audrey Dawson | 纯虚构 / 主题背景 |
-| M58 | **The Second Bonus March** 第二次补偿金进军 | Leon组织越战老兵建立营地并举行游行。营地遭到强制清除，引发全城政治危机。 | Bonus Army，1932；Dewey Canyon III，1971 | Simone Carter、Leon Brooks、Robert Shaw、Major General Charles R. Hargrove | H02、H37 |
-| M59 | **All Power** 一切权力 | Robert与Simone主持最后的革命，根据此前社会建设成果进入不同规模的终章分支。 | 架空社会主义革命 | Simone Carter、Robert Shaw、Leon Brooks、Richard Noland、General Douglas Mercer、Major General Charles R. Hargrove、Richard Hale | 纯虚构 / 主题背景 |
+| M58 | **The Second Bonus March** 第二次补偿金进军 | Leon组织越战老兵建立营地并举行游行。营地遭到强制清除，引发全城政治危机。 | Bonus Army，1932；Dewey Canyon III，1971 | Simone Carter、Leon Brooks、Robert Shaw、Maj. Gen. Charles R. Hargrove | H02、H37 |
+| M59 | **All Power** 一切权力 | Robert与Simone主持最后的革命，根据此前社会建设成果进入不同规模的终章分支。 | 架空社会主义革命 | Simone Carter、Robert Shaw、Leon Brooks、Richard Noland、Gen. Douglas Mercer、Maj. Gen. Charles R. Hargrove、Richard Hale | 纯虚构 / 主题背景 |
 | M60 | **The Last Panther** 最后的黑豹 | 无论革命达到什么高度，黑豹解放党最终覆灭，Robert与Simone面对组织解体的现实。 | 黑豹党最终解体，架空压缩至1972年 | Simone Carter、Robert Shaw、Richard Hale | H41 |
 
 ### 重点连续性
@@ -742,7 +742,7 @@ Trey 死于街头犯罪相关事件，Robert 在葬礼后第二次接掌领导�
 
 Franklin 留下的联盟促成全城动员。紧急措施与利益分歧使工会、学生和社区逐步退出，政府重获治理主动权。
 
-**主要对立者：**Richard Hale、James R. Rhodeson、Major General Charles R. Hargrove。
+**主要对立者：**Richard Hale、Jame R. Rhode、Maj. Gen. Charles R. Hargrove。
 
 | 分支ID | 分支任务 | 任务简介 |
 |---|---|---|
@@ -756,7 +756,7 @@ Franklin 留下的联盟促成全城动员。紧急措施与利益分歧使工�
 
 共同体拥有独立互助经济。外部限制与内部财政争议使中央组织失去统合能力；部分合作社、诊所和居民委员会独立存续。
 
-**主要对立者：**Vincent Bellandi、Arthur Rosenfeld、Richard Hale、James R. Rhodeson。Bellandi家族仅其中的强硬派构成主要对立，不能把整个家族统一列作反派。
+**主要对立者：**Vincent Bellandi、Arthur Ramsfield、Richard Hale、Jame R. Rhode。Bellandi家族仅其中的强硬派构成主要对立，不能把整个家族统一列作反派。
 
 | 分支ID | 分支任务 | 任务简介 |
 |---|---|---|
@@ -771,7 +771,7 @@ Franklin 留下的联盟促成全城动员。紧急措施与利益分歧使工�
 
 Robert 曾被否决的选举路线重新成为实践方案。联合政府短暂推动全城改革，却在州与联邦压力、金融约束及内部裂变中倒台。
 
-**主要对立者：**James R. Rhodeson、Richard Noland。
+**主要对立者：**Jame R. Rhode、Richard Noland。
 
 | 分支ID | 分支任务 | 任务简介 |
 |---|---|---|
@@ -787,14 +787,14 @@ Robert 曾被否决的选举路线重新成为实践方案。联合政府短暂�
 
 人民委员会与旧政府形成双重权力，临时人民政府接管城市。总统公开拒绝承认，联邦军事干预与联盟裂化最终摧毁政权。
 
-**主要对立者：**Richard Noland、General Douglas Mercer、Major General Charles R. Hargrove、Richard Hale。
+**主要对立者：**Richard Noland、Gen. Douglas Mercer、Maj. Gen. Charles R. Hargrove、Richard Hale。
 
 | 分支ID | 分支任务 | 任务简介 |
 |---|---|---|
 | B16 | Dual Power / 双重权力 | 市政府与人民委员会同时拥有实际社会治理能力。 |
 | B17 | The Red City / 红色之城 | 临时人民政府成立，Robert与Simone参与城市治理。 |
 | B18 | Presidential Address / 总统讲话 | 总统Noland发表全国讲话，拒绝承认临时政权。 |
-| B19 | Federal Intervention / 联邦干预 | General Douglas Mercer率领的联邦军事力量介入危机，Hargrove参与州级行动。 |
+| B19 | Federal Intervention / 联邦干预 | Gen. Douglas Mercer率领的联邦军事力量介入危机，Hargrove参与州级行动。 |
 | B20 | The Fallen Republic / 共和国之殇 | 临时人民政府遭到镇压，革命联盟发生不可逆转的裂化。 |
 | B21 | No More Panthers / 再无黑豹 | Robert与Simone接受统一组织已经覆灭的事实。 |
 
@@ -904,15 +904,15 @@ M31借鉴1921年塔尔萨与1985年MOVE事件的不同意象。1985年MOVE事件
 | William O'Connor | Franklin Humphrey | 渗透与遇害关联 | M34的背叛在M52才被确认，具体执行细节待写。 |
 | Raymond Mitchell | William O'Connor | 线人与直接联系人 | FBI线人管理关系；不等同PLP内部命令链。 |
 | Richard Hale | Raymond Mitchell | 办事处与特别探员 | Black Winter地方执行与联络。 |
-| J. Edward Harwood | Richard Hale | 联邦上级与地方执行 | 联邦支持不使州政府与军队成为FBI下属。 |
+| J. Edward Harrod | Richard Hale | 联邦上级与地方执行 | 联邦支持不使州政府与军队成为FBI下属。 |
 | Richard Hale | Dr. John Caldwell | 后期掩盖中的利益合作 | 公共卫生调查引发政治丑闻后建立交集。 |
 | Vivian Carter | Dr. John Caldwell | 医学伦理对抗 | 从学术尊重到证据揭露、受害者证词与听证。 |
 | Vivian Carter | Peter Whitman | 研究者与举报人 | 共同恢复证据，保护受害者的主体性。 |
 | Vivian Carter | Jane Harlow | 研究与独立报道 | 共同公开医学项目，不能由Simone代替决定。 |
 | Edward Harrington | Robert Shaw | 司法追诉 | 真实党内犯罪与政治司法交织。 |
 | George Whitmore | Jonathan F. Kessler | 州权与联邦平权冲突 | M01大学入学事件，不是共同阴谋关系。 |
-| James R. Rhodeson | Major General Charles R. Hargrove | 州政府与州武装 | 州级指挥体系；联邦化后的法律关系需另写。 |
-| General Douglas Mercer | Major General Charles R. Hargrove | 军事干预协同 | R5中联邦与州行动协同，并非默认同一指挥链。 |
+| Jame R. Rhode | Maj. Gen. Charles R. Hargrove | 州政府与州武装 | 州级指挥体系；联邦化后的法律关系需另写。 |
+| Gen. Douglas Mercer | Maj. Gen. Charles R. Hargrove | 军事干预协同 | R5中联邦与州行动协同，并非默认同一指挥链。 |
 | Simone Carter | Anthony Bellandi Sr. | 早期政商合作 | Bellandi并非统一反派阵营。 |
 | Simone Carter | Anthony Bellandi Jr. | 有限市政合作 | 社区建设与地方机器存在合作与冲突。 |
 | Simone Carter | Elizabeth Bellandi | 长期政治联系 | 可能影响政治和解及E06，但非固定必然结果。 |
@@ -930,13 +930,13 @@ Simone与Bellandi家族的个人权力线，与PLP的组织权力线可能发生
 | 反派 | 主要对抗形式 | 最终命运方向 |
 |---|---|---|
 | George Whitmore | 政治斗争、教育平权 | 政治失败或继续活跃于政坛 |
-| James Rhodeson | 州政府与地方运动的冲突 | 继续执政或受到政治追责 |
+| Jame R. Rhode | 州政府与地方运动的冲突 | 继续执政或受到政治追责 |
 | Charles Hargrove | 军事管制与国家暴力 | 军事调查、卸任或终章冲突 |
 | John Caldwell | 医学调查、伦理审查 | 实验曝光、公开听证及司法责任 |
 | Edward Harrington | 法庭与政治司法 | 职务受损、司法调查或继续执政 |
 | Raymond Mitchell | 联邦调查与线人案件 | 随O'Connor身份曝光受到调查 |
 | William O'Connor | 私人关系与背叛 | 作证、受审、逃离或彻底决裂 |
-| J. Edward Harwood | 联邦反情报体系 | 政治丑闻、卸任或体系重组 |
+| J. Edward Harrod | 联邦反情报体系 | 政治丑闻、卸任或体系重组 |
 | Richard Hale | 主要阴谋与最终对抗 | 晋升、调查、失职或虚构冲突中死亡，命运可变 |
 | Douglas Mercer | 联邦军事干预 | 仅在最高烈度终章直接登场 |
 | Thomas K. Brennan | 警务监督与机构责任 | 解除职务调查、辞职后支持强硬路线，或按路线留任 |
@@ -964,13 +964,13 @@ Simone与Bellandi家族的个人权力线，与PLP的组织权力线可能发生
 | Marcus K | M08 | The Last Speech |
 | Michael Kingwood | M25—M26 | The City Burns |
 | George Whitmore | M01、M29 | The Schoolhouse Door |
-| James Rhodeson | M14—M59 | 州级政治危机 |
+| Jame R. Rhode | M14—M59 | 州级政治危机 |
 | Charles Hargrove | M01、M31、M41、M59 | Blackwood、校园枪击、军事干预 |
 | John Caldwell | M17、M23、M24、M51 | The Human Files |
 | Edward Harrington | M19、M34—M37、M46 | The Trial |
 | Richard Hale | M05—M60 | Black Winter、最终镇压 |
 | Raymond Mitchell | M05—M53 | The Informant |
-| J. Edward Harwood | M19—M54 | Black Winter |
+| J. Edward Harrod | M19—M54 | Black Winter |
 | Bellandi家族 | M04—E06 | The Machine、The Broker |
 | Jonathan Kessler | M01—M02 | 大学废除种族隔离 |
 | Lawrence Jefferson | M02—M29 | 民权改革与越战 |
@@ -995,9 +995,9 @@ Simone与Bellandi家族的个人权力线，与PLP的组织权力线可能发生
 | 人物 | 关联任务 | 人物高潮 |
 |---|---|---|
 | Nathaniel 'Nate' Ellis | M03、M13、M36、M39、M54 | 警徽、社区与自己签过的报告 |
-| Captain Patrick Donnelly | M03、M13、M26、M38、M39、M54 | 熟人、人情与选择性执法 |
+| Capt. Patrick Donnelly | M03、M13、M26、M38、M39、M54 | 熟人、人情与选择性执法 |
 | Sheriff Calvin D. Kincaid | M03、M37、M46、M54、M58 | 县域选票与拘留设施之外的等待 |
-| Superintendent Russell V. Vance | M14、M31、M41、M54、M58、B05、B14、B19 | 把政治判断写成执行程序 |
+| Supt. Russell V. Vance | M14、M31、M41、M54、M58、B05、B14、B19 | 把政治判断写成执行程序 |
 | Thomas K. Brennan | M09、M13、M31、M34、M40、M54、B12、B14 | 专业化、机构声誉与公共监督 |
 
 <a id="scale"></a>
@@ -1706,7 +1706,7 @@ O'Connor表现出出色的现场组织能力。他记住失散人员、联系家
 
 州议会大楼的庄严让许多来自West End的年轻人不自在。摄影记者追着最醒目的成员拍照，普通居民提交的诉求却少有人问起。Simone看到政治传播既能打开空间，也能把真实生活压缩成易于恐惧的画面。
 
-Rhodeson及州政府的强硬立场进入公开辩论。抗议没有阻止所有限制，却使PLP第一次成为全国性新闻。Robert接受采访时努力把议题拉回住房、就业和执法，主持人却不断要求他回答暴力问题。
+Rhode及州政府的强硬立场进入公开辩论。抗议没有阻止所有限制，却使PLP第一次成为全国性新闻。Robert接受采访时努力把议题拉回住房、就业和执法，主持人却不断要求他回答暴力问题。
 
 州议会外，Vance负责州警增援与现场秩序。他要求详细记录人员和事件，将政治诉求压缩成需要管理的风险；州警的警戒安排与Hargrove的国民警卫队职务分开呈现。
 
@@ -2468,7 +2468,7 @@ Simone问的不是只有“你为什么背叛”，还包括哪些资料能够�
 
 独立记者、Vivian、Audrey与Simone掌握的资料进入同一轮公开讨论。过去分散的司法干预、渗透、诋毁、医疗调查阻挠与Blackwood行动，被证明在游戏中与Black Winter存在不同程度关联。 Vivian与Audrey沿既有大学联系寻找能够独立讨论材料的师生和公开空间；Audrey协助解释制度问题，医学证据与专业结论仍由Vivian、Peter和Jane各自负责。
 
-Harwood的联邦支持、Hale的地方协调、Mitchell的联络以及部分地方司法和医学机构的合作逐渐显形。但文件也显示这些参与者各有利益，并非人人知道全貌，更不存在所有国家部门都直接听命于Hale的单一命令链。
+Harrod的联邦支持、Hale的地方协调、Mitchell的联络以及部分地方司法和医学机构的合作逐渐显形。但文件也显示这些参与者各有利益，并非人人知道全貌，更不存在所有国家部门都直接听命于Hale的单一命令链。
 
 Bellandi家族内部受到冲击。年轻市长需要回应地方合作与联邦行动之间的关系，Elizabeth希望维护仍可争取的改革通路，强硬成员则担心公开材料影响财产与政治地位。
 
@@ -2808,7 +2808,7 @@ Robert获得对自己政治路线的短暂实践机会，却发现合法职位�
 
 ### B14 — The Constitutional Crisis / 宪制危机
 
-州政府质疑联合政府若干决定，联邦机构加强审查，金融与传统商业关系也开始收紧。Rhodeson将地方治理争议提升为州级秩序问题，城市内部则对如何回应出现分裂。
+州政府质疑联合政府若干决定，联邦机构加强审查，金融与传统商业关系也开始收紧。Rhode将地方治理争议提升为州级秩序问题，城市内部则对如何回应出现分裂。
 
 Robert主张依法争取权限并谈判保护改革，部分党员认为这种克制只会让对手逐步夺回主动。工会和社区代表既希望继续改革，也担心公共服务因持续对抗而停摆。
 

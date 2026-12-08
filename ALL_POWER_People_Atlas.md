@@ -635,13 +635,13 @@ Robert的选举主张使两人拥有共同语言，却保留重要差别：Redmo
 
 联邦调查人员、市警、县警与州警。他们在同一分区中展示，各自的机构、辖区、职务与指挥关系仍分别标明。
 
-### J. Edward Harwood / C29
+### J. Edward Harrod / C29
 
 **游戏职务：** FBI局长
 
 **人物主题：** 跨越总统任期的机构权力
 
-Harwood把社会运动视为联邦调查与反情报体系长期面对的对象。他的影响通过文件、预算、会议与下级执行延伸到城市，而不必依赖每次亲自出场。
+Harrod把社会运动视为联邦调查与反情报体系长期面对的对象。他的影响通过文件、预算、会议与下级执行延伸到城市，而不必依赖每次亲自出场。
 
 Black Winter曝光使机构如何保存、解释或否认记录成为对抗的一部分。他是Hale的联邦支持者，不是州长、军队或医院的统一上级。最终命运不能自动套用J. Edgar Hoover的真实死亡年份。
 
@@ -747,7 +747,7 @@ M54中，他提供亲历的执法记录，也承认早年的虚假报告。基�
 
 **历史人物参照：** 原创综合虚构警务人物，无单一历史原型
 
-### Captain Patrick Donnelly / C56
+### Capt. Patrick Donnelly / C56
 
 **游戏职务：** NCPD西区分局长，警衔上尉
 
@@ -803,7 +803,7 @@ M54中，县警保存的押送、接触与协作记录进入调查。他声称�
 
 **历史人物参照：** 原创综合虚构警务人物，无单一历史原型
 
-### Superintendent Russell V. Vance / C58
+### Supt. Russell V. Vance / C58
 
 **游戏职务：** 哥伦比亚州警总监，上校警衔
 
@@ -817,7 +817,7 @@ M14中，他承担州级警务增援和现场秩序，将政治诉求逐步压�
 
 事后争议集中于州警何时得知现场恶化、怎样处理伤者通行、哪些警告未进入公开报告。他不能指挥所有机构，却必须回答自己掌握的信息和决定。Hargrove认为他迟疑，他则认为军队缺少处理平民现场的经验。
 
-他与Rhodeson合作，却担忧州长为了政治宣传提出无法执行的要求；与Brennan争夺危机指挥和责任归属；同Hale交换部分情报，又保护州警自己的记录与机构地位。合作不形成由FBI统领的统一命令链。
+他与Rhode合作，却担忧州长为了政治宣传提出无法执行的要求；与Brennan争夺危机指挥和责任归属；同Hale交换部分情报，又保护州警自己的记录与机构地位。合作不形成由FBI统领的统一命令链。
 
 M54公开材料使所谓纯技术措施显露政治判断，他保存的文件既能证明别人责任，也会指向自己。M58中，他参与营地清除及州级增援；R4中执行州政府与市政改革冲突下的警务措施，R5中与Hargrove、Mercer分别承担警务、州武装和联邦军事职责。
 
@@ -853,13 +853,13 @@ Whitmore以种族隔离主义立场维持政治支持。他在校门前阻拦Viv
 
 **历史人物参照：** George Wallace
 
-### James R. Rhodeson / C34
+### Jame R. Rhode / C34
 
 **游戏职务：** 1967年起州长，强硬治安政策推动者
 
 **人物主题：** 以治安定义社会危机
 
-Rhodeson于1967年起担任州长。他把街头自卫、群众运动与自治要求放在州级秩序框架下处理，使州政府成为组织无法绕过的权力中心。
+Rhode于1967年起担任州长。他把街头自卫、群众运动与自治要求放在州级秩序框架下处理，使州政府成为组织无法绕过的权力中心。
 
 不同终章中，他可能实施紧急措施、反对联合市政府或参与对自治共同体的施压。具体政治问责与继续执政均非统一必然结局，也不能简单等同James Rhodes或Ronald Reagan的真实履历。
 
@@ -871,7 +871,7 @@ Rhodeson于1967年起担任州长。他把街头自卫、群众运动与自治�
 
 **历史人物参照：** James A. Rhodes、Ronald Reagan
 
-### Major General Charles R. Hargrove / C35
+### Maj. Gen. Charles R. Hargrove / C35
 
 **游戏职务：** 州国民警卫队司令、州军务长官
 
@@ -927,15 +927,15 @@ Langford处于州政府与司法机构之间，负责把行政立场翻译为法
 
 **历史人物参照：** 综合虚构
 
-### Judge Harold Mercer / C39
+### Judge Harold Lindberg / C39
 
 **游戏职务：** 州法院法官
 
 **人物主题：** 司法程序中的裁判位置
 
-Harold Mercer以州法院法官身份代表程序中的裁判位置。证据是否被接纳、被告怎样被听见、权力如何受到约束，都是法庭戏应当面对的问题。
+Harold Lindberg以州法院法官身份代表程序中的裁判位置。证据是否被接纳、被告怎样被听见、权力如何受到约束，都是法庭戏应当面对的问题。
 
-他与联邦指挥官Douglas Mercer是两个不同人物。具体案件分工与最终命运尚未确定，不能仅凭姓氏相同推断亲属或政治同盟。
+他与联邦指挥官Douglas Mercer职责分属司法裁判与军事行动，不能把两人的权限、责任或立场混同。具体案件分工与最终命运尚未确定。
 
 **动机：** 履行案件中的裁判职责。
 
@@ -1023,7 +1023,7 @@ M28中的遇刺使另一种政治期待遭到打断。此角色与Robert Shaw不
 
 **历史人物参照：** Robert F. Kennedy
 
-### General Douglas Mercer / C32
+### Gen. Douglas Mercer / C32
 
 **游戏职务：** 联邦军队高级指挥官
 
@@ -1213,13 +1213,13 @@ Whitaker的企业把战争订单转化为本地岗位、供应链与政治影响
 
 **历史人物参照：** 综合虚构
 
-### Arthur Rosenfeld / C54
+### Arthur Ramsfield / C54
 
 **游戏职务：** 地方银行及地产投资集团负责人
 
 **人物主题：** 融资决定哪些城市计划能够发生
 
-Rosenfeld以贷款、信用与土地投资影响城市变化。他不必直接指挥政治行动，融资条件本身就能决定一项公共计划能否延续。
+Ramsfield以贷款、信用与土地投资影响城市变化。他不必直接指挥政治行动，融资条件本身就能决定一项公共计划能否延续。
 
 共同体与地方政府的经济自主会与资本约束发生摩擦。具体商业行为尚待任务深化；人物设定不得依姓名引申族裔、宗教或金融阴谋刻板印象。
 
@@ -1249,15 +1249,15 @@ Rosenfeld以贷款、信用与土地投资影响城市变化。他不必直接�
 | William O'Connor | 渗透与遇害关联 | Franklin Humphrey | M34的背叛在M52才被确认，具体执行细节待写。 |
 | Raymond Mitchell | 线人与直接联系人 | William O'Connor | FBI线人管理关系；不等同PLP内部命令链。 |
 | Richard Hale | 办事处与特别探员 | Raymond Mitchell | Black Winter地方执行与联络。 |
-| J. Edward Harwood | 联邦上级与地方执行 | Richard Hale | 联邦支持不使州政府与军队成为FBI下属。 |
+| J. Edward Harrod | 联邦上级与地方执行 | Richard Hale | 联邦支持不使州政府与军队成为FBI下属。 |
 | Richard Hale | 后期掩盖中的利益合作 | Dr. John Caldwell | 公共卫生调查引发政治丑闻后建立交集。 |
 | Vivian Carter | 医学伦理对抗 | Dr. John Caldwell | 从学术尊重到证据揭露、受害者证词与听证。 |
 | Vivian Carter | 研究者与举报人 | Peter Whitman | 共同恢复证据，保护受害者的主体性。 |
 | Vivian Carter | 研究与独立报道 | Jane Harlow | 共同公开医学项目，不能由Simone代替决定。 |
 | Edward Harrington | 司法追诉 | Robert Shaw | 真实党内犯罪与政治司法交织。 |
 | George Whitmore | 州权与联邦平权冲突 | Jonathan F. Kessler | M01大学入学事件，不是共同阴谋关系。 |
-| James R. Rhodeson | 州政府与州武装 | Major General Charles R. Hargrove | 州级指挥体系；联邦化后的法律关系需另写。 |
-| General Douglas Mercer | 军事干预协同 | Major General Charles R. Hargrove | R5中联邦与州行动协同，并非默认同一指挥链。 |
+| Jame R. Rhode | 州政府与州武装 | Maj. Gen. Charles R. Hargrove | 州级指挥体系；联邦化后的法律关系需另写。 |
+| Gen. Douglas Mercer | 军事干预协同 | Maj. Gen. Charles R. Hargrove | R5中联邦与州行动协同，并非默认同一指挥链。 |
 | Simone Carter | 经Clarence引介的政商往来 | Anthony Bellandi Sr. | Simone先在M04接触Clarence，M21后才与Bellandi Sr.建立直接关系；家族内部利益分别判断。 |
 | Simone Carter | 有限市政合作 | Anthony Bellandi Jr. | 社区建设与地方机器存在合作与冲突。 |
 | Simone Carter | 长期政治联系 | Elizabeth Bellandi | 可能影响政治和解及E06，但非固定必然结果。 |
@@ -1267,19 +1267,19 @@ Rosenfeld以贷款、信用与土地投资影响城市变化。他不必直接�
 | Nathaniel 'Nate' Ellis | 熟悉彼此的社区纠纷与权利冲突 | Simone Carter | M03起长期相识，Ellis承认Simone保护过居民，也反对以私人忠诚决定保护资格；M36—M39中要求组织面对受害者。 |
 | Nathaniel 'Nate' Ellis | 社区议题上的有限尊重 | Franklin Humphrey | 讨论早餐点、儿童安全与投诉，但对警察进入社区项目保留分歧；不是党籍或指挥关系。 |
 | Nathaniel 'Nate' Ellis | 居民报案与组织犯罪的冲突 | Ed Crawford | Ed时期受害者包括被其追随者侵害的商户，Ellis坚持调查具体犯罪。 |
-| Captain Patrick Donnelly | 分局指挥、晋升压力与证词决裂 | Nathaniel 'Nate' Ellis | Donnelly以排班和晋升要求Ellis保持沉默，M54证词使双方彻底决裂。 |
-| Thomas K. Brennan | 全市警务与西区分局指挥 | Captain Patrick Donnelly | Brennan指挥NCPD，Donnelly负责其下属西区分局；局长需要稳定也担心分局丑闻。 |
-| Captain Patrick Donnelly | 旧街区默契与集体诉求的决裂 | Simone Carter | M03私人协商在M13公开监督后失效，Simone不能替居民撤回投诉。 |
-| Captain Patrick Donnelly | 地下经济与选择性执法交易 | Ed Crawford | M38形成容忍关系，M39呈现其对居民的伤害；交易为虚构角色行为。 |
+| Capt. Patrick Donnelly | 分局指挥、晋升压力与证词决裂 | Nathaniel 'Nate' Ellis | Donnelly以排班和晋升要求Ellis保持沉默，M54证词使双方彻底决裂。 |
+| Thomas K. Brennan | 全市警务与西区分局指挥 | Capt. Patrick Donnelly | Brennan指挥NCPD，Donnelly负责其下属西区分局；局长需要稳定也担心分局丑闻。 |
+| Capt. Patrick Donnelly | 旧街区默契与集体诉求的决裂 | Simone Carter | M03私人协商在M13公开监督后失效，Simone不能替居民撤回投诉。 |
+| Capt. Patrick Donnelly | 地下经济与选择性执法交易 | Ed Crawford | M38形成容忍关系，M39呈现其对居民的伤害；交易为虚构角色行为。 |
 | Thomas K. Brennan | 情报合作与机构自主的争夺 | Richard Hale | NCPD与FBI交换部分情报和资源，Hale不是Brennan的直接上级。 |
 | Thomas K. Brennan | 人民政府路线中的警务监督冲突 | Robert Shaw | 仅R4中，Robert提出居民投诉审查、纪律公开及情报共享限制；其他路线不自动经历市政改革。 |
 | Sheriff Calvin D. Kincaid | 县域羁押与司法责任 | Robert Shaw | M37、M46补充家属等待与投诉；县警不决定法庭判决，具体收押程序仍待深化。 |
 | Sheriff Calvin D. Kincaid | 越过市界后的地方权力冲突 | Simone Carter | 城市熟人关系在县辖地区不再可靠，Simone面对不同警务资源与政治网络。 |
 | Sheriff Calvin D. Kincaid | 本县老兵与清场立场的冲突 | Leon Brooks | M58营地中也有本县退伍军人，Kincaid仍支持清场，不能将所有参与者称为外来者。 |
-| Superintendent Russell V. Vance | 州级警务与州长政治压力 | James R. Rhodeson | Vance提供州警能力，也担心政治宣传驱动不切实际的行动。 |
-| Superintendent Russell V. Vance | 州警与国民警卫队的协作和分歧 | Major General Charles R. Hargrove | 分别承担平民警务与州武装职责，争论现场处置经验，不属于同一警种。 |
-| Superintendent Russell V. Vance | 州警增援与市警指挥的争夺 | Thomas K. Brennan | 危机中协作并争论指挥和责任归属，不能推定州警总监是市警局长的日常上级。 |
-| Superintendent Russell V. Vance | 有限情报交换与记录保护 | Richard Hale | 与Hale合作部分信息，仍保护州警记录和机构地位。 |
+| Supt. Russell V. Vance | 州级警务与州长政治压力 | Jame R. Rhode | Vance提供州警能力，也担心政治宣传驱动不切实际的行动。 |
+| Supt. Russell V. Vance | 州警与国民警卫队的协作和分歧 | Maj. Gen. Charles R. Hargrove | 分别承担平民警务与州武装职责，争论现场处置经验，不属于同一警种。 |
+| Supt. Russell V. Vance | 州警增援与市警指挥的争夺 | Thomas K. Brennan | 危机中协作并争论指挥和责任归属，不能推定州警总监是市警局长的日常上级。 |
+| Supt. Russell V. Vance | 有限情报交换与记录保护 | Richard Hale | 与Hale合作部分信息，仍保护州警记录和机构地位。 |
 | Clarence 'Clay' Redmond | 选举合作与不同的制度目标 | Robert Shaw | Robert与Redmond讨论公开竞选、预算与联合治理；Robert保留合作经济和跨群体纲领，Redmond优先维护民选授权及既有议会通路。 |
 | Clarence 'Clay' Redmond | 共同建设与代表权分歧 | Trey Maxwell | Redmond支持公共服务，却主张纳入全市公共预算与选举问责；Trey坚持社区对合作经济和居民议会的自主权。 |
 | Clarence 'Clay' Redmond | 居民服务与政治交换 | Simone Carter | M04中Clarence以独立社区组织者身份与Simone建立联系，M21再引介她接触Bellandi家族。后续社区服务与政治交换使两人既合作，也不断追问谁能决定资源的条件。 |
@@ -1502,9 +1502,9 @@ Rosenfeld以贷款、信用与土地投资影响城市变化。他不必直接�
 
 ### J.埃德加·胡佛 / J. Edgar Hoover
 
-胡佛自1924年起领导联邦调查机构，直到1972年去世，任期跨越多届总统。其领导时期实施的COINTELPRO针对多种政治组织开展秘密反情报活动，其中也包括黑豹党，涉及削弱、扰乱与破坏组织活动。这一背景帮助理解Harwood所代表的机构连续性，以及游戏中调查、渗透和公共权力如何交织。Black Winter的具体关系网、个人命令和结局仍是游戏设定，不能由真实职务直接推定。
+胡佛自1924年起领导联邦调查机构，直到1972年去世，任期跨越多届总统。其领导时期实施的COINTELPRO针对多种政治组织开展秘密反情报活动，其中也包括黑豹党，涉及削弱、扰乱与破坏组织活动。这一背景帮助理解Harrod所代表的机构连续性，以及游戏中调查、渗透和公共权力如何交织。Black Winter的具体关系网、个人命令和结局仍是游戏设定，不能由真实职务直接推定。
 
-**改编边界：** Harwood的游戏命运不自动等同Hoover的真实死亡与全部机构责任。
+**改编边界：** Harrod的游戏命运不自动等同Hoover的真实死亡与全部机构责任。
 
 - [FBI：历任局长Hoover](https://www.fbi.gov/history/directors/j-edgar-hoover)
 - [美国国家档案馆：COINTELPRO起点与目标](https://text-message.blogs.archives.gov/2020/03/26/when-the-fbi-used-a-stamp-collecting-club-as-a-counterintelligence-tool/)
@@ -1528,16 +1528,16 @@ Rosenfeld以贷款、信用与土地投资影响城市变化。他不必直接�
 
 ### 詹姆斯·罗兹 / James A. Rhodes
 
-罗兹是1970年肯特大学危机期间的俄亥俄州州长，曾在5月3日就当地动荡发表强硬讲话。次日，州国民警卫队在校园开枪，造成四名学生死亡、九人受伤，事件随后引发全国抗议及长期的调查、诉讼与争论。M41与Rhodeson的部分塑造借鉴这一背景，关注治安语言、州级决定和现场武装力量如何共同影响危机。游戏中的Blackwood事件并非罗兹的真实经历。
+罗兹是1970年肯特大学危机期间的俄亥俄州州长，曾在5月3日就当地动荡发表强硬讲话。次日，州国民警卫队在校园开枪，造成四名学生死亡、九人受伤，事件随后引发全国抗议及长期的调查、诉讼与争论。M41与Rhode的部分塑造借鉴这一背景，关注治安语言、州级决定和现场武装力量如何共同影响危机。游戏中的Blackwood事件并非罗兹的真实经历。
 
-**改编边界：** Rhodeson还融合其他政治人物特征，不代表真实Rhodes参与Blackwood架空事件。
+**改编边界：** Rhode还融合其他政治人物特征，不代表真实Rhodes参与Blackwood架空事件。
 
 - [肯特大学：1970年5月4日档案](https://www.library.kent.edu/special-collections-and-archives/kent-state-shootings-may-4-collection)
 - [肯特大学：罗兹1970年5月3日讲话档案](https://omeka.library.kent.edu/special-collections/items/show/3789)
 
 ### 罗纳德·里根 / Ronald Reagan
 
-里根于1967年出任加州州长，以治安、政府规模和财政等议题建立政治形象。1967年，他签署限制公共场所携带上膛枪支的Mulford Act；1969年伯克利校园危机中，他又动用国民警卫队应对动荡。这些州长时期的政策与行动，为M14及Rhodeson的治安政治提供部分综合参照。这里讨论的是游戏同期的州级权力背景，里根后来担任总统的经历不被移入1963—1972年。
+里根于1967年出任加州州长，以治安、政府规模和财政等议题建立政治形象。1967年，他签署限制公共场所携带上膛枪支的Mulford Act；1969年伯克利校园危机中，他又动用国民警卫队应对动荡。这些州长时期的政策与行动，为M14及Rhode的治安政治提供部分综合参照。这里讨论的是游戏同期的州级权力背景，里根后来担任总统的经历不被移入1963—1972年。
 
 **改编边界：** 这里只讨论1960年代的参照，不将后来的总统任期移到游戏时代。
 
