@@ -187,11 +187,8 @@ describe("character dossiers and historical people", () => {
     await flushPromises();
     expect(router.currentRoute.value.path).toBe(characterPath("C05"));
     expect(router.currentRoute.value.query.relationType).toBeUndefined();
-    expect(app.findAll(".relationship-record")).toHaveLength(
-      archive.relationships.filter((r) => r.from === "C05" || r.to === "C05")
-        .length,
-    );
-    expect(app.find(".person-relations h2").text()).toContain("Simone Carter");
+    expect(app.findAll(".simone-personal-card")).toHaveLength(9);
+    expect(app.find(".simone-connections h2").exists()).toBe(true);
   });
   it("clears all relationship filters together and keeps records local to the profile", async () => {
     const { app, router } = await open(

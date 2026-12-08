@@ -17,6 +17,7 @@ const route = useRoute();
   <div
     class="workspace"
     :class="{
+      'simone-editorial': route.path === '/protagonist',
       'place-editorial':
         route.path === '/city' ||
         route.path.startsWith('/districts') ||

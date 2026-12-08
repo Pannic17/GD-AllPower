@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { simone } from "../data/simone";
 import EntityLinks from "./EntityLinks.vue";
+withDefaults(defineProps<{ showMissions?: boolean }>(), { showMissions: true });
 const dossier = simone.dossier;
 </script>
 <template>
@@ -62,7 +63,11 @@ const dossier = simone.dossier;
           <span class="eyebrow">{{ stage.years }}</span>
           <h4>{{ stage.title }}</h4>
           <p>{{ stage.text }}</p>
-          <EntityLinks :ids="stage.missionIds" kind="mission" />
+          <EntityLinks
+            v-if="showMissions"
+            :ids="stage.missionIds"
+            kind="mission"
+          />
         </li>
       </ol>
     </section>

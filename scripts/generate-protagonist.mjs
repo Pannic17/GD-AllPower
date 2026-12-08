@@ -90,15 +90,7 @@ export async function generateProtagonist(root, archive, rightsNotice) {
   doc += "## 人物成长轨迹\n\n";
   for (const stage of d.arc)
     doc +=
-      "### " +
-      stage.years +
-      " / " +
-      stage.title +
-      "\n\n" +
-      stage.text +
-      "\n\n关联任务：" +
-      stage.missionIds.join("、") +
-      "。\n\n";
+      "### " + stage.years + " / " + stage.title + "\n\n" + stage.text + "\n\n";
   doc += "## 外观、表达与私人生活\n\n";
   for (const item of d.everyday)
     doc += "### " + item.title + "\n\n" + item.text + "\n\n";
@@ -106,20 +98,33 @@ export async function generateProtagonist(root, archive, rightsNotice) {
     "## 尚未确定\n\n" +
     d.openQuestions.map((p) => "- " + p).join("\n") +
     "\n\n";
-  doc += "## 人物关系\n\n";
-  for (const r of archive.relationships.filter(
-    (r) => r.from === "C05" || r.to === "C05",
-  )) {
-    const other = archive.characters.find(
-      (c) => c.id === (r.from === "C05" ? r.to : r.from),
-    );
+  const { connections } = JSON.parse(
+    await readFile(path.join(root, "content/simone-connections.json"), "utf8"),
+  );
+  const connectionIds = new Set();
+  doc +=
+    "## 人物关系\n\n私人纽带与革命同行。公职、政商网络与警务接触的关联留在完整资料库，不列入本主角专用文档。\n\n";
+  for (const entry of connections) {
+    const other = archive.characters.find((c) => c.id === entry.characterId);
+    if (
+      !other ||
+      connectionIds.has(entry.characterId) ||
+      !entry.label ||
+      !entry.headline ||
+      !entry.text ||
+      !entry.sources?.length
+    )
+      throw new Error("Invalid protagonist connection: " + entry.characterId);
+    connectionIds.add(entry.characterId);
     doc +=
       "### " +
       other.name +
       " / " +
-      r.label +
+      entry.label +
       "\n\n" +
-      (r.description || r.detail || r.note || "") +
+      entry.headline +
+      "\n\n" +
+      entry.text +
       "\n\n";
   }
   await writeFile(

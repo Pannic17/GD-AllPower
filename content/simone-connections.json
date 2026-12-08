@@ -1,0 +1,98 @@
+{
+  "connections": [
+    {
+      "characterId": "C14",
+      "type": "kinship",
+      "label": "妹妹",
+      "headline": "她想保护的人，也有自己的方向。",
+      "text": "Vivian是Simone的妹妹。姐姐习惯先替她想到危险，妹妹却坚持亲自走进大学、作出判断。她们之间的亲近，也包含学习倾听与接受彼此选择的过程。",
+      "sources": [
+        "story-data.json:C05.description",
+        "content/people.json:C14.background"
+      ]
+    },
+    {
+      "characterId": "C16",
+      "type": "friendship",
+      "label": "童年好友",
+      "headline": "一起长大的人，带着另一段人生回来。",
+      "text": "Leon和Simone一起长大。参军前的饭桌、离开街区的打算，以及返乡后重新适应日常的距离，让两人的联系始终保留着共同成长的记忆。",
+      "sources": [
+        "story-data.json:C16.description",
+        "content/people.json:C16.background"
+      ]
+    },
+    {
+      "characterId": "C06",
+      "type": "betrayal",
+      "label": "早年的街头伙伴",
+      "headline": "最难面对的，是曾经相信过的人。",
+      "text": "O'Connor先是和Simone一起走过街头生活的伙伴。熟悉的规矩、共同的经历和朋友间的玩笑，使后来的真相伤及私人信任。背叛不能抹去那段过去，也不能由过去抵消。",
+      "sources": [
+        "content/people.json:C05.background",
+        "content/people.json:C06.background"
+      ]
+    },
+    {
+      "characterId": "C15",
+      "type": "friendship",
+      "label": "家庭老友",
+      "headline": "有些信任，留在修理铺与饭桌之间。",
+      "text": "退休修理工Isaiah与Carter一家早有往来。他的手艺、日常习惯和家庭聚餐，让他首先是Simone生活中的一个熟人。后来发生的事，不会使他失去讲述自己经历与作出选择的权利。",
+      "sources": [
+        "story-data.json:C15.description",
+        "content/people.json:C15.background"
+      ]
+    },
+    {
+      "characterId": "C01",
+      "type": "political",
+      "label": "最高主席 · 革命同行",
+      "headline": "共同体，要靠一起生活的人建起来。",
+      "text": "Trey把自卫、公共服务与群众自治联系起来。Simone在他的领导下推动具体工作，从黄金时代走到第二共同体，也必须面对领袖威望与居民自主之间的矛盾。",
+      "sources": [
+        "content/people.json:C01.background",
+        "content/people.json:C05.background"
+      ]
+    },
+    {
+      "characterId": "C02",
+      "type": "political",
+      "label": "执行主席 · 最后的共同承担",
+      "headline": "最后一程，还要有人承担。",
+      "text": "Robert与Simone在组织责任、实际行动与最后的政治整合中合作。路线遭否决后，他仍留在城中；Trey死后，她与其他干部请他再次接管，两人共同走完最后革命。组织结束后，才到了送别他的时刻。",
+      "sources": [
+        "story-data.json:L09",
+        "content/people.json:C02.background",
+        "content/people.json:C05.background"
+      ]
+    },
+    {
+      "characterId": "C03",
+      "type": "political",
+      "label": "社区建设 · 共同的实践",
+      "headline": "一起把理想放进早餐厨房。",
+      "text": "Franklin与Simone共同推动Blackwood的早餐、医疗、合作经济与灾后建设。两人之间的党务联系来自具体的居民生活；他的遇害让已经形成的工作与信任留下无法补回的空缺。",
+      "sources": ["story-data.json:L10", "content/people.json:C03.background"]
+    },
+    {
+      "characterId": "C04",
+      "type": "political",
+      "label": "行动力量 · 路线与责任",
+      "headline": "曾经管用的办法，后来伤到了居民。",
+      "text": "Ed带来的动员与街头经验曾是四方合作的一部分。Simone也经历他实际掌权后的犯罪化时期：地下收入与组织控制逐渐侵害原本要保护的人，使合作必须面对真实伤害与责任。",
+      "sources": [
+        "content/people.json:C04.background",
+        "content/simone.json:dossier.background"
+      ]
+    },
+    {
+      "characterId": "C13",
+      "type": "political",
+      "label": "独立政治盟友",
+      "headline": "可以合作，也可以不同意。",
+      "text": "Audrey是Simone的重要政治合作伙伴，围绕妇女解放、性少数平等、司法权利与公共责任参与共同工作。她保留独立的社会主义立场与判断，和Simone的合作并不使她成为党内下属。",
+      "sources": ["story-data.json:L11", "content/people.json:C13.background"]
+    }
+  ]
+}

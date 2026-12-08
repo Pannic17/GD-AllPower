@@ -20,6 +20,7 @@ import "./styles/storyline-art.css";
 import "./styles/narrative-postcards.css";
 import "./styles/navigation.css";
 import "./styles/protagonist.css";
+import "./styles/simone-feature.css";
 
 const legacyPath = normalizeLegacyHash(location.hash);
 if (legacyPath)

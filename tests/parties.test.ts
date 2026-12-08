@@ -46,11 +46,16 @@ describe("party introduction and family classification", () => {
     await flushPromises();
     expect(app.findAll(".person-card")).toHaveLength(9);
     expect(app.find("main").text()).toContain("社会与关联组织");
-    await router.push("/characters/simone-carter#relationships");
+    await router.push("/characters/audrey-dawson#relationships");
     await flushPromises();
     expect(
       app
         .find('select[aria-label="筛选关联人物派系"] option[value="family"]')
+        .exists(),
+    ).toBe(true);
+    expect(
+      app
+        .find('select[aria-label="筛选关联人物派系"] option[value="movements"]')
         .exists(),
     ).toBe(true);
   });

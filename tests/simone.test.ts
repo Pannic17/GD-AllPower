@@ -4,6 +4,7 @@ import { createMemoryHistory } from "vue-router";
 import App from "../src/App.vue";
 import { createArchiveRouter } from "../src/router";
 import { peopleData, characterPath } from "../src/data/people";
+import { archive } from "../src/data/archive";
 import { useConceptGallery } from "../src/composables/useConceptGallery";
 let wrapper: VueWrapper | undefined;
 beforeAll(() => {
@@ -20,6 +21,7 @@ afterEach(() => {
   useConceptGallery().close();
   wrapper?.unmount();
   wrapper = undefined;
+  vi.unstubAllGlobals();
 });
 async function open(path: string) {
   const router = createArchiveRouter(createMemoryHistory());
@@ -75,14 +77,23 @@ describe("protagonist presentation and institution ordering", () => {
       "party",
     );
   });
-  it("opens the special portrait and navigates to the matching scene images by keyboard", async () => {
+  it("preserves the complete dossier behind a closed disclosure and opens the four postcards in the gallery", async () => {
     const { app, router } = await open("/protagonist");
-    expect(app.findAll(".simone-signature")).toHaveLength(1);
-    expect(app.findAll(".simone-scenes article")).toHaveLength(3);
+    expect(app.find(".simone-feature").exists()).toBe(true);
+    expect(app.findAll(".simone-postcard")).toHaveLength(4);
+    expect(app.findAll(".simone-life-scene")).toHaveLength(3);
+    expect(
+      app.find("details.simone-full-dossier").attributes("open"),
+    ).toBeUndefined();
     expect(app.findAll(".simone-biography-chapter")).toHaveLength(7);
     expect(app.findAll(".simone-arc > li")).toHaveLength(7);
     expect(app.find("#simone-open-questions").text()).toContain("生日");
-    await app.find(".simone-signature button").trigger("click");
+    expect(app.find(".simone-original-background").text()).toContain(
+      "所有路线必然存活",
+    );
+    await app
+      .find('button[aria-label="放大概念图：Simone · 主角肖像"]')
+      .trigger("click");
     await flushPromises();
     const gallery = app.find(".concept-lightbox");
     expect(gallery.attributes()).toHaveProperty("open");
@@ -97,13 +108,146 @@ describe("protagonist presentation and institution ordering", () => {
     expect(gallery.attributes("open")).toBeUndefined();
     await router.push("/characters/simone-carter");
     await flushPromises();
+    expect(router.currentRoute.value.path).toBe("/protagonist");
     expect(gallery.attributes("open")).toBeUndefined();
-    expect(app.find(".simone-gallery-expanded").exists()).toBe(true);
-    expect(app.find(".person-background").text()).toContain("所有路线必然存活");
+    expect(app.find(".simone-feature").exists()).toBe(true);
     await router.push(characterPath("C02"));
     await flushPromises();
-    expect(app.find(".simone-spotlight").exists()).toBe(false);
-    expect(app.find(".simone-gallery").exists()).toBe(false);
+    expect(app.find(".simone-feature").exists()).toBe(false);
     expect(app.find("h1").text()).toBe("Robert Shaw");
+    expect(app.find("#timeline").exists()).toBe(true);
+  });
+  it("shows personal and party ties at the bottom while omitting public-office contacts and task listings", async () => {
+    const { app, router } = await open("/protagonist");
+    const ids = () =>
+      app
+        .findAll(".simone-personal-card")
+        .map((card) => card.attributes("data-person-id"));
+    expect(ids().sort()).toEqual([
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C06",
+      "C13",
+      "C14",
+      "C15",
+      "C16",
+    ]);
+    const relations = app.find("#relationships");
+    for (const name of [
+      "Robert Shaw",
+      "Franklin Humphrey",
+      "Trey Maxwell",
+      "Ed Crawford",
+      "Audrey Dawson",
+    ])
+      expect(relations.text()).toContain(name);
+    for (const name of [
+      "Bellandi",
+      "Clarence",
+      "Richard Hale",
+      "Nathaniel",
+      "Donnelly",
+      "Kincaid",
+      "Vance",
+    ])
+      expect(relations.text()).not.toContain(name);
+    expect(app.find(".simone-feature").element.lastElementChild?.id).toBe(
+      "relationships",
+    );
+    expect(app.find("main").text()).not.toContain("关联任务");
+    expect(app.findAll("#timeline li")).toHaveLength(0);
+    expect(app.findAll(".simone-arc button")).toHaveLength(0);
+    expect(
+      app
+        .findAll("main button")
+        .some((button) => /^[MBE]\d{2}\s/.test(button.text())),
+    ).toBe(false);
+    expect(
+      archive.relationships.some(
+        (relation) =>
+          [relation.from, relation.to].includes("C05") &&
+          [relation.from, relation.to].includes("C02"),
+      ),
+    ).toBe(true);
+    await router.push("/protagonist?relationQ=Vivian#relationships");
+    await flushPromises();
+    expect(ids()).toEqual(["C14"]);
+    await router.push("/protagonist?relationQ=Robert#relationships");
+    await flushPromises();
+    expect(ids()).toEqual(["C02"]);
+    await router.push("/protagonist?relationType=friendship#relationships");
+    await flushPromises();
+    expect(ids()).toEqual(["C16", "C15"]);
+    await router.push("/protagonist?relationType=political#relationships");
+    await flushPromises();
+    expect(ids()).toEqual(["C01", "C02", "C03", "C04", "C13"]);
+    await router.push("/protagonist?relationType=command#relationships");
+    await flushPromises();
+    expect(ids()).toEqual([]);
+    await app.find(".simone-personal-empty button").trigger("click");
+    await flushPromises();
+    expect(ids().sort()).toEqual([
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C06",
+      "C13",
+      "C14",
+      "C15",
+      "C16",
+    ]);
+  });
+  it("keeps the complete page readable with reduced motion and lets readers pause and resume animation", async () => {
+    const preference = Object.assign(new EventTarget(), {
+      matches: true,
+      media: "(prefers-reduced-motion: reduce)",
+    });
+    vi.stubGlobal(
+      "matchMedia",
+      vi.fn(() => preference),
+    );
+    vi.stubGlobal(
+      "requestAnimationFrame",
+      vi.fn(() => 1),
+    );
+    vi.stubGlobal("cancelAnimationFrame", vi.fn());
+    const { app } = await open("/protagonist");
+    const feature = app.find(".simone-feature");
+    expect(feature.classes()).not.toContain("motion-enabled");
+    expect(app.findAll(".simone-postcard img")).toHaveLength(4);
+    expect(app.findAll(".simone-life-scene")).toHaveLength(3);
+    for (const scene of app.findAll(".simone-life-scene")) {
+      expect(scene.find("h2").text().length).toBeGreaterThan(0);
+      expect(
+        scene.findAll("p").some((paragraph) => paragraph.text().length > 20),
+      ).toBe(true);
+    }
+    expect(app.find(".simone-motion-toggle").exists()).toBe(false);
+
+    preference.matches = false;
+    preference.dispatchEvent(new Event("change"));
+    await flushPromises();
+    expect(feature.classes()).toContain("motion-enabled");
+    const toggle = app.find(".simone-motion-toggle");
+    expect(toggle.text()).toBe("暂停动效");
+    expect(toggle.attributes("aria-pressed")).toBe("false");
+    await toggle.trigger("click");
+    expect(feature.classes()).not.toContain("motion-enabled");
+    expect(toggle.attributes("aria-pressed")).toBe("true");
+    expect(toggle.text()).toBe("开启动效");
+    expect(app.findAll(".simone-postcard img")).toHaveLength(4);
+    await toggle.trigger("click");
+    expect(feature.classes()).toContain("motion-enabled");
+    expect(toggle.attributes("aria-pressed")).toBe("false");
+
+    preference.matches = true;
+    preference.dispatchEvent(new Event("change"));
+    await flushPromises();
+    expect(feature.classes()).not.toContain("motion-enabled");
+    expect(app.find(".simone-motion-toggle").exists()).toBe(false);
+    expect(app.findAll(".simone-life-scene")).toHaveLength(3);
   });
 });
