@@ -1,7 +1,6 @@
 <script setup lang="ts">
 import { RouterLink } from "vue-router";
-import { chapters, chapterPath, archive, assetUrl } from "../data/archive";
-import { chapterArtFor } from "../data/chapter-art";
+import { chapters, chapterPath, archive } from "../data/archive";
 import SectionHeading from "../components/SectionHeading.vue";
 import ArchiveStats from "../components/ArchiveStats.vue";
 </script>
@@ -20,26 +19,16 @@ import ArchiveStats from "../components/ArchiveStats.vue";
     <RouterLink
       v-for="chapter in chapters"
       :key="chapter.id"
-      class="chapter-card chapter-cover-card"
+      class="chapter-card"
       :to="chapterPath(chapter.id)"
-      ><img
-        :src="assetUrl(chapterArtFor(chapter.id).artworks[0].src)"
-        :alt="chapterArtFor(chapter.id).artworks[0].alt"
-        width="480"
-        height="270"
-        loading="lazy"
-        decoding="async"
-      />
-      <div>
-        <div class="eyebrow">{{ chapter.label }} / {{ chapter.years }}</div>
-        <h3>{{ chapter.title }} · {{ chapter.titleEn }}</h3>
-        <p>{{ chapter.synopsis }}</p>
-        <span>{{
-          chapter.id === "VII"
-            ? "展开革命分支图"
-            : `阅读${archive.missions.filter((m) => m.actId === chapter.id && m.type !== "branch").length}个任务的完整剧情`
-        }}</span>
-      </div></RouterLink
+      ><div class="eyebrow">{{ chapter.label }} / {{ chapter.years }}</div>
+      <h3>{{ chapter.title }} · {{ chapter.titleEn }}</h3>
+      <p>{{ chapter.synopsis }}</p>
+      <span>{{
+        chapter.id === "VII"
+          ? "展开革命分支图"
+          : `阅读${archive.missions.filter((m) => m.actId === chapter.id && m.type !== "branch").length}个任务的完整剧情`
+      }}</span></RouterLink
     >
   </div>
 </template>

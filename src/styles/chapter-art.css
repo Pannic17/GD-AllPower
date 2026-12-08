@@ -74,34 +74,12 @@
   max-width: 740px;
   margin-inline: auto;
 }
-.chapter-cover-card {
-  display: grid;
-  grid-template-columns: 230px minmax(0, 1fr);
-  align-items: center;
-  gap: 1.7rem;
-}
-.chapter-cover-card > img {
-  display: block;
-  width: 100%;
-  aspect-ratio: 16/9;
-  object-fit: cover;
-  border-bottom: 2px solid var(--accent-fill);
-}
-.chapter-cover-card .eyebrow {
-  margin-top: 0;
-}
-.chapter-cover-card > div {
-  min-width: 0;
-}
 @media (max-width: 1000px) {
   .chapter-concepts-routes .chapter-concept-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .chapter-concepts-selected .chapter-concept-grid {
     grid-template-columns: 1fr;
-  }
-  .chapter-cover-card {
-    grid-template-columns: 180px minmax(0, 1fr);
   }
 }
 @media (max-width: 650px) {
@@ -111,13 +89,6 @@
   }
   .chapter-concept-feature {
     grid-column: auto;
-  }
-  .chapter-cover-card {
-    grid-template-columns: 1fr;
-    gap: 1rem;
-  }
-  .chapter-cover-card > img {
-    max-width: 420px;
   }
   .chapter-concepts {
     margin: 2rem 0;

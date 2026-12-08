@@ -35,7 +35,10 @@ async function open(path: string) {
 describe("chapter concept art", () => {
   it("covers every chapter without reusing another chapter's artwork", async () => {
     const { app, router } = await open("/chapters");
-    expect(app.findAll(".chapter-cover-card img")).toHaveLength(9);
+    expect(app.findAll(".chapter-card")).toHaveLength(9);
+    expect(app.findAll(".chapter-card img")).toHaveLength(0);
+    expect(app.find(".chapter-concepts").exists()).toBe(false);
+    expect(app.find(".chapter-mission").exists()).toBe(false);
     for (const group of chapterArt.chapters) {
       await router.push("/chapters/" + group.slug);
       await flushPromises();
