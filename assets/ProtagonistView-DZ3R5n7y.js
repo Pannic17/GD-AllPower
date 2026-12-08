@@ -1,1 +1,0 @@
-import{st as e,tt as t,ut as n}from"./index-DMx-jxWa.js";import{t as r}from"./CharacterView-Dt3bfWZF.js";var i=e({__name:`ProtagonistView`,setup(e){return(e,i)=>(n(),t(r,{protagonist:``}))}});export{i as default};
