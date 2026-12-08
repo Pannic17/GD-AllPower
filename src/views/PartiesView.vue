@@ -1,22 +1,16 @@
 <script setup lang="ts">
-import { computed } from "vue";
 import { RouterLink, useRoute } from "vue-router";
 import { party, partyArt } from "../data/parties";
 import { assetUrl, archive, characterById } from "../data/archive";
 import { characterPath } from "../data/people";
-import { useQueryField } from "../composables/useQueryField";
 import LeadershipSection from "../components/LeadershipSection.vue";
 import PlaceHero from "../components/PlaceHero.vue";
 import ConceptImage from "../components/ConceptImage.vue";
-import CharacterPortrait from "../components/CharacterPortrait.vue";
 import EntityLinks from "../components/EntityLinks.vue";
+import CharacterPortrait from "../components/CharacterPortrait.vue";
+import PartyManifesto from "../components/PartyManifesto.vue";
+import PartyCurrents from "../components/PartyCurrents.vue";
 const route = useRoute();
-const line = useQueryField("line", "C01");
-const current = computed(
-  () =>
-    party.currents.find((c) => c.characterId === line.value) ||
-    party.currents[0]!,
-);
 const sections = [
   ["identity", "组织概览"],
   ["platform", "政治主张"],
@@ -86,26 +80,7 @@ const sections = [
           <small>{{ party.identity.namingNote }}</small>
         </aside>
       </section>
-      <section id="platform" class="party-section">
-        <header class="party-section-heading">
-          <p class="place-kicker">A PROGRAM FOR COMMON LIFE</p>
-          <h2>政治主张与十项议题</h2>
-          <p>{{ party.platform.note }}</p>
-        </header>
-        <div class="party-platform">
-          <article
-            v-for="(point, index) in party.platform.points"
-            :key="point.id"
-          >
-            <span class="party-point-number">{{
-              String(index + 1).padStart(2, "0")
-            }}</span>
-            <h3>{{ point.title }}</h3>
-            <p>{{ point.text }}</p>
-            <EntityLinks :ids="point.missionIds" kind="mission" />
-          </article>
-        </div>
-      </section>
+      <PartyManifesto />
       <section id="offices" class="party-section">
         <header class="party-section-heading">
           <p class="place-kicker">THE ORGANIZATION</p>
@@ -188,41 +163,7 @@ const sections = [
           </article>
         </div>
       </section>
-      <section id="currents" class="party-section">
-        <header class="party-section-heading">
-          <p class="place-kicker">FOUR CURRENTS, ONE PARTY</p>
-          <h2>四种力量，同一个党。</h2>
-          <p>
-            这些是党内人物的路线与权力重心，不是四个独立政党，也不能把每位普通成员固定为某位领袖的私人追随者。
-          </p>
-        </header>
-        <div class="party-current-controls" aria-label="选择党内路线">
-          <button
-            v-for="item in party.currents"
-            :key="item.characterId"
-            :aria-pressed="current.characterId === item.characterId"
-            @click="line = item.characterId"
-          >
-            <CharacterPortrait :id="item.characterId" /><span
-              >{{ characterById(item.characterId)?.name
-              }}<small>{{ item.title }}</small></span
-            >
-          </button>
-        </div>
-        <article class="party-current-detail" aria-live="polite">
-          <p class="place-kicker">
-            {{ characterById(current.characterId)?.name }}
-          </p>
-          <h3>{{ current.title }}</h3>
-          <p>{{ current.text }}</p>
-          <RouterLink
-            :to="characterPath(current.characterId)"
-            class="place-text-link"
-            >阅读人物档案 ↗</RouterLink
-          >
-          <div><EntityLinks :ids="current.missionIds" kind="mission" /></div>
-        </article>
-      </section>
+      <PartyCurrents />
       <section id="phases" class="party-section">
         <header class="party-section-heading">
           <p class="place-kicker">1966—1972 / THE PARTY IN TIME</p>

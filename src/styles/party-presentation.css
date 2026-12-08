@@ -1,0 +1,595 @@
+.party-platform-note {
+  max-width: 880px;
+  margin: 0 0 24px;
+  font-size: 12px;
+  color: var(--muted);
+}
+.party-manifesto {
+  position: relative;
+  padding: 0 clamp(22px, 4vw, 60px);
+  border: 1px solid var(--border);
+  border-top: 7px solid var(--accent-fill);
+  background:
+    linear-gradient(115deg, #ffffff03, transparent 50%), var(--surface);
+  box-shadow: 0 15px 45px #00000016;
+}
+.party-manifesto-masthead {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 23px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+}
+.party-manifesto-mark {
+  color: var(--accent);
+  font-size: 25px;
+  font-weight: 900;
+  letter-spacing: -0.06em;
+  border-right: 1px solid var(--border);
+  padding-right: 20px;
+}
+.party-manifesto-edition {
+  margin-left: auto;
+  color: var(--muted);
+  font-size: 9px;
+}
+.party-manifesto-heading {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 42px 0 35px;
+  border-bottom: 3px double var(--accent-fill);
+}
+.party-manifesto-heading .place-kicker {
+  margin: 0 0 14px;
+}
+.party-page .party-manifesto-heading h2 {
+  margin: 0;
+  max-width: 85%;
+  font: 900 clamp(38px, 4.8vw, 76px)/1.25 var(--serif);
+  letter-spacing: 0.05em;
+}
+.party-manifesto-heading > p:last-of-type {
+  max-width: 75%;
+  margin: 18px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+.party-manifesto-ten {
+  position: absolute;
+  z-index: -1;
+  right: 0;
+  bottom: -25px;
+  font: 900 clamp(120px, 15vw, 235px)/1 var(--sans);
+  letter-spacing: -0.1em;
+  color: var(--accent);
+  opacity: 0.08;
+}
+.party-manifesto .party-platform {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 48px;
+}
+.party-manifesto .party-platform article {
+  display: grid;
+  grid-template-columns: 40px minmax(0, 1fr);
+  gap: 18px;
+  padding: 28px 0 24px;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--border);
+  align-items: start;
+}
+.party-manifesto .party-point-number {
+  font: 700 35px/1.2 var(--serif);
+  padding-top: 2px;
+  color: var(--accent);
+}
+.party-page .party-manifesto h3 {
+  max-width: none;
+  margin: 0 0 13px;
+  font: 700 20px/1.55 var(--serif);
+}
+.party-manifesto .party-platform p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.95;
+}
+.party-point-practice {
+  margin-top: 17px;
+}
+.party-point-practice summary {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  list-style: none;
+  color: var(--accent);
+  font-size: 10px;
+  cursor: pointer;
+}
+.party-point-practice summary::-webkit-details-marker {
+  display: none;
+}
+.party-point-practice summary > span {
+  transition: transform 180ms ease;
+}
+.party-point-practice[open] summary > span {
+  transform: rotate(45deg);
+}
+.party-point-practice[open] summary {
+  margin-bottom: 10px;
+}
+.party-manifesto-footer {
+  padding: 30px 0 26px;
+}
+.party-manifesto-footer > p {
+  max-width: 820px;
+  margin: 0 0 28px;
+  font: 700 clamp(18px, 2.2vw, 27px)/1.7 var(--serif);
+}
+.party-manifesto-footer > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 20px;
+  padding-top: 18px;
+  border-top: 3px double var(--accent-fill);
+}
+.party-manifesto-footer span {
+  color: var(--accent);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+}
+.party-manifesto-footer small {
+  font-size: 10px;
+  color: var(--muted);
+}
+.party-currents .party-currents-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 25px;
+  max-width: none;
+}
+.party-currents-heading > div {
+  max-width: 760px;
+}
+.party-currents-heading h2 {
+  margin: 12px 0 20px;
+}
+.party-currents-heading > div > p:last-child {
+  color: var(--muted);
+  font-size: 13px;
+}
+.party-motion-toggle {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 10px 13px;
+  margin-bottom: 13px;
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 11px;
+}
+.party-motion-toggle:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.party-currents .party-current-controls {
+  gap: clamp(12px, 1.5vw, 24px);
+}
+.party-currents .party-current-controls button {
+  min-width: 0;
+  position: relative;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  color: var(--text);
+}
+.party-current-image {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-bottom: 3px solid transparent;
+  transform-origin: center bottom;
+}
+.party-currents .party-current-controls .character-portrait {
+  margin: 0;
+  overflow: hidden;
+}
+.party-currents .party-current-controls .character-portrait img {
+  display: block;
+  width: 100%;
+  height: clamp(180px, 18vw, 285px);
+  max-height: none;
+  object-fit: cover;
+  object-position: center 22%;
+  filter: saturate(0.55) brightness(0.86);
+  transition:
+    transform 550ms cubic-bezier(0.2, 0.7, 0.2, 1),
+    filter 350ms ease;
+}
+.party-currents
+  .party-current-controls
+  button:is(:hover, :focus-visible, [aria-pressed="true"])
+  img {
+  filter: saturate(0.95) brightness(1);
+  transform: scale(1.055);
+}
+.party-currents
+  .party-current-controls
+  button[aria-pressed="true"]
+  .party-current-image {
+  border-color: var(--accent);
+}
+.party-current-roman {
+  position: absolute;
+  left: 14px;
+  bottom: 15px;
+  color: #f2e6dd;
+  font: 400 47px/1 var(--serif);
+  text-shadow: 0 2px 20px #0008;
+}
+.party-current-read {
+  position: absolute;
+  right: 10px;
+  bottom: 14px;
+  padding: 5px 9px;
+  background: #2c2c2cd9;
+  color: #e7c7bc;
+  font-size: 10px;
+}
+.party-currents .party-current-controls button > .party-current-label {
+  padding: 18px 0 14px;
+  font-size: clamp(13px, 1.2vw, 18px);
+}
+.party-currents .party-current-controls small {
+  margin-top: 8px;
+  font-size: 11px;
+}
+.party-current-card-headline {
+  display: block;
+  margin-top: 13px;
+  color: var(--accent);
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  font-weight: 400;
+}
+.party-current-stage {
+  margin-top: 25px;
+}
+.party-currents .party-current-detail {
+  display: grid;
+  grid-template-columns: minmax(210px, 0.8fr) minmax(0, 2fr);
+  gap: clamp(25px, 3vw, 46px);
+  padding: 0;
+  margin: 0;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--accent-fill);
+}
+.party-current-feature-portrait {
+  position: relative;
+  overflow: hidden;
+  min-height: 430px;
+}
+.party-current-feature-portrait .character-portrait {
+  margin: 0;
+  height: 100%;
+}
+.party-current-feature-portrait img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+  object-fit: cover;
+  object-position: 50% 20%;
+}
+.party-current-feature-portrait::after {
+  content: "";
+  position: absolute;
+  inset: 40% 0 0;
+  background: linear-gradient(transparent, #2c2c2cbb);
+}
+.party-current-feature-portrait > span {
+  position: absolute;
+  z-index: 1;
+  bottom: 24px;
+  left: 24px;
+  color: #eee2da;
+  font: 32px/1 var(--serif);
+}
+.party-current-argument {
+  padding: 32px clamp(22px, 2.5vw, 40px) 25px 0;
+}
+.party-current-argument .place-kicker {
+  margin: 0 0 14px;
+}
+.party-current-name {
+  margin: 0 0 17px;
+  font-size: 14px;
+}
+.party-current-name > span {
+  display: block;
+  margin-top: 5px;
+  color: var(--muted);
+  font-size: 11px;
+}
+.party-page .party-current-argument h3 {
+  margin: 0 0 20px;
+  font-size: clamp(25px, 2.6vw, 39px);
+  line-height: 1.4;
+}
+.party-current-description {
+  margin: 0 0 25px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.party-current-theses {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.party-current-theses li {
+  display: grid;
+  grid-template-columns: 23px minmax(0, 1fr);
+  gap: 15px;
+  padding: 16px 0;
+  border-top: 1px solid var(--border);
+}
+.party-current-theses li > span {
+  color: var(--accent);
+  font: 18px/1.6 var(--serif);
+}
+.party-current-theses h4 {
+  margin: 0 0 7px;
+  font-size: 14px;
+}
+.party-current-theses p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+.party-current-tension {
+  margin-top: 10px;
+  padding: 15px 19px;
+  border-left: 2px solid var(--accent-fill);
+  background: var(--surface-deep);
+}
+.party-current-tension > span {
+  color: var(--accent);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+}
+.party-current-tension > p {
+  margin: 7px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+.party-current-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px 15px;
+  margin-top: 22px;
+}
+.party-current-links .place-text-link {
+  margin: 0;
+  font-size: 11px;
+}
+.party-currents-footnote {
+  max-width: 850px;
+  margin: 16px 0 0;
+  font-size: 11px;
+  color: var(--muted);
+}
+.party-currents.is-motion-active .party-current-image {
+  transform: translateY(calc(var(--card-y, 0px) * 0.45))
+    scale(calc(0.94 + var(--scene-progress, 1) * 0.06));
+  will-change: transform;
+}
+.is-motion-active .party-current-enter-active,
+.is-motion-active .party-current-leave-active {
+  transition:
+    opacity 220ms ease,
+    transform 320ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.is-motion-active .party-current-enter-from {
+  opacity: 0;
+  transform: translateY(22px);
+}
+.is-motion-active .party-current-leave-to {
+  opacity: 0;
+  transform: translateY(-12px);
+}
+.is-motion-active .party-current-enter-active .party-current-theses li {
+  animation: party-thesis-arrive 550ms both;
+  animation-delay: calc(80ms + var(--thesis-index) * 90ms);
+}
+@keyframes party-thesis-arrive {
+  from {
+    opacity: 0.3;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.party-currents:not(.is-motion-active)
+  :is(.party-current-image, .party-current-controls img),
+.party-currents:not(.is-motion-active) .party-current-theses li {
+  transform: none !important;
+  transition: none !important;
+  animation: none !important;
+}
+@media (max-width: 1100px) {
+  .party-currents .party-current-controls {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .party-currents .party-current-controls .character-portrait img {
+    height: 200px;
+  }
+  .party-currents .party-current-detail {
+    grid-template-columns: minmax(170px, 0.7fr) minmax(0, 2fr);
+    gap: 25px;
+  }
+  .party-manifesto .party-platform {
+    gap: 0 30px;
+  }
+}
+@media (max-width: 760px) {
+  .party-manifesto {
+    padding: 0 20px;
+  }
+  .party-manifesto-masthead {
+    gap: 12px;
+    padding: 16px 0;
+    font-size: 9px;
+    letter-spacing: 0.04em;
+  }
+  .party-manifesto-mark {
+    font-size: 22px;
+    padding-right: 12px;
+  }
+  .party-manifesto-edition {
+    display: none;
+  }
+  .party-manifesto-heading {
+    padding: 30px 0 25px;
+  }
+  .party-page .party-manifesto-heading h2 {
+    max-width: none;
+    font-size: clamp(30px, 8.5vw, 46px);
+  }
+  .party-manifesto-heading > p:last-of-type {
+    max-width: none;
+    font-size: 12px;
+  }
+  .party-manifesto .party-platform {
+    grid-template-columns: 1fr;
+  }
+  .party-manifesto .party-platform article {
+    grid-template-columns: 31px minmax(0, 1fr);
+    gap: 12px;
+    padding: 23px 0;
+  }
+  .party-manifesto .party-point-number {
+    font-size: 28px;
+  }
+  .party-page .party-manifesto h3 {
+    font-size: 18px;
+  }
+  .party-manifesto .party-platform p {
+    font-size: 12px;
+  }
+  .party-manifesto-footer {
+    padding: 24px 0;
+  }
+  .party-manifesto-footer > div {
+    flex-direction: column;
+    gap: 9px;
+  }
+  .party-currents .party-currents-heading {
+    align-items: start;
+    gap: 12px;
+  }
+  .party-motion-toggle {
+    margin-top: 5px;
+    padding: 9px;
+    gap: 9px;
+    font-size: 10px;
+  }
+  .party-currents .party-current-controls {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 17px 12px;
+  }
+  .party-currents .party-current-controls .character-portrait img {
+    height: clamp(180px, 50vw, 270px);
+  }
+  .party-currents .party-current-controls button > .party-current-label {
+    padding: 12px 0 4px;
+    font-size: 13px;
+  }
+  .party-currents .party-current-controls small {
+    font-size: 10px;
+  }
+  .party-current-card-headline {
+    margin-top: 9px;
+    font-size: 9px;
+  }
+  .party-current-roman {
+    font-size: 36px;
+    left: 10px;
+    bottom: 12px;
+  }
+  .party-current-read {
+    right: 6px;
+    bottom: 10px;
+    font-size: 9px;
+    padding: 4px 6px;
+  }
+  .party-currents .party-current-detail {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .party-current-feature-portrait {
+    min-height: 0;
+    height: 290px;
+  }
+  .party-current-feature-portrait img {
+    object-position: 50% 24%;
+  }
+  .party-current-argument {
+    padding: 25px 21px;
+  }
+  .party-current-name {
+    font-size: 13px;
+  }
+  .party-current-name > span {
+    font-size: 10px;
+  }
+  .party-current-theses li {
+    gap: 12px;
+    padding: 16px 0;
+  }
+  .party-current-tension {
+    padding: 13px;
+  }
+  .party-current-links {
+    gap: 8px;
+  }
+  .party-currents.is-motion-active .party-current-image {
+    transform: translateY(calc(var(--card-y, 0px) * 0.22));
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .party-point-practice summary > span {
+    transition: none;
+  }
+}
+@media print {
+  .party-manifesto {
+    box-shadow: none;
+  }
+  .party-point-practice,
+  .party-motion-toggle {
+    display: none;
+  }
+  .party-current-detail {
+    break-inside: avoid;
+  }
+  .party-currents .party-current-detail {
+    display: block;
+  }
+  .party-current-feature-portrait {
+    display: none;
+  }
+  .party-current-argument {
+    padding: 20px;
+  }
+}

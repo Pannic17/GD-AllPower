@@ -170,6 +170,12 @@ export function createArchiveRouter(
     routes,
     scrollBehavior(to, from, saved) {
       if (saved) return saved;
+      if (
+        to.path === from.path &&
+        to.hash === from.hash &&
+        to.fullPath !== from.fullPath
+      )
+        return false;
       if (to.hash) return { el: to.hash, top: 24 };
       if (to.path === from.path) return false;
       return { top: 0 };

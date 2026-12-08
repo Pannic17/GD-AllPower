@@ -21,6 +21,51 @@ export async function generateParties(root, archive, rightsNotice) {
       }
   }
   validate(party);
+  const requireText = (value, label) => {
+    if (typeof value !== "string" || !value.trim())
+      throw new Error("Missing party text: " + label);
+  };
+  if (
+    !Array.isArray(party.platform.points) ||
+    party.platform.points.length !== 10 ||
+    new Set(party.platform.points.map((point) => point.id)).size !== 10
+  )
+    throw new Error("Expected ten distinct party platform points");
+  for (const key of ["eyebrow", "title", "subtitle", "imprint", "closing"])
+    requireText(
+      party.platform.publication?.[key],
+      "platform.publication." + key,
+    );
+  const currentIds = ["C01", "C02", "C03", "C04"];
+  if (
+    !Array.isArray(party.currents) ||
+    party.currents.length !== currentIds.length ||
+    currentIds.some(
+      (id) =>
+        party.currents.filter((current) => current.characterId === id)
+          .length !== 1,
+    )
+  )
+    throw new Error("Expected the four established party currents");
+  for (const current of party.currents) {
+    const presentation = current.presentation;
+    for (const key of ["kicker", "headline", "tension"])
+      requireText(
+        presentation?.[key],
+        current.characterId + ".presentation." + key,
+      );
+    if (
+      !Array.isArray(presentation?.theses) ||
+      presentation.theses.length !== 3
+    )
+      throw new Error("Expected three theses for " + current.characterId);
+    for (const [index, thesis] of presentation.theses.entries())
+      for (const key of ["title", "text"])
+        requireText(
+          thesis?.[key],
+          current.characterId + ".theses." + index + "." + key,
+        );
+  }
   const keys = new Set();
   for (const art of party.artworks) {
     if (keys.has(art.id) || !/^organizations\/[a-z-]+\.webp$/.test(art.src))
@@ -57,8 +102,19 @@ export async function generateParties(root, archive, rightsNotice) {
     "\n\n## 政治主张与十项议题\n\n" +
     party.platform.note +
     "\n\n";
+  const publication = party.platform.publication;
+  doc +=
+    publication.eyebrow +
+    "\n\n### " +
+    publication.title +
+    "\n\n" +
+    publication.subtitle +
+    "\n\n" +
+    publication.imprint +
+    "\n\n";
   for (const p of party.platform.points)
     doc += `### ${p.title}\n\n${p.text}\n\n关联任务：${missionNames(p.missionIds)}\n\n`;
+  doc += publication.closing + "\n\n";
   doc += "## 组织与职务\n\n沿用V5.0职务，不代表所有人物同时任职。\n\n";
   for (const o of party.offices)
     doc += `### ${person(o.characterId).name}\n\n**游戏职务：** ${person(o.characterId).role}\n\n${o.responsibility}\n\n**权力边界：** ${o.boundary}\n\n`;
@@ -68,9 +124,15 @@ export async function generateParties(root, archive, rightsNotice) {
   doc += "## 生存计划\n\n";
   for (const p of party.programs)
     doc += `### ${p.title}\n\n${p.text}\n\n主要人物：${p.characterIds.map((id) => person(id).name).join("、")}\n\n关联任务：${missionNames(p.missionIds)}\n\n`;
-  doc += "## 四种党内路线\n\n";
-  for (const c of party.currents)
-    doc += `### ${person(c.characterId).name} · ${c.title}\n\n${c.text}\n\n关联任务：${missionNames(c.missionIds)}\n\n`;
+  doc +=
+    "## 四种党内路线\n\n以下主张为依据既有游戏设定整理的路线概括与编辑性扩写，不是历史人物原话，也不代表四种路线同时成为全党正式纲领。\n\n";
+  for (const c of party.currents) {
+    const presentation = c.presentation;
+    doc += `### ${person(c.characterId).name} · ${c.title}\n\n${c.text}\n\n${presentation.kicker}\n\n**${presentation.headline}**\n\n`;
+    for (const thesis of presentation.theses)
+      doc += `#### ${thesis.title}\n\n${thesis.text}\n\n`;
+    doc += `**路线张力：** ${presentation.tension}\n\n关联任务：${missionNames(c.missionIds)}\n\n`;
+  }
   doc += "## 组织历程\n\n";
   for (const p of party.phases)
     doc += `### ${p.title}（${p.years}）\n\n${p.text}\n\n${p.missionIds ? `关联任务：${missionNames(p.missionIds)}\n\n` : ""}`;
