@@ -6,6 +6,12 @@ export interface FactionEntry {
   category: string;
   color: { name: string; hex: string };
   artworks: (ConceptArt & { key: "exterior" | "interior" })[];
+  politicalNetwork?: {
+    title: string;
+    intro: string;
+    paragraphs: string[];
+    artworks: ConceptArt[];
+  };
   scene: { title: string; text: string };
   tagline: string;
   summary: string;

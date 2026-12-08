@@ -50,14 +50,18 @@ describe("single-page introduction to other powers", () => {
     );
     await ellis.trigger("click");
     await flushPromises();
-    await vi.waitFor(() => expect(router.currentRoute.value.path).toBe("/characters/nathaniel-ellis"));
+    await vi.waitFor(() =>
+      expect(router.currentRoute.value.path).toBe(
+        "/characters/nathaniel-ellis",
+      ),
+    );
     await flushPromises();
     expect(app.find(".person-background").text()).toContain("M54");
   });
   it("shows all historical comparisons with sources and opens linked game tasks in place", async () => {
     const { app, router } = await open("/factions");
     expect(app.findAll(".faction-history")).toHaveLength(11);
-    expect(app.findAll(".faction-history-topic")).toHaveLength(33);
+    expect(app.findAll(".faction-history-topic")).toHaveLength(36);
     for (const topic of app.findAll(".faction-history-topic")) {
       expect(topic.findAll(".faction-history-comparison>section")).toHaveLength(
         2,
@@ -107,7 +111,7 @@ describe("single-page introduction to other powers", () => {
     await flushPromises();
     expect(gallery.attributes("open")).toBeUndefined();
   });
-  it("places all eleven institutions after the party without separate detail links", async () => {
+  it("places all institutions after the party without separate detail links", async () => {
     const { app, router } = await open("/factions");
     expect(
       app

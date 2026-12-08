@@ -43,7 +43,7 @@ describe("protagonist presentation and institution ordering", () => {
       "c05-special.webp",
     );
     expect(app.findAll(".simone-scenes article")).toHaveLength(3);
-    expect(app.findAll(".person-card")).toHaveLength(57);
+    expect(app.findAll(".person-card")).toHaveLength(58);
     expect(
       app.findAll(".faction-section").map((s) => s.attributes("data-faction")),
     ).toEqual([
@@ -64,7 +64,7 @@ describe("protagonist presentation and institution ordering", () => {
     const { app, router } = await open("/characters?q=Simone%20Carter");
     expect(app.find(".simone-spotlight").exists()).toBe(true);
     expect(app.findAll(".person-card")).toHaveLength(0);
-    expect(app.find("[role=status]").text()).toContain("1 / 58");
+    expect(app.find("[role=status]").text()).toContain("1 / 59");
     await router.push("/characters?faction=fbi");
     await flushPromises();
     expect(app.find(".simone-spotlight").exists()).toBe(false);

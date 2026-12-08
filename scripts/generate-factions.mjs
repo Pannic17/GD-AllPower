@@ -48,7 +48,7 @@ export async function generateFactions(root, archive, rightsNotice) {
       throw new Error("Incomplete faction entry: " + e.id);
     if (
       !e.history?.intro ||
-      e.history.sections.length !== 3 ||
+      e.history.sections.length < 3 ||
       !e.history.sources.length
     )
       throw new Error("Missing faction historical context: " + e.id);
@@ -102,9 +102,30 @@ export async function generateFactions(root, archive, rightsNotice) {
       artPaths.add(art.src);
     }
   }
-  if (ids.size !== 11 || artIds.size !== 22)
+  for (const entry of data.entries)
+    for (const art of entry.politicalNetwork?.artworks || []) {
+      const allowed = ["exterior", "interior"].map(
+        (key) => "factions/" + entry.id + "/black-network-" + key + ".webp",
+      );
+      if (
+        artIds.has(art.id) ||
+        artPaths.has(art.src) ||
+        !allowed.includes(art.src) ||
+        !art.alt
+      )
+        throw new Error("Invalid political network artwork");
+      const bytes = await readFile(path.join(root, "public", art.src));
+      if (
+        bytes.toString("ascii", 0, 4) !== "RIFF" ||
+        bytes.toString("ascii", 8, 12) !== "WEBP"
+      )
+        throw new Error("Invalid political network image");
+      artIds.add(art.id);
+      artPaths.add(art.src);
+    }
+  if (ids.size !== 11 || artIds.size !== 24)
     throw new Error(
-      "Expected eleven faction introductions and twenty-two artworks",
+      "Expected eleven faction introductions and twenty-four artworks",
     );
   for (const e of data.entries)
     for (const c of e.connections)
@@ -120,6 +141,19 @@ export async function generateFactions(root, archive, rightsNotice) {
     "\n\n";
   for (const e of data.entries) {
     doc += `## ${e.name} / ${e.english}\n\n**${e.tagline}**\n\n代表色：${e.color.name}（${e.color.hex}，网页导览标识）\n\n${e.summary}\n\n${e.overview.join("\n\n")}\n\n### 内部人物与职责\n\n`;
+    if (e.politicalNetwork)
+      doc +=
+        "### " +
+        e.politicalNetwork.title +
+        "\n\n" +
+        e.politicalNetwork.intro +
+        "\n\n" +
+        e.politicalNetwork.paragraphs.join("\n\n") +
+        "\n\n" +
+        e.politicalNetwork.artworks
+          .map((a) => "- " + a.title + "：public/" + a.src)
+          .join("\n") +
+        "\n\n";
     for (const part of e.structure)
       doc += `#### ${part.title}\n\n${part.text}\n\n相关人物：${part.characterIds.map((id) => people(id).name).join("、")}\n\n`;
     doc += `### ${e.scene.title}\n\n${e.scene.text}\n\n`;
@@ -204,7 +238,10 @@ export async function generateFactions(root, archive, rightsNotice) {
   await writeFile(
     path.join(root, "src/generated/faction-art.json"),
     JSON.stringify(
-      data.entries.flatMap((e) => e.artworks),
+      data.entries.flatMap((e) => [
+        ...e.artworks,
+        ...(e.politicalNetwork?.artworks || []),
+      ]),
       null,
       2,
     ) + "\n",

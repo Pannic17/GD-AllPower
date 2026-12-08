@@ -1,0 +1,28 @@
+# Redmond与黑人建制派图片记录
+
+2026-12-08。使用内置image_gen生成三张原创虚构概念图。非真实人物肖像或历史照片；场景不定案总部及城市地理。人物肖像最终按用户修订改为Bellandi组灰紫背景，网页卡片沿用全站炭黑，势力边线沿用Bellandi灰紫。
+
+## portrait
+
+Original fictional character portrait for ALL POWER, a historically grounded 1963–1972 American city narrative. Clarence 'Clay' Redmond, African American male municipal council member, age 38 in 1969, dark brown skin, long oval face, prominent cheekbones, alert kind but calculating eyes, thin gold metal rectangular glasses, neatly tapered short natural hair, clean shaven, restrained confident half smile, charcoal olive 1960s suit, cream shirt, subdued ochre tie, plain small lapel pin. Chest-up vertical 3:4 composition, full head, realistic hand-painted oil portrait, restrained brush texture, warm side lighting. Plain muted tobacco-gold brown backdrop #756043. A former civil rights organizer who can talk easily with laborers and donors. Not a real person's likeness, do not copy Marion Barry or any supplied character. No text, watermark, other people or weapon.
+
+网页资产：public/portraits/c59-redmond-bellandi.webp
+
+## exterior
+
+Cinematic hand-painted realistic oil concept art for ALL POWER, original fictional New Carthage city 1968. Landscape 16:9. Street exterior of a modest Black civic political and youth employment office in a repurposed two-story brick storefront in a working-class African American neighborhood. A few Black residents of varied ages queue for job training appointments, a woman organizer with clipboard and a man in a conservative suit greet them; young volunteers unload tools and fold chairs. Printed notices and modest campaign placards with unreadable abstract marks, no legible words. Late 1960s cars, practical period clothing, worn brick and old shop windows, warm muted tobacco-gold and charcoal palette, dignified everyday civic work, late afternoon sun. No giant government palace, no weapons, no modern technology, no real persons, no logos, no watermark. Location is atmospheric concept, not a definitive street map.
+
+网页资产：public/factions/bellandi/black-network-exterior.webp
+
+## interior
+
+Cinematic hand-painted realistic oil concept art for ALL POWER, original fictional New Carthage city 1971. Landscape 16:9. Inside a small Black civic political organization meeting room: Black neighborhood mothers, a retired worker, a young organizer, a local shopkeeper and two suit-clad campaign workers debate school funding and youth employment around an old wooden table. Paper budgets, rotary telephone, card-index voter files, typewriter, work-training forms, folding chairs; no legible words. Quiet tension over a contractor's proposal but respectful varied viewpoints, not a gangster meeting. Warm tobacco-gold office lamps, charcoal shadows, worn plaster and old civic photographs with indistinct faces. Realistic painterly oil medium, 1960s–early1970s accurate dress and furnishings. No modern screens, weapons, real political figures, logos or watermark. No portraits of the core game cast.
+
+网页资产：public/factions/bellandi/black-network-interior.webp
+
+
+## 最终肖像背景编辑
+
+内置image_gen背景编辑。Image 1为Clarence原始虚构肖像，Image 2仅取Bellandi Jr.背景颜色。Change only the backdrop to muted dark gray-plum #54445D matching the Bellandi group; preserve the exact Black facial identity, skin tone, glasses, hairstyle, suit, ochre tie, pose and oil-painted realism. Do not copy the reference person.
+
+正式资产：public/portraits/c59-redmond-bellandi.webp；原始选定PNG：art/portraits/c59-redmond-bellandi.png。首版烟金棕仅为已替代的创作过程记录。

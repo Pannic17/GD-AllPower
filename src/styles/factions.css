@@ -614,3 +614,37 @@
   font-size: 12px;
   color: var(--accent);
 }
+
+.faction-political-network {
+  margin: 3rem 0;
+}
+.faction-network-spread {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  align-items: center;
+  gap: 2rem;
+  margin: 2rem 0;
+}
+.faction-network-spread.reverse {
+  grid-template-columns: 1fr 1.15fr;
+}
+.faction-network-spread.reverse > figure {
+  order: 2;
+}
+.faction-network-spread p,
+.faction-political-network > p {
+  color: var(--text-muted);
+  line-height: 1.9;
+}
+.faction-network-spread h4 {
+  font-size: 1.35rem;
+}
+@media (max-width: 800px) {
+  .faction-network-spread,
+  .faction-network-spread.reverse {
+    grid-template-columns: 1fr;
+  }
+  .faction-network-spread.reverse > figure {
+    order: 0;
+  }
+}

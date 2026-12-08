@@ -505,9 +505,9 @@ M33中的联盟并不抹平不同社区的经历。信任需要具体合作，�
 
 **历史人物参照：** William “Preacherman” Fesperman
 
-## Bellandi家族与地方机器
+## Bellandi家族与地方政治机器
 
-政党组织、市政关系、港口生意与地产利益交错，家族内部也存在分歧。
+家族成员、政商协调者与黑人建制派社区网络。Clarence是Simone最早接触的联络人；同属政治机器不等于血亲，也不抹去内部利益分歧。
 
 ### Anthony Bellandi Sr. / C48
 
@@ -515,7 +515,7 @@ M33中的联盟并不抹平不同社区的经历。信任需要具体合作，�
 
 **人物主题：** 一通电话背后的地方政治
 
-Anthony Sr.把地方政治理解为长期积累的关系：谁会接电话、谁记得一项帮助、谁能协调看似互不相干的机构。这使他成为Simone早期认识城市权力的重要入口。
+Anthony Sr.把地方政治理解为长期积累的关系：谁会接电话、谁记得一项帮助、谁能协调看似互不相干的机构。Simone先通过Clarence接触这套网络，到M21的正式市政会谈才与他直接建立关系。
 
 家族可以与社区建设合作，也会维护自己的政治资源。它不是统一反派阵营；Bellandi家族的地下交易与腐败属于虚构，不应转嫁给D'Alesandro家族。
 
@@ -523,7 +523,7 @@ Anthony Sr.把地方政治理解为长期积累的关系：谁会接电话、谁
 
 **矛盾：** 人情协调与公共权力应当接受的监督。
 
-**关联任务：** M04、M21、E06
+**关联任务：** M21、E06
 
 **历史人物参照：** Thomas D'Alesandro Jr.
 
@@ -535,7 +535,7 @@ Anthony Sr.把地方政治理解为长期积累的关系：谁会接电话、谁
 
 Anthony Jr.继承了父辈的人脉，也面对一座要求公共服务和权力改变的城市。他可以希望走出旧式交易，却不能假装自己的治理资源从未由那些关系提供。
 
-M21中，Simone与他维持有限市政合作。联盟与改革的结果取决于具体路线；他不必对家族每个成员的商业行为拥有完整控制。
+M21中，Clarence安排Simone参与正式市政会谈，她由此与Anthony Jr.建立直接的有限合作。此前的M04由Clarence作为社区联络人接触Simone；联盟与改革的结果仍取决于具体路线，他不必对家族每个成员的商业行为拥有完整控制。
 
 **动机：** 让市政府在继承的网络中实现治理。
 
@@ -598,6 +598,38 @@ Frank往来于港口商业与工会关系之间。一次运输安排、一次劳
 **关联任务：** 尚无固定任务归属
 
 **历史人物参照：** 原创
+
+### Clarence 'Clay' Redmond / C59
+
+**游戏职务：** Bellandi政治机器的黑人社区联络人，1967年起任市议员
+
+**人物主题：** 从街头走进议会，谁还能走进他的办公室
+
+Redmond出生于1931年的美国南方，幼年随家人迁入新迦太基。父亲在铁路与货运系统谋生，母亲靠洗衣、清洁和教会互助撑起家庭。他见过有手艺的人因肤色进不了工会，也见过邻居为了一个市政职位反复找中间人递话；由此相信政治必须落实到工资、学校和公共服务。出生年份与家庭经历均为本作原创设定。
+
+他通过夜校继续学习，做过社区文书和青年辅导工作。1960年代初，他参与反隔离示威、选民登记和教会组织的法律援助，熟悉街头动员的勇气，也亲眼看过游行结束后居民继续被房租和失业困住。1963年故事开场时，他32岁，仍是会替人填写表格、联系学校和寻找律师的基层组织者。
+
+1965—1967年，他与Bellandi政治机器建立长期合作，逐渐成为家族联系黑人选民、教会和社区项目的重要中间人。他发展的黑人公民进步委员会（Black Civic Progress Council，BCPC）是这套机器中的社区组织与选举网络：帮助培训青年、联系雇主、申请公开岗位，也为地方竞选协调支持。委员会成员并非Bellandi血亲，其社会基础也不能被家族完全支配。
+
+M04中，Simone最初接触的人就是Clarence。他在服务处接下商户与工人的诉求，再把问题转交到家族掌握的商业和市政关系。他给Simone一件需要街头判断的工作，同时观察她能否守住约定、处理居民损失。Simone先认识这位能办事的黑人联络人，随后才理解他背后的整套Bellandi网络。
+
+1967年，他以家族支持、黑人选民网络与自身民权资历当选市议员。M21由他安排Simone参加正式市政会谈，才把她引到Bellandi Jr.与Sr.面前。他需要家族资源，也能以选票与社区信誉议价；市议员身份让服务、预算与政治交换同时进入公开问责范围。
+
+他的权力来自提出议案、争取委员会支持、推动预算表决和组织选票。他会为学校修缮、反歧视招聘与青年培训谈判，也愿意与Bellandi市政机器交换有限支持。一次妥协可能真的保住一批岗位，却也使某个承包商获得更多接近权力的机会。他的难题，是居民如何继续监督那些以帮助居民为名形成的政治关系。
+
+他尊重Trey的社区建设，也承认Franklin比自己更能组织未被制度接纳的人；但他担心独立财政与居民议会逐渐构成不向全市选民负责的权力。Trey则担心市政资助会把社区组织变成拨款制度的附属。双方的分歧涉及所有权、代表资格与问责方式，不能化约为某一方更愿意帮助黑人。
+
+Robert的选举主张使两人拥有共同语言，却保留重要差别：Redmond希望在既有政党与市议会中扩大黑人代表权，Robert仍要求合作经济、广泛阶级联盟和对组织权力的约束。M47中，Redmond可以在会前提供选民和预算材料，不参加PLP内部表决；Robert方案被否决、仍留在新迦太基的固定情节保持。
+
+最后革命使他必须选择自己的公共承诺能承受多少政治风险。R4中，他可能支持有公开纲领、审计与民选问责的联合政府；R5中，他拒绝承认以双重权力取代现有选举授权的临时政权，同时反对不受监督的军事镇压。组织覆灭后，他仍可能为诊所、就业项目和被拘留居民奔走，也必须面对幸存者对其妥协的质问。他的最终选举前途不预先定为市长。
+
+**动机：** 借助Bellandi机器的资源，为黑人居民争取学校、岗位、公共服务和政治代表权，同时把自己经营成家族无法轻易替代的社区代表。
+
+**矛盾：** 他既要向支持自己的黑人居民交代，也要维护家族合作、项目资金与个人政治前途；为居民争取资源的中间人，可能逐渐成为居民绕不过去的新门槛。
+
+**关联任务：** M04、M21、M25、M26、M33、M39、M47、M49、M51、M54、M58、M59、B11、B12、B13、B14、B15、M60、E08
+
+**历史人物参照：** Marion Barry
 
 ## FBI和警察
 
@@ -1226,7 +1258,7 @@ Rosenfeld以贷款、信用与土地投资影响城市变化。他不必直接�
 | George Whitmore | 州权与联邦平权冲突 | Jonathan F. Kessler | M01大学入学事件，不是共同阴谋关系。 |
 | James R. Rhodeson | 州政府与州武装 | Major General Charles R. Hargrove | 州级指挥体系；联邦化后的法律关系需另写。 |
 | General Douglas Mercer | 军事干预协同 | Major General Charles R. Hargrove | R5中联邦与州行动协同，并非默认同一指挥链。 |
-| Simone Carter | 早期政商合作 | Anthony Bellandi Sr. | Bellandi并非统一反派阵营。 |
+| Simone Carter | 经Clarence引介的政商往来 | Anthony Bellandi Sr. | Simone先在M04接触Clarence，M21后才与Bellandi Sr.建立直接关系；家族内部利益分别判断。 |
 | Simone Carter | 有限市政合作 | Anthony Bellandi Jr. | 社区建设与地方机器存在合作与冲突。 |
 | Simone Carter | 长期政治联系 | Elizabeth Bellandi | 可能影响政治和解及E06，但非固定必然结果。 |
 | Audrey Dawson | 长期思想伙伴与密切政治合作 | Trey Maxwell | Audrey与Trey长期直接讨论社会主义共同体、群众自治及妇女与性少数解放，彼此信任并能够公开提出分歧。M50延续这段交流；Audrey保有独立身份。 |
@@ -1248,6 +1280,14 @@ Rosenfeld以贷款、信用与土地投资影响城市变化。他不必直接�
 | Superintendent Russell V. Vance | 州警与国民警卫队的协作和分歧 | Major General Charles R. Hargrove | 分别承担平民警务与州武装职责，争论现场处置经验，不属于同一警种。 |
 | Superintendent Russell V. Vance | 州警增援与市警指挥的争夺 | Thomas K. Brennan | 危机中协作并争论指挥和责任归属，不能推定州警总监是市警局长的日常上级。 |
 | Superintendent Russell V. Vance | 有限情报交换与记录保护 | Richard Hale | 与Hale合作部分信息，仍保护州警记录和机构地位。 |
+| Clarence 'Clay' Redmond | 选举合作与不同的制度目标 | Robert Shaw | Robert与Redmond讨论公开竞选、预算与联合治理；Robert保留合作经济和跨群体纲领，Redmond优先维护民选授权及既有议会通路。 |
+| Clarence 'Clay' Redmond | 共同建设与代表权分歧 | Trey Maxwell | Redmond支持公共服务，却主张纳入全市公共预算与选举问责；Trey坚持社区对合作经济和居民议会的自主权。 |
+| Clarence 'Clay' Redmond | 居民服务与政治交换 | Simone Carter | M04中Clarence是Simone进入Bellandi机器的第一位联系人。后续社区服务与政治交换使两人既合作，也不断追问谁能决定资源的条件。 |
+| Clarence 'Clay' Redmond | 社区合作与组织自主 | Franklin Humphrey | Franklin与Redmond合作青年就业和居民服务，并围绕彩虹联盟的跨群体路线、资助条件和群众自主保持分歧。 |
+| Clarence 'Clay' Redmond | 家族机器内部的合作与议价 | Anthony Bellandi Jr. | Clarence是Bellandi机器中的黑人社区支点，与市长协调选票、学校和就业资源；他不是血亲，也保留独立社会支持与问责压力。 |
+| Clarence 'Clay' Redmond | 民权合作与公共问责 | Audrey Dawson | Audrey支持平等代表与政治参与，并要求预算、合作条件及警方监督接受公开讨论，不把Redmond等同整个黑人社区。 |
+| Clarence 'Clay' Redmond | 老兵服务与抗议权利 | Leon Brooks | Redmond为Leon联系市属服务和公开联络渠道；M58的营地清除使议会协调的限度与老兵的自主诉求直接冲突。 |
+| Clarence 'Clay' Redmond | 选区投诉与警方责任 | Nathaniel 'Nate' Ellis | Ellis面对居民投诉、就业青年与巡逻记录；Redmond可以推动市政层面的问询，仍需保护证据与证人的独立性，无法直接指挥基层执法。 |
 
 ## 真实历史人物资料
 
@@ -1601,3 +1641,13 @@ Rosenfeld以贷款、信用与土地投资影响城市变化。他不必直接�
 
 - [美国国会记录：1971年作证文本](https://www.govinfo.gov/content/pkg/GPO-CRECB-1971-pt10/pdf/GPO-CRECB-1971-pt10-5-3.pdf)
 - [美国参议院：克里回顾1971年老兵反战发声](https://www.foreign.senate.gov/press/rep/release/senator-john-kerry-delivers-senate-farewell-floor-address-)
+
+### 马里昂·巴里 / Marion Barry
+
+Marion Barry曾参与学生非暴力协调委员会（SNCC）并担任首任主席，1965年到华盛顿开展组织工作，1967年参与创办Pride Inc.，通过青年就业与培训回应贫困社区的生存问题。他于1971年进入教育委员会，随后当选市议员，并在1978年赢得市长选举。其经历有助于理解民权活动者如何通过学校、岗位、公共资金与地方选举建立黑人政治支持。Redmond借鉴这条由运动进入制度政治的路径；其家庭、1967年市议员任期、BCPC、与PLP及Bellandi的关系均为本作原创。
+
+**改编边界：** Redmond不是Barry的传记改名。Barry真实市议会选举在1974年，首次市长任期始于1979年；本作只借鉴政治路径，不将其后期政策、争议或结局自动移植到1963—1972年。
+
+- [华盛顿特区政府：Marion Barry的民权、就业组织与选举经历](https://mayor.dc.gov/release/mayor-bowser-unveils-historic-statue-mayor-marion-s-barry-jr)
+- [华盛顿特区教育委员会：1971—1974年教育工作](https://sboe.dc.gov/release/statement-passing-marion-barry-former-member-and-president-dc-board-education)
+- [华盛顿特区就业服务局：青年就业计划与1979年起点](https://does.dc.gov/sites/default/files/dc/sites/does/publication/attachments/2017%20MBSYEP%20Report_r14_0.pdf)

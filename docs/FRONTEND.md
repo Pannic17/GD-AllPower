@@ -121,3 +121,5 @@ generate-factions.mjs验证人物、任务、终章路线、势力互链与十�
 content/city.json的symbols保存两面旗的图、寓意、配色和现实参考；CitySymbols.vue在/city#civic-symbols展示，提供标准图及SVG/PNG下载。public/flags保存900×600 SVG与1800×1200 PNG；generate-city.mjs验证两面旗的路径与尺寸并同步城市图志。原始创作与引用见docs/assets/Civic_Flag_Design.md。
 
 人物目录使用people.directoryGroups分组及筛选，directoryGroupFor兼容机构旧查询并返回合并后的目录类别。人物factionId继续作为机构归属供势力关联与关系筛选使用；人物图志与网页使用相同目录分组。
+
+Redmond人物与任务扩写来源为story-data.json、content/people.json及content/narrative-expansion.json；HP43与真实来源存于historical-people.json。人物归Bellandi，势力条目的politicalNetwork内嵌两张图并纳入同一画廊。现为59名游戏人物、43名历史人物、11个顶层其他势力、24张势力图；主线及分支数量保持。

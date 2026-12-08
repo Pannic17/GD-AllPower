@@ -970,7 +970,6 @@
       "faction": "Bellandi 家族与资本",
       "fiction": "fictional_character",
       "missionIds": [
-        "M04",
         "M21",
         "E06"
       ]
@@ -1122,6 +1121,36 @@
         "B14",
         "B19"
       ]
+    },
+    {
+      "id": "C59",
+      "name": "Clarence 'Clay' Redmond",
+      "prototype": "Marion Barry的民权运动、青年就业组织与地方选举政治经历；原创综合改编",
+      "role": "Bellandi政治机器的黑人社区联络人，1967年起任市议员",
+      "description": "Simone最初接触Bellandi势力的引路人，从黑人社区组织者成为市议员。他以就业、学校和选民服务连接黑人居民与家族机器，保有自己的支持基础，也承担政治交换和公共问责的代价。",
+      "faction": "Bellandi地方政治机器中的黑人建制派",
+      "fiction": "fictional_character",
+      "missionIds": [
+        "M04",
+        "M21",
+        "M25",
+        "M26",
+        "M33",
+        "M39",
+        "M47",
+        "M49",
+        "M51",
+        "M54",
+        "M58",
+        "M59",
+        "B11",
+        "B12",
+        "B13",
+        "B14",
+        "B15",
+        "M60",
+        "E08"
+      ]
     }
   ],
   "missions": [
@@ -1189,14 +1218,14 @@
       "id": "M04",
       "titleEn": "The Family Business",
       "title": "家族生意",
-      "summary": "Simone首次与Anthony Bellandi Sr.合作，接触地方政治家族及合法商业背后的地下社会。",
+      "summary": "Simone首先通过黑人社区联络人Clarence接触Bellandi政治机器，处理商业与街头纠纷，逐渐认识合法生意、选民服务和家族权力的联系。",
       "historicalNote": "D'Alesandro家族、地方政治机器",
       "type": "main",
       "actId": "I",
       "years": "1965—1966",
       "characterIds": [
         "C05",
-        "C48"
+        "C59"
       ],
       "historyIds": [
         "H04"
@@ -1546,7 +1575,8 @@
         "C05",
         "C49",
         "C48",
-        "C50"
+        "C50",
+        "C59"
       ],
       "historyIds": [
         "H04",
@@ -1623,7 +1653,8 @@
       "years": "1967—1969",
       "characterIds": [
         "C05",
-        "C18"
+        "C18",
+        "C59"
       ],
       "historyIds": [
         "H17"
@@ -1646,7 +1677,8 @@
         "C03",
         "C04",
         "C56",
-        "C55"
+        "C55",
+        "C59"
       ],
       "historyIds": [
         "H18"
@@ -1785,7 +1817,8 @@
         "C05",
         "C03",
         "C23",
-        "C24"
+        "C24",
+        "C59"
       ],
       "historyIds": [
         "H22"
@@ -1911,7 +1944,8 @@
         "C04",
         "C03",
         "C55",
-        "C56"
+        "C56",
+        "C59"
       ],
       "historyIds": [],
       "fiction": "fictional"
@@ -2069,7 +2103,8 @@
       "characterIds": [
         "C05",
         "C02",
-        "C01"
+        "C01",
+        "C59"
       ],
       "historyIds": [
         "H39"
@@ -2105,7 +2140,8 @@
         "C05",
         "C01",
         "C14",
-        "C47"
+        "C47",
+        "C59"
       ],
       "historyIds": [
         "H28"
@@ -2151,7 +2187,8 @@
         "C43",
         "C44",
         "C45",
-        "C15"
+        "C15",
+        "C59"
       ],
       "historyIds": [
         "H03",
@@ -2222,7 +2259,8 @@
         "C55",
         "C56",
         "C57",
-        "C58"
+        "C58",
+        "C59"
       ],
       "historyIds": [
         "H05",
@@ -2298,7 +2336,8 @@
         "C02",
         "C35",
         "C57",
-        "C58"
+        "C58",
+        "C59"
       ],
       "historyIds": [
         "H02",
@@ -2322,7 +2361,8 @@
         "C27",
         "C32",
         "C35",
-        "C30"
+        "C30",
+        "C59"
       ],
       "historyIds": [],
       "fiction": "fictional"
@@ -2339,7 +2379,8 @@
       "characterIds": [
         "C05",
         "C02",
-        "C30"
+        "C30",
+        "C59"
       ],
       "historyIds": [
         "H41"
@@ -2564,7 +2605,8 @@
         "C05",
         "C02",
         "C34",
-        "C27"
+        "C27",
+        "C59"
       ],
       "historyIds": [
         "H39"
@@ -2586,7 +2628,8 @@
         "C02",
         "C34",
         "C27",
-        "C36"
+        "C36",
+        "C59"
       ],
       "historyIds": [
         "H39"
@@ -2607,7 +2650,8 @@
         "C05",
         "C02",
         "C34",
-        "C27"
+        "C27",
+        "C59"
       ],
       "historyIds": [
         "H39"
@@ -2630,7 +2674,8 @@
         "C34",
         "C27",
         "C36",
-        "C58"
+        "C58",
+        "C59"
       ],
       "historyIds": [
         "H39"
@@ -2651,7 +2696,8 @@
         "C05",
         "C02",
         "C34",
-        "C27"
+        "C27",
+        "C59"
       ],
       "historyIds": [
         "H39"
@@ -2916,7 +2962,8 @@
       "actId": "E",
       "years": "1972 及以后",
       "characterIds": [
-        "C05"
+        "C05",
+        "C59"
       ],
       "historyIds": [],
       "historicalNote": "架空个人结局",
@@ -3734,9 +3781,9 @@
       "id": "L24",
       "from": "C05",
       "to": "C48",
-      "label": "早期政商合作",
+      "label": "经Clarence引介的政商往来",
       "type": "political",
-      "note": "Bellandi并非统一反派阵营。"
+      "note": "Simone先在M04接触Clarence，M21后才与Bellandi Sr.建立直接关系；家族内部利益分别判断。"
     },
     {
       "id": "L25",
@@ -3905,6 +3952,70 @@
       "label": "有限情报交换与记录保护",
       "type": "political",
       "note": "与Hale合作部分信息，仍保护州警记录和机构地位。"
+    },
+    {
+      "id": "L46",
+      "from": "C59",
+      "to": "C02",
+      "label": "选举合作与不同的制度目标",
+      "type": "political",
+      "note": "Robert与Redmond讨论公开竞选、预算与联合治理；Robert保留合作经济和跨群体纲领，Redmond优先维护民选授权及既有议会通路。"
+    },
+    {
+      "id": "L47",
+      "from": "C59",
+      "to": "C01",
+      "label": "共同建设与代表权分歧",
+      "type": "conflict",
+      "note": "Redmond支持公共服务，却主张纳入全市公共预算与选举问责；Trey坚持社区对合作经济和居民议会的自主权。"
+    },
+    {
+      "id": "L48",
+      "from": "C59",
+      "to": "C05",
+      "label": "居民服务与政治交换",
+      "type": "political",
+      "note": "M04中Clarence是Simone进入Bellandi机器的第一位联系人。后续社区服务与政治交换使两人既合作，也不断追问谁能决定资源的条件。"
+    },
+    {
+      "id": "L49",
+      "from": "C59",
+      "to": "C03",
+      "label": "社区合作与组织自主",
+      "type": "political",
+      "note": "Franklin与Redmond合作青年就业和居民服务，并围绕彩虹联盟的跨群体路线、资助条件和群众自主保持分歧。"
+    },
+    {
+      "id": "L50",
+      "from": "C59",
+      "to": "C49",
+      "label": "家族机器内部的合作与议价",
+      "type": "political",
+      "note": "Clarence是Bellandi机器中的黑人社区支点，与市长协调选票、学校和就业资源；他不是血亲，也保留独立社会支持与问责压力。"
+    },
+    {
+      "id": "L51",
+      "from": "C59",
+      "to": "C13",
+      "label": "民权合作与公共问责",
+      "type": "political",
+      "note": "Audrey支持平等代表与政治参与，并要求预算、合作条件及警方监督接受公开讨论，不把Redmond等同整个黑人社区。"
+    },
+    {
+      "id": "L52",
+      "from": "C59",
+      "to": "C16",
+      "label": "老兵服务与抗议权利",
+      "type": "political",
+      "note": "Redmond为Leon联系市属服务和公开联络渠道；M58的营地清除使议会协调的限度与老兵的自主诉求直接冲突。"
+    },
+    {
+      "id": "L53",
+      "from": "C59",
+      "to": "C55",
+      "label": "选区投诉与警方责任",
+      "type": "political",
+      "note": "Ellis面对居民投诉、就业青年与巡逻记录；Redmond可以推动市政层面的问询，仍需保护证据与证人的独立性，无法直接指挥基层执法。"
     }
   ],
   "leadership": [
@@ -4212,6 +4323,11 @@
       "Thomas K. Brennan",
       "M09、M13、M31、M34、M40、M54、B12、B14",
       "专业化、机构声誉与公共监督"
+    ],
+    [
+      "Clarence 'Clay' Redmond",
+      "M04、M21、M25、M26、M33、M39、M47、M49、M51、M54、M58、M59、B11、B12、B13、B14、B15、M60、E08",
+      "选民服务、公共预算与黑人建制派的独立路线"
     ]
   ]
 }

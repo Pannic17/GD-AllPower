@@ -48,3 +48,15 @@
 ## 2026-12-08：人物目录合并FBI和警察
 
 用户要求人物档案内FBI与所有警察使用同样的肖像背景，合并到名为“FBI和警察”的一个分区。content/people.json的directoryGroups负责展示分区，factions及人物factionId继续记录真实游戏机构归属；NCPD、县警、州警与FBI的组织及指挥关系不变。统一肖像背景为深石油青#314A50。其他势力页面继续保持机构各自的介绍。
+
+## 2026-12-08：Clarence与Bellandi的黑人社区网络
+
+用户要求加入类似Marion Barry、代表黑人建制派政治势力的人物，职务不必为市长；随后明确Clarence属于Bellandi家族势力，Simone最初接触的是Clarence，不能直接接触Bellandi Jr.或Sr.。
+
+- C59 Clarence 'Clay' Redmond：原创人物，1931年出生，1965—1966年为Bellandi政治机器中的黑人社区联络人与BCPC组织者，1967年起任市议员。不预定成为市长。
+- 接触顺序：M04先到Clarence服务处处理商业与街头纠纷；M21经其引介，Simone才与Bellandi Jr.、Sr.展开正式市政会谈。家族势力通过基层中间人逐步显露。
+- Clarence、BCPC及黑人建制派网络并入Bellandi人物分区及势力条目。他并非家族血亲，保有自身选民、教会、就业和商户关系，在机器内部议价并承担居民问责。
+- 与Robert在选举通路上合作、在经济纲领上保有分歧；与Trey讨论自主权和公共预算；19个既有任务加入相关场景。Robert在M47被否决及M60后才离城等固定事实保持。
+- 新增HP43 Marion Barry资料，注明真实1971年教育委员会、1974年市议会及1979年起的市长青年就业计划。Barry与真实D'Alesandro家族不存在本作设定的从属关系；人物家庭、任期与政治交换均为游戏原创。
+- 人物59名、关系53条；60主线、21终章分支、8尾声、7故事线保持。11个顶层其他势力，Bellandi内嵌两张社区网络图后共24张势力图。
+- 肖像背景沿用Bellandi灰紫，网页卡片保持炭黑。完整设定见Clarence_Redmond.md，图片记录见assets/Redmond_Art_Prompts.md。

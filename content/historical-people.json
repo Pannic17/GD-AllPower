@@ -605,6 +605,27 @@
           "url": "https://www.foreign.senate.gov/press/rep/release/senator-john-kerry-delivers-senate-farewell-floor-address-"
         }
       ]
+    },
+    {
+      "id": "HP43",
+      "nameZh": "马里昂·巴里",
+      "name": "Marion Barry",
+      "summary": "Marion Barry曾参与学生非暴力协调委员会（SNCC）并担任首任主席，1965年到华盛顿开展组织工作，1967年参与创办Pride Inc.，通过青年就业与培训回应贫困社区的生存问题。他于1971年进入教育委员会，随后当选市议员，并在1978年赢得市长选举。其经历有助于理解民权活动者如何通过学校、岗位、公共资金与地方选举建立黑人政治支持。Redmond借鉴这条由运动进入制度政治的路径；其家庭、1967年市议员任期、BCPC、与PLP及Bellandi的关系均为本作原创。",
+      "boundary": "Redmond不是Barry的传记改名。Barry真实市议会选举在1974年，首次市长任期始于1979年；本作只借鉴政治路径，不将其后期政策、争议或结局自动移植到1963—1972年。",
+      "sources": [
+        {
+          "title": "华盛顿特区政府：Marion Barry的民权、就业组织与选举经历",
+          "url": "https://mayor.dc.gov/release/mayor-bowser-unveils-historic-statue-mayor-marion-s-barry-jr"
+        },
+        {
+          "title": "华盛顿特区教育委员会：1971—1974年教育工作",
+          "url": "https://sboe.dc.gov/release/statement-passing-marion-barry-former-member-and-president-dc-board-education"
+        },
+        {
+          "title": "华盛顿特区就业服务局：青年就业计划与1979年起点",
+          "url": "https://does.dc.gov/sites/default/files/dc/sites/does/publication/attachments/2017%20MBSYEP%20Report_r14_0.pdf"
+        }
+      ]
     }
   ],
   "eventPeople": {

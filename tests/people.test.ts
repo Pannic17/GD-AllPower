@@ -32,6 +32,44 @@ async function open(path: string) {
   return { router, app: wrapper };
 }
 describe("character dossiers and historical people", () => {
+  it("links the Black establishment politician within Bellandi to first contact and historical context", async () => {
+    const { app, router } = await open("/characters?faction=bellandi");
+    expect(app.findAll(".person-card")).toHaveLength(6);
+    expect(app.find("#faction-bellandi").text()).toContain("Redmond");
+    await app
+      .find('.person-card h3 a[href="/characters/clarence-redmond"]')
+      .trigger("click");
+    await vi.waitFor(() =>
+      expect(app.find(".person-background").exists()).toBe(true),
+    );
+    await flushPromises();
+    expect(app.find(".person-role").text()).toContain("市议员");
+    expect(archive.missions.find((m) => m.id === "M04")!.characterIds).toEqual([
+      "C05",
+      "C59",
+    ]);
+    expect(archive.missions.find((m) => m.id === "M21")!.characterIds).toEqual(
+      expect.arrayContaining(["C48", "C49", "C59"]),
+    );
+    expect(peopleData.characters.find((p) => p.id === "C59")!.factionId).toBe(
+      "bellandi",
+    );
+    expect(app.find(".person-background").text()).toContain("1967");
+    expect(app.find(".person-background").text()).toContain("Robert方案被否决");
+    expect(app.find("main").text()).toContain("Marion Barry");
+    expect(app.find("#relationships").text()).toContain("Robert");
+    expect(app.find("#relationships").text()).toContain("Trey");
+    await router.push("/factions?q=Redmond");
+    await flushPromises();
+    expect(app.find("#faction-bellandi").text()).toContain("1979");
+    expect(
+      app.find("#faction-bellandi").findAll(".faction-history-topic"),
+    ).toHaveLength(6);
+    await router.push("/missions?mission=M47");
+    await flushPromises();
+    expect(app.find("dialog").text()).toContain("Redmond");
+    expect(app.find("dialog").text()).toContain("不进入党内投票");
+  });
   it("merges police into one directory group while preserving institutional affiliations", async () => {
     const { app, router } = await open("/characters?faction=law-enforcement");
     expect(app.findAll(".faction-section")).toHaveLength(1);
@@ -80,7 +118,7 @@ describe("character dossiers and historical people", () => {
       "/factions",
       "/overview",
     ]);
-    expect(app.findAll(".person-card")).toHaveLength(57);
+    expect(app.findAll(".person-card")).toHaveLength(58);
     expect(app.findAll(".faction-section")).toHaveLength(9);
     expect(
       app
@@ -88,7 +126,7 @@ describe("character dossiers and historical people", () => {
         .every((img) => img.attributes("src")?.endsWith(".webp")),
     ).toBe(true);
     expect(new Set(peopleData.characters.map((p) => p.portrait.src)).size).toBe(
-      58,
+      59,
     );
   });
   it("restores faction filters, searches portraits, and opens a dedicated profile", async () => {
@@ -185,7 +223,7 @@ describe("character dossiers and historical people", () => {
   });
   it("prioritizes Audrey's leader and university ties and exposes them on both profiles", async () => {
     const { app, router } = await open(characterPath("C13") + "#relationships");
-    expect(app.findAll(".relationship-record")).toHaveLength(4);
+    expect(app.findAll(".relationship-record")).toHaveLength(5);
     const links = app.findAll(".relationship-record>.person-read");
     expect(links.slice(0, 3).map((a) => a.attributes("href"))).toEqual([
       characterPath("C01") + "#relationships",
@@ -202,7 +240,7 @@ describe("character dossiers and historical people", () => {
       expect(app.find(".person-relations").text()).toContain("Audrey Dawson");
       expect(app.find(".person-background").text()).toContain("Audrey");
     }
-    expect(archive.relationships).toHaveLength(45);
+    expect(archive.relationships).toHaveLength(53);
     expect(
       archive.missions.find((m) => m.id === "M17")!.characterIds,
     ).toContain("C13");
@@ -241,7 +279,7 @@ describe("character dossiers and historical people", () => {
     expect(app.find(".historical-people-index").text()).toContain(
       "Peter Buxtun",
     );
-    expect(historicalData.people).toHaveLength(42);
+    expect(historicalData.people).toHaveLength(43);
     const { peopleForMission } = await import("../src/data/people");
     for (const m of archive.missions)
       expect(
