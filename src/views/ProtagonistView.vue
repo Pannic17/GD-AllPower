@@ -11,7 +11,7 @@ import { useConceptGallery } from "../composables/useConceptGallery";
 import { useScrollScenes } from "../composables/useScrollScenes";
 
 const root = ref<HTMLElement>();
-const dossierOpen = ref(false);
+const dossierOpen = ref(true);
 const route = useRoute();
 const profile = profileById("C05")!;
 const portrait = simoneArt("signature");
@@ -181,14 +181,38 @@ onMounted(revealAnchor);
         @toggle="dossierOpen = ($event.target as HTMLDetailsElement).open"
       >
         <summary>
-          <span>展开她的完整档案</span><span aria-hidden="true">＋</span>
+          <span>{{
+            dossierOpen ? "她的完整档案 · 点击收起" : "展开她的完整档案"
+          }}</span><span aria-hidden="true">＋</span>
         </summary>
         <div class="simone-dossier-body">
-          <div class="simone-original-background">
-            <p v-for="paragraph in profile.background" :key="paragraph">
-              {{ paragraph }}
-            </p>
-          </div>
+          <nav class="simone-dossier-index" aria-label="完整档案章节">
+            <RouterLink to="/protagonist#simone-identity"
+              >身份与设定</RouterLink
+            >
+            <RouterLink to="/protagonist#simone-background"
+              >背景故事</RouterLink
+            >
+            <RouterLink to="/protagonist#simone-character"
+              >性格与矛盾</RouterLink
+            >
+            <RouterLink to="/protagonist#simone-responsibility"
+              >行动职责</RouterLink
+            >
+            <RouterLink to="/protagonist#simone-arc">人生轨迹</RouterLink>
+            <RouterLink to="/protagonist#simone-everyday">日常生活</RouterLink>
+            <RouterLink to="/protagonist#simone-open-questions"
+              >尚未确定</RouterLink
+            >
+          </nav>
+          <section class="simone-original-background">
+            <h3>从私人保护，走向公共责任。</h3>
+            <div class="simone-background-columns">
+              <p v-for="paragraph in profile.background" :key="paragraph">
+                {{ paragraph }}
+              </p>
+            </div>
+          </section>
           <div class="simone-core-motives">
             <article>
               <h3>她想守住的</h3>

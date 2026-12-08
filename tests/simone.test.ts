@@ -77,14 +77,29 @@ describe("protagonist presentation and institution ordering", () => {
       "party",
     );
   });
-  it("preserves the complete dossier behind a closed disclosure and opens the four postcards in the gallery", async () => {
+  it("opens the complete dossier by default, preserves it when toggled, and opens the four postcards in the gallery", async () => {
     const { app, router } = await open("/protagonist");
     expect(app.find(".simone-feature").exists()).toBe(true);
     expect(app.findAll(".simone-postcard")).toHaveLength(4);
     expect(app.findAll(".simone-life-scene")).toHaveLength(3);
-    expect(
-      app.find("details.simone-full-dossier").attributes("open"),
-    ).toBeUndefined();
+    const dossier = app.find("details.simone-full-dossier");
+    expect((dossier.element as HTMLDetailsElement).open).toBe(true);
+    const biography = app.find(".simone-original-background").text();
+    (dossier.element as HTMLDetailsElement).open = false;
+    await dossier.trigger("toggle");
+    await flushPromises();
+    expect((dossier.element as HTMLDetailsElement).open).toBe(false);
+    (dossier.element as HTMLDetailsElement).open = true;
+    await dossier.trigger("toggle");
+    await flushPromises();
+    expect((dossier.element as HTMLDetailsElement).open).toBe(true);
+    expect(app.find(".simone-original-background").text()).toBe(biography);
+    await app
+      .find('.simone-dossier-index a[href="/protagonist#simone-identity"]')
+      .trigger("click");
+    await flushPromises();
+    expect(router.currentRoute.value.hash).toBe("#simone-identity");
+    expect((dossier.element as HTMLDetailsElement).open).toBe(true);
     expect(app.findAll(".simone-biography-chapter")).toHaveLength(7);
     expect(app.findAll(".simone-arc > li")).toHaveLength(7);
     expect(app.find("#simone-open-questions").text()).toContain("生日");
