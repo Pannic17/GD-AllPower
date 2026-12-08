@@ -36,7 +36,7 @@
       "id": "ncpd",
       "title": "NCPD新迦太基警察局",
       "english": "NEW CARTHAGE POLICE DEPARTMENT",
-      "description": "市内警务独立分组，包含全市局长、西区分局长与基层警员；西区分局属于NCPD。"
+      "description": "市内警务，包含全市局长、西区分局长与基层警员；西区分局属于NCPD。"
     },
     {
       "id": "county-police",
@@ -54,13 +54,13 @@
       "id": "state",
       "title": "州政府、国民警卫队与地方司法",
       "english": "STATE & JUSTICE",
-      "description": "州行政、州武装、检察与法院人物。市警、县警及州警各有独立分组，不因共同参与行动而合并隶属关系。"
+      "description": "州行政、州武装、检察与法院人物。市警、县警和州警在FBI和警察分区阅读，州国民警卫队保留在本组。"
     },
     {
       "id": "federal",
       "title": "联邦政府",
       "english": "FEDERAL GOVERNMENT",
-      "description": "总统、联邦司法与军事人物。FBI单列，联邦医学机构仍在公共卫生组中按故事职能阅读。"
+      "description": "总统、联邦司法与军事人物。FBI在FBI和警察分区阅读；联邦医学机构仍在公共卫生组中按故事职能阅读。"
     },
     {
       "id": "medicine",
@@ -1621,7 +1621,7 @@
       "id": "state",
       "title": "州政府、国民警卫队与地方司法",
       "english": "STATE & JUSTICE",
-      "description": "州行政、州武装、检察与法院人物。市警、县警及州警各有独立分组，不因共同参与行动而合并隶属关系。",
+      "description": "州行政、州武装、检察与法院人物。市警、县警和州警在FBI和警察分区阅读，州国民警卫队保留在本组。",
       "factionIds": [
         "state"
       ]
@@ -1630,7 +1630,7 @@
       "id": "federal",
       "title": "联邦政府",
       "english": "FEDERAL GOVERNMENT",
-      "description": "总统、联邦司法与军事人物。FBI单列，联邦医学机构仍在公共卫生组中按故事职能阅读。",
+      "description": "总统、联邦司法与军事人物。FBI在FBI和警察分区阅读；联邦医学机构仍在公共卫生组中按故事职能阅读。",
       "factionIds": [
         "federal"
       ]
