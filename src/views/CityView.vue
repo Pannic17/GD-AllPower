@@ -30,7 +30,7 @@ import ConceptImage from "../components/ConceptImage.vue";
           <p>{{ city.introduction[0] }}</p>
         </div>
         <div class="place-lead-aside">
-          <span class="place-stamp">NEW CARTHAGE<br />1963 — 1972</span>
+          <CitySymbols />
           <p>{{ city.introduction[1] }}</p>
           <div class="place-stat-strip">
             <span
@@ -46,7 +46,6 @@ import ConceptImage from "../components/ConceptImage.vue";
           </div>
         </div>
       </section>
-      <CitySymbols />
       <section class="place-story-spread">
         <ConceptImage :art="city.districts[1].art" postcard />
         <div>
