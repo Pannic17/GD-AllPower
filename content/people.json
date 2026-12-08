@@ -1011,7 +1011,7 @@
       "conflict": "以专业化改善形象，却以维护机构为理由拒绝外部监督。",
       "historicalIds": [],
       "portrait": {
-        "src": "portraits/c36-ncpd.webp",
+        "src": "portraits/c36-police-teal.webp",
         "alt": "Thomas K. Brennan的原创生成角色肖像，虚构人物外观概念。",
         "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
       }
@@ -1475,7 +1475,7 @@
       "conflict": "相信警徽能够保护社区，却发现自己也参与过伤害居民的制度。",
       "historicalIds": [],
       "portrait": {
-        "src": "portraits/c55.webp",
+        "src": "portraits/c55-police-teal.webp",
         "alt": "Nathaniel 'Nate' Ellis的原创生成角色肖像，虚构人物外观概念。",
         "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
       }
@@ -1504,7 +1504,7 @@
       "conflict": "居民形成集体诉求后，过去的私人默契失去正当性。",
       "historicalIds": [],
       "portrait": {
-        "src": "portraits/c56.webp",
+        "src": "portraits/c56-police-teal.webp",
         "alt": "Captain Patrick Donnelly的原创生成角色肖像，虚构人物外观概念。",
         "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
       }
@@ -1533,7 +1533,7 @@
       "conflict": "依靠亲近本地人的声誉，却将不受欢迎者排除在保护之外。",
       "historicalIds": [],
       "portrait": {
-        "src": "portraits/c57.webp",
+        "src": "portraits/c57-police-teal.webp",
         "alt": "Sheriff Calvin D. Kincaid的原创生成角色肖像，虚构人物外观概念。",
         "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
       }
@@ -1562,10 +1562,96 @@
       "conflict": "自称技术性的部署包含政治判断，完整记录也会揭露自己的选择。",
       "historicalIds": [],
       "portrait": {
-        "src": "portraits/c58.webp",
+        "src": "portraits/c58-police-teal.webp",
         "alt": "Superintendent Russell V. Vance的原创生成角色肖像，虚构人物外观概念。",
         "caption": "原创生成角色概念 / 1960年代氛围 / 外观为设计草案"
       }
+    }
+  ],
+  "directoryGroups": [
+    {
+      "id": "party",
+      "title": "黑豹解放党",
+      "english": "THE PARTY",
+      "description": "中央干部、社区工作者与基层组织者。职务不同，路线与责任也不同。",
+      "factionIds": [
+        "party"
+      ]
+    },
+    {
+      "id": "family",
+      "title": "家庭与亲友",
+      "english": "FAMILY & CLOSE FRIENDS",
+      "description": "Vivian与Isaiah属于Simone的家庭关系；Leon是亲近的朋友与老兵组织者，不推定为血缘亲属。家庭与友谊也不代表统一的党派身份。",
+      "factionIds": [
+        "family"
+      ]
+    },
+    {
+      "id": "movements",
+      "title": "社会与关联组织",
+      "english": "PEOPLE & MOVEMENTS",
+      "description": "独立政治盟友、宗教、学生与社区运动组织者。关联用于叙事阅读，不代表他们加入同一政党或命令体系。",
+      "factionIds": [
+        "movements"
+      ]
+    },
+    {
+      "id": "bellandi",
+      "title": "Bellandi家族与地方机器",
+      "english": "THE LOCAL MACHINE",
+      "description": "政党组织、市政关系、港口生意与地产利益交错，家族内部也存在分歧。",
+      "factionIds": [
+        "bellandi"
+      ]
+    },
+    {
+      "id": "law-enforcement",
+      "title": "FBI和警察",
+      "english": "FBI & POLICE",
+      "description": "联邦调查人员、市警、县警与州警。他们在同一分区中展示，各自的机构、辖区、职务与指挥关系仍分别标明。",
+      "factionIds": [
+        "fbi",
+        "ncpd",
+        "county-police",
+        "state-police"
+      ]
+    },
+    {
+      "id": "state",
+      "title": "州政府、国民警卫队与地方司法",
+      "english": "STATE & JUSTICE",
+      "description": "州行政、州武装、检察与法院人物。市警、县警及州警各有独立分组，不因共同参与行动而合并隶属关系。",
+      "factionIds": [
+        "state"
+      ]
+    },
+    {
+      "id": "federal",
+      "title": "联邦政府",
+      "english": "FEDERAL GOVERNMENT",
+      "description": "总统、联邦司法与军事人物。FBI单列，联邦医学机构仍在公共卫生组中按故事职能阅读。",
+      "factionIds": [
+        "federal"
+      ]
+    },
+    {
+      "id": "medicine",
+      "title": "公共卫生、学术与报道",
+      "english": "MEDICINE & THE RECORD",
+      "description": "研究机构、社区医生、举报人与记者；同处医学线，并不意味着政治立场相同。",
+      "factionIds": [
+        "medicine"
+      ]
+    },
+    {
+      "id": "capital",
+      "title": "工业、金融与地产资本",
+      "english": "CAPITAL & INDUSTRY",
+      "description": "影响就业、战争订单、融资与城市土地的企业人物。",
+      "factionIds": [
+        "capital"
+      ]
     }
   ]
 }

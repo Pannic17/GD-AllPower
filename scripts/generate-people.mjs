@@ -12,6 +12,20 @@ export async function generatePeople(root, archive, rightsNotice) {
     slugs = new Set(),
     paths = new Set(),
     factions = new Set(people.factions.map((f) => f.id));
+  const groupedFactions = new Set();
+  const groupIds = new Set();
+  for (const group of people.directoryGroups) {
+    if (groupIds.has(group.id) || !group.title || !group.factionIds.length)
+      throw new Error("Invalid people directory group: " + group.id);
+    groupIds.add(group.id);
+    for (const id of group.factionIds) {
+      if (!factions.has(id) || groupedFactions.has(id))
+        throw new Error("Missing or duplicate directory affiliation: " + id);
+      groupedFactions.add(id);
+    }
+  }
+  if (groupedFactions.size !== factions.size)
+    throw new Error("People directory groups must cover every affiliation");
   const realIds = new Set();
   for (const p of history.people) {
     if (realIds.has(p.id) || !p.summary || !p.boundary || !p.sources.length)
@@ -116,10 +130,10 @@ export async function generatePeople(root, archive, rightsNotice) {
   for (const art of simone.artworks)
     doc += `- **${art.title}**：${art.year} / ${art.caption}。${art.text || ""} 网页资产：public/${art.src}\n`;
   doc += "\n";
-  for (const f of people.factions) {
+  for (const f of people.directoryGroups) {
     doc += `## ${f.title}\n\n${f.description}\n\n`;
     for (const p of people.characters.filter(
-      (p) => p.id !== "C05" && p.factionId === f.id,
+      (p) => p.id !== "C05" && f.factionIds.includes(p.factionId),
     ))
       doc += characterDoc(p);
   }

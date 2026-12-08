@@ -2,7 +2,12 @@
 import { computed } from "vue";
 import { RouterLink, useRoute, useRouter } from "vue-router";
 import { archive, normalize, assetUrl } from "../data/archive";
-import { peopleData, characterPath, profileById } from "../data/people";
+import {
+  peopleData,
+  characterPath,
+  profileById,
+  directoryGroupFor,
+} from "../data/people";
 import { useQueryField } from "../composables/useQueryField";
 import SimoneSpotlight from "../components/SimoneSpotlight.vue";
 import SimoneGallery from "../components/SimoneGallery.vue";
@@ -15,14 +20,20 @@ function reset() {
   void router.replace({ path: "/characters" });
 }
 const q = useQueryField("q"),
-  faction = useQueryField("faction"),
+  factionQuery = useQueryField("faction"),
   focus = useQueryField("focus");
+const faction = computed({
+  get: () => directoryGroupFor(factionQuery.value)?.id || factionQuery.value,
+  set: (value: string) => {
+    factionQuery.value = value;
+  },
+});
 const people = computed(() =>
   archive.characters.filter((c) => {
     const p = profileById(c.id)!;
     return (
       (!faction.value ||
-        p.factionId === faction.value ||
+        directoryGroupFor(p.factionId)?.id === faction.value ||
         c.faction === faction.value) &&
       (focus.value !== "featured" || p.featured) &&
       normalize(
@@ -35,11 +46,12 @@ const people = computed(() =>
 );
 const hasProtagonist = computed(() => people.value.some((c) => c.id === "C05"));
 const groups = computed(() =>
-  peopleData.factions
+  peopleData.directoryGroups
     .map((f) => ({
       ...f,
       people: people.value.filter(
-        (c) => c.id !== "C05" && profileById(c.id)!.factionId === f.id,
+        (c) =>
+          c.id !== "C05" && f.factionIds.includes(profileById(c.id)!.factionId),
       ),
     }))
     .filter((f) => f.people.length),
@@ -90,7 +102,7 @@ const groups = computed(() =>
     <select v-model="faction" aria-label="筛选人物派系">
       <option value="">全部派系与群体</option>
       <option
-        v-for="group in peopleData.factions"
+        v-for="group in peopleData.directoryGroups"
         :key="group.id"
         :value="group.id"
       >

@@ -21,6 +21,13 @@ export interface PeopleData {
     english: string;
     description: string;
   }[];
+  directoryGroups: {
+    id: string;
+    title: string;
+    english: string;
+    description: string;
+    factionIds: string[];
+  }[];
   characters: CharacterProfile[];
 }
 export interface HistoricalPerson {

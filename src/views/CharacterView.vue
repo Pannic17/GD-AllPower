@@ -9,6 +9,7 @@ import {
 } from "../data/archive";
 import {
   profileBySlug,
+  directoryGroupFor,
   peopleData,
   relationsFor,
   characterRelationsPath,
@@ -24,9 +25,7 @@ import EntityLinks from "../components/EntityLinks.vue";
 const route = useRoute();
 const profile = computed(() => profileBySlug(String(route.params.slug))!);
 const person = computed(() => characterById(profile.value.id)!);
-const faction = computed(() =>
-  peopleData.factions.find((f) => f.id === profile.value.factionId)!,
-);
+const faction = computed(() => directoryGroupFor(profile.value.factionId)!);
 const relations = computed(() => relationsFor(person.value.id));
 const history = computed(() =>
   profile.value.historicalIds.map((id) => historicalById(id)!),
@@ -53,7 +52,7 @@ const timelineGroups = computed(() => [
     <PeopleNav />
     <RouterLink
       class="person-back"
-      :to="{ path: '/characters', query: { faction: profile.factionId } }"
+      :to="{ path: '/characters', query: { faction: faction.id } }"
       >← {{ faction.title }}</RouterLink
     >
     <SimoneSpotlight v-if="person.id === 'C05'" detail />

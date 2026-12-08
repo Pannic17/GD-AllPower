@@ -5,6 +5,10 @@ import type { PeopleData, HistoricalPeopleData } from "../types/people";
 import type { Mission } from "../types/narrative";
 export const peopleData = source as PeopleData;
 export const historicalData = historicalSource as HistoricalPeopleData;
+export const directoryGroupFor = (id: string) =>
+  peopleData.directoryGroups.find(
+    (group) => group.id === id || group.factionIds.includes(id),
+  );
 export const profileById = (id: string) =>
   peopleData.characters.find((p) => p.id === id);
 export const profileBySlug = (slug: string) =>

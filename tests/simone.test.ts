@@ -51,10 +51,7 @@ describe("protagonist presentation and institution ordering", () => {
       "family",
       "movements",
       "bellandi",
-      "fbi",
-      "ncpd",
-      "county-police",
-      "state-police",
+      "law-enforcement",
       "state",
       "federal",
       "medicine",
@@ -71,7 +68,7 @@ describe("protagonist presentation and institution ordering", () => {
     await router.push("/characters?faction=fbi");
     await flushPromises();
     expect(app.find(".simone-spotlight").exists()).toBe(false);
-    expect(app.findAll(".person-card")).toHaveLength(3);
+    expect(app.findAll(".person-card")).toHaveLength(8);
     expect(app.find("main").text()).toContain("Richard Hale");
     expect(app.find("main").text()).not.toContain("Richard Noland");
     await router.push("/characters?faction=federal");

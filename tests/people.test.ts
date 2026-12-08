@@ -32,44 +32,41 @@ async function open(path: string) {
   return { router, app: wrapper };
 }
 describe("character dossiers and historical people", () => {
-  it("keeps municipal, county, state and federal police affiliations separate on reusable profiles", async () => {
-    const { app, router } = await open("/characters?faction=ncpd");
-    expect(app.findAll(".person-card")).toHaveLength(3);
-    expect(app.find(".faction-section").attributes("data-faction")).toBe(
-      "ncpd",
-    );
-    expect(app.find("main").text()).toContain("Brennan");
-    expect(app.find("main").text()).toContain("Donnelly");
-    expect(app.find("main").text()).toContain("Ellis");
+  it("merges police into one directory group while preserving institutional affiliations", async () => {
+    const { app, router } = await open("/characters?faction=law-enforcement");
+    expect(app.findAll(".faction-section")).toHaveLength(1);
+    expect(app.find(".faction-section h2").text()).toContain("FBI和警察");
+    expect(app.findAll(".person-card")).toHaveLength(8);
+    expect(
+      app.find('select[aria-label="筛选人物派系"]').findAll("option"),
+    ).toHaveLength(10);
+    for (const [id, affiliation] of [
+      ["C30", "fbi"],
+      ["C55", "ncpd"],
+      ["C57", "county-police"],
+      ["C58", "state-police"],
+    ]) {
+      expect(peopleData.characters.find((p) => p.id === id)!.factionId).toBe(
+        affiliation,
+      );
+      await router.push("/characters?faction=" + affiliation);
+      await flushPromises();
+      expect(app.findAll(".person-card")).toHaveLength(8);
+      expect(app.findAll(".faction-section")).toHaveLength(1);
+    }
     await router.push(characterPath("C55"));
     await flushPromises();
     expect(app.find("h1").text()).toContain("Ellis");
-    expect(app.find(".person-hero img").attributes("src")).toContain(
-      "/portraits/c55.webp",
-    );
     expect(app.find(".person-background").text()).toContain("虚假报告");
     expect(app.find("#relationships").text()).toContain("Donnelly");
-    for (const [id, faction] of [
-      ["C57", "county-police"],
-      ["C58", "state-police"],
-      ["C30", "fbi"],
-    ]) {
-      await router.push("/characters?faction=" + faction);
-      await flushPromises();
-      expect(app.find(".faction-section").attributes("data-faction")).toBe(
-        faction,
-      );
-      expect(
-        app
-          .findAll(".person-card h3 a")
-          .some((a) => a.attributes("href") === characterPath(id!)),
-      ).toBe(true);
-      expect(
-        app
-          .findAll(".person-card h3 a")
-          .some((a) => a.attributes("href") === characterPath("C36")),
-      ).toBe(false);
-    }
+    await app.find(".person-back").trigger("click");
+    await flushPromises();
+    expect(router.currentRoute.value.query.faction).toBe("law-enforcement");
+    expect(app.findAll(".person-card")).toHaveLength(8);
+    await router.push("/characters?faction=law-enforcement&q=Ellis");
+    await flushPromises();
+    expect(app.findAll(".person-card")).toHaveLength(1);
+    expect(app.find(".person-role").text()).toContain("NCPD");
   });
   it("places characters after the map without a separate relationship section", async () => {
     const { app } = await open("/characters");
@@ -84,7 +81,7 @@ describe("character dossiers and historical people", () => {
       "/overview",
     ]);
     expect(app.findAll(".person-card")).toHaveLength(57);
-    expect(app.findAll(".faction-section")).toHaveLength(12);
+    expect(app.findAll(".faction-section")).toHaveLength(9);
     expect(
       app
         .findAll(".person-card img")

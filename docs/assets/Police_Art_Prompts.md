@@ -67,3 +67,17 @@ Superintendent Russell V. Vance, original fictional white American male state po
 Background-only edit of existing Brennan portrait: NCPD midnight blue #354D6B; preserve existing identity, uniform and painterly finish.
 
 网页资产：public/portraits/c36-ncpd.webp
+
+## 2026-12-08：FBI和警察共用肖像背景
+
+用户要求人物目录合并，并让FBI与所有警察肖像使用相同背景。使用内置image_gen对五张现有警察肖像作背景编辑，以C29 FBI肖像为色彩参考，统一深石油青#314A50。保留既有人物脸型、发型、肤色、制服和姿态；Ellis保持宽短方脸、极短发、细胡须与向左的侧向视线。原先蓝、橄榄及紫色背景方案由本项替代。
+
+共用编辑提示词：
+
+> Use case: precise-object-edit, identity-preserve. Image 1 is the sole edit target. Image 2 is ONLY a background-color and painted-surface reference. Replace ONLY the backdrop with subdued deep petroleum teal #314A50 and subtle hand-painted oil texture. Preserve the target facial identity, skin tone, age, hair, mustache, expression, gaze, head angle, shoulders, uniform, insignia, lighting, painterly realism, and vertical 3:4 composition. Do not borrow the reference face or clothing. No additions or words.
+
+- C36：网页资产public/portraits/c36-police-teal.webp；原始选定PNG：art/portraits/c36-police-teal.png。
+- C55：网页资产public/portraits/c55-police-teal.webp；原始选定PNG：art/portraits/c55-police-teal.png。
+- C56：网页资产public/portraits/c56-police-teal.webp；原始选定PNG：art/portraits/c56-police-teal.png。
+- C57：网页资产public/portraits/c57-police-teal.webp；原始选定PNG：art/portraits/c57-police-teal.png。
+- C58：网页资产public/portraits/c58-police-teal.webp；原始选定PNG：art/portraits/c58-police-teal.png。
