@@ -35,6 +35,11 @@ function print() {
       :href="assetUrl('ALL_POWER_Gameplay_Systems_V1.md')"
       download
       >下载资源机制提案</a
+    ><a
+      class="linked"
+      :href="assetUrl('ALL_POWER_Simone_Character_Design.md')"
+      download
+      >下载主角视觉设计规范</a
     ><button class="print-button" @click="print">打印 / 保存PDF</button>
   </div>
   <div class="story document-body" v-html="documentHtml"></div>

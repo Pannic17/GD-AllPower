@@ -148,3 +148,7 @@ FOUNDATIONS与GAMEPLAY_SYSTEMS由构建完整纳入主Narrative Bible，基础�
 侧栏按A游戏设定、B人物档案、C势力介绍、D剧情介绍、E资料参考分组，14项二级入口由src/data/navigation.ts维护；组标题可收起，D1内保留罗马数字章节快捷入口。手机端以浏览栏目按钮展开，选页后收起。
 
 B1主角介绍为/protagonist，完整展示Simone身份、背景、性格、行动职责、七阶段成长与现有四张图，人物关系仍在页面最后。B2角色档案只列其他58名角色。旧Simone地址与关系锚点保留跳转；完整人物总数59不变。主角资料维护于content/simone.json，独立文档由scripts/generate-protagonist.mjs生成至docs/Protagonist_Atlas.md及网站下载；新增背景明确为创作扩写。
+
+## 主角视觉设计与持续出图
+
+后续生成Simone图片，先读[主角视觉设计规范](docs/Simone_Character_Design.md)，附上现行Afro专属肖像，按文档的身份固定段与场景段制作。文档包含四张参考、脸部/发型/眼镜规范、跨年代年龄、三类服装、可复用中英文提示词和验收表；原始提示词另见[四图生成记录](docs/assets/Simone_Character_Art_Prompts.md)。

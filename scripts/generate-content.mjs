@@ -125,6 +125,7 @@ await mkdir(path.join(root, 'src', 'generated'), { recursive: true });
 await mkdir(path.join(root, 'public'), { recursive: true });
 await writeFile(path.join(root, 'src', 'generated', 'narrative.json'), JSON.stringify(data, null, 2) + '\n');
 await writeFile(path.join(root, 'public', 'ALL_POWER_Narrative_Bible_V5.md'), markdown);
+await writeFile(path.join(root, 'public', 'ALL_POWER_Simone_Character_Design.md'), await readFile(path.join(root, 'docs', 'Simone_Character_Design.md'), 'utf8'));
 await writeFile(path.join(root, 'public', 'LICENSE.txt'), license);
 await writeFile(path.join(root, 'public', '.nojekyll'), '');
 await writeFile(path.join(root, 'public', 'THIRD_PARTY_NOTICES.txt'), await thirdPartyNotices(root));

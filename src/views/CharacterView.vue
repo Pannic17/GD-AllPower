@@ -194,6 +194,13 @@ const timelineGroups = computed(() => [
           download
           >下载完整主角介绍 ↓</a
         >
+        <a
+          v-if="props.protagonist"
+          class="linked"
+          :href="assetUrl('ALL_POWER_Simone_Character_Design.md')"
+          download
+          >下载主角视觉设计规范 ↓</a
+        >
         <h3>关联任务编号</h3>
         <EntityLinks :ids="person.missionIds" kind="mission" />
       </aside>
