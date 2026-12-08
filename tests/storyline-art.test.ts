@@ -35,12 +35,20 @@ async function open(path: string) {
 }
 
 describe("storyline concept art", () => {
-  it("keeps the overview compact while each storyline retains its own art and complete narrative", async () => {
+  it("shows one postcard per overview entry while keeping complete art groups and narrative in detail pages", async () => {
     const { app, router } = await open("/storylines");
     expect(app.findAll(".storyline-card")).toHaveLength(7);
     expect(
-      app.findAll("main img, main .chapter-mission, main .storyline-concepts"),
+      app.findAll("main .chapter-mission, main .storyline-concepts"),
     ).toHaveLength(0);
+    expect(app.findAll(".storyline-card img")).toHaveLength(7);
+    expect(
+      app.findAll(".storyline-card img").map((img) => img.attributes("src")),
+    ).toEqual(
+      storylineArt.lines.map((group) =>
+        expect.stringContaining(group.artworks[0].src),
+      ),
+    );
     for (const group of storylineArt.lines) {
       await router.push("/storylines/" + group.slug);
       await flushPromises();

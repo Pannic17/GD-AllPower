@@ -1,0 +1,185 @@
+.narrative-postcards {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(2.5rem, 6vw, 5rem);
+  margin: 2.5rem 0 4rem;
+  padding: 0.5rem 0;
+}
+.narrative-postcard.chapter-card,
+.narrative-postcard.storyline-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  grid-template-areas: "picture copy";
+  gap: clamp(1.7rem, 4vw, 3.2rem);
+  align-items: center;
+  width: 100%;
+  min-width: 0;
+  padding: 1rem 0.5rem;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  text-decoration: none;
+}
+.narrative-postcard.postcard-reversed {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+  grid-template-areas: "copy picture";
+}
+.postcard-media {
+  grid-area: picture;
+  min-width: 0;
+  display: block;
+  padding: 0.5rem;
+}
+.postcard-photo {
+  display: block;
+  padding: 8px;
+  background: var(--surface-raised);
+  border: 1px solid var(--border);
+  box-shadow: 0 14px 30px #0004;
+  transform: rotate(-2deg);
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+.postcard-reversed .postcard-photo {
+  transform: rotate(1.6deg);
+}
+.postcard-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16/10;
+  object-fit: cover;
+}
+.narrative-postcard:hover .postcard-photo,
+.narrative-postcard:focus-visible .postcard-photo {
+  transform: rotate(0deg) translateY(-3px);
+  box-shadow: 0 18px 36px #0006;
+}
+.postcard-copy {
+  grid-area: copy;
+  min-width: 0;
+}
+.postcard-meta {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 0.8rem;
+}
+.postcard-number {
+  color: var(--accent-fill);
+  font: 700 clamp(2.2rem, 4vw, 3.7rem)/1 var(--serif);
+  letter-spacing: -0.04em;
+  flex-shrink: 0;
+}
+.postcard-meta .eyebrow {
+  font-size: 0.65rem;
+  line-height: 1.8;
+  margin: 0;
+}
+.narrative-postcard .postcard-title {
+  margin: 0 0 0.5rem;
+  font: 700 clamp(1.6rem, 2.6vw, 2.35rem)/1.4 var(--serif);
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+.narrative-postcard .postcard-subtitle {
+  margin: 0 0 1rem;
+  font: 400 0.95rem/1.6 var(--sans);
+  color: var(--accent);
+}
+.narrative-postcard .postcard-summary {
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.95;
+  color: var(--text-muted);
+}
+.narrative-postcard .storyline-mini-flow {
+  margin: 1rem 0 0;
+  gap: 0.35rem;
+}
+.narrative-postcard .storyline-mini-flow span {
+  font-size: 0.65rem;
+  line-height: 1.6;
+}
+.postcard-read {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  border-top: 1px solid var(--border-soft);
+  margin-top: 1.2rem;
+  padding-top: 0.8rem;
+  color: var(--accent);
+  font-size: 0.8rem;
+}
+.postcard-read > span {
+  font-size: 1.35rem;
+}
+.narrative-postcard:hover .postcard-read,
+.narrative-postcard:focus-visible .postcard-read {
+  text-decoration: underline;
+}
+.narrative-postcard.chapter-card:hover h2 {
+  text-decoration: none;
+}
+@media (max-width: 1050px) {
+  .narrative-postcard.chapter-card,
+  .narrative-postcard.storyline-card,
+  .narrative-postcard.postcard-reversed {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 1.5rem;
+  }
+  .postcard-meta {
+    gap: 0.7rem;
+  }
+}
+@media (max-width: 700px) {
+  .narrative-postcards {
+    gap: 2.8rem;
+    margin-top: 1.6rem;
+  }
+  .narrative-postcard.chapter-card,
+  .narrative-postcard.storyline-card,
+  .narrative-postcard.postcard-reversed {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "picture" "copy";
+    gap: 1.4rem;
+    padding: 0 0.3rem;
+  }
+  .postcard-media {
+    padding: 0.3rem;
+  }
+  .postcard-photo {
+    transform: rotate(-1deg);
+    padding: 6px;
+  }
+  .postcard-reversed .postcard-photo {
+    transform: rotate(1deg);
+  }
+  .postcard-copy {
+    padding-inline: 0.3rem;
+  }
+  .postcard-number {
+    font-size: 2.5rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .postcard-photo {
+    transition: none;
+  }
+  .narrative-postcard:hover .postcard-photo,
+  .narrative-postcard:focus-visible .postcard-photo {
+    transform: none;
+  }
+}
+@media print {
+  .narrative-postcard {
+    break-inside: avoid;
+  }
+  .postcard-photo,
+  .postcard-reversed .postcard-photo {
+    transform: none;
+    box-shadow: none;
+  }
+}

@@ -36,7 +36,25 @@ describe("chapter concept art", () => {
   it("covers every chapter without reusing another chapter's artwork", async () => {
     const { app, router } = await open("/chapters");
     expect(app.findAll(".chapter-card")).toHaveLength(9);
-    expect(app.findAll(".chapter-card img")).toHaveLength(0);
+    expect(app.findAll(".chapter-card img")).toHaveLength(9);
+    expect(
+      app.findAll(".chapter-card img").map((img) => img.attributes("src")),
+    ).toEqual(
+      chapterArt.chapters.map((group) =>
+        expect.stringContaining(group.artworks[0].src),
+      ),
+    );
+    expect(app.findAll(".postcard-number").map((item) => item.text())).toEqual([
+      "0",
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V",
+      "VI",
+      "VII",
+      "E",
+    ]);
     expect(app.find(".chapter-concepts").exists()).toBe(false);
     expect(app.find(".chapter-mission").exists()).toBe(false);
     for (const group of chapterArt.chapters) {

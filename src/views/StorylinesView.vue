@@ -1,8 +1,9 @@
 <script setup lang="ts">
-import { RouterLink } from "vue-router";
 import { archive } from "../data/archive";
+import { storylineArtFor } from "../data/storyline-art";
 import SectionHeading from "../components/SectionHeading.vue";
 import RouteCards from "../components/RouteCards.vue";
+import NarrativePostcard from "../components/NarrativePostcard.vue";
 </script>
 <template>
   <SectionHeading
@@ -15,26 +16,27 @@ import RouteCards from "../components/RouteCards.vue";
   <div class="note">
     七条人物／主题线相互交叉，共用任务表示交汇；五条终章路线彼此互斥。
   </div>
-  <div class="storyline-grid">
-    <RouterLink
-      v-for="line in archive.storylines"
+  <div class="storyline-grid narrative-postcards" aria-label="不同故事线概览">
+    <NarrativePostcard
+      v-for="(line, index) in archive.storylines"
       :key="line.id"
       class="storyline-card"
       :to="`/storylines/${line.slug}`"
-      ><div class="eyebrow">
-        {{ line.id }} / {{ line.stages.length }} 个阶段 /
-        {{ line.stages.flatMap((s) => s.missionIds).length }} 个关联任务
-      </div>
-      <h2>{{ line.title }}</h2>
-      <h3>{{ line.subtitle }}</h3>
-      <p>{{ line.opening }}</p>
+      :art="storylineArtFor(line.id).artworks[0]"
+      :number="String(index + 1).padStart(2, '0')"
+      :label="`${line.id} / ${line.stages.length} 个阶段 / ${line.stages.flatMap((s) => s.missionIds).length} 个关联任务`"
+      :title="line.title"
+      :subtitle="line.subtitle"
+      :summary="line.opening"
+      :index="index"
+      cta="沿这条故事线阅读"
+    >
       <div class="storyline-mini-flow">
         <span v-for="stage in line.stages" :key="stage.id">{{
           stage.title
         }}</span>
       </div>
-      <span class="storyline-read">沿这条故事线阅读</span></RouterLink
-    >
+    </NarrativePostcard>
   </div>
   <h2 class="section-head">五条终章，各自一页</h2>
   <p>每条路线从M55—M59的共用前情开始，接专属任务，再汇入M60与相应尾声。</p>
