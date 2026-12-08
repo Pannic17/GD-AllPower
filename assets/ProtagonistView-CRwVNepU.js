@@ -1,0 +1,1 @@
+import{st as e,tt as t,ut as n}from"./index-D2AaYKpc.js";import{t as r}from"./CharacterView-26F_I-Q4.js";var i=e({__name:`ProtagonistView`,setup(e){return(e,i)=>(n(),t(r,{protagonist:``}))}});export{i as default};
