@@ -9,6 +9,7 @@ import ConceptImage from "../components/ConceptImage.vue";
 import EntityLinks from "../components/EntityLinks.vue";
 import CharacterPortrait from "../components/CharacterPortrait.vue";
 import PartyManifesto from "../components/PartyManifesto.vue";
+import BlackPantherHistory from "../components/BlackPantherHistory.vue";
 import PartyCurrents from "../components/PartyCurrents.vue";
 const route = useRoute();
 const sections = [
@@ -212,43 +213,7 @@ const sections = [
           </article>
         </div>
       </section>
-      <section id="historical-party" class="party-section">
-        <header class="party-section-heading">
-          <p class="place-kicker">HISTORY IS A REFERENCE, NOT A SCRIPT</p>
-          <h2>{{ party.history.title }}</h2>
-          <p>{{ party.history.text }}</p>
-        </header>
-        <div class="table-wrap">
-          <table class="party-history-table">
-            <thead>
-              <tr>
-                <th>比较项</th>
-                <th>真实历史与资料语境</th>
-                <th>游戏中的改编</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr v-for="row in party.history.differences" :key="row[0]">
-                <th>{{ row[0] }}</th>
-                <td>{{ row[1] }}</td>
-                <td>{{ row[2] }}</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-        <div class="party-sources">
-          <a
-            v-for="source in party.sources"
-            :key="source.id"
-            :href="source.url"
-            target="_blank"
-            rel="noopener noreferrer"
-            >{{ source.title }} ↗</a
-          ><RouterLink to="/history"
-            >打开完整历史映射与真实人物资料 →</RouterLink
-          >
-        </div>
-      </section>
+      <BlackPantherHistory />
       <section class="party-section party-afterword">
         <ConceptImage :art="partyArt('after-the-party')" />
         <p class="place-kicker">AFTER THE PARTY</p>

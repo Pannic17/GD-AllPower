@@ -1,6 +1,8 @@
 import { readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
+import { generatePartyHistory } from "./generate-party-history.mjs";
 export async function generateParties(root, archive, rightsNotice) {
+  const historyGuide = await generatePartyHistory(root, archive, rightsNotice);
   const party = JSON.parse(
     await readFile(path.join(root, "content/parties.json"), "utf8"),
   );
@@ -203,7 +205,7 @@ export async function generateParties(root, archive, rightsNotice) {
   for (const c of party.companions)
     doc += `### ${c.name} / ${c.english}\n\n**性质：** ${c.kind}\n\n${c.text}\n\n${c.extra}\n\n**设定状态：** ${c.status}\n\n${c.missionIds.length ? `关联任务：${missionNames(c.missionIds)}\n\n` : ""}`;
   doc +=
-    `## ${party.history.title}\n\n${party.history.text}\n\n| 比较项 | 真实历史与资料语境 | 游戏改编 |\n|---|---|---|\n` +
+    `## ${party.history.title}\n\n${party.history.text}\n\n${historyGuide.markdown}\n\n### 真实历史与游戏改编对照\n\n| 比较项 | 真实历史与资料语境 | 游戏改编 |\n|---|---|---|\n` +
     party.history.differences
       .map((r) => "| " + r.join(" | ") + " |")
       .join("\n") +
@@ -220,6 +222,8 @@ export async function generateParties(root, archive, rightsNotice) {
     doc.trimEnd() + "\n",
   );
   return {
+    partyHistoryTopics: historyGuide.topicCount,
+    partyHistorySources: historyGuide.sourceCount,
     partyConceptImages: keys.size,
     organizationEntries: party.companions.length + 1,
   };

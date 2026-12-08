@@ -25,6 +25,7 @@ import "./styles/simone-dossier.css";
 import "./styles/relation-roles.css";
 import "./styles/party-presentation.css";
 import "./styles/party-timeline.css";
+import "./styles/black-panther-history.css";
 
 const legacyPath = normalizeLegacyHash(location.hash);
 if (legacyPath)
