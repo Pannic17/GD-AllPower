@@ -2,6 +2,11 @@ import source from "../../content/factions.json";
 import type { FactionEntry, FactionsData } from "../types/factions";
 import { characterById, missionById, normalize } from "./archive";
 export const factionAtlas = source as FactionsData;
+export const allFactionEntries: FactionEntry[] = factionAtlas.entries.flatMap(
+  (entry) => [entry, ...(entry.institutions || [])],
+);
+export const factionById = (id: string) =>
+  allFactionEntries.find((entry) => entry.id === id);
 export const factionAnchor = (id: string) => "#faction-" + id;
 export const factionArt = (entry: FactionEntry, key = "exterior") =>
   entry.artworks.find((art) => art.key === key)!;

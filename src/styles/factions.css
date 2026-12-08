@@ -648,3 +648,32 @@
     order: 0;
   }
 }
+
+.faction-subinstitution {
+  margin: 2rem 0;
+  padding: clamp(1rem, 3vw, 2rem);
+  border-left: 2px solid var(--institution-color);
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+  scroll-margin-top: 24px;
+  min-width: 0;
+}
+.faction-parent-label {
+  font-size: 0.8rem;
+  color: var(--accent);
+}
+.faction-institution-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin: 1rem 0 2rem;
+}
+.faction-institution-nav a {
+  border: 1px solid var(--border);
+  padding: 0.6rem 1rem;
+  color: var(--text);
+  font-size: 0.85rem;
+}
+.faction-subinstitution .faction-dossier-heading h2 {
+  font-size: clamp(1.5rem, 2.4vw, 2rem);
+}

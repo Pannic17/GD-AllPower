@@ -128,3 +128,5 @@ F栏/factions紧接党派介绍，十一类势力合在同一页：Bellandi家�
 其他势力页的十一类势力各有两张专属新生成场景图，共二十二张，保存于public/factions/；原图在本地art/factions。内置生成提示词和逐图记录见docs/assets/Faction_Art_Prompts.md与docs/assets/Police_Art_Prompts.md。
 
 领导权更迭及完整人物任务归属表位于党派介绍的#leadership；G基础设定独立位于/overview，包含九项配图设定、关联阅读链接、尚待确定事项与反派收束。A恢复为城市介绍；旧/leadership与/city#story-settings保留兼容跳转。
+
+2026-12-08势力层级更新：其他势力现为9个顶层条目，州警与县警作为州政府内的附属机构同页阅读，24张势力图片及全部历史说明保留。人物档案仍将FBI和各级警察统一在FBI和警察分区。

@@ -123,3 +123,5 @@ content/city.json的symbols保存两面旗的图、寓意、配色和现实参�
 人物目录使用people.directoryGroups分组及筛选，directoryGroupFor兼容机构旧查询并返回合并后的目录类别。人物factionId继续作为机构归属供势力关联与关系筛选使用；人物图志与网页使用相同目录分组。
 
 Redmond人物与任务扩写来源为story-data.json、content/people.json及content/narrative-expansion.json；HP43与真实来源存于historical-people.json。人物归Bellandi，势力条目的politicalNetwork内嵌两张图并纳入同一画廊。现为59名游戏人物、43名历史人物、11个顶层其他势力、24张势力图；主线及分支数量保持。
+
+州政府条目的institutions保存州警与县警完整内容，FactionDossier递归呈现。allFactionEntries供旧锚点和机构关系查询使用；检索匹配包含内嵌内容的顶层势力。势力图志将附属机构放在州政府章节内，画廊继续收录24张图。

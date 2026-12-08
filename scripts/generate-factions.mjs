@@ -4,6 +4,10 @@ export async function generateFactions(root, archive, rightsNotice) {
   const data = JSON.parse(
     await readFile(path.join(root, "content/factions.json"), "utf8"),
   );
+  const entries = data.entries.flatMap((entry) => [
+    entry,
+    ...(entry.institutions || []),
+  ]);
   const historicalPeople = JSON.parse(
     await readFile(path.join(root, "content/historical-people.json"), "utf8"),
   ).people;
@@ -31,7 +35,7 @@ export async function generateFactions(root, archive, rightsNotice) {
       for (const [k, v] of Object.entries(value)) validate(v, k);
   }
   validate(data);
-  for (const e of data.entries) {
+  for (const e of entries) {
     if (
       ids.has(e.id) ||
       !categories.has(e.category) ||
@@ -102,7 +106,7 @@ export async function generateFactions(root, archive, rightsNotice) {
       artPaths.add(art.src);
     }
   }
-  for (const entry of data.entries)
+  for (const entry of entries)
     for (const art of entry.politicalNetwork?.artworks || []) {
       const allowed = ["exterior", "interior"].map(
         (key) => "factions/" + entry.id + "/black-network-" + key + ".webp",
@@ -123,11 +127,11 @@ export async function generateFactions(root, archive, rightsNotice) {
       artIds.add(art.id);
       artPaths.add(art.src);
     }
-  if (ids.size !== 11 || artIds.size !== 24)
+  if (data.entries.length !== 9 || ids.size !== 11 || artIds.size !== 24)
     throw new Error(
-      "Expected eleven faction introductions and twenty-four artworks",
+      "Expected nine powers, two state policing institutions and twenty-four artworks",
     );
-  for (const e of data.entries)
+  for (const e of entries)
     for (const c of e.connections)
       if (!ids.has(c.targetId)) throw new Error("Invalid faction connection");
   let doc =
@@ -139,8 +143,9 @@ export async function generateFactions(root, archive, rightsNotice) {
     "\n\n## 目录\n\n" +
     data.entries.map((e) => `- ${e.name}`).join("\n") +
     "\n\n";
-  for (const e of data.entries) {
-    doc += `## ${e.name} / ${e.english}\n\n**${e.tagline}**\n\n代表色：${e.color.name}（${e.color.hex}，网页导览标识）\n\n${e.summary}\n\n${e.overview.join("\n\n")}\n\n### 内部人物与职责\n\n`;
+  for (const e of entries) {
+    const sectionStart = doc.length;
+    doc += `${e.parentId ? "### 州政府附属机构 ·" : "##"} ${e.name} / ${e.english}\n\n**${e.tagline}**\n\n代表色：${e.color.name}（${e.color.hex}，网页导览标识）\n\n${e.summary}\n\n${e.overview.join("\n\n")}\n\n### 内部人物与职责\n\n`;
     if (e.politicalNetwork)
       doc +=
         "### " +
@@ -177,7 +182,7 @@ export async function generateFactions(root, archive, rightsNotice) {
       e.connections
         .map(
           (c) =>
-            `- **${data.entries.find((e) => e.id === c.targetId).name} · ${c.label}**：${c.text}`,
+            `- **${entries.find((e) => e.id === c.targetId).name} · ${c.label}**：${c.text}`,
         )
         .join("\n") +
       "\n\n";
@@ -231,6 +236,16 @@ export async function generateFactions(root, archive, rightsNotice) {
         )
         .join("\n") +
       "\n\n";
+    if (e.parentId) {
+      const chunk = doc.slice(sectionStart),
+        lineEnd = chunk.indexOf("\n");
+      doc =
+        doc.slice(0, sectionStart) +
+        chunk.slice(0, lineEnd) +
+        chunk
+          .slice(lineEnd)
+          .replace(/^(#{3,5}) /gm, (_, marks) => marks + "# ");
+    }
   }
   doc = doc.trimEnd() + "\n";
   await writeFile(path.join(root, "docs/Factions_Atlas.md"), doc);
@@ -238,7 +253,7 @@ export async function generateFactions(root, archive, rightsNotice) {
   await writeFile(
     path.join(root, "src/generated/faction-art.json"),
     JSON.stringify(
-      data.entries.flatMap((e) => [
+      entries.flatMap((e) => [
         ...e.artworks,
         ...(e.politicalNetwork?.artworks || []),
       ]),
@@ -246,5 +261,9 @@ export async function generateFactions(root, archive, rightsNotice) {
       2,
     ) + "\n",
   );
-  return { factionIntroductions: ids.size, factionArtworks: artIds.size };
+  return {
+    factionIntroductions: data.entries.length,
+    subordinateInstitutions: entries.length - data.entries.length,
+    factionArtworks: artIds.size,
+  };
 }

@@ -1,5 +1,7 @@
 import type { ConceptArt } from "./city";
 export interface FactionEntry {
+  parentId?: string;
+  institutions?: FactionEntry[];
   id: string;
   name: string;
   english: string;

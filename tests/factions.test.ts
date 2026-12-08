@@ -33,17 +33,27 @@ async function open(path: string) {
   return { app: wrapper, router };
 }
 describe("single-page introduction to other powers", () => {
-  it("filters four independent policing institutions and links to their own character dossiers", async () => {
+  it("keeps federal and municipal police separate while nesting county and state police under the state government", async () => {
     const { app, router } = await open("/factions?kind=law-enforcement");
     expect(
       app
         .findAll(".faction-dossier")
         .map((e) => e.attributes("data-institution")),
-    ).toEqual(["fbi", "ncpd", "county-police", "state-police"]);
+    ).toEqual(["fbi", "ncpd"]);
     expect(app.findAll(".faction-group-heading")).toHaveLength(1);
     expect(app.find("#faction-ncpd").text()).toContain("西区分局");
-    expect(app.find("#faction-county-police").text()).toContain("Kincaid");
-    expect(app.find("#faction-state-police").text()).toContain("Vance");
+    expect(app.find("#faction-county-police").exists()).toBe(false);
+    expect(app.find("#faction-state-police").exists()).toBe(false);
+    await router.push("/factions?kind=state");
+    await flushPromises();
+    expect(app.findAll(".faction-dossier")).toHaveLength(1);
+    const state = app.find("#faction-state");
+    expect(state.find("#faction-county-police").text()).toContain("Kincaid");
+    expect(state.find("#faction-state-police").text()).toContain("Vance");
+    expect(state.findAll(".faction-subinstitution")).toHaveLength(2);
+    expect(app.findAll(".factions-jump a")).toHaveLength(1);
+    await router.push("/factions?kind=law-enforcement");
+    await flushPromises();
     expect(app.find(".faction-color-label").exists()).toBe(false);
     const ellis = app.find(
       '#faction-ncpd .faction-people a[href="/characters/nathaniel-ellis"]',
@@ -57,6 +67,30 @@ describe("single-page introduction to other powers", () => {
     );
     await flushPromises();
     expect(app.find(".person-background").text()).toContain("M54");
+  });
+  it("finds subordinate policing through its parent and preserves internal anchors", async () => {
+    const { app, router } = await open("/factions?q=Kincaid");
+    expect(app.findAll(".faction-dossier")).toHaveLength(1);
+    expect(app.find(".faction-dossier").attributes("data-institution")).toBe(
+      "state",
+    );
+    await app
+      .find('a[href="/factions#faction-county-police"]')
+      .trigger("click");
+    await flushPromises();
+    expect(router.currentRoute.value.hash).toBe("#faction-county-police");
+    expect(app.find("#faction-state #faction-county-police").exists()).toBe(
+      true,
+    );
+    await router.push("/factions?q=Vance");
+    await flushPromises();
+    expect(app.find("#faction-state").exists()).toBe(true);
+    expect(
+      app.find(".faction-dossier[data-institution=state-police]").exists(),
+    ).toBe(false);
+    expect(app.find("#faction-state #faction-state-police").exists()).toBe(
+      true,
+    );
   });
   it("shows all historical comparisons with sources and opens linked game tasks in place", async () => {
     const { app, router } = await open("/factions");
@@ -127,8 +161,6 @@ describe("single-page introduction to other powers", () => {
       "bellandi",
       "fbi",
       "ncpd",
-      "county-police",
-      "state-police",
       "university",
       "medicine",
       "federal",
@@ -136,7 +168,7 @@ describe("single-page introduction to other powers", () => {
       "capital",
       "community",
     ]);
-    expect(app.findAll(".factions-jump a")).toHaveLength(11);
+    expect(app.findAll(".factions-jump a")).toHaveLength(9);
     const arts = app.findAll(".faction-overview img,.faction-art-spread img");
     expect(arts).toHaveLength(22);
     expect(new Set(arts.map((img) => img.attributes("src"))).size).toBe(22);
@@ -173,7 +205,7 @@ describe("single-page introduction to other powers", () => {
     expect(router.currentRoute.value.path).toBe("/factions");
     expect(router.currentRoute.value.hash).toBe("#faction-fbi");
     expect(router.currentRoute.value.query).toEqual({});
-    expect(app.findAll(".faction-dossier")).toHaveLength(11);
+    expect(app.findAll(".faction-dossier")).toHaveLength(9);
   });
   it("preserves separate medical roles, distinct schools and the conditional federal ending", async () => {
     const { app } = await open("/factions");
@@ -210,6 +242,6 @@ describe("single-page introduction to other powers", () => {
     expect(app.findAll(".faction-dossier")).toHaveLength(0);
     await app.find("main button.reset").trigger("click");
     await flushPromises();
-    expect(app.findAll(".faction-dossier")).toHaveLength(11);
+    expect(app.findAll(".faction-dossier")).toHaveLength(9);
   });
 });
