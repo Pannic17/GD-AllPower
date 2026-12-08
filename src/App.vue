@@ -80,7 +80,8 @@ function active(path: string) {
         route.path === '/city' ||
         route.path.startsWith('/districts') ||
         route.path === '/map' ||
-        route.path === '/parties',
+        route.path === '/parties' ||
+        route.path === '/overview',
     }"
   >
     <header class="topbar">

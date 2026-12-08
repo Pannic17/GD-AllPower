@@ -111,3 +111,5 @@ generate-factions.mjs验证人物、任务、终章路线、势力互链与十�
 2026-12-07新增第10项确定设定：历史改编与现实尺度。story-data.json保存全文，基础设定配图卡片及完整剧情下载文档同步；settingGuides补充对应配图及历史／势力／章节链接。固定项数量从archive.fixedRules动态显示，不再写死九项。创作原则的定稿记录见SETTING_DECISIONS.md。
 
 2026-12-07其他势力移除faction-color-label及颜色名称文案，继续通过--institution-color呈现章节分隔线、图片底边及导航圆点。color名称保留在数据中供设计与文档维护，页面不朗读或显示颜色说明。
+
+2026-12-08基础设定头图布局修正：App.vue的place-editorial路由范围包含/overview，与/city及/parties共用全宽main和PlaceHero样式；正文内边距由place-inner负责，不在头图外层重复添加。
