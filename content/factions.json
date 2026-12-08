@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "note": "本页按游戏世界介绍各类势力，包含全篇剧透。制度分工的补充说明为创作草案；既有职务、任务与用户定稿优先。相邻条目不表示同一阵营或隶属关系。",
-  "visualNote": "八类势力各有两张专属原创场景图，共十六张。图片为新生成的环境与内部空间草案；建筑不作为总部定稿，匿名人物不指定为核心角色，也不是历史照片。",
+  "visualNote": "十一类势力各有两张专属原创场景图，共二十二张。图片为虚构环境与内部空间草案，建筑不作为总部定稿；匿名人物不指定为核心角色，也不是历史照片。",
   "categories": [
     {
       "id": "local",
@@ -10,6 +10,10 @@
     {
       "id": "national",
       "title": "全国与联邦机构"
+    },
+    {
+      "id": "law-enforcement",
+      "title": "FBI与警察"
     },
     {
       "id": "knowledge",
@@ -264,7 +268,7 @@
       "id": "fbi",
       "name": "FBI与Black Winter网络",
       "english": "THE FEDERAL BUREAU",
-      "category": "national",
+      "category": "law-enforcement",
       "tagline": "档案、联络人，以及被写进记录的人。",
       "summary": "以Harwood、Hale与Mitchell为核心的游戏联邦调查线。公开调查、秘密渗透与政治压迫在剧情中逐渐交汇。",
       "overview": [
@@ -378,6 +382,16 @@
           "targetId": "state",
           "label": "调查、司法与地方行动",
           "text": "部分角色存在协作，州级指挥和司法职务仍按各自身份展开。"
+        },
+        {
+          "targetId": "ncpd",
+          "label": "联邦与市警协作",
+          "text": "情报与资源合作，不构成FBI对市警的日常行政指挥。"
+        },
+        {
+          "targetId": "state-police",
+          "label": "州级情报合作",
+          "text": "Vance保有州警自己的记录与利益，机构之间可能相互拒绝与推责。"
         }
       ],
       "boundary": "FBI为真实机构名称；Harwood、Hale、Mitchell、Black Winter及具体责任链属于本作架空设定。真实COINTELPRO资料在历史映射中另列。",
@@ -501,6 +515,702 @@
       "color": {
         "name": "石油青",
         "hex": "#80ADB5"
+      }
+    },
+    {
+      "id": "ncpd",
+      "name": "NCPD · 新迦太基警察局",
+      "english": "NEW CARTHAGE POLICE DEPARTMENT",
+      "category": "law-enforcement",
+      "color": {
+        "name": "藏蓝",
+        "hex": "#8EA9CF"
+      },
+      "tagline": "同一枚警徽，不同的人与不同的责任。",
+      "summary": "全市局长Brennan、西区分局长Donnelly与黑人巡警Ellis组成不同层次的市警故事。西区分局是NCPD的辖区单位。",
+      "overview": [
+        "NCPD负责新迦太基市内巡逻、刑事调查与公共秩序。居民面对它的方式既是一次盘查、一次报案，也可能是从分局到总部逐级被改写的投诉。全市局长、西区分局长和基层警员共享机构，却有不同的权力、动机与责任。",
+        "Brennan强调专业化和机构声誉，Donnelly依靠街区熟人及选择性执法，Ellis相信警徽能够保护社区，却必须承认自己签过虚假报告。警察滥权与PLP内部犯罪都可能伤害居民，任何一方的政治语言都不能取消受害者的权利。"
+      ],
+      "structure": [
+        {
+          "title": "全市警务与机构声誉",
+          "text": "Thomas K. Brennan自1961年担任NCPD全市局长，批准市警政策和部分情报合作，也抵制外部监督。",
+          "characterIds": [
+            "C36"
+          ]
+        },
+        {
+          "title": "西区分局与地方默契",
+          "text": "Captain Patrick Donnelly自1962年接管西区分局，隶属NCPD，以人情、利益输送和选择性执法维持地方控制。",
+          "characterIds": [
+            "C56"
+          ]
+        },
+        {
+          "title": "基层警员与社区证词",
+          "text": "Nathaniel Ellis1955年入警，负责西区巡逻，受到警队歧视并参与过不当拘留；M54作证同时承担自身责任。",
+          "characterIds": [
+            "C55"
+          ]
+        }
+      ],
+      "goals": [
+        "维护市内公共秩序与案件调查能力。",
+        "总部维护机构自主，分局维持地方关系；基层人员也可能争取居民保护和自身职业空间。",
+        "面对公开监督、政治动员和内部犯罪时，各人物选择不同的应对。"
+      ],
+      "resources": [
+        "市内分局、巡警、刑侦及行政记录。",
+        "地方报案、投诉、调度和长期街区接触。",
+        "与FBI及其他警务机构的有限情报合作。"
+      ],
+      "limits": [
+        "西区分局属于NCPD，分局长不是另一位全市局长。",
+        "NCPD不隶属FBI；合作不能证明所有警员知道完整阴谋。",
+        "Ellis的证词不提前揭穿O'Connor，也不能以作证自动免除自己责任。"
+      ],
+      "phases": [
+        {
+          "years": "1965—1967",
+          "title": "私人保护面对公开监督",
+          "text": "M03建立Ellis与Simone的报案争论及Donnelly的后室默契，M09和M13使街头政策与总部责任进入公众视野。",
+          "missionIds": [
+            "M03",
+            "M09",
+            "M13"
+          ]
+        },
+        {
+          "years": "1968—1970",
+          "title": "镇压与组织犯罪同时伤害居民",
+          "text": "Donnelly在城市动荡中扩大拘留，后与Ed一派形成容忍关系；Ellis协助受害者报案，Brennan拒绝将机构记录交给公众审视。",
+          "missionIds": [
+            "M26",
+            "M34",
+            "M36",
+            "M38",
+            "M39",
+            "M40"
+          ]
+        },
+        {
+          "years": "1971—1972",
+          "title": "证词、问责与条件改革",
+          "text": "M54逐项核对批准、执行和掩盖责任；仅R4中，人民政府尝试居民投诉审查、纪律公开和情报共享限制。",
+          "missionIds": [
+            "M54",
+            "B12",
+            "B14"
+          ]
+        }
+      ],
+      "characterIds": [
+        "C36",
+        "C56",
+        "C55"
+      ],
+      "missionIds": [
+        "M03",
+        "M09",
+        "M13",
+        "M26",
+        "M31",
+        "M34",
+        "M36",
+        "M38",
+        "M39",
+        "M40",
+        "M54",
+        "B12",
+        "B14"
+      ],
+      "routeIds": [
+        "R4"
+      ],
+      "connections": [
+        {
+          "targetId": "fbi",
+          "label": "合作与机构自主",
+          "text": "Hale需要市警情报和地方资源，Brennan需要外部支持；双方合作不构成日常上下级关系。"
+        },
+        {
+          "targetId": "bellandi",
+          "label": "市政与西区关系",
+          "text": "市政厅面对总部治理，部分地方商人与Donnelly往来；不能据此认定Bellandi所有成员共同参与。"
+        },
+        {
+          "targetId": "county-police",
+          "label": "市内案件与县域勤务",
+          "text": "案件、羁押和家属经历可能跨越市县机构，各自的决定分别记录。"
+        },
+        {
+          "targetId": "state-police",
+          "label": "增援与指挥争议",
+          "text": "危机中接受协作并争论指挥及责任，不推定州警是市警的日常上级。"
+        }
+      ],
+      "boundary": "三名角色均为原创综合虚构人物。NCPD和西区分局为游戏机构；真实警务史提供时代背景，不证明这些具体交易、报告或责任发生过。",
+      "artworks": [
+        {
+          "id": "faction-ncpd-exterior",
+          "key": "exterior",
+          "src": "factions/ncpd/exterior.webp",
+          "title": "街区中的西区分局",
+          "year": "1966游戏氛围",
+          "alt": "1966年虚构西区分局、警车、店主与匿名黑人警员。",
+          "caption": "专属原创场景 / 虚构机构环境草案，匿名人物不指定为核心角色"
+        },
+        {
+          "id": "faction-ncpd-interior",
+          "key": "interior",
+          "src": "factions/ncpd/interior.webp",
+          "title": "总部里的案件记录",
+          "year": "1969游戏氛围",
+          "alt": "1969年虚构NCPD总部中的纸质记录、无线电与匿名工作人员。",
+          "caption": "专属原创场景 / 虚构机构环境草案，匿名人物不指定为核心角色"
+        }
+      ],
+      "scene": {
+        "title": "一份街头记录，怎样进入总部。",
+        "text": "分局面对街区，总部管理记录。两个专属场景分别呈现日常接触与机构解释，不指定匿名警员为Ellis或其他固定人物。"
+      },
+      "history": {
+        "intro": "从真实历史到新迦太基：以下区分真实年代、制度背景与游戏中的虚构人物和具体行动。通用机构资料仅用于理解分工，不将现代制度说明直接当作1960年代哥伦比亚州的法律。",
+        "sections": [
+          {
+            "title": "黑人警员：加入机构之后的歧视",
+            "years": "真实背景：1940—1970年代",
+            "realWorld": "美国多个城市在民权运动前后拥有黑人警员，但招募、排班、晋升和同僚关系仍可能受到种族歧视。亚特兰大警方保存的早期黑人警员访谈记录了被限制的巡逻与职业机会；不同城市实践并不完全相同。",
+            "adaptation": "Ellis1955年入警、长期负责西区和受到晋升限制的经历，综合借鉴这种矛盾。他与社区的冲突、虚假报告及M54作证均为原创，不能将其视为任何一名受访警员的传记。",
+            "missionIds": [
+              "M03",
+              "M13",
+              "M54"
+            ],
+            "characterIds": [
+              "C55"
+            ],
+            "historicalPersonIds": [],
+            "sourceIds": [
+              "black-police",
+              "atlanta"
+            ]
+          },
+          {
+            "title": "专业化与公众监督的张力",
+            "years": "真实背景：1967年警务研究报告",
+            "realWorld": "1967年总统委员会的警务研究同时讨论组织、人员、领导、警民关系、职业伦理与内外部控制。专业能力与公众监督在当时已经是可讨论的议题，不能把六十年代警察改革仅理解为更强装备或更多人员。",
+            "adaptation": "Brennan借专业化维护机构声誉，却拒绝社区参与监督；Donnelly则以地方经验抵抗公开问责。R4的改革将居民投诉、纪律记录和情报共享放进具体政治冲突，是基于时代问题的架空市政实践。",
+            "missionIds": [
+              "M13",
+              "M54",
+              "B12",
+              "B14"
+            ],
+            "characterIds": [
+              "C36",
+              "C56",
+              "C02"
+            ],
+            "historicalPersonIds": [],
+            "sourceIds": [
+              "commission"
+            ]
+          },
+          {
+            "title": "夜间生活、警察突袭与自主组织",
+            "years": "真实背景：1969年石墙运动及此前骚扰",
+            "realWorld": "石墙国家纪念地资料将1969年的反抗放在长期警察突袭和性少数居民受排斥的背景中理解。夜间聚集场所既是社交与生存空间，也可能受到执法、经营关系和社会偏见的共同影响。",
+            "adaptation": "M09与M40将这类历史经验迁置到天鹅绒区。Brennan的总部政策和独立组织要求公开投诉之间形成冲突；游戏人物、城市与具体警务决定均为虚构，不宣称重演真实石墙现场的每一个角色。",
+            "missionIds": [
+              "M09",
+              "M40"
+            ],
+            "characterIds": [
+              "C36",
+              "C05",
+              "C21",
+              "C22"
+            ],
+            "historicalPersonIds": [],
+            "sourceIds": [
+              "stonewall"
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "black-police",
+            "title": "美国司法部：黑人执法人员历史",
+            "url": "https://cops.usdoj.gov/html/dispatch/02-2017/african_americans_in_law_enforcement.asp"
+          },
+          {
+            "id": "atlanta",
+            "title": "亚特兰大警方：早期黑人警员口述访谈",
+            "url": "https://www.youtube.com/watch?v=qrUBWUCr3Vo"
+          },
+          {
+            "id": "commission",
+            "title": "1967年总统委员会：警务研究报告",
+            "url": "https://www.ojp.gov/ncjrs/virtual-library/abstracts/task-force-report-police"
+          },
+          {
+            "id": "stonewall",
+            "title": "美国国家公园管理局：石墙与警察突袭",
+            "url": "https://www.nps.gov/ston/learn/historyculture.htm"
+          }
+        ]
+      }
+    },
+    {
+      "id": "county-police",
+      "name": "县警与县警长办公室",
+      "english": "COUNTY SHERIFF'S OFFICE",
+      "category": "law-enforcement",
+      "color": {
+        "name": "烟草橄榄",
+        "hex": "#BBA674"
+      },
+      "tagline": "离开市界之后，谁愿意接听你的电话。",
+      "summary": "Kincaid的权力连接县域选票、地方人情、县拘留设施和勤务记录。县名尚未确定，县警不属于NCPD或FBI。",
+      "overview": [
+        "Kincaid由副警长进入民选县警长职位，依靠城外小镇、商人与部分教会支持维持影响。他会替熟人办事，却将不受欢迎的城市组织者排除在自己的保护叙事之外。",
+        "本作县警承担县辖非市区警务、拘留设施、法院勤务和押送。对Simone、Robert和家属而言，它意味着市内关系的边界，也意味着等待、沟通和待遇投诉；这些职责不赋予县警决定法庭判决的权力。"
+      ],
+      "structure": [
+        {
+          "title": "民选县警长",
+          "text": "Calvin D. Kincaid依靠县域支持维持职位，政治命运与市长不同，不能由新迦太基市长简单撤职。",
+          "characterIds": [
+            "C57"
+          ]
+        },
+        {
+          "title": "县域警务与接触",
+          "text": "副警长执行县辖地区勤务，城市关系并不保证获得相同待遇；具体县界和县名未在本次补定。",
+          "characterIds": [
+            "C57"
+          ]
+        },
+        {
+          "title": "羁押、家属与勤务记录",
+          "text": "县拘留设施、法院勤务与押送分别影响当事人的日常处境；Kincaid的管理责任与检方、法官的决定分开。",
+          "characterIds": [
+            "C57",
+            "C02"
+          ]
+        }
+      ],
+      "goals": [
+        "维护县域政治支持和县警机构权威。",
+        "管理县辖地区警务和县拘留设施等既定游戏职能。",
+        "Kincaid试图将城市运动造成的政治压力转化为本地秩序叙事。"
+      ],
+      "resources": [
+        "县辖地区接触与副警长勤务。",
+        "县拘留设施、押送和法院勤务记录。",
+        "商人、教会及长期选民关系。"
+      ],
+      "limits": [
+        "县名、县界仍待确定；不在本页补定未确认地理。",
+        "县警不能决定法庭判决，也不是州长或FBI的一支普通分局。",
+        "具体收押和探视程序随司法剧情深化，不以通用资料代替州法。"
+      ],
+      "phases": [
+        {
+          "years": "1965",
+          "title": "跨越熟人关系的边界",
+          "text": "M03一段往返使Simone认识Kincaid，发现城市中的熟人保护并不能直接延伸到县辖地区。",
+          "missionIds": [
+            "M03"
+          ]
+        },
+        {
+          "years": "1969—1971",
+          "title": "审判之外的羁押生活",
+          "text": "Robert司法危机增加家属等待、沟通和待遇投诉，县警管理责任与追诉、裁判责任分别呈现。",
+          "missionIds": [
+            "M37",
+            "M46"
+          ]
+        },
+        {
+          "years": "1971—1972",
+          "title": "记录公开与本县老兵",
+          "text": "M54押送与接触记录进入调查，M58有本县老兵参加营地运动，挑战Kincaid的外来煽动叙事。",
+          "missionIds": [
+            "M54",
+            "M58"
+          ]
+        }
+      ],
+      "characterIds": [
+        "C57"
+      ],
+      "missionIds": [
+        "M03",
+        "M37",
+        "M46",
+        "M54",
+        "M58"
+      ],
+      "routeIds": [],
+      "connections": [
+        {
+          "targetId": "ncpd",
+          "label": "不同辖区的案件与勤务",
+          "text": "市警与县警可能协作，分别保存记录并承担选择。"
+        },
+        {
+          "targetId": "state",
+          "label": "羁押管理与司法程序",
+          "text": "县警管理待遇与勤务，检察和法官分别处理追诉与裁判。"
+        },
+        {
+          "targetId": "community",
+          "label": "本县老兵的诉求",
+          "text": "参与运动者也来自县域社会，不能全部称作不属于当地的外人。"
+        }
+      ],
+      "boundary": "Kincaid及县警的具体安排为用户确认的架空设定，无单一历史人物原型。真实县警制度存在地区差异，本页不把任何真实县警长的罪责移植为游戏事实。",
+      "artworks": [
+        {
+          "id": "faction-county-police-exterior",
+          "key": "exterior",
+          "src": "factions/county-police/exterior.webp",
+          "title": "市界之外的县警办公室",
+          "year": "1967游戏氛围",
+          "alt": "1967年虚构县警办公室、县道和城外环境。",
+          "caption": "专属原创场景 / 虚构机构环境草案，匿名人物不指定为核心角色"
+        },
+        {
+          "id": "faction-county-police-interior",
+          "key": "interior",
+          "src": "factions/county-police/interior.webp",
+          "title": "等待探视的人们",
+          "year": "1970游戏氛围",
+          "alt": "1970年虚构县拘留设施中的家属候访区，人物匿名。",
+          "caption": "专属原创场景 / 虚构机构环境草案，匿名人物不指定为核心角色"
+        }
+      ],
+      "scene": {
+        "title": "一个案件之外，还有每天的等待。",
+        "text": "县警办公室与家属候访区体现县域公共权力的不同面向。匿名家属不指定为主角亲属，场景不补定具体羁押程序。"
+      },
+      "history": {
+        "intro": "从真实历史到新迦太基：以下区分真实年代、制度背景与游戏中的虚构人物和具体行动。通用机构资料仅用于理解分工，不将现代制度说明直接当作1960年代哥伦比亚州的法律。",
+        "sections": [
+          {
+            "title": "县警与市警：机构分工不能互换",
+            "years": "制度背景：各州、各县存在差异",
+            "realWorld": "美国县警长办公室与市警是不同机构，县域和市内的职能安排存在地区差别。美国司法统计局的通用说明可帮助识别机构层次，但现代概述不能直接证明六十年代某个虚构州的具体权限和程序。",
+            "adaptation": "本作选择由县警承担县辖非市区警务、县拘留设施、法院勤务和押送，以让市界之外出现新的角色和生活经验。Kincaid不作为Brennan的上级，县名与县界也继续留待世界观深化。",
+            "missionIds": [
+              "M03",
+              "M37",
+              "M46"
+            ],
+            "characterIds": [
+              "C57",
+              "C36"
+            ],
+            "historicalPersonIds": [],
+            "sourceIds": [
+              "agencies"
+            ]
+          },
+          {
+            "title": "民权运动与地方警务权力",
+            "years": "真实背景：1965年塞尔玛投票权运动",
+            "realWorld": "塞尔玛的投票权运动面对地方政治和执法阻力，县级权力与州级强制力量在历史事件中具有各自的角色。运动与后续全国政治变化说明，居民进入公共生活的权利会与地方既有统治关系发生直接冲突。",
+            "adaptation": "Kincaid的本地人情、县域支持和排斥外来组织的语言借鉴这种结构性张力。他不是某一真实县警长的改名复制，游戏不把真实塞尔玛的全部经历放到新迦太基，也不为凑角色重演一场未经定稿的新历史任务。",
+            "missionIds": [
+              "M03",
+              "M54",
+              "M58"
+            ],
+            "characterIds": [
+              "C57",
+              "C16"
+            ],
+            "historicalPersonIds": [],
+            "sourceIds": [
+              "selma"
+            ]
+          },
+          {
+            "title": "调查案件与被羁押者的日常处境",
+            "years": "真实背景：1967年警务改革讨论",
+            "realWorld": "六十年代警务研究已经讨论伦理、机构控制和警民关系。理解公共权力不能只看某次逮捕是否完成，还应关注人员怎样解释职责、社会如何提出投诉，以及机构如何接受外部检验；这些议题需要与具体地区程序分开核对。",
+            "adaptation": "M37和M46增加家属等待、延迟沟通与待遇投诉，使司法线具有日常重量。Kincaid的责任来自管理与具体选择，Harrington和法官仍分别承担追诉、裁判职责。探视规则和实际收押安排不会由本节历史背景替剧本自动定案。",
+            "missionIds": [
+              "M37",
+              "M46",
+              "M54"
+            ],
+            "characterIds": [
+              "C57",
+              "C02"
+            ],
+            "historicalPersonIds": [],
+            "sourceIds": [
+              "commission"
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "agencies",
+            "title": "美国司法统计局：县警与市警的机构区别",
+            "url": "https://bjs.ojp.gov/topics/law-enforcement/agency-characteristics"
+          },
+          {
+            "id": "selma",
+            "title": "美国国家公园管理局：塞尔玛至蒙哥马利的投票权运动",
+            "url": "https://home.nps.gov/articles/selmatomontgomery.htm"
+          },
+          {
+            "id": "commission",
+            "title": "1967年总统委员会：警务研究报告",
+            "url": "https://www.ojp.gov/ncjrs/virtual-library/abstracts/task-force-report-police"
+          }
+        ]
+      }
+    },
+    {
+      "id": "state-police",
+      "name": "哥伦比亚州警",
+      "english": "COLUMBIA STATE POLICE",
+      "category": "law-enforcement",
+      "color": {
+        "name": "石板紫",
+        "hex": "#A79ABE"
+      },
+      "tagline": "一道警戒线，也是一项需要回答的决定。",
+      "summary": "Vance指挥的州级警务机构，承担公路执法、跨地区行动与增援。州警与Hargrove领导的国民警卫队分别运作。",
+      "overview": [
+        "Vance相信统一、专业和迅速调动能够弥补地方人情警务的缺陷。他习惯用道路、风险和程序描述社会冲突，这些语言仍可能携带对群体的偏见。",
+        "州警在州议会、Blackwood、校园和终章危机中承担自己的部署与联络责任。Vance同州长、市警、FBI和州武装合作又争夺主导，文件中的批准、执行和未被上报的警告构成独立剧情。"
+      ],
+      "structure": [
+        {
+          "title": "州警总监",
+          "text": "Russell V. Vance担任州警总监、上校警衔，职业起点为公路执法，重视训练与书面手续。",
+          "characterIds": [
+            "C58"
+          ]
+        },
+        {
+          "title": "跨地区警务与增援",
+          "text": "州警承担道路控制、现场警务及机构联络，不据此指挥市警全部日常工作。",
+          "characterIds": [
+            "C58"
+          ]
+        },
+        {
+          "title": "与州武装的明确区别",
+          "text": "Vance负责州警，Hargrove负责国民警卫队；协作中对平民现场和军事治安观存在争论。",
+          "characterIds": [
+            "C58",
+            "C35"
+          ]
+        }
+      ],
+      "goals": [
+        "维持统一的州级警务能力与公共秩序。",
+        "回应州政治要求，并保护机构专业权威和完整记录。",
+        "在市警、州武装和联邦力量之间争取警务行动空间。"
+      ],
+      "resources": [
+        "州级警务人员、公路执法和跨地区增援。",
+        "调度、行动记录及有限情报共享。",
+        "危机中的道路和机构联络能力。"
+      ],
+      "limits": [
+        "州警不是国民警卫队，Vance不取代Hargrove。",
+        "FBI情报合作不形成联邦对州警的日常指挥链。",
+        "R5军事介入为条件分支，联邦授权过程仍未最终确定。"
+      ],
+      "phases": [
+        {
+          "years": "1967",
+          "title": "议会外的警戒",
+          "text": "Vance管理州级增援与记录，将公开政治诉求转换为行动风险。",
+          "missionIds": [
+            "M14"
+          ]
+        },
+        {
+          "years": "1968—1971",
+          "title": "毁坏、枪击与没有上报的警告",
+          "text": "Blackwood和校园危机带来道路控制、救援通行及行动记录的争议，州警和军事指挥分别核对。",
+          "missionIds": [
+            "M31",
+            "M41",
+            "M54"
+          ]
+        },
+        {
+          "years": "1972",
+          "title": "清场与不同路线的州级压力",
+          "text": "州警参与营地清除及增援，R4触及市政改革，R5另有州武装与联邦军队介入。",
+          "missionIds": [
+            "M58",
+            "B05",
+            "B14",
+            "B19"
+          ]
+        }
+      ],
+      "characterIds": [
+        "C58"
+      ],
+      "missionIds": [
+        "M14",
+        "M31",
+        "M41",
+        "M54",
+        "M58",
+        "B05",
+        "B14",
+        "B19"
+      ],
+      "routeIds": [
+        "R2",
+        "R4",
+        "R5"
+      ],
+      "connections": [
+        {
+          "targetId": "state",
+          "label": "州行政要求与州武装协作",
+          "text": "州长政治压力、州警执行与国民警卫队军事职责分别记录。"
+        },
+        {
+          "targetId": "ncpd",
+          "label": "增援与责任边界",
+          "text": "Brennan与Vance可能争论指挥和记录归属。"
+        },
+        {
+          "targetId": "fbi",
+          "label": "情报交换与机构自主",
+          "text": "Vance接受部分信息，也保护州警档案与自身利益。"
+        },
+        {
+          "targetId": "university",
+          "label": "校园警戒与救援通行",
+          "text": "学生和医护对州警提出具体追问，不能将所有行动仅归为军队选择。"
+        }
+      ],
+      "boundary": "哥伦比亚州及州警为架空机构，Vance为原创角色。真实事件提供历史背景，具体部署、记录和责任不作为真实官员行为的陈述。",
+      "artworks": [
+        {
+          "id": "faction-state-police-exterior",
+          "key": "exterior",
+          "src": "factions/state-police/exterior.webp",
+          "title": "公路旁的州警营区",
+          "year": "1968游戏氛围",
+          "alt": "1968年虚构州警区域办公建筑与年代警车，不是军事营地。",
+          "caption": "专属原创场景 / 虚构机构环境草案，匿名人物不指定为核心角色"
+        },
+        {
+          "id": "faction-state-police-interior",
+          "key": "interior",
+          "src": "factions/state-police/interior.webp",
+          "title": "调度室里的完整记录",
+          "year": "1971游戏氛围",
+          "alt": "1971年虚构州警无线电调度室与纸质地图，人员匿名。",
+          "caption": "专属原创场景 / 虚构机构环境草案，匿名人物不指定为核心角色"
+        }
+      ],
+      "scene": {
+        "title": "行动在现场发生，也在记录中延续。",
+        "text": "专属场景分别呈现州警的公路尺度与模拟无线电调度工作。人物和地图均为环境概念，不能替代具体任务中的指挥和授权。"
+      },
+      "history": {
+        "intro": "从真实历史到新迦太基：以下区分真实年代、制度背景与游戏中的虚构人物和具体行动。通用机构资料仅用于理解分工，不将现代制度说明直接当作1960年代哥伦比亚州的法律。",
+        "sections": [
+          {
+            "title": "公路与游行：州级警务进入民权冲突",
+            "years": "真实背景：1965年塞尔玛游行",
+            "realWorld": "1965年血腥星期日的当年SNCC报告描述了州警、县级人员与示威者的现场关系。道路和通行并非与政治无关的空间，投票权运动遭遇的强制行动，使不同机构的部署与责任成为历史理解的一部分。",
+            "adaptation": "Vance在M14及后续任务中管理道路、警戒和联络，将政治要求写成风险。游戏借鉴公权力介入公共空间的矛盾，不增加同名塞尔玛任务，也不把Vance作为某一真实州警指挥官的传记替身。",
+            "missionIds": [
+              "M14",
+              "M31",
+              "M58"
+            ],
+            "characterIds": [
+              "C58"
+            ],
+            "historicalPersonIds": [],
+            "sourceIds": [
+              "sncc",
+              "selma"
+            ]
+          },
+          {
+            "title": "州警与国民警卫队不是同一机构",
+            "years": "真实背景：1970年肯特大学；制度区分另列",
+            "realWorld": "肯特大学1970年枪击事件的资料明确涉及国民警卫队。校园国家暴力必须辨认实际机构、参与者和具体行动，不能仅因出现制服和武装，就把普通警察、州警和军事人员统称为同一种力量或同一命令链。",
+            "adaptation": "M41保留Hargrove对应的国民警卫队责任；Vance增加的是州警道路控制、联络和救援通行的独立观察位置。他的虚构职责不能反向补成真实肯特大学州警的行动，更不能以警务细节替军队推卸责任。",
+            "missionIds": [
+              "M41",
+              "B19"
+            ],
+            "characterIds": [
+              "C58",
+              "C35",
+              "C32"
+            ],
+            "historicalPersonIds": [],
+            "sourceIds": [
+              "kent"
+            ]
+          },
+          {
+            "title": "专业程序也需要公开检验",
+            "years": "真实背景：1967年警务研究与改革议题",
+            "realWorld": "1967年总统委员会研究涵盖警察组织、领导、警民关系和内外部控制。技术、人员和训练的改进并不取消对机构责任的讨论，研究这些议题能够帮助理解当时为何会同时出现专业化诉求与对警务滥权的质疑。",
+            "adaptation": "Vance的完整记录既可能证明别人责任，也暴露自身政治判断。M54和不同终章让程序接受具体检验；一次拒绝更严重命令不会自动抵消之前行为，最终追责也不能只凭其总监职务作结论。",
+            "missionIds": [
+              "M54",
+              "B05",
+              "B14"
+            ],
+            "characterIds": [
+              "C58",
+              "C34"
+            ],
+            "historicalPersonIds": [],
+            "sourceIds": [
+              "commission"
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "sncc",
+            "title": "SNCC当年报告：1965年血腥星期日",
+            "url": "https://www.crmvet.org/docs/6503_sncc_bloodysunday_rpt.pdf"
+          },
+          {
+            "id": "selma",
+            "title": "美国国家公园管理局：塞尔玛至蒙哥马利的投票权运动",
+            "url": "https://home.nps.gov/articles/selmatomontgomery.htm"
+          },
+          {
+            "id": "kent",
+            "title": "肯特大学：1970年5月4日枪击事件档案",
+            "url": "https://www.library.kent.edu/special-collections-and-archives/kent-state-shootings-may-4-collection"
+          },
+          {
+            "id": "commission",
+            "title": "1967年总统委员会：警务研究报告",
+            "url": "https://www.ojp.gov/ncjrs/virtual-library/abstracts/task-force-report-police"
+          }
+        ]
       }
     },
     {
@@ -1241,13 +1951,13 @@
     },
     {
       "id": "state",
-      "name": "哥伦比亚州政府与地方司法",
+      "name": "哥伦比亚州政府、国民警卫队与地方司法",
       "english": "STATE & LOCAL POWER",
       "category": "state",
-      "tagline": "州长、武装、警察与法庭，各自握着一道门。",
-      "summary": "州行政、州武装、城市警务和司法人物共同构成地方运动面对的公共权力，但不共享一条简单的命令链。",
+      "tagline": "州行政、州武装、检方与法庭，各自承担责任。",
+      "summary": "州行政、国民警卫队与司法人物共同构成公共权力的不同部分；市警、县警和州警另设独立势力。",
       "overview": [
-        "Whitmore以隔离主义政治站在校门前，Rhodeson随后以强硬治安政策回应城市运动。Hargrove代表能够把偏见转化为武装行动的力量，警察与检方则在日常治理和具体案件中持续出现。",
+        "Whitmore以隔离主义政治站在校门前，Rhodeson随后以强硬治安政策回应城市运动。Hargrove代表州武装高级指挥，检方和法官分别进入具体司法案件。NCPD、县警及州警从本条目拆出单列。",
         "这些人物既可能配合，也拥有各自的职务与行动范围。检察官、法官、州长和警察不能在故事里被当作同一位上级的不同手脚；特别是在真实党内犯罪与政治性追诉交织时，事实必须逐项阅读。"
       ],
       "structure": [
@@ -1261,18 +1971,17 @@
           ]
         },
         {
-          "title": "城市警务",
-          "text": "Brennan是New Carthage警察局长，进入巡逻、清场及城市日常冲突。其地方角色不自动等于FBI机构身份。",
+          "title": "检察与追诉",
+          "text": "Harrington为地方检察官，Langford为州检察长；两者与法官、州行政分别承担责任。",
           "characterIds": [
-            "C36"
+            "C37",
+            "C38"
           ]
         },
         {
-          "title": "追诉、州法律立场与裁判",
-          "text": "Harrington为地方检察官，Langford为州检察长，Harold Mercer为州法院法官。追诉与裁判是不同角色。",
+          "title": "法院与裁判",
+          "text": "Harold Mercer为州法院法官，裁判不与警方调查或检方追诉混同。",
           "characterIds": [
-            "C37",
-            "C38",
             "C39"
           ]
         }
@@ -1283,7 +1992,7 @@
         "司法人物处理具体追诉与裁判，案件也可能受到政治压力。"
       ],
       "resources": [
-        "州行政、州武装与地方警务各自的行动力量。",
+        "州行政与州国民警卫队各自的公共权力和行动力量。",
         "检方调查、起诉与法庭程序中的不同角色。",
         "紧急政治措施、公共叙述及对市政治理空间的影响。"
       ],
@@ -1329,7 +2038,6 @@
         "C33",
         "C34",
         "C35",
-        "C36",
         "C37",
         "C38",
         "C39"
@@ -1364,6 +2072,21 @@
           "targetId": "university",
           "label": "校园与公共权力",
           "text": "校门、学生运动和Audrey案件使教育空间持续承受外部压力。"
+        },
+        {
+          "targetId": "state-police",
+          "label": "州警与国民警卫队分别行动",
+          "text": "Vance负责州警，Hargrove负责州武装，合作中的责任与指挥各自核对。"
+        },
+        {
+          "targetId": "county-police",
+          "label": "县勤务与司法程序",
+          "text": "县警不决定判决，检方与法官不以县警职务替代。"
+        },
+        {
+          "targetId": "ncpd",
+          "label": "市警与州级危机",
+          "text": "市警拥有独立指挥和地方治理关系，不能由州政治立场自动推定每项警务决定。"
         }
       ],
       "boundary": "哥伦比亚州为用户确认的架空州。Whitmore、Rhodeson、Hargrove等人的具体行为和责任属于游戏设定，不据真实原型自动推定现实隶属关系。",
@@ -1459,8 +2182,7 @@
             "characterIds": [
               "C05",
               "C34",
-              "C35",
-              "C36"
+              "C35"
             ],
             "historicalPersonIds": [],
             "sourceIds": [

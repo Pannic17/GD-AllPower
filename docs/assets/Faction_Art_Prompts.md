@@ -113,3 +113,7 @@ Use case: historical-scene. Create ONE brand-new original 16:9 landscape environ
 Scene: A new 1971 independent community assembly in a modest union hall, diverse anonymous adult veterans, workers, women and neighborhood organizers around several small folding tables. One person listens while another explains a concern; different viewpoints, not a uniform rally or triumphant speech. Notice board with indistinct papers, coffee urn, coats on hooks, spare chairs and high warehouse windows at dusk. Warm overhead lamps, soft charcoal, desaturated brick red, lived-in painterly detail. No recognizable game characters, flags, readable banners or political insignia.
 
 网页资产：public/factions/community/interior.webp
+
+## 2026-12-08 独立警务势力扩充
+
+初版八类十六张保留；新增NCPD、县警、州警三类各两张，共十一类二十二张。新图均为独立内置生成场景，提示词和路径见Police_Art_Prompts.md。

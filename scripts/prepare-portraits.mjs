@@ -24,7 +24,7 @@ for (const item of manifest.images) {
   total += info.size;
 }
 let doc =
-  "# 人物肖像生成记录\n\n使用内置 image_gen 生成。54张均为虚构角色概念图，不是历史照片、真实人物肖像或定稿外观。网页一般使用768像素宽WebP；Simone专属肖像使用1000像素宽WebP；原始选定PNG保留在本地 art/portraits/，不随Git发布。\n\n## 共用提示词\n\n" +
+  "# 人物肖像生成记录\n\n使用内置 image_gen 生成。全部均为虚构角色概念图，不是历史照片、真实人物肖像或定稿外观。网页一般使用768像素宽WebP；Simone专属肖像使用1000像素宽WebP；原始选定PNG保留在本地 art/portraits/，不随Git发布。\n\n## 共用提示词\n\n" +
   manifest.commonPrompt +
   "\n\n## 各角色提示词\n\n";
 for (const item of manifest.images)
@@ -37,7 +37,7 @@ doc =
     .trimEnd() + "\n";
 await writeFile(`${root}/docs/assets/Character_Portrait_Prompts.md`, doc);
 const width = 900,
-  height = 9 * 220;
+  height = Math.ceil(manifest.images.length / 6) * 220;
 const pieces = [];
 for (let i = 0; i < manifest.images.length; i++) {
   const item = manifest.images[i],

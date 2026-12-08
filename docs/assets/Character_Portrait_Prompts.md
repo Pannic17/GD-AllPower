@@ -415,3 +415,7 @@ Arthur Rosenfeld, white American man mid fifties, wavy greying brown hair, round
 背景编辑提示词：Use case: precise-object-edit. Edit target: the supplied original FICTIONAL character portrait. CHANGE ONLY THE PAINTED BACKGROUND: replace the charcoal / dark red backdrop behind the person with a clearly visible muted antique brass ochre color field, approximately #665A39, slightly varied painterly texture with soft low-key lighting. Make the backdrop read as this color across the open space around the head and shoulders, not merely a tiny colored rim. Invariants: preserve the exact person, face, age, ethnicity, skin tone, gender presentation, hair, expression, pose, clothing, brush style, vertical composition and crop. Keep warm natural skin; do NOT tint or recolor the face or clothing. This is the same portrait with a different background, not a new identity. No words, no logos, no extra props, no colored border, no card frame. Opaque background. Maintain the sophisticated oil/gouache illustration. ALL POWER character asset C54.
 
 网页资产：public/portraits/c54.webp
+
+## 2026-12-08 警务角色扩充
+
+新增C55—C58四位原创人物，C36使用保留身份的NCPD蓝底编辑版，正式肖像累计58位。Ellis首版因与O'Connor过于相似被否定，现用宽方脸、极短发的重制版。详细内置生成提示词和路径见Police_Art_Prompts.md。

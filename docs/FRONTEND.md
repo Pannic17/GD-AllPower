@@ -74,9 +74,9 @@ GitHub Pages没有应用路由回退规则，因此采用Hash路由：
 
 ## 人物模块
 
-`src/data/people.ts`访问独立虚构档案与真实人物资料，不把历史职务混入角色事实。`CharacterView.vue`复用54个合法slug，路由守卫拒绝未知人物。`CharacterRelations.vue`在各人物页面中渲染本人的关系图与完整记录，以relationType、relationFaction、relationQ保存筛选。旧/relationships按person编号跳转人物页的#relationships；all或无效编号跳转人物目录，不再有独立关系页。`MissionHistoricalPeople.vue`按角色与历史事件分别解释参照关系。
+`src/data/people.ts`访问独立虚构档案与真实人物资料，不把历史职务混入角色事实。`CharacterView.vue`复用58个合法slug，路由守卫拒绝未知人物。`CharacterRelations.vue`在各人物页面中渲染本人的关系图与完整记录，以relationType、relationFaction、relationQ保存筛选。旧/relationships按person编号跳转人物页的#relationships；all或无效编号跳转人物目录，不再有独立关系页。`MissionHistoricalPeople.vue`按角色与历史事件分别解释参照关系。
 
-`generate-people.mjs`验证54份档案、唯一slug、完整WebP和历史引用，再生成人物图志。新增网页肖像需同步`content/people.json`与`public/portraits/`；全部底图来自内置image_gen。`prepare-portraits.mjs`只做网页格式优化及本地原图归档，背景创作使用图像生成编辑工具。网页卡片不随派系改变底色。
+`generate-people.mjs`验证58份档案、唯一slug、完整WebP和历史引用，再生成人物图志。新增网页肖像需同步`content/people.json`与`public/portraits/`；全部底图来自内置image_gen。`prepare-portraits.mjs`只做网页格式优化及本地原图归档，背景创作使用图像生成编辑工具。网页卡片不随派系改变底色。
 
 ## 党派与组织模块
 
@@ -86,7 +86,7 @@ content/parties.json保存PLP组织介绍、补全草案、历史对照和四张
 
 ## 主角首屏与分组排序
 
-SimoneSpotlight.vue在目录首屏和C05档案复用专属肖像，SimoneGallery.vue展示三张生活场景，独立档案增加场景文字。主角匹配当前搜索／筛选时独立展示，其他分组排除C05以避免重复；54人总数保持不变。src/data/gallery.ts在原有13张图后追加四张主角图，支持键盘浏览。
+SimoneSpotlight.vue在目录首屏和C05档案复用专属肖像，SimoneGallery.vue展示三张生活场景，独立档案增加场景文字。主角匹配当前搜索／筛选时独立展示，其他分组排除C05以避免重复；此时54人，2026-12-08扩充后为58人。src/data/gallery.ts在原有13张图后追加四张主角图，支持键盘浏览。
 
 人物顺序由content/people.json的factions数组决定；FBI单独使用fbi，联邦政府只保留总统、联邦司法与联邦军事人物。prepare-portraits.mjs从人物资料读取当前文件名，旧版肖像保留；C05专属肖像宽1000，其他肖像宽768。生成器检查四张主角图并将主角置于下载文档最前。
 
@@ -94,9 +94,9 @@ SimoneSpotlight.vue在目录首屏和C05档案复用专属肖像，SimoneGallery
 
 ## 其他势力（同页阅读）
 
-/factions为F栏唯一页面，content/factions.json保存八类势力的完整介绍、内部职责、资源、目标、权力边界、剧情阶段、人物及势力联系。q与kind查询参数保存搜索／分类，#faction-bellandi等片段在页内定位；跨势力链接清除筛选后跳至对应章节，不创建独立详情路由。人物链接和任务详情复用既有入口。
+/factions为F栏唯一页面，content/factions.json保存十一类势力的完整介绍、内部职责、资源、目标、权力边界、剧情阶段、人物及势力联系。q与kind查询参数保存搜索／分类，#faction-bellandi等片段在页内定位；跨势力链接清除筛选后跳至对应章节，不创建独立详情路由。人物链接和任务详情复用既有入口。
 
-generate-factions.mjs验证人物、任务、终章路线、势力互链与十六张专属WebP场景图，生成docs/Factions_Atlas.md与下载副本。专属场景图存于public/factions/，每类两张，统一加入现有键盘画廊；提示词见docs/assets/Faction_Art_Prompts.md。图片不复用城市图，建筑为环境草案，机构内部职责补充为草案；既有54人、29条人物关系及60/21/8任务结构不变。
+generate-factions.mjs验证人物、任务、终章路线、势力互链与十六张专属WebP场景图，生成docs/Factions_Atlas.md与下载副本。专属场景图存于public/factions/，每类两张，统一加入现有键盘画廊；提示词见docs/assets/Faction_Art_Prompts.md。图片不复用城市图，建筑为环境草案，机构内部职责补充为草案；当前58人、45条人物关系，60/21/8任务结构不变。
 
 ## 历史人物说明
 
@@ -113,3 +113,5 @@ generate-factions.mjs验证人物、任务、终章路线、势力互链与十�
 2026-12-07其他势力移除faction-color-label及颜色名称文案，继续通过--institution-color呈现章节分隔线、图片底边及导航圆点。color名称保留在数据中供设计与文档维护，页面不朗读或显示颜色说明。
 
 2026-12-08基础设定头图布局修正：App.vue的place-editorial路由范围包含/overview，与/city及/parties共用全宽main和PlaceHero样式；正文内边距由place-inner负责，不在头图外层重复添加。
+
+2026-12-08警务扩展：人物58、关系45，其他势力11类及22张场景图。FBI与警察阅读组包含fbi、ncpd、county-police、state-police独立条目；人物目录同样分别分组，C36从state移至ncpd。四位新人物及Brennan拥有完整个人页，关系仍位于页末。新增剧情写入原有20个任务，任务数量及主角固定事实不变；人物与势力统计动态读取数据。警务图片记录见assets/Police_Art_Prompts.md。

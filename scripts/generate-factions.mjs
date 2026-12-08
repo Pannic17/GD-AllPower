@@ -102,9 +102,9 @@ export async function generateFactions(root, archive, rightsNotice) {
       artPaths.add(art.src);
     }
   }
-  if (ids.size !== 8 || artIds.size !== 16)
+  if (ids.size !== 11 || artIds.size !== 22)
     throw new Error(
-      "Expected eight faction introductions and sixteen artworks",
+      "Expected eleven faction introductions and twenty-two artworks",
     );
   for (const e of data.entries)
     for (const c of e.connections)

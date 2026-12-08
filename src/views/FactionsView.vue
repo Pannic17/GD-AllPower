@@ -20,6 +20,9 @@ const route = useRoute(),
 const q = useQueryField("q"),
   kind = useQueryField("kind");
 const visible = computed(() => filterFactions(q.value, kind.value));
+const firstPoliceId = computed(
+  () => visible.value.find((entry) => entry.category === "law-enforcement")?.id,
+);
 const categoryName = (id: string) =>
   factionAtlas.categories.find((c) => c.id === id)?.title;
 function reset() {
@@ -32,7 +35,7 @@ function reset() {
     title="城市中的其他力量"
     english="Power Beyond the Party"
     number="F"
-    intro="从家族餐桌到联邦档案，从大学课堂到社区诊所。八类势力，在同一座城市中争取不同的未来。"
+    intro="从家族餐桌到联邦档案，从大学课堂到社区诊所。不同势力，在同一座城市中争取不同的未来。"
   />
   <div class="factions-intro">
     <p>{{ factionAtlas.note }}</p>
@@ -88,6 +91,23 @@ function reset() {
     :data-institution="entry.id"
     :style="{ '--institution-color': entry.color.hex }"
   >
+    <header v-if="entry.id === firstPoliceId" class="faction-group-heading">
+      <p class="eyebrow">FOUR DISTINCT INSTITUTIONS</p>
+      <h2>FBI与警察</h2>
+      <p>
+        FBI、NCPD、县警与州警分别介绍。西区分局隶属NCPD；各机构的合作、指挥与责任按具体人物和行动阅读。
+      </p>
+      <div>
+        <RouterLink
+          v-for="police in factionAtlas.entries.filter(
+            (item) => item.category === 'law-enforcement',
+          )"
+          :key="police.id"
+          :to="{ path: '/factions', hash: factionAnchor(police.id) }"
+          >{{ police.name }} ↗</RouterLink
+        >
+      </div>
+    </header>
     <header class="faction-dossier-heading">
       <p class="eyebrow">
         {{ entry.english }} / {{ categoryName(entry.category) }}

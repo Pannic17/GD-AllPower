@@ -54,12 +54,16 @@ const groups = computed(() =>
     title="革命中的人们"
     english="Character Dossiers"
     number="D"
-    intro="54个独立人物档案。按组织与社会群体阅读他们的职务、背景、动机和剧情走向。"
+    :intro="`${archive.characters.length}个独立人物档案。按组织与社会群体阅读他们的职务、背景、动机和剧情走向。`"
   />
   <header v-if="hasProtagonist" class="people-directory-heading">
     <p class="eyebrow">THE PEOPLE AROUND HER</p>
     <h2>与她共同走过这座城市的人们</h2>
-    <p>53名其他人物，按组织、家庭与社会关系分组阅读。</p>
+    <p>
+      {{
+        archive.characters.length - 1
+      }}名其他人物，按组织、家庭与社会关系分组阅读。
+    </p>
   </header>
   <PeopleNav /><a
     class="linked"

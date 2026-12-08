@@ -33,7 +33,7 @@ async function open(path: string) {
   return { app: wrapper, router };
 }
 describe("protagonist presentation and institution ordering", () => {
-  it("leads with Simone exactly once and follows the requested nine-group order", async () => {
+  it("leads with Simone exactly once and follows the requested institution order", async () => {
     const { app } = await open("/characters");
     expect(
       app.find("main").findAll("section")[0]!.attributes("data-character"),
@@ -43,7 +43,7 @@ describe("protagonist presentation and institution ordering", () => {
       "c05-special.webp",
     );
     expect(app.findAll(".simone-scenes article")).toHaveLength(3);
-    expect(app.findAll(".person-card")).toHaveLength(53);
+    expect(app.findAll(".person-card")).toHaveLength(57);
     expect(
       app.findAll(".faction-section").map((s) => s.attributes("data-faction")),
     ).toEqual([
@@ -52,6 +52,9 @@ describe("protagonist presentation and institution ordering", () => {
       "movements",
       "bellandi",
       "fbi",
+      "ncpd",
+      "county-police",
+      "state-police",
       "state",
       "federal",
       "medicine",
@@ -64,7 +67,7 @@ describe("protagonist presentation and institution ordering", () => {
     const { app, router } = await open("/characters?q=Simone%20Carter");
     expect(app.find(".simone-spotlight").exists()).toBe(true);
     expect(app.findAll(".person-card")).toHaveLength(0);
-    expect(app.find("[role=status]").text()).toContain("1 / 54");
+    expect(app.find("[role=status]").text()).toContain("1 / 58");
     await router.push("/characters?faction=fbi");
     await flushPromises();
     expect(app.find(".simone-spotlight").exists()).toBe(false);

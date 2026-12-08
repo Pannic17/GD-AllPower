@@ -32,6 +32,45 @@ async function open(path: string) {
   return { router, app: wrapper };
 }
 describe("character dossiers and historical people", () => {
+  it("keeps municipal, county, state and federal police affiliations separate on reusable profiles", async () => {
+    const { app, router } = await open("/characters?faction=ncpd");
+    expect(app.findAll(".person-card")).toHaveLength(3);
+    expect(app.find(".faction-section").attributes("data-faction")).toBe(
+      "ncpd",
+    );
+    expect(app.find("main").text()).toContain("Brennan");
+    expect(app.find("main").text()).toContain("Donnelly");
+    expect(app.find("main").text()).toContain("Ellis");
+    await router.push(characterPath("C55"));
+    await flushPromises();
+    expect(app.find("h1").text()).toContain("Ellis");
+    expect(app.find(".person-hero img").attributes("src")).toContain(
+      "/portraits/c55.webp",
+    );
+    expect(app.find(".person-background").text()).toContain("虚假报告");
+    expect(app.find("#relationships").text()).toContain("Donnelly");
+    for (const [id, faction] of [
+      ["C57", "county-police"],
+      ["C58", "state-police"],
+      ["C30", "fbi"],
+    ]) {
+      await router.push("/characters?faction=" + faction);
+      await flushPromises();
+      expect(app.find(".faction-section").attributes("data-faction")).toBe(
+        faction,
+      );
+      expect(
+        app
+          .findAll(".person-card h3 a")
+          .some((a) => a.attributes("href") === characterPath(id!)),
+      ).toBe(true);
+      expect(
+        app
+          .findAll(".person-card h3 a")
+          .some((a) => a.attributes("href") === characterPath("C36")),
+      ).toBe(false);
+    }
+  });
   it("places characters after the map without a separate relationship section", async () => {
     const { app } = await open("/characters");
     const navigation = app.findAll("#nav a").map((a) => a.attributes("href"));
@@ -44,15 +83,15 @@ describe("character dossiers and historical people", () => {
       "/factions",
       "/overview",
     ]);
-    expect(app.findAll(".person-card")).toHaveLength(53);
-    expect(app.findAll(".faction-section")).toHaveLength(9);
+    expect(app.findAll(".person-card")).toHaveLength(57);
+    expect(app.findAll(".faction-section")).toHaveLength(12);
     expect(
       app
         .findAll(".person-card img")
         .every((img) => img.attributes("src")?.endsWith(".webp")),
     ).toBe(true);
     expect(new Set(peopleData.characters.map((p) => p.portrait.src)).size).toBe(
-      54,
+      58,
     );
   });
   it("restores faction filters, searches portraits, and opens a dedicated profile", async () => {
@@ -166,7 +205,7 @@ describe("character dossiers and historical people", () => {
       expect(app.find(".person-relations").text()).toContain("Audrey Dawson");
       expect(app.find(".person-background").text()).toContain("Audrey");
     }
-    expect(archive.relationships).toHaveLength(29);
+    expect(archive.relationships).toHaveLength(45);
     expect(
       archive.missions.find((m) => m.id === "M17")!.characterIds,
     ).toContain("C13");

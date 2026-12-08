@@ -33,10 +33,31 @@ async function open(path: string) {
   return { app: wrapper, router };
 }
 describe("single-page introduction to other powers", () => {
+  it("filters four independent policing institutions and links to their own character dossiers", async () => {
+    const { app, router } = await open("/factions?kind=law-enforcement");
+    expect(
+      app
+        .findAll(".faction-dossier")
+        .map((e) => e.attributes("data-institution")),
+    ).toEqual(["fbi", "ncpd", "county-police", "state-police"]);
+    expect(app.findAll(".faction-group-heading")).toHaveLength(1);
+    expect(app.find("#faction-ncpd").text()).toContain("西区分局");
+    expect(app.find("#faction-county-police").text()).toContain("Kincaid");
+    expect(app.find("#faction-state-police").text()).toContain("Vance");
+    expect(app.find(".faction-color-label").exists()).toBe(false);
+    const ellis = app.find(
+      '#faction-ncpd .faction-people a[href="/characters/nathaniel-ellis"]',
+    );
+    await ellis.trigger("click");
+    await flushPromises();
+    await vi.waitFor(() => expect(router.currentRoute.value.path).toBe("/characters/nathaniel-ellis"));
+    await flushPromises();
+    expect(app.find(".person-background").text()).toContain("M54");
+  });
   it("shows all historical comparisons with sources and opens linked game tasks in place", async () => {
     const { app, router } = await open("/factions");
-    expect(app.findAll(".faction-history")).toHaveLength(8);
-    expect(app.findAll(".faction-history-topic")).toHaveLength(24);
+    expect(app.findAll(".faction-history")).toHaveLength(11);
+    expect(app.findAll(".faction-history-topic")).toHaveLength(33);
     for (const topic of app.findAll(".faction-history-topic")) {
       expect(topic.findAll(".faction-history-comparison>section")).toHaveLength(
         2,
@@ -86,7 +107,7 @@ describe("single-page introduction to other powers", () => {
     await flushPromises();
     expect(gallery.attributes("open")).toBeUndefined();
   });
-  it("places all eight institutions after the party without separate detail links", async () => {
+  it("places all eleven institutions after the party without separate detail links", async () => {
     const { app, router } = await open("/factions");
     expect(
       app
@@ -101,6 +122,9 @@ describe("single-page introduction to other powers", () => {
     ).toEqual([
       "bellandi",
       "fbi",
+      "ncpd",
+      "county-police",
+      "state-police",
       "university",
       "medicine",
       "federal",
@@ -108,10 +132,10 @@ describe("single-page introduction to other powers", () => {
       "capital",
       "community",
     ]);
-    expect(app.findAll(".factions-jump a")).toHaveLength(8);
+    expect(app.findAll(".factions-jump a")).toHaveLength(11);
     const arts = app.findAll(".faction-overview img,.faction-art-spread img");
-    expect(arts).toHaveLength(16);
-    expect(new Set(arts.map((img) => img.attributes("src"))).size).toBe(16);
+    expect(arts).toHaveLength(22);
+    expect(new Set(arts.map((img) => img.attributes("src"))).size).toBe(22);
     expect(
       arts.every((img) => img.attributes("src")?.includes("/factions/")),
     ).toBe(true);
@@ -145,7 +169,7 @@ describe("single-page introduction to other powers", () => {
     expect(router.currentRoute.value.path).toBe("/factions");
     expect(router.currentRoute.value.hash).toBe("#faction-fbi");
     expect(router.currentRoute.value.query).toEqual({});
-    expect(app.findAll(".faction-dossier")).toHaveLength(8);
+    expect(app.findAll(".faction-dossier")).toHaveLength(11);
   });
   it("preserves separate medical roles, distinct schools and the conditional federal ending", async () => {
     const { app } = await open("/factions");
@@ -182,6 +206,6 @@ describe("single-page introduction to other powers", () => {
     expect(app.findAll(".faction-dossier")).toHaveLength(0);
     await app.find("main button.reset").trigger("click");
     await flushPromises();
-    expect(app.findAll(".faction-dossier")).toHaveLength(8);
+    expect(app.findAll(".faction-dossier")).toHaveLength(11);
   });
 });

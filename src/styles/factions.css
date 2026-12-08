@@ -588,3 +588,29 @@
 .faction-art-spread .concept-image {
   border-bottom: 3px solid var(--institution-color);
 }
+
+.faction-group-heading {
+  padding: 0 0 34px;
+  margin-bottom: 35px;
+  border-bottom: 1px solid var(--line);
+}
+.faction-group-heading h2 {
+  font: 800 clamp(28px, 3vw, 40px)/1.5 var(--serif);
+  margin: 12px 0;
+}
+.faction-group-heading > p:last-of-type {
+  max-width: 780px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.95;
+}
+.faction-group-heading > div {
+  display: flex;
+  gap: 12px 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+.faction-group-heading a {
+  font-size: 12px;
+  color: var(--accent);
+}

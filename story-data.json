@@ -1,6 +1,6 @@
 {
   "version": "5.0",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "title": "ALL POWER",
   "subtitle": "The People's Streets",
   "fixedRules": [
@@ -804,15 +804,20 @@
     {
       "id": "C36",
       "name": "Thomas K. Brennan",
-      "prototype": "综合虚构",
-      "role": "New Carthage警察局长",
-      "description": "V5.0保留人物；具体独立场景与最终命运待剧本深化。",
-      "faction": "州政府与地方执法",
+      "prototype": "原创综合虚构警务人物，无单一历史原型",
+      "role": "NCPD局长，负责新迦太基全市警务",
+      "description": "专业化、机构声誉与公共监督。身世与具体行为为用户确认的游戏设定；结局依路线变化。",
+      "faction": "NCPD新迦太基警察局",
       "fiction": "fictional_character",
       "missionIds": [
         "M09",
         "M13",
-        "M40"
+        "M31",
+        "M34",
+        "M40",
+        "M54",
+        "B12",
+        "B14"
       ]
     },
     {
@@ -1048,6 +1053,75 @@
         "B09",
         "B10"
       ]
+    },
+    {
+      "id": "C55",
+      "name": "Nathaniel 'Nate' Ellis",
+      "prototype": "原创综合虚构警务人物，无单一历史原型",
+      "role": "NCPD西区分局巡警，后期可晋升警佐",
+      "description": "警徽、社区与自己签过的报告。身世与具体行为为用户确认的游戏设定；结局依路线变化。",
+      "faction": "NCPD新迦太基警察局",
+      "fiction": "fictional_character",
+      "missionIds": [
+        "M03",
+        "M13",
+        "M36",
+        "M39",
+        "M54",
+        "M26"
+      ]
+    },
+    {
+      "id": "C56",
+      "name": "Captain Patrick Donnelly",
+      "prototype": "原创综合虚构警务人物，无单一历史原型",
+      "role": "NCPD西区分局长，警衔上尉",
+      "description": "熟人、人情与选择性执法。身世与具体行为为用户确认的游戏设定；结局依路线变化。",
+      "faction": "NCPD新迦太基警察局",
+      "fiction": "fictional_character",
+      "missionIds": [
+        "M03",
+        "M13",
+        "M26",
+        "M38",
+        "M39",
+        "M54"
+      ]
+    },
+    {
+      "id": "C57",
+      "name": "Sheriff Calvin D. Kincaid",
+      "prototype": "原创综合虚构警务人物，无单一历史原型",
+      "role": "新迦太基所在县的民选县警长，县名未定",
+      "description": "县域选票与拘留设施之外的等待。身世与具体行为为用户确认的游戏设定；结局依路线变化。",
+      "faction": "县警",
+      "fiction": "fictional_character",
+      "missionIds": [
+        "M03",
+        "M37",
+        "M46",
+        "M54",
+        "M58"
+      ]
+    },
+    {
+      "id": "C58",
+      "name": "Superintendent Russell V. Vance",
+      "prototype": "原创综合虚构警务人物，无单一历史原型",
+      "role": "哥伦比亚州警总监，上校警衔",
+      "description": "把政治判断写成执行程序。身世与具体行为为用户确认的游戏设定；结局依路线变化。",
+      "faction": "哥伦比亚州警",
+      "fiction": "fictional_character",
+      "missionIds": [
+        "M14",
+        "M31",
+        "M41",
+        "M54",
+        "M58",
+        "B05",
+        "B14",
+        "B19"
+      ]
     }
   ],
   "missions": [
@@ -1103,7 +1177,10 @@
       "years": "1965—1966",
       "characterIds": [
         "C05",
-        "C06"
+        "C06",
+        "C55",
+        "C56",
+        "C57"
       ],
       "historyIds": [],
       "fiction": "adapted"
@@ -1300,7 +1377,9 @@
         "C06",
         "C01",
         "C02",
-        "C36"
+        "C36",
+        "C55",
+        "C56"
       ],
       "historyIds": [
         "H13",
@@ -1320,7 +1399,8 @@
       "characterIds": [
         "C05",
         "C02",
-        "C34"
+        "C34",
+        "C58"
       ],
       "historyIds": [
         "H14"
@@ -1564,7 +1644,9 @@
         "C18",
         "C02",
         "C03",
-        "C04"
+        "C04",
+        "C56",
+        "C55"
       ],
       "historyIds": [
         "H18"
@@ -1661,7 +1743,9 @@
         "C05",
         "C30",
         "C35",
-        "C27"
+        "C27",
+        "C36",
+        "C58"
       ],
       "historyIds": [
         "H01",
@@ -1723,7 +1807,8 @@
         "C06",
         "C31",
         "C30",
-        "C37"
+        "C37",
+        "C36"
       ],
       "historyIds": [
         "H05",
@@ -1765,7 +1850,8 @@
         "C05",
         "C06",
         "C02",
-        "C37"
+        "C37",
+        "C55"
       ],
       "historyIds": [
         "H25"
@@ -1785,7 +1871,8 @@
         "C05",
         "C02",
         "C37",
-        "C13"
+        "C13",
+        "C57"
       ],
       "historyIds": [
         "H26"
@@ -1804,7 +1891,8 @@
       "characterIds": [
         "C05",
         "C04",
-        "C06"
+        "C06",
+        "C56"
       ],
       "historyIds": [],
       "fiction": "fictional"
@@ -1821,7 +1909,9 @@
       "characterIds": [
         "C05",
         "C04",
-        "C03"
+        "C03",
+        "C55",
+        "C56"
       ],
       "historyIds": [],
       "fiction": "fictional"
@@ -1860,7 +1950,8 @@
         "C05",
         "C14",
         "C35",
-        "C27"
+        "C27",
+        "C58"
       ],
       "historyIds": [
         "H29"
@@ -1958,7 +2049,8 @@
       "characterIds": [
         "C05",
         "C02",
-        "C37"
+        "C37",
+        "C57"
       ],
       "historyIds": [
         "H26"
@@ -2125,7 +2217,12 @@
         "C37",
         "C14",
         "C13",
-        "C40"
+        "C40",
+        "C36",
+        "C55",
+        "C56",
+        "C57",
+        "C58"
       ],
       "historyIds": [
         "H05",
@@ -2199,7 +2296,9 @@
         "C05",
         "C16",
         "C02",
-        "C35"
+        "C35",
+        "C57",
+        "C58"
       ],
       "historyIds": [
         "H02",
@@ -2340,7 +2439,8 @@
         "C30",
         "C34",
         "C35",
-        "C16"
+        "C16",
+        "C58"
       ],
       "historyIds": [],
       "historicalNote": "虚构终章；史实灵感见路线说明。",
@@ -2485,7 +2585,8 @@
         "C05",
         "C02",
         "C34",
-        "C27"
+        "C27",
+        "C36"
       ],
       "historyIds": [
         "H39"
@@ -2527,7 +2628,9 @@
         "C05",
         "C02",
         "C34",
-        "C27"
+        "C27",
+        "C36",
+        "C58"
       ],
       "historyIds": [
         "H39"
@@ -2634,7 +2737,8 @@
         "C27",
         "C32",
         "C35",
-        "C30"
+        "C30",
+        "C58"
       ],
       "historyIds": [],
       "historicalNote": "虚构终章；史实灵感见路线说明。",
@@ -3673,6 +3777,134 @@
       "label": "大学师友与学术、社会运动联系",
       "type": "political",
       "note": "两人在大学公开讨论与读书会中建立长期联系，围绕医疗志愿、研究伦理和校园声援保持来往。Audrey提供师生网络与讨论支持，Vivian主导自己的医学调查。"
+    },
+    {
+      "id": "L30",
+      "from": "C55",
+      "to": "C05",
+      "label": "熟悉彼此的社区纠纷与权利冲突",
+      "type": "conflict",
+      "note": "M03起长期相识，Ellis承认Simone保护过居民，也反对以私人忠诚决定保护资格；M36—M39中要求组织面对受害者。"
+    },
+    {
+      "id": "L31",
+      "from": "C55",
+      "to": "C03",
+      "label": "社区议题上的有限尊重",
+      "type": "political",
+      "note": "讨论早餐点、儿童安全与投诉，但对警察进入社区项目保留分歧；不是党籍或指挥关系。"
+    },
+    {
+      "id": "L32",
+      "from": "C55",
+      "to": "C04",
+      "label": "居民报案与组织犯罪的冲突",
+      "type": "conflict",
+      "note": "Ed时期受害者包括被其追随者侵害的商户，Ellis坚持调查具体犯罪。"
+    },
+    {
+      "id": "L33",
+      "from": "C56",
+      "to": "C55",
+      "label": "分局指挥、晋升压力与证词决裂",
+      "type": "command",
+      "note": "Donnelly以排班和晋升要求Ellis保持沉默，M54证词使双方彻底决裂。"
+    },
+    {
+      "id": "L34",
+      "from": "C36",
+      "to": "C56",
+      "label": "全市警务与西区分局指挥",
+      "type": "command",
+      "note": "Brennan指挥NCPD，Donnelly负责其下属西区分局；局长需要稳定也担心分局丑闻。"
+    },
+    {
+      "id": "L35",
+      "from": "C56",
+      "to": "C05",
+      "label": "旧街区默契与集体诉求的决裂",
+      "type": "conflict",
+      "note": "M03私人协商在M13公开监督后失效，Simone不能替居民撤回投诉。"
+    },
+    {
+      "id": "L36",
+      "from": "C56",
+      "to": "C04",
+      "label": "地下经济与选择性执法交易",
+      "type": "political",
+      "note": "M38形成容忍关系，M39呈现其对居民的伤害；交易为虚构角色行为。"
+    },
+    {
+      "id": "L37",
+      "from": "C36",
+      "to": "C30",
+      "label": "情报合作与机构自主的争夺",
+      "type": "political",
+      "note": "NCPD与FBI交换部分情报和资源，Hale不是Brennan的直接上级。"
+    },
+    {
+      "id": "L38",
+      "from": "C36",
+      "to": "C02",
+      "label": "人民政府路线中的警务监督冲突",
+      "type": "conflict",
+      "note": "仅R4中，Robert提出居民投诉审查、纪律公开及情报共享限制；其他路线不自动经历市政改革。"
+    },
+    {
+      "id": "L39",
+      "from": "C57",
+      "to": "C02",
+      "label": "县域羁押与司法责任",
+      "type": "conflict",
+      "note": "M37、M46补充家属等待与投诉；县警不决定法庭判决，具体收押程序仍待深化。"
+    },
+    {
+      "id": "L40",
+      "from": "C57",
+      "to": "C05",
+      "label": "越过市界后的地方权力冲突",
+      "type": "conflict",
+      "note": "城市熟人关系在县辖地区不再可靠，Simone面对不同警务资源与政治网络。"
+    },
+    {
+      "id": "L41",
+      "from": "C57",
+      "to": "C16",
+      "label": "本县老兵与清场立场的冲突",
+      "type": "conflict",
+      "note": "M58营地中也有本县退伍军人，Kincaid仍支持清场，不能将所有参与者称为外来者。"
+    },
+    {
+      "id": "L42",
+      "from": "C58",
+      "to": "C34",
+      "label": "州级警务与州长政治压力",
+      "type": "command",
+      "note": "Vance提供州警能力，也担心政治宣传驱动不切实际的行动。"
+    },
+    {
+      "id": "L43",
+      "from": "C58",
+      "to": "C35",
+      "label": "州警与国民警卫队的协作和分歧",
+      "type": "political",
+      "note": "分别承担平民警务与州武装职责，争论现场处置经验，不属于同一警种。"
+    },
+    {
+      "id": "L44",
+      "from": "C58",
+      "to": "C36",
+      "label": "州警增援与市警指挥的争夺",
+      "type": "political",
+      "note": "危机中协作并争论指挥和责任归属，不能推定州警总监是市警局长的日常上级。"
+    },
+    {
+      "id": "L45",
+      "from": "C58",
+      "to": "C30",
+      "label": "有限情报交换与记录保护",
+      "type": "political",
+      "note": "与Hale合作部分信息，仍保护州警记录和机构地位。"
     }
   ],
   "leadership": [
@@ -3813,6 +4045,26 @@
       "Douglas Mercer",
       "联邦军事干预",
       "仅在最高烈度终章直接登场"
+    ],
+    [
+      "Thomas K. Brennan",
+      "警务监督与机构责任",
+      "解除职务调查、辞职后支持强硬路线，或按路线留任"
+    ],
+    [
+      "Patrick Donnelly",
+      "地方腐败、投诉与证词",
+      "撤职调查、退休止损，或问责失败后保有影响"
+    ],
+    [
+      "Calvin D. Kincaid",
+      "县域选举、羁押待遇与滥权调查",
+      "连任、败选或受到追责；市长不直接决定其职位"
+    ],
+    [
+      "Russell V. Vance",
+      "州级警务记录与公开调查",
+      "听证、停职调查、政治牺牲或机构调整后留任"
     ]
   ],
   "ownership": [
@@ -3935,6 +4187,31 @@
       "Douglas Mercer",
       "M59军事干预分支",
       "The Fallen Republic"
+    ],
+    [
+      "Nathaniel 'Nate' Ellis",
+      "M03、M13、M36、M39、M54",
+      "警徽、社区与自己签过的报告"
+    ],
+    [
+      "Captain Patrick Donnelly",
+      "M03、M13、M26、M38、M39、M54",
+      "熟人、人情与选择性执法"
+    ],
+    [
+      "Sheriff Calvin D. Kincaid",
+      "M03、M37、M46、M54、M58",
+      "县域选票与拘留设施之外的等待"
+    ],
+    [
+      "Superintendent Russell V. Vance",
+      "M14、M31、M41、M54、M58、B05、B14、B19",
+      "把政治判断写成执行程序"
+    ],
+    [
+      "Thomas K. Brennan",
+      "M09、M13、M31、M34、M40、M54、B12、B14",
+      "专业化、机构声誉与公共监督"
     ]
   ]
 }

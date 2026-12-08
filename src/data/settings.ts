@@ -131,4 +131,8 @@ export const closurePeople = [
   "C29",
   "C30",
   "C32",
+  "C36",
+  "C56",
+  "C57",
+  "C58",
 ];
