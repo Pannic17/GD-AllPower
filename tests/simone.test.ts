@@ -200,7 +200,7 @@ describe("protagonist presentation and institution ordering", () => {
       "C16",
     ]);
   });
-  it("keeps the complete page readable with reduced motion and lets readers pause and resume animation", async () => {
+  it("keeps reduced motion static by default and permits explicit animation controls", async () => {
     const preference = Object.assign(new EventTarget(), {
       matches: true,
       media: "(prefers-reduced-motion: reduce)",
@@ -225,29 +225,35 @@ describe("protagonist presentation and institution ordering", () => {
         scene.findAll("p").some((paragraph) => paragraph.text().length > 20),
       ).toBe(true);
     }
-    expect(app.find(".simone-motion-toggle").exists()).toBe(false);
-
-    preference.matches = false;
-    preference.dispatchEvent(new Event("change"));
-    await flushPromises();
-    expect(feature.classes()).toContain("motion-enabled");
     const toggle = app.find(".simone-motion-toggle");
+    expect(toggle.exists()).toBe(true);
+    expect(toggle.text()).toBe("开启动效");
+    expect(toggle.attributes("aria-pressed")).toBe("true");
+
+    await toggle.trigger("click");
+    expect(feature.classes()).toContain("motion-enabled");
     expect(toggle.text()).toBe("暂停动效");
     expect(toggle.attributes("aria-pressed")).toBe("false");
     await toggle.trigger("click");
     expect(feature.classes()).not.toContain("motion-enabled");
     expect(toggle.attributes("aria-pressed")).toBe("true");
-    expect(toggle.text()).toBe("开启动效");
     expect(app.findAll(".simone-postcard img")).toHaveLength(4);
-    await toggle.trigger("click");
+
+    preference.matches = false;
+    preference.dispatchEvent(new Event("change"));
+    await flushPromises();
     expect(feature.classes()).toContain("motion-enabled");
     expect(toggle.attributes("aria-pressed")).toBe("false");
+    await toggle.trigger("click");
+    expect(feature.classes()).not.toContain("motion-enabled");
 
     preference.matches = true;
     preference.dispatchEvent(new Event("change"));
     await flushPromises();
     expect(feature.classes()).not.toContain("motion-enabled");
-    expect(app.find(".simone-motion-toggle").exists()).toBe(false);
+    expect(toggle.exists()).toBe(true);
+    await toggle.trigger("click");
+    expect(feature.classes()).toContain("motion-enabled");
     expect(app.findAll(".simone-life-scene")).toHaveLength(3);
   });
 });

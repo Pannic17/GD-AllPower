@@ -10,45 +10,67 @@ import {
 export function useScrollScenes(root: Ref<HTMLElement | undefined>) {
   const available = ref(false);
   const reduced = ref(false);
-  const paused = ref(false);
+  const override = ref<boolean>();
   const enabled = computed(
-    () => available.value && !reduced.value && !paused.value,
+    () => available.value && (override.value ?? !reduced.value),
   );
+  const paused = computed(() => !enabled.value);
   let scenes: HTMLElement[] = [];
   const active = new Set<HTMLElement>();
   let observer: IntersectionObserver | undefined;
   let preference: MediaQueryList | undefined;
   let frame = 0;
+  const clamp = (value: number) => Math.min(1, Math.max(0, value));
+  const properties = [
+    "--card-x",
+    "--card-y",
+    "--card-turn",
+    "--card-scale",
+    "--copy-y",
+    "--copy-opacity",
+    "--scene-progress",
+  ];
 
   function render() {
     frame = 0;
     if (!enabled.value) return;
-    const height = window.innerHeight;
+    const height = Math.max(1, window.innerHeight);
     for (const scene of active) {
       const box = scene.getBoundingClientRect();
-      const progress = Math.min(
-        1,
-        Math.max(0, (height - box.top) / (height + box.height)),
-      );
-      const reveal = Math.min(
-        1,
-        Math.max(0, (height - box.top) / (height * 0.75)),
+      const hero = scene.classList.contains("simone-cover");
+      const direction = scene.classList.contains("scene-reverse") ? -1 : 1;
+      const progress = hero
+        ? clamp((height - box.top) / (height + box.height))
+        : clamp((height * 0.95 - box.top) / (height * 0.65));
+      const remaining = 1 - progress;
+      const afterEntry = hero
+        ? 0
+        : clamp((height * 0.3 - box.top) / (height * 0.75));
+
+      scene.style.setProperty("--scene-progress", progress.toFixed(3));
+      scene.style.setProperty(
+        "--card-x",
+        `${(hero ? 0 : direction * remaining * 60).toFixed(2)}px`,
       );
       scene.style.setProperty(
         "--card-y",
-        `${((0.5 - progress) * 110).toFixed(2)}px`,
+        `${(hero ? -clamp(-box.top / height) * 24 : remaining * 100 - afterEntry * 18).toFixed(2)}px`,
       );
       scene.style.setProperty(
         "--card-turn",
-        `${((progress - 0.5) * 7).toFixed(2)}deg`,
+        `${(hero ? -clamp(-box.top / height) * 1.5 : direction * remaining * 10 - direction * afterEntry).toFixed(2)}deg`,
+      );
+      scene.style.setProperty(
+        "--card-scale",
+        (hero ? 1 : 0.8 + progress * 0.2).toFixed(3),
       );
       scene.style.setProperty(
         "--copy-y",
-        `${((1 - reveal) * 35).toFixed(2)}px`,
+        `${(hero ? 0 : remaining * 28).toFixed(2)}px`,
       );
       scene.style.setProperty(
         "--copy-opacity",
-        (0.55 + reveal * 0.45).toFixed(3),
+        (hero ? 1 : 0.65 + progress * 0.35).toFixed(3),
       );
     }
   }
@@ -57,21 +79,15 @@ export function useScrollScenes(root: Ref<HTMLElement | undefined>) {
   }
   function syncPreference() {
     reduced.value = preference?.matches ?? false;
+    override.value = undefined;
   }
   watch(enabled, (value) => {
     if (value) schedule();
     else {
       if (frame) cancelAnimationFrame(frame);
       frame = 0;
-      for (const scene of scenes) {
-        for (const name of [
-          "--card-y",
-          "--card-turn",
-          "--copy-y",
-          "--copy-opacity",
-        ])
-          scene.style.removeProperty(name);
-      }
+      for (const scene of scenes)
+        for (const name of properties) scene.style.removeProperty(name);
     }
   });
   onMounted(() => {
@@ -102,7 +118,10 @@ export function useScrollScenes(root: Ref<HTMLElement | undefined>) {
       );
       scenes.forEach((scene) => observer?.observe(scene));
     }
-    window.addEventListener("scroll", schedule, { passive: true });
+    document.addEventListener("scroll", schedule, {
+      capture: true,
+      passive: true,
+    });
     window.addEventListener("resize", schedule, { passive: true });
     schedule();
   });
@@ -110,7 +129,7 @@ export function useScrollScenes(root: Ref<HTMLElement | undefined>) {
     if (frame) cancelAnimationFrame(frame);
     observer?.disconnect();
     preference?.removeEventListener?.("change", syncPreference);
-    window.removeEventListener("scroll", schedule);
+    document.removeEventListener("scroll", schedule, true);
     window.removeEventListener("resize", schedule);
   });
   return {
@@ -119,7 +138,7 @@ export function useScrollScenes(root: Ref<HTMLElement | undefined>) {
     enabled,
     paused,
     toggle: () => {
-      paused.value = !paused.value;
+      override.value = !enabled.value;
     },
   };
 }

@@ -90,13 +90,18 @@ onMounted(revealAnchor);
             <a href="#/protagonist#her-life"
               >向下，走进她的生活 <span aria-hidden="true">↓</span></a
             ><button
-              v-if="motion.available.value && !motion.reduced.value"
+              v-if="motion.available.value"
               class="simone-motion-toggle"
-              :aria-pressed="motion.paused.value"
+              :aria-pressed="!motion.enabled.value"
               @click="motion.toggle"
             >
-              {{ motion.paused.value ? "开启动效" : "暂停动效" }}
-            </button>
+              {{ motion.enabled.value ? "暂停动效" : "开启动效" }}</button
+            ><span
+              v-if="motion.available.value"
+              class="simone-motion-state"
+              aria-live="polite"
+              >{{ motion.enabled.value ? "滚动展开已开启" : "静态浏览" }}</span
+            >
           </div>
         </div>
       </div>

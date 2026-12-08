@@ -36,8 +36,8 @@
 }
 .simone-cover {
   position: relative;
-  padding: 65px var(--feature-gutter) 90px;
-  min-height: 105svh;
+  padding: 36px var(--feature-gutter) 48px;
+  min-height: 0;
   scroll-margin-top: 24px;
 }
 .simone-cover-inner {
@@ -78,8 +78,8 @@
 .simone-cover-card {
   grid-column: 2;
   grid-row: 1 / 3;
-  width: 112%;
-  max-width: 480px;
+  width: 100%;
+  max-width: min(620px, calc((100svh - 190px) * 0.8));
   justify-self: end;
   margin-top: 25px !important;
 }
@@ -194,17 +194,19 @@
 }
 .simone-life-scenes {
   padding-inline: var(--feature-gutter);
+  max-width: 1700px;
+  margin-inline: auto;
 }
 .simone-life-scene {
   display: grid;
-  grid-template-columns: 0.78fr 1.22fr;
+  grid-template-columns: 0.72fr 1.28fr;
   align-items: center;
   gap: clamp(35px, 4.2vw, 75px);
-  min-height: 100svh;
-  padding: 80px 0;
+  min-height: 0;
+  padding: 54px 0;
 }
 .simone-life-scene.scene-reverse {
-  grid-template-columns: 1.22fr 0.78fr;
+  grid-template-columns: 1.28fr 0.72fr;
 }
 .scene-reverse .simone-scene-copy {
   grid-column: 2;
@@ -230,14 +232,14 @@
   margin-bottom: 24px;
 }
 .simone-scene-copy > p:not(.simone-eyebrow) {
-  font-size: 13px;
+  font-size: clamp(14px, 0.8vw, 16px);
   line-height: 2;
   color: var(--text-muted);
   max-width: 420px;
 }
 .simone-life-card {
-  width: calc(100% + 30px);
-  max-width: 800px;
+  width: 100%;
+  max-width: none;
   justify-self: center;
 }
 .simone-life-card img {
@@ -245,7 +247,7 @@
 }
 .simone-life-statement {
   position: relative;
-  padding: 100px var(--feature-gutter) 130px;
+  padding: 60px var(--feature-gutter) 70px;
   text-align: center;
   background: radial-gradient(ellipse at center, #86514e18, transparent 65%);
 }
@@ -269,7 +271,7 @@
   color: var(--text);
 }
 .simone-dossier-shelf {
-  padding: 60px var(--feature-gutter) 100px;
+  padding: 40px var(--feature-gutter) 60px;
   margin: 0 !important;
 }
 .simone-dossier-shelf > header {
@@ -344,7 +346,7 @@
   line-height: 1.9;
 }
 .simone-connections {
-  padding: 75px var(--feature-gutter) 100px;
+  padding: 50px var(--feature-gutter) 70px;
   border-top: 1px solid var(--border-soft);
   scroll-margin-top: 24px;
 }
@@ -434,8 +436,9 @@
   scroll-margin-top: 30px;
 }
 .simone-feature.motion-enabled .simone-card-motion {
-  transform: translate3d(0, var(--card-y, 0px), 0)
-    rotate(calc(var(--card-angle, 0deg) + var(--card-turn, 0deg)));
+  transform: translate3d(var(--card-x, 0px), var(--card-y, 0px), 0)
+    rotate(calc(var(--card-angle, 0deg) + var(--card-turn, 0deg)))
+    scale(var(--card-scale, 1));
   will-change: transform;
 }
 .simone-feature.motion-enabled .simone-copy-reveal {
@@ -444,14 +447,14 @@
 }
 @media (min-width: 1400px) {
   .simone-cover-inner {
-    max-width: 1350px;
+    max-width: 1520px;
     margin: auto;
   }
   .simone-cover-card {
-    max-width: 540px;
+    max-width: min(620px, calc((100svh - 190px) * 0.8));
   }
   .simone-cover {
-    padding-top: 90px;
+    padding-top: 45px;
   }
 }
 @media (max-width: 1050px) {
@@ -467,19 +470,19 @@
     font-size: 24px;
   }
   .simone-cover-card {
-    width: 108%;
+    width: 100%;
   }
   .simone-life-scene,
   .simone-life-scene.scene-reverse {
     grid-template-columns: 1fr;
     gap: 45px;
     min-height: auto;
-    padding-block: 70px;
+    padding-block: 44px;
   }
   .simone-life-card {
     grid-row: 1 !important;
     grid-column: 1 !important;
-    width: 94%;
+    width: 100%;
   }
   .simone-scene-copy {
     grid-row: 2 !important;
@@ -549,7 +552,7 @@
   }
   .simone-life-scene,
   .simone-life-scene.scene-reverse {
-    padding-block: 50px;
+    padding-block: 36px;
     gap: 35px;
   }
   .simone-scene-copy h2 {
@@ -598,16 +601,8 @@
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  html:has(.simone-feature) {
+  html:has(.simone-feature:not(.motion-enabled)) {
     scroll-behavior: auto;
-  }
-  .simone-feature.motion-enabled .simone-card-motion {
-    transform: rotate(var(--card-angle, 0deg));
-    will-change: auto;
-  }
-  .simone-feature.motion-enabled .simone-copy-reveal {
-    transform: none;
-    opacity: 1;
   }
 }
 @media print {
@@ -633,5 +628,44 @@
   .simone-feature.motion-enabled .simone-copy-reveal {
     transform: none;
     opacity: 1;
+  }
+}
+
+.simone-motion-state {
+  color: var(--accent);
+  font-size: 10px;
+}
+.simone-feature.motion-enabled .simone-cover-card .simone-photo {
+  animation: simone-photo-arrive 1000ms cubic-bezier(0.18, 0.7, 0.25, 1) both;
+}
+@keyframes simone-photo-arrive {
+  from {
+    opacity: 0.35;
+    transform: translate3d(30px, 50px, 0) scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@media (max-width: 760px) {
+  .simone-cover-card {
+    max-width: 440px;
+  }
+  .simone-life-scenes {
+    padding-bottom: 10px;
+  }
+  .simone-life-statement {
+    padding-block: 45px 55px;
+  }
+}
+@media print {
+  .simone-feature .simone-photo {
+    animation: none !important;
+    opacity: 1;
+    transform: none;
+  }
+  .simone-motion-state {
+    display: none;
   }
 }
