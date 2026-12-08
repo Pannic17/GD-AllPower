@@ -1,3 +1,15 @@
+/* Native document scrolling keeps the long-form archive and era screens connected. */
+.place-editorial main:has(.party-era-timeline) {
+  overflow: clip;
+}
+html.party-era-snap {
+  scroll-snap-type: y mandatory;
+  scroll-padding-top: 0;
+}
+html.party-era-static {
+  scroll-snap-type: none;
+  scroll-behavior: auto;
+}
 .party-history {
   position: relative;
 }
@@ -12,9 +24,10 @@
   justify-content: space-between;
   gap: 30px;
   max-width: none;
-  margin-bottom: 27px;
+  margin-bottom: 32px;
   padding-top: 28px;
   border-top: 2px solid var(--accent-fill);
+  scroll-snap-align: start;
 }
 .party-history-heading h2 {
   margin: 10px 0 16px;
@@ -35,6 +48,67 @@
   font: 10px var(--sans);
   letter-spacing: 0.14em;
 }
+.party-era-toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 12;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  height: 60px;
+  background: #2c2c2cf5;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(12px);
+}
+.party-era-nav,
+.party-era-controls {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.party-era-toolbar button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-width: 32px;
+  min-height: 36px;
+  border: 1px solid transparent;
+  padding: 7px;
+  color: var(--muted);
+  background: transparent;
+  font: 10px/1.4 var(--sans);
+  cursor: pointer;
+}
+.party-era-nav button > span:first-child {
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+.party-era-nav button[aria-current="step"] {
+  border-color: var(--accent-fill);
+  background: #a95e5418;
+  color: var(--text);
+}
+.party-era-toolbar button:is(:hover, :focus-visible) {
+  color: var(--text);
+  border-color: var(--accent);
+}
+.party-era-toolbar button:focus-visible,
+.party-era-next:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+.party-era-toolbar button:disabled {
+  cursor: default;
+  opacity: 0.35;
+}
+.party-era-toolbar .party-era-motion {
+  padding-inline: 10px;
+  white-space: nowrap;
+  border-left-color: var(--border);
+}
 .party-history .party-history-timeline {
   margin: 0;
   padding: 0;
@@ -42,122 +116,144 @@
 }
 .party-history .party-history-timeline > li {
   position: relative;
-  display: grid;
-  grid-template-columns: 152px minmax(0, 1fr);
-  gap: 27px;
-  padding: 0 0 20px;
+  display: block;
+  min-height: calc(100svh - 60px);
+  margin: 0;
+  padding: 0;
   border: 0;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+  scroll-margin-top: 60px;
+  --era-progress: 1;
+  --era-drift: 0px;
 }
-.party-history-timeline > li::before {
-  content: "";
-  position: absolute;
-  top: 16px;
-  bottom: -16px;
-  left: 0;
-  width: 1px;
-  background: var(--border);
-}
-.party-history-timeline > li:last-child::before {
-  bottom: 20px;
-  background: linear-gradient(var(--border), transparent);
-}
-.party-history-timeline > li::after {
-  content: "";
-  position: absolute;
-  top: 14px;
-  left: -4px;
-  width: 9px;
-  height: 9px;
-  border: 2px solid var(--accent);
-  background: var(--page);
-}
-.party-history-time {
-  padding: 10px 0 0 21px;
-}
-.party-history-step {
-  display: block;
-  color: var(--muted);
-  font-size: 9px;
-  letter-spacing: 0.07em;
-}
-.party-history-date {
-  display: block;
-  margin-top: 10px;
-  color: var(--accent);
-  font: 700 18px/1.5 var(--serif);
-}
-.party-history-events {
-  display: block;
-  margin-top: 14px;
-  font-size: 10px;
-  line-height: 1.8;
-  color: var(--muted);
+.party-history .party-history-timeline > li::before,
+.party-history .party-history-timeline > li::after {
+  content: none;
 }
 .party-history-card {
-  display: grid;
-  grid-template-columns: clamp(160px, 15vw, 240px) minmax(0, 1fr);
-  grid-template-rows: auto 1fr;
-  gap: 10px 25px;
-  padding: 21px;
-  background: var(--surface);
-  border: 1px solid var(--line);
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  min-height: inherit;
+  padding: 0;
+  overflow: clip;
+  background: #292827;
+  border-bottom: 1px solid #ab77674d;
 }
 .party-history-art {
-  grid-row: 1 / 3;
+  position: absolute;
+  inset: 0;
+  z-index: -1;
   margin: 0;
-  min-width: 0;
+}
+.party-history-art::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(
+      90deg,
+      #252423f5 0%,
+      #252423ed 27%,
+      #252423b5 52%,
+      #25242330 82%
+    ),
+    linear-gradient(0deg, #252423d9, transparent 35%);
 }
 .party-history-art button {
-  position: relative;
+  position: absolute;
+  inset: 0;
   display: block;
   width: 100%;
-  border: 0;
+  height: 100%;
   padding: 0;
-  background: var(--surface-deep);
-  overflow: hidden;
+  border: 0;
+  background: #292827;
+  cursor: zoom-in;
 }
 .party-history-art img {
   display: block;
   width: 100%;
-  height: 176px;
+  height: 100%;
   object-fit: cover;
-  transition: transform 400ms ease;
-}
-.party-history-art button:is(:hover, :focus-visible) img {
-  transform: scale(1.04);
+  object-position: 62% 50%;
 }
 .party-history-art button > span {
   position: absolute;
-  right: 7px;
-  bottom: 7px;
-  width: 25px;
-  height: 25px;
+  top: 24px;
+  right: 24px;
+  z-index: 2;
   display: grid;
   place-items: center;
-  background: #2c2c2cbb;
-  border: 1px solid #ddd8d24d;
-  color: #ddd8d2;
-  font-size: 15px;
+  width: 36px;
+  height: 36px;
+  color: #e7ddd2;
+  background: #2c2c2cc9;
+  border: 1px solid #e7ddd255;
+  font-size: 20px;
+}
+.party-history-art button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -5px;
 }
 .party-history-art figcaption {
-  margin-top: 8px;
+  position: absolute;
+  right: 25px;
+  bottom: 23px;
+  z-index: 2;
+  color: #dad1c5;
   font-size: 9px;
-  color: var(--muted);
-  line-height: 1.7;
+  pointer-events: none;
+}
+.party-era-copy {
+  position: relative;
+  width: min(69%, 790px);
+  padding: clamp(40px, 7vh, 96px) clamp(26px, 4vw, 70px) 108px;
+}
+.party-history-time {
+  padding: 0;
+}
+.party-history-step {
+  display: block;
+  color: var(--accent);
+  font-size: 10px;
+  letter-spacing: 0.15em;
+}
+.party-history-date {
+  display: block;
+  margin: 12px 0 26px;
+  color: #e1d5c7;
+  font: 500 clamp(38px, 4.9vw, 78px)/1.08 var(--serif);
+  letter-spacing: -0.025em;
+}
+.party-history-events {
+  display: block;
+  margin: -14px 0 24px;
+  color: #bbb2a7;
+  font-size: 10px;
+  line-height: 1.8;
+}
+.party-history-events br {
+  display: none;
 }
 .party-history-leader {
   display: flex;
-  gap: 11px;
   align-items: center;
+  gap: 13px;
+  width: fit-content;
+  max-width: 100%;
   margin: 0;
   color: var(--accent);
   text-decoration: none;
   font-weight: 700;
-  font-size: 14px;
+  font-size: 15px;
 }
 .party-history-leader .character-portrait {
-  width: 35px;
-  height: 44px;
+  width: 45px;
+  height: 58px;
   flex-shrink: 0;
   margin: 0;
   overflow: hidden;
@@ -172,45 +268,48 @@
 .party-history-leader small {
   display: block;
   margin-top: 4px;
+  color: #c2b9ae;
   font-size: 10px;
   line-height: 1.6;
-  color: var(--muted);
   font-weight: 400;
 }
 .party-history-profile-arrow {
-  margin-left: auto;
+  margin-left: 10px;
   font-size: 14px;
 }
 .party-history-leader:hover {
   color: var(--text);
 }
 .party-history .party-history-card-heading h3 {
-  font-size: clamp(18px, 1.7vw, 25px);
-  margin: 12px 0 0;
-  line-height: 1.5;
+  margin: 26px 0 22px;
+  font-size: clamp(29px, 3vw, 48px);
+  line-height: 1.3;
+  letter-spacing: 0.015em;
+  text-wrap: balance;
 }
 .party-history-ended {
   display: block;
   min-height: 44px;
 }
 .party-history .party-history-story > p {
-  margin: 0 0 12px;
-  font-size: 12px;
-  color: var(--muted);
+  margin: 0 0 18px;
+  color: #d1c8bd;
+  font-size: clamp(13px, 1vw, 15px);
+  line-height: 2;
 }
 .party-history-record {
-  margin-bottom: 11px;
-  font-size: 10px;
+  margin: 24px 0 17px;
+  font-size: 11px;
 }
 .party-history-record summary {
   display: flex;
   justify-content: space-between;
   gap: 12px;
+  padding-top: 14px;
+  border-top: 1px solid #c7b6a83d;
+  color: #d5c8ba;
   cursor: pointer;
   list-style: none;
-  color: var(--text-muted);
-  border-top: 1px solid var(--border);
-  padding-top: 10px;
 }
 .party-history-record summary::-webkit-details-marker,
 .party-history-ownership > summary::-webkit-details-marker {
@@ -221,24 +320,134 @@
   transform: rotate(45deg);
 }
 .party-history .party-history-record > p {
-  margin: 10px 0 0;
+  margin: 12px 0 0;
   font-size: 12px;
-  color: var(--muted);
+  color: #c6b9ab;
+  line-height: 1.9;
 }
 .party-history .party-history-missions .linked {
+  margin: 4px 5px 0 0;
+  padding: 5px 8px;
   font-size: 10px;
-  padding: 4px 7px;
-  margin: 3px 5px 0 0;
+  background: #2c2c2ccc;
+}
+.party-era-next {
+  position: absolute;
+  left: clamp(26px, 4vw, 70px);
+  bottom: 26px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  max-width: calc(100% - 52px);
+  padding: 9px 0;
+  color: #d0b8a7;
+  background: transparent;
+  border: 0;
+  font: 11px/1.7 var(--sans);
+  text-align: left;
+  cursor: pointer;
+}
+.party-era-next > span:last-child {
+  font-size: 22px;
+}
+.party-era-next:hover {
+  color: #f2e8dc;
+}
+.party-era-screen.is-turning-point {
+  border-left: 3px solid var(--accent-fill);
+}
+.is-turning-point .party-history-art::after {
+  background:
+    linear-gradient(90deg, #2c2524f5, #2c2524df 45%, #2c252450),
+    linear-gradient(0deg, #2c2524ed, transparent);
+}
+.party-era-disaster {
+  width: min(86%, 1120px);
+}
+.party-era-disaster .party-history-date {
+  color: var(--accent);
+}
+.party-era-event-label {
+  color: var(--accent);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+}
+.party-history .party-era-disaster h3 {
+  margin-top: 10px;
+  font-size: clamp(36px, 4.1vw, 62px);
+}
+.party-era-subtitle {
+  margin: 0 0 24px;
+  color: #dbc8b7;
+  font-size: 16px;
+}
+.party-era-disaster .party-history-story {
+  max-width: 740px;
+}
+.party-era-impacts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin: 28px 0 20px;
+}
+.party-era-impacts > div {
+  border-top: 1px solid var(--accent-fill);
+  padding-top: 15px;
+}
+.party-era-impacts h4 {
+  margin: 0 0 10px;
+  font-size: 13px;
+  color: #dfc4b2;
+}
+.party-era-impacts p {
+  margin: 0;
+  color: #c6b4a6;
+  font-size: 11px;
+  line-height: 1.9;
+}
+.party-era-fiction {
+  margin: 16px 0 0;
+  font-size: 10px;
+  color: #af9d90;
+}
+.party-history-after {
+  padding-top: 35px;
+  scroll-snap-align: start;
+  scroll-margin-top: 24px;
 }
 .party-history-boundary {
-  max-width: 1020px;
-  margin: 0 0 24px 179px;
-  font-size: 10px;
+  max-width: 1000px;
+  margin: 0 0 24px;
+  font-size: 11px;
   color: var(--muted);
 }
 .party-history-extras {
-  margin-left: 179px;
+  margin-left: 0;
 }
+
+/* Content is visible before enhancement; motion never gates access to an era. */
+.is-era-motion .party-history-art img {
+  transform: translateY(var(--era-drift))
+    scale(calc(1.04 + (1 - var(--era-progress)) * 0.04));
+}
+.is-era-motion .party-era-copy {
+  opacity: calc(0.65 + var(--era-progress) * 0.35);
+  transform: translateY(calc((1 - var(--era-progress)) * 35px));
+}
+.is-era-motion .is-current .party-history-step {
+  animation: era-rule-in 650ms ease-out both;
+}
+@keyframes era-rule-in {
+  from {
+    opacity: 0.55;
+    letter-spacing: 0.25em;
+  }
+  to {
+    opacity: 1;
+    letter-spacing: 0.15em;
+  }
+}
+
 .party-history .party-history-routes {
   margin: 0 0 15px;
   padding: 23px;
@@ -326,25 +535,31 @@
 .party-history-ownership table {
   min-width: 760px;
 }
-@media (max-width: 1100px) {
-  .party-history .party-history-timeline > li {
-    grid-template-columns: 133px minmax(0, 1fr);
-    gap: 20px;
+.party-history-ownership td:nth-child(2) {
+  min-width: 185px;
+  font-size: 11px;
+  color: var(--muted);
+}
+.party-history-ownership .party-ownership-person {
+  font-weight: 700;
+  text-decoration: none;
+  color: var(--accent);
+}
+.party-history-ownership .party-ownership-person:hover {
+  color: var(--text);
+}
+@media (max-width: 1200px) {
+  .party-era-nav button > span:last-child {
+    display: none;
   }
-  .party-history-card {
-    grid-template-columns: 145px minmax(0, 1fr);
-    padding: 17px;
-    gap: 11px 18px;
+  .party-era-copy {
+    width: 80%;
   }
-  .party-history-art img {
-    height: 160px;
+  .party-era-disaster {
+    width: 95%;
   }
-  .party-history-date {
-    font-size: 16px;
-  }
-  .party-history-boundary,
-  .party-history-extras {
-    margin-left: 153px;
+  .party-era-impacts {
+    gap: 16px;
   }
   .party-history-route-list {
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -352,8 +567,8 @@
 }
 @media (max-width: 760px) {
   .party-history .party-history-heading {
-    gap: 15px;
     align-items: start;
+    gap: 15px;
   }
   .party-history-heading h2 {
     font-size: 26px;
@@ -364,82 +579,112 @@
   .party-history-period {
     display: none;
   }
-  .party-history .party-history-timeline > li {
-    grid-template-columns: 1fr;
-    gap: 12px;
-    padding: 0 0 23px 21px;
+  .party-era-toolbar {
+    gap: 2px;
   }
-  .party-history-timeline > li::after {
-    top: 13px;
+  .party-era-nav,
+  .party-era-controls {
+    gap: 0;
   }
-  .party-history-time {
-    display: flex;
-    align-items: baseline;
-    gap: 8px 15px;
-    flex-wrap: wrap;
-    padding: 7px 0 0;
-  }
-  .party-history-step {
+  .party-era-toolbar button {
+    min-width: 25px;
+    padding: 6px 4px;
     font-size: 9px;
   }
-  .party-history-date {
-    margin: 0;
-    font-size: 17px;
+  .party-era-toolbar .party-era-motion {
+    padding-inline: 5px;
   }
-  .party-history-events {
-    margin: 0;
-    font-size: 9px;
-  }
-  .party-history-events br {
+  .party-era-controls > button:not(.party-era-motion) {
     display: none;
   }
-  .party-history-card {
-    grid-template-columns: 95px minmax(0, 1fr);
-    padding: 13px;
-    gap: 15px 13px;
+  .party-history .party-history-timeline > li {
+    min-height: calc(100svh - 60px);
   }
-  .party-history-art {
-    grid-row: 1;
+  .party-history-art::after {
+    background: linear-gradient(
+      0deg,
+      #252423 4%,
+      #252423f5 54%,
+      #25242370 79%,
+      #25242315
+    );
   }
   .party-history-art img {
-    height: 132px;
+    object-position: 64% 20%;
+  }
+  .party-history-art button > span {
+    top: 18px;
+    right: 18px;
   }
   .party-history-art figcaption {
+    right: 20px;
+    top: 28px;
+    bottom: auto;
+    max-width: calc(100% - 90px);
     font-size: 8px;
   }
-  .party-history-leader {
-    gap: 7px;
-    font-size: 11px;
-    align-items: start;
+  .party-era-copy {
+    width: 100%;
+    padding: max(180px, 27svh) 24px 100px;
   }
-  .party-history-leader .character-portrait {
-    width: 25px;
-    height: 33px;
-  }
-  .party-history-leader small {
-    font-size: 8px;
-    line-height: 1.6;
-  }
-  .party-history-profile-arrow {
-    display: none;
+  .party-history-date {
+    font-size: 46px;
+    margin: 10px 0 22px;
   }
   .party-history .party-history-card-heading h3 {
-    font-size: 17px;
-    margin-top: 12px;
+    font-size: 29px;
+    margin: 22px 0 18px;
   }
-  .party-history-story {
-    grid-column: 1 / -1;
+  .party-history-leader {
+    font-size: 14px;
+  }
+  .party-history-leader small {
+    font-size: 9px;
   }
   .party-history .party-history-story > p {
     font-size: 12px;
-    margin-bottom: 12px;
+    line-height: 1.9;
+  }
+  .party-history-events {
+    margin-bottom: 20px;
   }
   .party-history .party-history-missions .linked {
     font-size: 9px;
   }
-  .party-history-boundary,
-  .party-history-extras {
-    margin-left: 21px;
+  .party-era-next {
+    left: 24px;
+    bottom: 27px;
+    gap: 15px;
+    font-size: 10px;
+  }
+  .is-turning-point .party-history-art::after {
+    background: linear-gradient(0deg, #2c2524 4%, #2c2524f5 66%, #2c252430);
+  }
+  .party-era-disaster {
+    padding-top: max(170px, 24svh);
+  }
+  .party-history .party-era-disaster h3 {
+    font-size: 37px;
+  }
+  .party-era-subtitle {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+  .party-era-impacts {
+    grid-template-columns: 1fr;
+    gap: 17px;
+    margin: 25px 0;
+  }
+  .party-era-impacts > div {
+    padding-top: 12px;
+  }
+  .party-era-impacts h4 {
+    font-size: 12px;
+    margin-bottom: 6px;
+  }
+  .party-era-fiction {
+    font-size: 9px;
+    line-height: 1.8;
   }
   .party-history .party-history-routes,
   .party-history-ownership {
@@ -459,29 +704,35 @@
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  .party-history-art img {
+  .party-history-art img,
+  .party-era-copy {
     transition: none;
+  }
+  .party-history:not(.is-era-motion) * {
+    animation: none;
   }
 }
 @media print {
-  .party-history .party-history-timeline > li {
-    break-inside: avoid;
+  html.party-era-snap {
+    scroll-snap-type: none;
   }
+  .party-era-toolbar,
+  .party-era-next,
   .party-history-art button > span {
     display: none;
   }
-}
-
-.party-history-ownership td:nth-child(2) {
-  min-width: 185px;
-  font-size: 11px;
-  color: var(--muted);
-}
-.party-history-ownership .party-ownership-person {
-  font-weight: 700;
-  text-decoration: none;
-  color: var(--accent);
-}
-.party-history-ownership .party-ownership-person:hover {
-  color: var(--text);
+  .party-history .party-history-timeline > li {
+    min-height: 0;
+    break-inside: avoid;
+  }
+  .party-era-copy,
+  .party-era-disaster {
+    width: 100%;
+    padding: 30px;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .party-history-art {
+    opacity: 0.15;
+  }
 }

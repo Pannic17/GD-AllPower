@@ -99,9 +99,9 @@ describe("archive navigation and content", () => {
     expect(router.currentRoute.value.path).toBe("/parties");
     expect(router.currentRoute.value.hash).toBe("#leadership");
     expect(router.currentRoute.value.query.line).toBe("C02");
-    expect(app.findAll("#leadership .party-timeline > li")).toHaveLength(
-      archive.leadership.length,
-    );
+    expect(
+      app.findAll("#leadership .party-timeline > li[data-phase-id]"),
+    ).toHaveLength(archive.leadership.length);
     expect(app.findAll("#leadership tbody tr")).toHaveLength(
       partyOwnership.length,
     );

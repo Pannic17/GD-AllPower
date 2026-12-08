@@ -80,6 +80,7 @@ export async function generateParties(root, archive, rightsNotice) {
     (chapter) => chapter.artworks,
   );
   if (
+    timelineSource.length !== 6 ||
     timelineSource.length !== party.phases.length ||
     timelineSource.length !== archive.leadership.length ||
     new Set(timelineSource.map((entry) => entry.phaseId)).size !==
@@ -109,6 +110,55 @@ export async function generateParties(root, archive, rightsNotice) {
       throw new Error("Party timeline leader mismatch: " + entry.phaseId);
     return { phase, leadership, art };
   });
+  const eraEventSource = JSON.parse(
+    await readFile(path.join(root, "content/party-era-events.json"), "utf8"),
+  );
+  if (!Array.isArray(eraEventSource) || !eraEventSource.length)
+    throw new Error("Missing party era events");
+  const eraEventIds = new Set();
+  const timelineEvents = [];
+  for (const event of eraEventSource) {
+    if (
+      typeof event.id !== "string" ||
+      !/^[a-z][a-z-]+$/.test(event.id) ||
+      eraEventIds.has(event.id) ||
+      party.phases.some((phase) => phase.id === event.id)
+    )
+      throw new Error("Invalid or duplicate party era event ID: " + event.id);
+    eraEventIds.add(event.id);
+    if (!timeline.some((entry) => entry.phase.id === event.afterPhaseId))
+      throw new Error("Invalid party era event phase: " + event.id);
+    if (
+      !missionIds.has(event.missionId) ||
+      !Array.isArray(event.missionIds) ||
+      !event.missionIds.length ||
+      new Set(event.missionIds).size !== event.missionIds.length ||
+      !event.missionIds.includes(event.missionId) ||
+      event.missionIds.some((id) => !missionIds.has(id))
+    )
+      throw new Error("Invalid party era event mission: " + event.id);
+    const art = timelineArt.find((item) => item.id === event.artId);
+    if (!art || !/^chapters\/[a-z0-9-]+\/[a-z-]+\.webp$/.test(art.src))
+      throw new Error("Invalid party era event art: " + event.id);
+    const bytes = await readFile(path.join(root, "public", art.src));
+    if (
+      bytes.toString("ascii", 0, 4) !== "RIFF" ||
+      bytes.toString("ascii", 8, 12) !== "WEBP"
+    )
+      throw new Error("Invalid party era event image: " + art.src);
+    for (const key of ["years", "tag", "title", "subtitle"])
+      requireText(event[key], "eraEvent." + event.id + "." + key);
+    if (!Array.isArray(event.paragraphs) || !event.paragraphs.length)
+      throw new Error("Incomplete party era event text: " + event.id);
+    for (const paragraph of event.paragraphs)
+      requireText(paragraph, "eraEvent." + event.id + ".paragraphs");
+    if (!Array.isArray(event.impacts) || !event.impacts.length)
+      throw new Error("Incomplete party era event impacts: " + event.id);
+    for (const impact of event.impacts)
+      for (const key of ["title", "text"])
+        requireText(impact?.[key], "eraEvent." + event.id + ".impact." + key);
+    timelineEvents.push({ event, art });
+  }
   if (
     !Array.isArray(party.ownershipCharacterIds) ||
     !party.ownershipCharacterIds.length ||
@@ -193,12 +243,20 @@ export async function generateParties(root, archive, rightsNotice) {
   doc +=
     interactionLab.markdown +
     "\n\n" +
-    "## 组织历程与领导权时间轴\n\n以领导任期为主，跨任期的相关事件另列跨度；场景图为游戏原创概念图。\n\n";
+    "## 组织历程与领导权时间轴\n\n保留六个领导与组织阶段，重大事件在所属阶段之后独立展开，不新增领导任期；跨任期的相关事件另列跨度，场景图为游戏原创概念图。\n\n";
   for (const { phase, leadership, art } of timeline) {
     doc += `### ${leadership.years} · ${phase.title}\n\n**${phase.leaderIds.length ? "阶段领导" : "组织状态"}：** ${leadership.leader}\n\n**${phase.leaderIds.length ? "领导阶段" : "尾声范围"}：** ${leadership.missions}\n\n`;
     if (phase.years !== leadership.years)
       doc += `**事件跨度：** ${phase.years}\n\n`;
     doc += `${phase.text}\n\n**任期记录：** ${leadership.note}\n\n场景图：${art.title}（${art.src}）\n\n关联任务：${missionNames(phase.missionIds)}\n\n`;
+    for (const { event, art: eventArt } of timelineEvents.filter(
+      (entry) => entry.event.afterPhaseId === phase.id,
+    )) {
+      doc += `### ${event.years} · ${event.title}（${event.tag}）\n\n**事件性质：** 领导任期内的独立转折，不新增领导任期。\n\n**事件任务：** ${missionNames([event.missionId])}\n\n**${event.subtitle}**\n\n${event.paragraphs.join("\n\n")}\n\n`;
+      for (const impact of event.impacts)
+        doc += `#### ${impact.title}\n\n${impact.text}\n\n`;
+      doc += `场景图：${eventArt.title}（${eventArt.src}）\n\n关联任务：${missionNames(event.missionIds)}\n\n`;
+    }
   }
   doc +=
     "## 党派核心人物的任务归属\n\n仅列党内核心成员与明确党务盟友；独立盟友不因此获得党内职务。\n\n| 人物 | 职位／身份 | 任务范围 | 人物高潮 |\n|---|---|---|---|\n";

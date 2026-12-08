@@ -73,7 +73,7 @@ describe("party introduction and family classification", () => {
     expect(app.find("h1").text()).toContain("黑豹解放党");
     expect(app.findAll(".party-platform article")).toHaveLength(10);
     expect(app.findAll(".party-offices tbody tr")).toHaveLength(12);
-    expect(app.findAll(".party-timeline li")).toHaveLength(6);
+    expect(app.findAll(".party-timeline [data-phase-id]")).toHaveLength(6);
     expect(app.find("#historical-party").text()).toContain("真实黑豹党");
     expect(app.find("#governance").text()).toContain("制度设计草案");
     expect(party.artworks).toHaveLength(4);
@@ -258,6 +258,150 @@ describe("party introduction and family classification", () => {
     expect(
       history.findAll('.party-final-routes a[href*="/routes/"]'),
     ).toHaveLength(5);
+  });
+  it("gives the bombing its own era between Robert's first term and Ed's rule without inventing another leadership period", async () => {
+    const { app } = await open("/parties#leadership");
+    const history = app.find("#leadership");
+    const screens = history.findAll("[data-era-screen]");
+    expect(
+      screens.map((screen) => screen.attributes("data-era-screen")),
+    ).toEqual([
+      "golden",
+      "empty",
+      "blackwood",
+      "dark",
+      "return",
+      "last",
+      "after",
+    ]);
+    expect(screens.every((screen) => screen.isVisible())).toBe(true);
+    expect(history.findAll("[data-phase-id]")).toHaveLength(6);
+    expect(history.findAll("[data-event-id]")).toHaveLength(1);
+    const bombing = history.find('[data-event-id="blackwood"]');
+    expect(bombing.attributes("data-phase-id")).toBeUndefined();
+    expect(bombing.text()).toContain("Blackwood");
+    const missions = bombing
+      .findAll(".linked")
+      .map((link) => link.text().split(" · ")[0]);
+    expect(missions).toContain("M31");
+    expect(missions).toContain("M32");
+    for (const name of ["Robert", "Franklin", "Ed"])
+      expect(bombing.text()).toContain(name);
+    const impacts = bombing.findAll(".party-era-impacts > div");
+    expect(impacts).toHaveLength(3);
+    expect(impacts.map((impact) => impact.find("h4").text())).toEqual([
+      "行政与协调",
+      "群众与经济",
+      "行动与地下网络",
+    ]);
+    const firstRobert = history.find('[data-phase-id="empty"]');
+    expect(
+      firstRobert.find("details.party-history-record summary").text(),
+    ).toContain("M20—M37");
+    expect(firstRobert.find(".party-history-leader").text()).toContain(
+      "Robert Shaw",
+    );
+    expect(
+      history.find('[data-phase-id="dark"] .party-history-leader').text(),
+    ).toContain("Ed Crawford");
+  });
+  it("provides seven named era destinations and previous, next, and motion controls without auto-scrolling", async () => {
+    vi.stubGlobal(
+      "matchMedia",
+      vi.fn(() => ({
+        matches: false,
+        addEventListener: vi.fn(),
+        removeEventListener: vi.fn(),
+      })),
+    );
+    vi.stubGlobal(
+      "requestAnimationFrame",
+      vi.fn(() => 1),
+    );
+    vi.stubGlobal("cancelAnimationFrame", vi.fn());
+    const { app } = await open("/parties#leadership");
+    const history = app.find("#leadership");
+    const destinations = history.findAll(".party-era-nav button");
+    const screens = history.findAll("[data-era-screen]");
+    expect(destinations).toHaveLength(7);
+    for (const [index, destination] of destinations.entries()) {
+      expect(destination.attributes("aria-label")).toMatch(/^跳转到.+/);
+      expect(screens[index]!.attributes("id")).toBe(
+        `era-${screens[index]!.attributes("data-era-screen")}`,
+      );
+    }
+    const previous = history.find('button[aria-label="上一时代"]');
+    const next = history.find('button[aria-label="下一时代"]');
+    const motion = history.find(
+      '.party-era-motion[aria-label="切换时间轴动效"]',
+    );
+    expect(previous.exists()).toBe(true);
+    expect(next.exists()).toBe(true);
+    expect(motion.attributes("aria-pressed")).toBe("true");
+    expect(history.classes()).toContain("is-era-motion");
+    const scroll = vi.mocked(HTMLElement.prototype.scrollIntoView);
+    scroll.mockClear();
+    await next.trigger("click");
+    expect(scroll).toHaveBeenLastCalledWith({
+      block: "start",
+      behavior: "smooth",
+    });
+    expect(scroll.mock.instances.at(-1)).toBe(screens[1]!.element);
+    await destinations[3]!.trigger("click");
+    expect(scroll.mock.instances.at(-1)).toBe(screens[3]!.element);
+    await motion.trigger("click");
+    expect(motion.attributes("aria-pressed")).toBe("false");
+    expect(history.classes()).not.toContain("is-era-motion");
+    await destinations[6]!.trigger("click");
+    expect(scroll).toHaveBeenLastCalledWith({
+      block: "start",
+      behavior: "instant",
+    });
+    expect(scroll.mock.instances.at(-1)).toBe(screens[6]!.element);
+    expect(
+      history
+        .findAll("[data-era-screen]")
+        .every((screen) => screen.isVisible()),
+    ).toBe(true);
+  });
+  it("keeps all era content visible by default for reduced motion and toggles its enhancement independently", async () => {
+    vi.stubGlobal(
+      "matchMedia",
+      vi.fn(() => ({
+        matches: true,
+        addEventListener: vi.fn(),
+        removeEventListener: vi.fn(),
+      })),
+    );
+    vi.stubGlobal(
+      "requestAnimationFrame",
+      vi.fn(() => 1),
+    );
+    vi.stubGlobal("cancelAnimationFrame", vi.fn());
+    const { app } = await open("/parties#leadership");
+    const history = app.find("#leadership");
+    const motion = history.find(".party-era-motion");
+    expect(motion.attributes("aria-pressed")).toBe("false");
+    expect(history.classes()).not.toContain("is-era-motion");
+    expect(history.findAll("[data-era-screen]")).toHaveLength(7);
+    expect(
+      history
+        .findAll("[data-era-screen]")
+        .every((screen) => screen.isVisible()),
+    ).toBe(true);
+    await motion.trigger("click");
+    expect(motion.attributes("aria-pressed")).toBe("true");
+    expect(history.classes()).toContain("is-era-motion");
+    expect(app.find(".party-currents").classes()).not.toContain(
+      "is-motion-active",
+    );
+    await motion.trigger("click");
+    expect(history.classes()).not.toContain("is-era-motion");
+    expect(
+      history
+        .findAll("[data-era-screen]")
+        .every((screen) => screen.isVisible()),
+    ).toBe(true);
   });
   it("shows only party-related ownership records with their established positions", async () => {
     const { app } = await open("/parties");
