@@ -246,9 +246,14 @@ const sections = [
         <p class="place-hero-intro">
           Robert离开，Simone存活。合作社、独立诊所与被保留下来的记忆属于不同的人，不再由一个统一组织替他们决定未来。
         </p>
-        <RouterLink to="/chapters/epilogue" class="place-button"
-          >进入尾声 →</RouterLink
-        >
+        <div class="place-hero-actions">
+          <RouterLink to="/chapters/epilogue" class="place-button"
+            >进入尾声 →</RouterLink
+          >
+          <RouterLink to="/factions" class="place-button"
+            >继续阅读：其他势力 →</RouterLink
+          >
+        </div>
       </div>
       <button
         class="hero-image-open"
@@ -262,13 +267,5 @@ const sections = [
         >{{ closingArt.year }} · 原创生成概念图 / 空间草案</span
       >
     </section>
-    <div class="place-inner party-closing-links">
-      <p class="place-disclaimer">
-        组织与时间轴场景均为原创生成概念图；场景中的匿名人物不对应固定角色，也不是历史现场的照片。新增制度细节为创作草案，V5.0固定人物与任务优先。
-      </p>
-      <RouterLink to="/factions" class="place-button"
-        >继续阅读：其他势力 →</RouterLink
-      >
-    </div>
   </div>
 </template>
