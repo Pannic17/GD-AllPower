@@ -12,7 +12,10 @@ import PartyManifesto from "../components/PartyManifesto.vue";
 import BlackPantherHistory from "../components/BlackPantherHistory.vue";
 import PartyDynamics from "../components/PartyDynamics.vue";
 import PartyCurrents from "../components/PartyCurrents.vue";
+import { useConceptGallery } from "../composables/useConceptGallery";
 const route = useRoute();
+const { open } = useConceptGallery();
+const closingArt = partyArt("after-the-party");
 const sections = [
   ["identity", "组织概览"],
   ["platform", "政治主张"],
@@ -217,17 +220,46 @@ const sections = [
         </div>
       </section>
       <BlackPantherHistory />
-      <section class="party-section party-afterword">
-        <ConceptImage :art="partyArt('after-the-party')" />
+    </div>
+    <section
+      class="place-hero party-afterword"
+      aria-labelledby="party-afterword-title"
+    >
+      <img
+        class="place-hero-image"
+        :src="assetUrl(closingArt.src)"
+        :alt="closingArt.alt"
+        loading="lazy"
+        decoding="async"
+        width="1672"
+        height="941"
+      />
+      <div class="place-hero-shade" aria-hidden="true" />
+      <div class="place-hero-copy">
         <p class="place-kicker">AFTER THE PARTY</p>
-        <h2>党可以结束，<br /><em>共同生活仍要继续。</em></h2>
-        <p>
+        <h2 id="party-afterword-title">
+          党可以结束，<br /><em>共同生活仍要继续。</em>
+        </h2>
+        <p class="place-hero-intro">
           Robert离开，Simone存活。合作社、独立诊所与被保留下来的记忆属于不同的人，不再由一个统一组织替他们决定未来。
         </p>
         <RouterLink to="/chapters/epilogue" class="place-button"
           >进入尾声 →</RouterLink
         >
-      </section>
+      </div>
+      <button
+        class="hero-image-open"
+        type="button"
+        :aria-label="`放大概念图：${closingArt.title}`"
+        @click="open(closingArt)"
+      >
+        查看概念图 ↗
+      </button>
+      <span class="place-hero-credit"
+        >{{ closingArt.year }} · 原创生成概念图 / 空间草案</span
+      >
+    </section>
+    <div class="place-inner party-closing-links">
       <p class="place-disclaimer">
         组织与时间轴场景均为原创生成概念图；场景中的匿名人物不对应固定角色，也不是历史现场的照片。新增制度细节为创作草案，V5.0固定人物与任务优先。
       </p>
