@@ -1,1 +1,0 @@
-import{J as e,Y as t,at as n}from"./index-DbfQLxJ-.js";function r(r,i=``){let a=e(),o=t();return n({get:()=>String(a.query[r]||i),set:e=>{o.replace({path:a.path,hash:a.hash,query:{...a.query,[r]:e||void 0}})}})}export{r as t};
