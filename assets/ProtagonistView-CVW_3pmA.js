@@ -1,0 +1,1 @@
+import{st as e,tt as t,ut as n}from"./index-Mgr90Iyu.js";import{t as r}from"./CharacterView-CEAEwKKz.js";var i=e({__name:`ProtagonistView`,setup(e){return(e,i)=>(n(),t(r,{protagonist:``}))}});export{i as default};
