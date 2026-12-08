@@ -36,6 +36,36 @@ export async function generateCity(root, narrative, rightsNotice) {
     artIds.add(art.id);
     artPaths.add(art.src);
   }
+  const flags = city.symbols?.flags;
+  if (
+    !flags ||
+    flags.length !== 2 ||
+    new Set(flags.map((f) => f.id)).size !== 2
+  )
+    throw new Error("Expected two distinct civic flags");
+  for (const flag of flags) {
+    if (
+      !["new-carthage", "columbia"].includes(flag.id) ||
+      flag.ratio !== "2:3" ||
+      flag.src !== "flags/" + flag.id + ".svg" ||
+      flag.png !== "flags/" + flag.id + ".png" ||
+      !flag.alt ||
+      !flag.meanings.length ||
+      !flag.references.length ||
+      flag.palette.some((c) => !/^#[0-9A-F]{6}$/i.test(c.hex))
+    )
+      throw new Error("Invalid civic flag metadata: " + flag.id);
+    const svg = await readFile(path.join(root, "public", flag.src), "utf8");
+    const png = await readFile(path.join(root, "public", flag.png));
+    if (
+      !svg.includes('viewBox="0 0 900 600"') ||
+      !svg.includes("<title") ||
+      png.subarray(0, 8).toString("hex") !== "89504e470d0a1a0a" ||
+      png.readUInt32BE(16) !== 1800 ||
+      png.readUInt32BE(20) !== 1200
+    )
+      throw new Error("Invalid civic flag artwork: " + flag.id);
+  }
   const ids = new Set(),
     slugs = new Set(),
     places = new Set();
@@ -113,6 +143,49 @@ export async function generateCity(root, narrative, rightsNotice) {
   for (const item of city.foundations)
     md += `### ${item.title}\n\n${item.text}\n\n`;
   md +=
+    "## " +
+    city.symbols.title +
+    "\n\n" +
+    city.symbols.intro +
+    "\n\n" +
+    city.symbols.note +
+    "\n\n";
+  for (const flag of flags) {
+    const url = "https://pannic17.github.io/GD-AllPower/";
+    md +=
+      "### " +
+      flag.name +
+      " / " +
+      flag.english +
+      "\n\n" +
+      "![" +
+      flag.alt +
+      "](" +
+      url +
+      flag.src +
+      ")\n\n" +
+      flag.description +
+      "\n\n比例：" +
+      flag.ratio +
+      "（高:宽）。\n\n" +
+      flag.meanings.map((m) => "- **" + m.title + "**：" + m.text).join("\n") +
+      "\n\n" +
+      flag.usage +
+      "\n\n" +
+      "[下载 SVG](" +
+      url +
+      flag.src +
+      ") · [下载高清 PNG](" +
+      url +
+      flag.png +
+      ")\n\n" +
+      "设计参考：\n\n" +
+      flag.references
+        .map((r) => "- [" + r.label + "](" + r.url + ")：" + r.note)
+        .join("\n") +
+      "\n\n";
+  }
+  md +=
     "## 城市的年代\n\n" +
     city.eras
       .map((e) => `### ${e.years} · ${e.title}\n\n${e.summary}\n`)
@@ -167,5 +240,6 @@ export async function generateCity(root, narrative, rightsNotice) {
     districts: ids.size,
     landmarks: places.size,
     conceptImages: artIds.size,
+    civicFlags: flags.length,
   };
 }

@@ -37,6 +37,28 @@ async function open(path: string) {
 }
 
 describe("archive navigation and content", () => {
+  it("shows both civic flags with accessible artwork, downloads and reference context", async () => {
+    const { app, router } = await open("/city");
+    const jump =
+      app.findAll(".place-hero a").find((a) => a.text() === "市旗与州旗") ??
+      app.findAll("a").find((a) => a.text() === "市旗与州旗")!;
+    await jump.trigger("click");
+    await flushPromises();
+    expect(router.currentRoute.value.hash).toBe("#civic-symbols");
+    const section = app.find("#civic-symbols");
+    expect(section.findAll(".civic-flag")).toHaveLength(2);
+    expect(section.findAll("a[download]")).toHaveLength(4);
+    for (const flag of city.symbols.flags) {
+      const image = section.find('img[alt="' + flag.alt + '"]');
+      expect(image.attributes("src")).toContain(flag.src);
+      expect(section.text()).toContain(flag.name);
+      expect(
+        section.find('a[download="' + flag.id + '.png"]').attributes("href"),
+      ).toContain(flag.png);
+    }
+    expect(section.text()).toContain("2024");
+    expect(app.find("#city-life").exists()).toBe(true);
+  });
   it("keeps illustrated settings separate from city content and redirects the former merged anchor", async () => {
     const { app, router } = await open("/overview?mission=M51");
     expect(router.currentRoute.value.path).toBe("/overview");

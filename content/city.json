@@ -1067,5 +1067,127 @@
     "alt": "夕阳下的新迦太基：砖房街区、大学、市政厅、金融天际线与右侧工业港口。",
     "caption": "1968年城市氛围 · 新迦太基全景概念",
     "year": "1968"
+  },
+  "symbols": {
+    "title": "市旗与州旗",
+    "intro": "从港口的风到州议会前的旗杆，两面旗为同一个世界提供两种公共身份：一面属于新迦太基，一面属于哥伦比亚州。",
+    "note": "本作原创的架空公共旗帜，供1963—1972年故事场景使用。具体采用年代仍待确定；下列现实旗帜是创作参考，不是游戏内的历史来源。",
+    "flags": [
+      {
+        "id": "new-carthage",
+        "kind": "市旗",
+        "name": "新迦太基市旗",
+        "english": "NEW CARTHAGE",
+        "subtitle": "港口与街区，共同的一座城",
+        "ratio": "2:3",
+        "src": "flags/new-carthage.svg",
+        "png": "flags/new-carthage.png",
+        "alt": "新迦太基市旗：暖白底、双港湾蓝横带、四颗砖红六角星，中央为船锚与榆树盾徽。",
+        "description": "暖白旗面由两条港湾蓝横带划分，四颗砖红六角星分列中央盾徽两侧。盾徽中的船锚与榆树，将港口劳动与扎根街区的生活并置。",
+        "meanings": [
+          {
+            "title": "双蓝带",
+            "text": "表现水路、货运与人口流动，也让港湾成为远处即可辨认的城市记号。"
+          },
+          {
+            "title": "船锚与榆树盾徽",
+            "text": "船锚代表港口、工人和往来者；榆树代表街道、家庭与共同生活的延续。砖红盾缘呼应旧厂房和工人住宅。"
+          },
+          {
+            "title": "四颗六角星",
+            "text": "分别寄托港口、工业、社区与公民参与四种城市理想。它们不是对游戏中灾难或胜利的提前纪念。"
+          }
+        ],
+        "palette": [
+          {
+            "name": "暖白",
+            "hex": "#F0E6CE"
+          },
+          {
+            "name": "港湾蓝",
+            "hex": "#417C92"
+          },
+          {
+            "name": "砖红",
+            "hex": "#91484D"
+          }
+        ],
+        "usage": "用于市政厅、港口公共建筑、学校活动与城市庆典。不同居民可以对同一面旗拥有不同理解：它既是故乡的标记，也承载城市是否公平对待所有人的追问。",
+        "references": [
+          {
+            "label": "芝加哥市｜市旗设计规范",
+            "url": "https://codelibrary.amlegal.com/codes/chicago/latest/chicago_il/0-0-0-2595567",
+            "note": "参考横向蓝带与红色六角星的清晰节奏，重新安排星形与中央徽记。"
+          },
+          {
+            "label": "马德里市｜市旗与市徽",
+            "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/Cultura-ocio-y-deporte/Publicaciones/Bandera-y-escudo-de-Madrid/?vgnextchannel=f9e2f073808fe410VgnVCM2000000c205a0aRCRD&vgnextfmt=default&vgnextoid=a22d77fb84b53510VgnVCM1000001d4a900aRCRD",
+            "note": "参考绛红色、居中的市徽，以及以具体形象承载城市记忆的方式。"
+          }
+        ]
+      },
+      {
+        "id": "columbia",
+        "kind": "州旗",
+        "name": "哥伦比亚州州旗",
+        "english": "STATE OF COLUMBIA",
+        "subtitle": "同一方向，各自的道路",
+        "ratio": "2:3",
+        "src": "flags/columbia.svg",
+        "png": "flags/columbia.png",
+        "alt": "哥伦比亚州州旗：金色旗面与暖白横带、尖角深蓝旗杆侧色块，内置砖红C形圆环与暖白八角星。",
+        "description": "金色底面向旗尾展开，暖白横带贯穿其中。旗杆侧的深蓝色块形成向前的尖角，砖红开口圆环与暖白八角星构成独立的环星徽记。",
+        "meanings": [
+          {
+            "title": "深蓝尖角色块与金色旗面",
+            "text": "深蓝表达公共秩序与共同承担的责任；金色留出开阔的视觉空间，寄托居民对生活改善的期待。"
+          },
+          {
+            "title": "C形开口圆环",
+            "text": "C取自Columbia。开口与横带朝向旗尾，表达地区之间的往来；圆环保持为简单几何形，适合旗帜、路牌与公共印刷品。"
+          },
+          {
+            "title": "八角星与暖白横带",
+            "text": "星形表现方位和共同方向，横带象征跨地区的连接。星芒数量不对应县数或加入联邦的顺序。"
+          }
+        ],
+        "palette": [
+          {
+            "name": "深蓝",
+            "hex": "#253C52"
+          },
+          {
+            "name": "金色",
+            "hex": "#DCB85C"
+          },
+          {
+            "name": "砖红",
+            "hex": "#A24E47"
+          },
+          {
+            "name": "暖白",
+            "hex": "#F3E8D0"
+          }
+        ],
+        "usage": "用于州议会、州立大学、州政府及州级公共仪式。州旗代表整个哥伦比亚州，既可出现在权力机构前，也可被要求兑现公共承诺的居民举起。",
+        "references": [
+          {
+            "label": "新墨西哥州｜州旗",
+            "url": "https://www.sos.nm.gov/about-new-mexico/state-flag/",
+            "note": "参考金色大底与单一红色几何符号的辨识度；环星徽记为原创，不采用齐亚太阳符号。"
+          },
+          {
+            "label": "科罗拉多州｜州议会大厦指南",
+            "url": "https://content.leg.colorado.gov/sites/default/files/images/visitor_brochure_for_web_accessible.pdf",
+            "note": "参考横带与红色C形标记的组合，将Columbia的首字母融入开口圆环。"
+          },
+          {
+            "label": "明尼苏达州｜新州旗说明",
+            "url": "https://sos.mn.gov/about-the-office/news-room/sec-simon-s-statement-on-state-flag/",
+            "note": "参考现行州旗的深蓝旗杆侧色块、几何分区与八角星。该现实旗帜2024年启用，仅作为本作的现代创作参考。"
+          }
+        ]
+      }
+    ]
   }
 }

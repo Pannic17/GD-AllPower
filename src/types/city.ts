@@ -56,7 +56,24 @@ export interface Landmark {
   summary: string;
   missionIds: string[];
 }
+export interface CivicFlag {
+  id: string;
+  kind: string;
+  name: string;
+  english: string;
+  subtitle: string;
+  ratio: string;
+  src: string;
+  png: string;
+  alt: string;
+  description: string;
+  meanings: { title: string; text: string }[];
+  palette: { name: string; hex: string }[];
+  usage: string;
+  references: { label: string; url: string; note: string }[];
+}
 export interface CityData {
+  symbols: { title: string; intro: string; note: string; flags: CivicFlag[] };
   art: ConceptArt;
   name: string;
   english: string;

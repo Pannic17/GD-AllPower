@@ -3,6 +3,7 @@ import { RouterLink } from "vue-router";
 import { city } from "../data/city";
 import { assetUrl } from "../data/archive";
 import CityNav from "../components/CityNav.vue";
+import CitySymbols from "../components/CitySymbols.vue";
 import PlaceHero from "../components/PlaceHero.vue";
 import ConceptImage from "../components/ConceptImage.vue";
 </script>
@@ -18,6 +19,10 @@ import ConceptImage from "../components/ConceptImage.vue";
         >走进八个地区 ↗</RouterLink
       ><RouterLink to="/map" class="place-button subtle"
         >展开城市地图</RouterLink
+      ><RouterLink
+        :to="{ path: '/city', hash: '#civic-symbols' }"
+        class="place-button subtle"
+        >市旗与州旗</RouterLink
       ></PlaceHero
     >
     <div class="place-inner">
@@ -45,6 +50,7 @@ import ConceptImage from "../components/ConceptImage.vue";
           </div>
         </div>
       </section>
+      <CitySymbols />
       <section class="place-story-spread">
         <ConceptImage :art="city.districts[1].art" postcard />
         <div>

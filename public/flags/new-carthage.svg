@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600" role="img" aria-labelledby="title desc">
+<title id="title">New Carthage city flag</title><desc id="desc">Original fictional flag: ivory field, two harbor-blue horizontal bands, four brick-red six-pointed stars and an anchor-and-elm shield.</desc>
+<rect width="900" height="600" fill="#F0E6CE"/><g fill="#417C92"><rect y="100" width="900" height="80"/><rect y="420" width="900" height="80"/></g>
+<g fill="#91484D"><polygon points="135.00,261.00 143.50,285.28 168.77,280.50 152.00,300.00 168.77,319.50 143.50,314.72 135.00,339.00 126.50,314.72 101.23,319.50 118.00,300.00 101.23,280.50 126.50,285.28"/><polygon points="245.00,261.00 253.50,285.28 278.77,280.50 262.00,300.00 278.77,319.50 253.50,314.72 245.00,339.00 236.50,314.72 211.23,319.50 228.00,300.00 211.23,280.50 236.50,285.28"/><polygon points="655.00,261.00 663.50,285.28 688.77,280.50 672.00,300.00 688.77,319.50 663.50,314.72 655.00,339.00 646.50,314.72 621.23,319.50 638.00,300.00 621.23,280.50 646.50,285.28"/><polygon points="765.00,261.00 773.50,285.28 798.77,280.50 782.00,300.00 798.77,319.50 773.50,314.72 765.00,339.00 756.50,314.72 731.23,319.50 748.00,300.00 731.23,280.50 756.50,285.28"/></g>
+<path d="M351 193H549V321Q549 379 450 411Q351 379 351 321Z" fill="#91484D"/>
+<path d="M363 205H537V320Q537 370 450 398Q363 370 363 320Z" fill="#417C92"/>
+<g stroke="#F0E6CE" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="408" cy="250" r="12"/><path d="M408 263V351M384 279H432M376 320Q376 348 408 357Q440 348 440 320M376 320L368 331M376 320L388 327M440 320L428 327M440 320L448 331"/></g>
+<path d="M482 358V286M468 358H498" stroke="#F0E6CE" stroke-width="12" stroke-linecap="round"/>
+<path d="M479 230C464 220 448 234 454 248C438 250 439 269 452 276C448 292 464 304 478 296C488 307 507 298 505 284C523 281 526 263 513 253C519 236 497 220 486 233Z" fill="#F0E6CE"/>
+<g fill="#91484D"><circle cx="468" cy="256" r="4"/><circle cx="494" cy="246" r="4"/><circle cx="491" cy="279" r="4"/></g>
+</svg>

@@ -115,3 +115,7 @@ generate-factions.mjs验证人物、任务、终章路线、势力互链与十�
 2026-12-08基础设定头图布局修正：App.vue的place-editorial路由范围包含/overview，与/city及/parties共用全宽main和PlaceHero样式；正文内边距由place-inner负责，不在头图外层重复添加。
 
 2026-12-08警务扩展：人物58、关系45，其他势力11类及22张场景图。FBI与警察阅读组包含fbi、ncpd、county-police、state-police独立条目；人物目录同样分别分组，C36从state移至ncpd。四位新人物及Brennan拥有完整个人页，关系仍位于页末。新增剧情写入原有20个任务，任务数量及主角固定事实不变；人物与势力统计动态读取数据。警务图片记录见assets/Police_Art_Prompts.md。
+
+## 公共旗帜
+
+content/city.json的symbols保存两面旗的图、寓意、配色和现实参考；CitySymbols.vue在/city#civic-symbols展示，提供标准图及SVG/PNG下载。public/flags保存900×600 SVG与1800×1200 PNG；generate-city.mjs验证两面旗的路径与尺寸并同步城市图志。原始创作与引用见docs/assets/Civic_Flag_Design.md。
