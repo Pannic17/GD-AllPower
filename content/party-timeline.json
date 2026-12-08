@@ -1,0 +1,38 @@
+[
+  {
+    "phaseId": "golden",
+    "leadershipMissions": "M11—M19",
+    "artId": "chapter-act-2-organizing-room",
+    "tag": "共同创党"
+  },
+  {
+    "phaseId": "empty",
+    "leadershipMissions": "M20—M37",
+    "artId": "chapter-act-3-empty-chair",
+    "tag": "第一次接管"
+  },
+  {
+    "phaseId": "dark",
+    "leadershipMissions": "M38—M45",
+    "artId": "chapter-act-4-blood-money",
+    "tag": "实际领导"
+  },
+  {
+    "phaseId": "return",
+    "leadershipMissions": "M45—M55",
+    "artId": "chapter-act-6-commonwealth-courtyard",
+    "tag": "重建共同体"
+  },
+  {
+    "phaseId": "last",
+    "leadershipMissions": "M57—M60",
+    "artId": "chapter-act-7-last-gathering",
+    "tag": "第二次接管"
+  },
+  {
+    "phaseId": "after",
+    "leadershipMissions": "E01—E08",
+    "artId": "chapter-epilogue-open-door",
+    "tag": "组织之后"
+  }
+]

@@ -4,6 +4,8 @@ import { createMemoryHistory } from "vue-router";
 import App from "../src/App.vue";
 import { createArchiveRouter } from "../src/router";
 import { party } from "../src/data/parties";
+import { partyTimeline } from "../src/data/party-timeline";
+import { archive, characterById } from "../src/data/archive";
 import { peopleData } from "../src/data/people";
 import { useConceptGallery } from "../src/composables/useConceptGallery";
 let wrapper: VueWrapper | undefined;
@@ -185,6 +187,102 @@ describe("party introduction and family classification", () => {
         null,
       ),
     ).toEqual({ el: "#platform", top: 24 });
+  });
+  it("combines the six organization phases and leadership periods into one illustrated timeline", async () => {
+    const { app } = await open("/parties");
+    const history = app.find("#leadership");
+    expect(history.find("#phases").exists()).toBe(true);
+    const navigation = app
+      .findAll(".party-navigation a")
+      .filter((link) => /领导|历程/.test(link.text()));
+    expect(navigation).toHaveLength(1);
+    expect(navigation[0]!.text()).toBe("历程与领导权");
+    const stages = history.findAll(".party-timeline > li[data-phase-id]");
+    expect(stages).toHaveLength(6);
+    expect(
+      new Set(
+        stages.map((stage) =>
+          stage.find(".party-history-art img").attributes("src"),
+        ),
+      ).size,
+    ).toBe(6);
+    for (const { phase, leadership, art } of partyTimeline) {
+      const stage = history.find(`[data-phase-id="${phase.id}"]`);
+      expect(stage.find(".party-history-date").text()).toContain(
+        leadership.years,
+      );
+      expect(stage.text()).toContain(phase.title);
+      expect(stage.text()).toContain(phase.text);
+      expect(stage.find(".party-history-art img").attributes("src")).toContain(
+        art.src,
+      );
+      const record = stage.find("details.party-history-record");
+      expect(record.find("summary").text()).toContain(leadership.missions);
+      expect(record.text()).toContain(leadership.note);
+      const leader = stage.find(".party-history-leader");
+      expect(leader.text()).toContain(leadership.leader);
+      expect(leader.findAll(".character-portrait img")).toHaveLength(
+        phase.leaderIds.length,
+      );
+      for (const id of phase.leaderIds)
+        expect(leader.text()).toContain(characterById(id)!.role);
+      expect(
+        stage.findAll(".linked").map((button) => button.text().split(" · ")[0]),
+      ).toEqual(phase.missionIds);
+    }
+    expect(history.findAll(".party-history-events")).toHaveLength(2);
+    expect(
+      history.find('[data-phase-id="dark"] .party-history-date').text(),
+    ).toContain("1969—1971");
+    expect(
+      history.find('[data-phase-id="dark"] .party-history-events').text(),
+    ).toContain("1969—1970");
+    expect(
+      history.find('[data-phase-id="return"] .party-history-date').text(),
+    ).toContain("1971—1972");
+    expect(
+      history.find('[data-phase-id="return"] .party-history-events').text(),
+    ).toContain("1970—1972");
+    const last = history.find('[data-phase-id="last"]');
+    expect(last.find("details.party-history-record summary").text()).toContain(
+      "M57—M60",
+    );
+    expect(
+      last
+        .findAll(".linked")
+        .some((button) => button.text().startsWith("M55 ·")),
+    ).toBe(true);
+    const after = history.find('[data-phase-id="after"] .party-history-leader');
+    expect(after.text()).toContain("统一组织覆灭");
+    expect(after.find(".character-portrait").exists()).toBe(false);
+    expect(
+      history.findAll('.party-final-routes a[href*="/routes/"]'),
+    ).toHaveLength(5);
+  });
+  it("keeps all ownership records accessible behind the compact timeline disclosure", async () => {
+    const { app } = await open("/parties");
+    const ownership = app.find("details.party-history-ownership");
+    expect(ownership.attributes("open")).toBeUndefined();
+    expect(ownership.findAll("tbody tr")).toHaveLength(
+      archive.ownership.length,
+    );
+    await ownership.find("summary").trigger("click");
+    expect(ownership.attributes()).toHaveProperty("open");
+    for (const row of archive.ownership)
+      expect(ownership.text()).toContain(row[0]);
+  });
+  it("opens timeline scenes in the shared concept gallery", async () => {
+    const { app, router } = await open("/parties");
+    await app.find(".party-history-art button").trigger("click");
+    await flushPromises();
+    const gallery = app.find("dialog.concept-lightbox");
+    expect(gallery.attributes()).toHaveProperty("open");
+    expect(gallery.find("img").attributes("src")).toContain(
+      partyTimeline[0]!.art.src,
+    );
+    await router.push("/characters?faction=family");
+    await flushPromises();
+    expect(gallery.attributes("open")).toBeUndefined();
   });
   it("opens party illustrations in the shared keyboard gallery and closes it when navigating", async () => {
     const { app, router } = await open("/parties");

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { RouterLink, useRoute } from "vue-router";
 import { party, partyArt } from "../data/parties";
-import { assetUrl, archive, characterById } from "../data/archive";
+import { assetUrl, characterById } from "../data/archive";
 import { characterPath } from "../data/people";
 import LeadershipSection from "../components/LeadershipSection.vue";
 import PlaceHero from "../components/PlaceHero.vue";
@@ -18,8 +18,7 @@ const sections = [
   ["governance", "成员与制度"],
   ["programs", "生存计划"],
   ["currents", "内部路线"],
-  ["phases", "组织历程"],
-  ["leadership", "领导权更迭"],
+  ["leadership", "历程与领导权"],
   ["companions", "联盟与党派"],
   ["historical-party", "历史与虚构"],
 ];
@@ -164,43 +163,6 @@ const sections = [
         </div>
       </section>
       <PartyCurrents />
-      <section id="phases" class="party-section">
-        <header class="party-section-heading">
-          <p class="place-kicker">1966—1972 / THE PARTY IN TIME</p>
-          <h2>统一不是始终存在的状态。</h2>
-        </header>
-        <ol class="party-timeline">
-          <li v-for="phase in party.phases" :key="phase.id">
-            <span>{{ phase.years }}</span>
-            <div>
-              <h3>{{ phase.title }}</h3>
-              <p>{{ phase.text }}</p>
-              <div v-if="phase.leaderIds.length" class="party-leader">
-                阶段领导：<RouterLink
-                  v-for="id in phase.leaderIds"
-                  :key="id"
-                  :to="characterPath(id)"
-                  >{{ characterById(id)?.name }}</RouterLink
-                >
-              </div>
-              <EntityLinks :ids="phase.missionIds" kind="mission" />
-            </div>
-          </li>
-        </ol>
-        <div class="party-final-routes">
-          <p class="place-kicker">M59 → 五条互斥路线之一 → M60</p>
-          <h3>革命高点不同，统一组织的覆灭固定。</h3>
-          <RouterLink
-            v-for="ending in archive.routes"
-            :key="ending.id"
-            :to="`/routes/${ending.id.toLowerCase()}`"
-            ><span>{{ ending.id }} / {{ ending.title }}</span
-            ><small>{{ ending.peak }}</small></RouterLink
-          ><RouterLink to="/chapters/act-7" class="place-text-link"
-            >打开第七幕分支图 →</RouterLink
-          >
-        </div>
-      </section>
       <LeadershipSection />
       <section id="companions" class="party-section">
         <div class="party-image-spread">
@@ -299,7 +261,7 @@ const sections = [
         >
       </section>
       <p class="place-disclaimer">
-        四幅组织场景均为原创生成概念图；画中匿名人物不对应固定角色，也不是历史现场的照片。新增制度细节为创作草案，V5.0固定人物与任务优先。
+        组织与时间轴场景均为原创生成概念图；场景中的匿名人物不对应固定角色，也不是历史现场的照片。新增制度细节为创作草案，V5.0固定人物与任务优先。
       </p>
       <RouterLink to="/factions" class="place-button"
         >继续阅读：其他势力 →</RouterLink

@@ -98,13 +98,13 @@ describe("archive navigation and content", () => {
     expect(router.currentRoute.value.path).toBe("/parties");
     expect(router.currentRoute.value.hash).toBe("#leadership");
     expect(router.currentRoute.value.query.line).toBe("C02");
-    expect(app.findAll("#leadership .flow>div")).toHaveLength(
+    expect(app.findAll("#leadership .party-timeline > li")).toHaveLength(
       archive.leadership.length,
     );
     expect(app.findAll("#leadership tbody tr")).toHaveLength(
       archive.ownership.length,
     );
-    expect(app.find(".party-navigation").text()).toContain("领导权更迭");
+    expect(app.find(".party-navigation").text()).toContain("历程与领导权");
     expect(app.find("#phases").exists()).toBe(true);
   });
   it("opens concept art, changes slides with the keyboard and closes accessibly", async () => {

@@ -1,0 +1,473 @@
+.party-history {
+  position: relative;
+}
+.party-history-anchor {
+  position: absolute;
+  top: 0;
+  scroll-margin-top: 24px;
+}
+.party-history .party-history-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  max-width: none;
+  margin-bottom: 27px;
+  padding-top: 28px;
+  border-top: 2px solid var(--accent-fill);
+}
+.party-history-heading h2 {
+  margin: 10px 0 16px;
+}
+.party-history-heading > div > p:last-child {
+  margin-bottom: 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+.party-history-period {
+  flex-shrink: 0;
+  text-align: right;
+  color: var(--accent);
+  font: 700 24px/1.5 var(--serif);
+}
+.party-history-period small {
+  color: var(--muted);
+  font: 10px var(--sans);
+  letter-spacing: 0.14em;
+}
+.party-history .party-history-timeline {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.party-history .party-history-timeline > li {
+  position: relative;
+  display: grid;
+  grid-template-columns: 152px minmax(0, 1fr);
+  gap: 27px;
+  padding: 0 0 20px;
+  border: 0;
+}
+.party-history-timeline > li::before {
+  content: "";
+  position: absolute;
+  top: 16px;
+  bottom: -16px;
+  left: 0;
+  width: 1px;
+  background: var(--border);
+}
+.party-history-timeline > li:last-child::before {
+  bottom: 20px;
+  background: linear-gradient(var(--border), transparent);
+}
+.party-history-timeline > li::after {
+  content: "";
+  position: absolute;
+  top: 14px;
+  left: -4px;
+  width: 9px;
+  height: 9px;
+  border: 2px solid var(--accent);
+  background: var(--page);
+}
+.party-history-time {
+  padding: 10px 0 0 21px;
+}
+.party-history-step {
+  display: block;
+  color: var(--muted);
+  font-size: 9px;
+  letter-spacing: 0.07em;
+}
+.party-history-date {
+  display: block;
+  margin-top: 10px;
+  color: var(--accent);
+  font: 700 18px/1.5 var(--serif);
+}
+.party-history-events {
+  display: block;
+  margin-top: 14px;
+  font-size: 10px;
+  line-height: 1.8;
+  color: var(--muted);
+}
+.party-history-card {
+  display: grid;
+  grid-template-columns: clamp(160px, 15vw, 240px) minmax(0, 1fr);
+  grid-template-rows: auto 1fr;
+  gap: 10px 25px;
+  padding: 21px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+.party-history-art {
+  grid-row: 1 / 3;
+  margin: 0;
+  min-width: 0;
+}
+.party-history-art button {
+  position: relative;
+  display: block;
+  width: 100%;
+  border: 0;
+  padding: 0;
+  background: var(--surface-deep);
+  overflow: hidden;
+}
+.party-history-art img {
+  display: block;
+  width: 100%;
+  height: 176px;
+  object-fit: cover;
+  transition: transform 400ms ease;
+}
+.party-history-art button:is(:hover, :focus-visible) img {
+  transform: scale(1.04);
+}
+.party-history-art button > span {
+  position: absolute;
+  right: 7px;
+  bottom: 7px;
+  width: 25px;
+  height: 25px;
+  display: grid;
+  place-items: center;
+  background: #2c2c2cbb;
+  border: 1px solid #ddd8d24d;
+  color: #ddd8d2;
+  font-size: 15px;
+}
+.party-history-art figcaption {
+  margin-top: 8px;
+  font-size: 9px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+.party-history-leader {
+  display: flex;
+  gap: 11px;
+  align-items: center;
+  margin: 0;
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 14px;
+}
+.party-history-leader .character-portrait {
+  width: 35px;
+  height: 44px;
+  flex-shrink: 0;
+  margin: 0;
+  overflow: hidden;
+}
+.party-history-leader .character-portrait img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 20%;
+}
+.party-history-leader small {
+  display: block;
+  margin-top: 4px;
+  font-size: 10px;
+  line-height: 1.6;
+  color: var(--muted);
+  font-weight: 400;
+}
+.party-history-profile-arrow {
+  margin-left: auto;
+  font-size: 14px;
+}
+.party-history-leader:hover {
+  color: var(--text);
+}
+.party-history .party-history-card-heading h3 {
+  font-size: clamp(18px, 1.7vw, 25px);
+  margin: 12px 0 0;
+  line-height: 1.5;
+}
+.party-history-ended {
+  display: block;
+  min-height: 44px;
+}
+.party-history .party-history-story > p {
+  margin: 0 0 12px;
+  font-size: 12px;
+  color: var(--muted);
+}
+.party-history-record {
+  margin-bottom: 11px;
+  font-size: 10px;
+}
+.party-history-record summary {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  cursor: pointer;
+  list-style: none;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border);
+  padding-top: 10px;
+}
+.party-history-record summary::-webkit-details-marker,
+.party-history-ownership > summary::-webkit-details-marker {
+  display: none;
+}
+.party-history-record[open] summary > span:last-child,
+.party-history-ownership[open] .party-history-expand {
+  transform: rotate(45deg);
+}
+.party-history .party-history-record > p {
+  margin: 10px 0 0;
+  font-size: 12px;
+  color: var(--muted);
+}
+.party-history .party-history-missions .linked {
+  font-size: 10px;
+  padding: 4px 7px;
+  margin: 3px 5px 0 0;
+}
+.party-history-boundary {
+  max-width: 1020px;
+  margin: 0 0 24px 179px;
+  font-size: 10px;
+  color: var(--muted);
+}
+.party-history-extras {
+  margin-left: 179px;
+}
+.party-history .party-history-routes {
+  margin: 0 0 15px;
+  padding: 23px;
+}
+.party-history-routes .place-kicker {
+  margin: 0 0 8px;
+}
+.party-history .party-history-routes h3 {
+  margin: 0 0 16px;
+  font-size: 20px;
+}
+.party-history-route-list {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0 16px;
+}
+.party-history-route-list a {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 7px;
+  border-top: 1px solid var(--border);
+  padding: 15px 0;
+  text-decoration: none;
+}
+.party-history-route-list a > span:first-child {
+  color: var(--accent);
+  font: 16px var(--serif);
+}
+.party-history-route-list strong {
+  grid-row: 2;
+  font-size: 12px;
+  font-weight: 700;
+}
+.party-history-route-list small {
+  grid-row: 3;
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.8;
+}
+.party-history-route-list a > span:last-child {
+  grid-row: 1;
+  grid-column: 2;
+  color: var(--accent);
+  font-size: 13px;
+}
+.party-history-routes > .place-text-link {
+  margin: 7px 0 0;
+  font-size: 11px;
+}
+.party-history-ownership {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  padding: 20px 23px;
+}
+.party-history-ownership > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  cursor: pointer;
+  list-style: none;
+}
+.party-history-ownership > summary small {
+  display: block;
+  color: var(--accent);
+  font-size: 9px;
+  letter-spacing: 0.1em;
+}
+.party-history-ownership > summary strong {
+  display: inline-block;
+  font-size: 16px;
+  margin: 8px 17px 0 0;
+}
+.party-history-ownership > summary > span > span {
+  color: var(--muted);
+  font-size: 10px;
+}
+.party-history-expand {
+  color: var(--accent);
+  font-size: 20px;
+}
+.party-history-ownership[open] > summary {
+  margin-bottom: 20px;
+}
+.party-history-ownership table {
+  min-width: 620px;
+}
+@media (max-width: 1100px) {
+  .party-history .party-history-timeline > li {
+    grid-template-columns: 133px minmax(0, 1fr);
+    gap: 20px;
+  }
+  .party-history-card {
+    grid-template-columns: 145px minmax(0, 1fr);
+    padding: 17px;
+    gap: 11px 18px;
+  }
+  .party-history-art img {
+    height: 160px;
+  }
+  .party-history-date {
+    font-size: 16px;
+  }
+  .party-history-boundary,
+  .party-history-extras {
+    margin-left: 153px;
+  }
+  .party-history-route-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 760px) {
+  .party-history .party-history-heading {
+    gap: 15px;
+    align-items: start;
+  }
+  .party-history-heading h2 {
+    font-size: 26px;
+  }
+  .party-history-heading > div > p:last-child {
+    font-size: 12px;
+  }
+  .party-history-period {
+    display: none;
+  }
+  .party-history .party-history-timeline > li {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 0 0 23px 21px;
+  }
+  .party-history-timeline > li::after {
+    top: 13px;
+  }
+  .party-history-time {
+    display: flex;
+    align-items: baseline;
+    gap: 8px 15px;
+    flex-wrap: wrap;
+    padding: 7px 0 0;
+  }
+  .party-history-step {
+    font-size: 9px;
+  }
+  .party-history-date {
+    margin: 0;
+    font-size: 17px;
+  }
+  .party-history-events {
+    margin: 0;
+    font-size: 9px;
+  }
+  .party-history-events br {
+    display: none;
+  }
+  .party-history-card {
+    grid-template-columns: 95px minmax(0, 1fr);
+    padding: 13px;
+    gap: 15px 13px;
+  }
+  .party-history-art {
+    grid-row: 1;
+  }
+  .party-history-art img {
+    height: 132px;
+  }
+  .party-history-art figcaption {
+    font-size: 8px;
+  }
+  .party-history-leader {
+    gap: 7px;
+    font-size: 11px;
+    align-items: start;
+  }
+  .party-history-leader .character-portrait {
+    width: 25px;
+    height: 33px;
+  }
+  .party-history-leader small {
+    font-size: 8px;
+    line-height: 1.6;
+  }
+  .party-history-profile-arrow {
+    display: none;
+  }
+  .party-history .party-history-card-heading h3 {
+    font-size: 17px;
+    margin-top: 12px;
+  }
+  .party-history-story {
+    grid-column: 1 / -1;
+  }
+  .party-history .party-history-story > p {
+    font-size: 12px;
+    margin-bottom: 12px;
+  }
+  .party-history .party-history-missions .linked {
+    font-size: 9px;
+  }
+  .party-history-boundary,
+  .party-history-extras {
+    margin-left: 21px;
+  }
+  .party-history .party-history-routes,
+  .party-history-ownership {
+    padding: 17px;
+  }
+  .party-history-route-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 12px;
+  }
+  .party-history-route-list a:last-child {
+    grid-column: 1 / -1;
+  }
+  .party-history-ownership > summary strong {
+    display: block;
+    font-size: 14px;
+    margin: 7px 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .party-history-art img {
+    transition: none;
+  }
+}
+@media print {
+  .party-history .party-history-timeline > li {
+    break-inside: avoid;
+  }
+  .party-history-art button > span {
+    display: none;
+  }
+}

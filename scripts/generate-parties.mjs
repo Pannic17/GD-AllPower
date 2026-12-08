@@ -66,6 +66,45 @@ export async function generateParties(root, archive, rightsNotice) {
           current.characterId + ".theses." + index + "." + key,
         );
   }
+  const timelineSource = JSON.parse(
+    await readFile(path.join(root, "content/party-timeline.json"), "utf8"),
+  );
+  const chapterSource = JSON.parse(
+    await readFile(path.join(root, "content/chapter-art.json"), "utf8"),
+  );
+  const timelineArt = chapterSource.chapters.flatMap(
+    (chapter) => chapter.artworks,
+  );
+  if (
+    timelineSource.length !== party.phases.length ||
+    timelineSource.length !== archive.leadership.length ||
+    new Set(timelineSource.map((entry) => entry.phaseId)).size !==
+      party.phases.length ||
+    new Set(timelineSource.map((entry) => entry.leadershipMissions)).size !==
+      archive.leadership.length ||
+    new Set(timelineSource.map((entry) => entry.artId)).size !==
+      timelineSource.length
+  )
+    throw new Error("Incomplete or duplicate party timeline mapping");
+  const timeline = timelineSource.map((entry) => {
+    const phase = party.phases.find((item) => item.id === entry.phaseId);
+    const leadership = archive.leadership.find(
+      (item) => item.missions === entry.leadershipMissions,
+    );
+    const art = timelineArt.find((item) => item.id === entry.artId);
+    requireText(entry.tag, "timeline." + entry.phaseId + ".tag");
+    if (!phase || !leadership || !art)
+      throw new Error("Invalid party timeline entry: " + entry.phaseId);
+    if (
+      phase.leaderIds.some(
+        (id) =>
+          archive.characters.find((person) => person.id === id)?.name !==
+          leadership.leader,
+      )
+    )
+      throw new Error("Party timeline leader mismatch: " + entry.phaseId);
+    return { phase, leadership, art };
+  });
   const keys = new Set();
   for (const art of party.artworks) {
     if (keys.has(art.id) || !/^organizations\/[a-z-]+\.webp$/.test(art.src))
@@ -133,9 +172,14 @@ export async function generateParties(root, archive, rightsNotice) {
       doc += `#### ${thesis.title}\n\n${thesis.text}\n\n`;
     doc += `**路线张力：** ${presentation.tension}\n\n关联任务：${missionNames(c.missionIds)}\n\n`;
   }
-  doc += "## 组织历程\n\n";
-  for (const p of party.phases)
-    doc += `### ${p.title}（${p.years}）\n\n${p.text}\n\n${p.missionIds ? `关联任务：${missionNames(p.missionIds)}\n\n` : ""}`;
+  doc +=
+    "## 组织历程与领导权时间轴\n\n以领导任期为主，跨任期的相关事件另列跨度；场景图为游戏原创概念图。\n\n";
+  for (const { phase, leadership, art } of timeline) {
+    doc += `### ${leadership.years} · ${phase.title}\n\n**${phase.leaderIds.length ? "阶段领导" : "组织状态"}：** ${leadership.leader}\n\n**${phase.leaderIds.length ? "领导阶段" : "尾声范围"}：** ${leadership.missions}\n\n`;
+    if (phase.years !== leadership.years)
+      doc += `**事件跨度：** ${phase.years}\n\n`;
+    doc += `${phase.text}\n\n**任期记录：** ${leadership.note}\n\n场景图：${art.title}（${art.src}）\n\n关联任务：${missionNames(phase.missionIds)}\n\n`;
+  }
   doc += "## 联盟与其他党派\n\n";
   for (const c of party.companions)
     doc += `### ${c.name} / ${c.english}\n\n**性质：** ${c.kind}\n\n${c.text}\n\n${c.extra}\n\n**设定状态：** ${c.status}\n\n${c.missionIds.length ? `关联任务：${missionNames(c.missionIds)}\n\n` : ""}`;
