@@ -1,6 +1,7 @@
 import type { ConceptArt } from "./city";
 export interface FactionEntry {
   parentId?: string;
+  // Archived subordinate records support references, search and legacy links.
   institutions?: FactionEntry[];
   id: string;
   name: string;
@@ -18,7 +19,12 @@ export interface FactionEntry {
   tagline: string;
   summary: string;
   overview: string[];
-  structure: { title: string; text: string; characterIds: string[] }[];
+  structure: {
+    title: string;
+    text: string;
+    characterIds: string[];
+    anchorIds?: string[];
+  }[];
   goals: string[];
   resources: string[];
   limits: string[];

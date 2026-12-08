@@ -82,8 +82,6 @@ function reset() {
           <span
             ><i class="faction-color-dot" aria-hidden="true"></i
             >{{ categoryName(entry.category) }}</span
-          ><small v-if="entry.institutions?.length"
-            >含 {{ entry.institutions.length }} 个附属机构</small
           >
         </div>
         <span class="faction-directory-read"

@@ -4,7 +4,6 @@ import type { FactionEntry } from "../types/factions";
 import {
   factionAtlas,
   factionArt,
-  factionAnchor,
   factionPath,
   factionById,
 } from "../data/factions";
@@ -16,7 +15,6 @@ import CharacterPortrait from "./CharacterPortrait.vue";
 import EntityLinks from "./EntityLinks.vue";
 defineProps<{
   entry: FactionEntry;
-  nested?: boolean;
   policeHeading?: boolean;
   pageHeading?: boolean;
 }>();
@@ -27,9 +25,9 @@ const categoryName = (id: string) =>
 <template>
   <article
     :id="`faction-${entry.id}`"
-    :class="nested ? 'faction-subinstitution' : 'faction-dossier'"
+    class="faction-dossier"
     :data-institution="entry.id"
-    :style="nested ? undefined : { '--institution-color': entry.color.hex }"
+    :style="{ '--institution-color': entry.color.hex }"
   >
     <header v-if="policeHeading" class="faction-group-heading">
       <p class="eyebrow">FEDERAL INVESTIGATION & CITY POLICING</p>
@@ -62,23 +60,6 @@ const categoryName = (id: string) =>
         >阅读历史背景与游戏映射 ↓</RouterLink
       >
     </header>
-    <p v-if="nested" class="faction-parent-label">州政府体系内的执法机构</p>
-    <nav
-      v-if="entry.institutions?.length"
-      class="faction-institution-nav"
-      aria-label="州政府下的执法机构"
-    >
-      <RouterLink
-        v-for="institution in entry.institutions"
-        :key="institution.id"
-        :to="{
-          path: route.path,
-          query: route.query,
-          hash: factionAnchor(institution.id),
-        }"
-        >{{ institution.name }} ↓</RouterLink
-      >
-    </nav>
     <div class="faction-overview">
       <ConceptImage :art="factionArt(entry)" />
       <div>
@@ -116,6 +97,13 @@ const categoryName = (id: string) =>
     </div>
     <div class="faction-structure">
       <section v-for="part in entry.structure" :key="part.title">
+        <span
+          v-for="anchor in part.anchorIds || []"
+          :id="anchor"
+          :key="anchor"
+          class="faction-section-anchor"
+          aria-hidden="true"
+        ></span>
         <h4>{{ part.title }}</h4>
         <p>{{ part.text }}</p>
         <div class="faction-inline-people">
@@ -218,18 +206,6 @@ const categoryName = (id: string) =>
       </div>
     </section>
     <FactionHistory :entry="entry" />
-    <section
-      v-if="entry.institutions?.length"
-      class="state-institutions"
-      aria-label="州政府附属警务机构"
-    >
-      <FactionDossier
-        v-for="institution in entry.institutions"
-        :key="institution.id"
-        :entry="institution"
-        nested
-      />
-    </section>
     <div class="faction-boundary">
       <strong>历史与虚构</strong>
       <p>{{ entry.boundary }}</p>

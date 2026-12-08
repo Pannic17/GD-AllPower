@@ -143,8 +143,7 @@ export async function generateFactions(root, archive, rightsNotice) {
     "\n\n## 目录\n\n" +
     data.entries.map((e) => `- ${e.name}`).join("\n") +
     "\n\n";
-  for (const e of entries) {
-    const sectionStart = doc.length;
+  for (const e of data.entries) {
     doc += `${e.parentId ? "### 州政府附属机构 ·" : "##"} ${e.name} / ${e.english}\n\n**${e.tagline}**\n\n代表色：${e.color.name}（${e.color.hex}，网页导览标识）\n\n${e.summary}\n\n${e.overview.join("\n\n")}\n\n### 内部人物与职责\n\n`;
     if (e.politicalNetwork)
       doc +=
@@ -236,16 +235,6 @@ export async function generateFactions(root, archive, rightsNotice) {
         )
         .join("\n") +
       "\n\n";
-    if (e.parentId) {
-      const chunk = doc.slice(sectionStart),
-        lineEnd = chunk.indexOf("\n");
-      doc =
-        doc.slice(0, sectionStart) +
-        chunk.slice(0, lineEnd) +
-        chunk
-          .slice(lineEnd)
-          .replace(/^(#{3,5}) /gm, (_, marks) => marks + "# ");
-    }
   }
   doc = doc.trimEnd() + "\n";
   await writeFile(path.join(root, "docs/Factions_Atlas.md"), doc);

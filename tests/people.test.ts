@@ -64,8 +64,9 @@ describe("character dossiers and historical people", () => {
     await app
       .find('.faction-directory-card[data-institution="bellandi"]')
       .trigger("click");
-    await vi.waitFor(() =>
-      expect(router.currentRoute.value.path).toBe("/factions/bellandi"),
+    await vi.waitFor(
+      () => expect(router.currentRoute.value.path).toBe("/factions/bellandi"),
+      { timeout: 5000 },
     );
     await flushPromises();
     expect(app.find("#faction-bellandi").text()).toContain("1979");

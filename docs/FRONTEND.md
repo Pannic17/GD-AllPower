@@ -124,7 +124,7 @@ content/city.json的symbols保存两面旗的图、寓意、配色和现实参�
 
 Redmond人物与任务扩写来源为story-data.json、content/people.json及content/narrative-expansion.json；HP43与真实来源存于historical-people.json。人物归Bellandi，势力条目的politicalNetwork内嵌两张图并纳入同一画廊。现为59名游戏人物、43名历史人物、11个顶层其他势力、24张势力图；主线及分支数量保持。
 
-州政府条目的institutions保存州警与县警完整内容，FactionDossier递归呈现。allFactionEntries供旧锚点和机构关系查询使用；检索匹配包含内嵌内容的顶层势力。势力图志将附属机构放在州政府章节内，画廊继续收录24张图。
+州政府条目的institutions保存州警与县警的完整历史资料记录，供检索、旧链接及场景图归档使用，不再递归展示。FactionDossier统一只呈现一套势力正文；警务简述合入州政府structure，anchorIds保留两机构的旧faction/history锚点。势力图志同样只生成九组主档案；网页使用20张图，24张原始势力图及其画廊元数据继续保留。
 
 CitySymbols仅渲染旗帜图片与名称，无旗帜链接、下载或设计说明。civic-symbols锚点保留以兼容旧链接；城市图志同样不输出旗帜设计说明和下载链接。
 
@@ -140,7 +140,7 @@ content/chapter-art.json保存9组章节图，类型与读取位于types/chapter
 
 /factions为简洁封面目录，q与kind查询继续搜索完整资料并恢复筛选；/factions/:id使用九个顶层稳定ID读取完整FactionDossier。factionPageEntry解析顶层归属，factionPath统一生成详情及附属机构锚点，topFactionById负责顶层路由校验。侧栏C2的势力快捷入口仅列九项，详情页自动展开，当前项高亮；未知ID进入404。
 
-旧/factions#faction-id与#history-id链接保留查询并跳到所属详情；state-police、county-police直达归入state页面。跨势力联系改为详情直达，州政府内机构仍用同页锚点。FactionDossier的pageHeading只将根标题提升为h1，嵌套机构保持h2，正文、历史映射和24幅专属图完整保留。目录可下载完整Factions_Atlas。
+旧/factions#faction-id与#history-id链接保留查询并跳到所属详情；state-police、county-police直达归入state页面的警务简述。跨势力联系改为详情直达。FactionDossier的pageHeading将根标题提升为h1，每个详情页只呈现一组势力介绍。目录可下载与九组网页正文一致的Factions_Atlas。
 
 ### 彩虹联盟关系图
 
