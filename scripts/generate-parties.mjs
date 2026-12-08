@@ -9,13 +9,16 @@ export async function generateParties(root, archive, rightsNotice) {
     await readFile(path.join(root, "content/parties.json"), "utf8"),
   );
   const missionIds = new Set(archive.missions.map((m) => m.id)),
-    characterIds = new Set(archive.characters.map((c) => c.id));
+    characterIds = new Set(archive.characters.map((c) => c.id)),
+    sourceIds = new Set(party.sources.map((source) => source.id));
   function validate(value, key = "") {
     if (Array.isArray(value)) {
       if (key === "missionIds" && value.some((id) => !missionIds.has(id)))
         throw new Error("Invalid party mission: " + value);
       if (key === "characterIds" && value.some((id) => !characterIds.has(id)))
         throw new Error("Invalid party character: " + value);
+      if (key === "sourceIds" && value.some((id) => !sourceIds.has(id)))
+        throw new Error("Invalid party source reference: " + value);
       for (const v of value) validate(v);
     } else if (value && typeof value === "object")
       for (const [k, v] of Object.entries(value)) {
@@ -277,9 +280,8 @@ export async function generateParties(root, archive, rightsNotice) {
   for (const { character, missions, climax } of partyOwnership)
     doc += `| ${character.name} | ${character.role} | ${missions} | ${climax} |\n`;
   doc += "\n";
-  doc += "## 联盟与其他党派\n\n";
-  for (const c of party.companions)
-    doc += `### ${c.name} / ${c.english}\n\n**性质：** ${c.kind}\n\n${c.text}\n\n${c.extra}\n\n**设定状态：** ${c.status}\n\n${c.missionIds.length ? `关联任务：${missionNames(c.missionIds)}\n\n` : ""}`;
+  doc +=
+    "## 联盟与其他党派阅读入口\n\n完整介绍已移至[彩虹联盟页面的联盟与党派章节](https://pannic17.github.io/GD-AllPower/#/rainbow-coalition#companions)，包括联合人民阵线、民主党与共和党的正文、人物、任务与资料来源。下载版见[彩虹联盟设定文档](https://pannic17.github.io/GD-AllPower/ALL_POWER_Rainbow_Coalition.md)。\n\n";
   doc +=
     `## ${party.history.title}\n\n${party.history.text}\n\n${historyGuide.markdown}\n\n### 真实历史与游戏改编对照\n\n| 比较项 | 真实历史与资料语境 | 游戏改编 |\n|---|---|---|\n` +
     party.history.differences

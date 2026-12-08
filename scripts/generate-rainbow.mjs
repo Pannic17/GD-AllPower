@@ -8,6 +8,9 @@ export async function generateRainbowCoalition(root, archive, rightsNotice) {
   const artworks = JSON.parse(
     await readFile(path.join(root, "content/rainbow-art.json"), "utf8"),
   );
+  const politicalField = JSON.parse(
+    await readFile(path.join(root, "content/parties.json"), "utf8"),
+  );
   const text = (value, context) => {
     if (typeof value !== "string" || !value.trim())
       throw new Error(`Missing coalition text: ${context}`);
@@ -31,6 +34,50 @@ export async function generateRainbowCoalition(root, archive, rightsNotice) {
       throw new Error(`Invalid coalition references: ${context}`);
   };
   const sources = new Set(data.sources.map((source) => source.id));
+  unique(politicalField.companions, "id", "political field organizations");
+  unique(politicalField.sources, "id", "political field sources");
+  for (const organization of politicalField.companions) {
+    for (const key of ["name", "english", "kind", "text", "extra", "status"])
+      text(organization[key], `political field.${organization.id}.${key}`);
+    validateIds(
+      organization.characterIds,
+      archive.characters,
+      "political field characters",
+    );
+    validateIds(
+      organization.missionIds,
+      archive.missions,
+      "political field missions",
+    );
+    validateIds(
+      organization.sourceIds || [],
+      politicalField.sources,
+      "political field sources",
+    );
+  }
+  for (const source of politicalField.sources) {
+    text(source.title, "political field source title");
+    if (new URL(source.url).protocol !== "https:")
+      throw new Error("Invalid political field source URL");
+  }
+  const politicalFieldArt = politicalField.artworks.find(
+    (art) => art.key === "people-assembly",
+  );
+  if (
+    !politicalFieldArt ||
+    !/^organizations\/[a-z-]+\.webp$/.test(politicalFieldArt.src)
+  )
+    throw new Error("Missing political field illustration");
+  for (const key of ["title", "alt", "caption", "year"])
+    text(politicalFieldArt[key], `political field art.${key}`);
+  const politicalFieldBytes = await readFile(
+    path.join(root, "public", politicalFieldArt.src),
+  );
+  if (
+    politicalFieldBytes.toString("ascii", 0, 4) !== "RIFF" ||
+    politicalFieldBytes.toString("ascii", 8, 12) !== "WEBP"
+  )
+    throw new Error("Invalid political field image");
   const validateSources = (ids) => {
     if (
       !Array.isArray(ids) ||
@@ -182,6 +229,25 @@ export async function generateRainbowCoalition(root, archive, rightsNotice) {
     doc += `## ${heading}\n\n`;
     for (const entry of entries)
       doc += `### ${entry.title}\n\n${entry.text}\n\n`;
+  }
+  doc +=
+    "## 联盟与广泛政治场域\n\nALLIANCES & THE WIDER POLITICAL FIELD\n\n### 联盟不是吞并，合作也不是隶属。\n\nUPF保留各社区的独立声音。民主党与共和党则作为真实时代背景另列，不据历史原型推定每名虚构角色的党籍。\n\n";
+  doc += `${politicalFieldArt.year} · ${politicalFieldArt.caption}\n\n![${politicalFieldArt.alt}](https://pannic17.github.io/GD-AllPower/${politicalFieldArt.src})\n\n`;
+  for (const organization of politicalField.companions) {
+    doc += `### ${organization.name} / ${organization.english}\n\n**性质：** ${organization.kind}\n\n${organization.text}\n\n${organization.extra}\n\n**设定状态：** ${organization.status}\n\n`;
+    if (organization.characterIds.length)
+      doc += `相关人物：${organization.characterIds
+        .map((id) => {
+          const character = archive.characters.find((item) => item.id === id);
+          return `${id} · ${character.name}（${character.role}）`;
+        })
+        .join("、")}\n\n`;
+    if (organization.missionIds.length)
+      doc += `关联任务：${missionNames(organization.missionIds)}\n\n`;
+    for (const id of organization.sourceIds || []) {
+      const source = politicalField.sources.find((item) => item.id === id);
+      doc += `资料来源：[${source.title}](${source.url})\n\n`;
+    }
   }
   doc += "## 人物与联络\n\n";
   const categories = {

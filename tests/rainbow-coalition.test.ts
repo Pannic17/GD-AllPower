@@ -10,6 +10,7 @@ import {
   coalitionArtworks,
 } from "../src/data/rainbow-coalition";
 import { characterPath } from "../src/data/people";
+import { party, partyArt } from "../src/data/parties";
 import { useConceptGallery } from "../src/composables/useConceptGallery";
 
 let wrapper: VueWrapper | undefined;
@@ -44,6 +45,94 @@ const missionLabels = (view: VueWrapper | ReturnType<VueWrapper["find"]>) =>
   view.findAll(".linked").map((link) => link.text().split(" · ")[0]);
 
 describe("rainbow coalition introduction", () => {
+  it("moves the complete political field from the party page to the coalition without losing its references", async () => {
+    const { app, router } = await open("/parties");
+    expect(app.find("#companions").exists()).toBe(false);
+    expect(app.find(".party-navigation").text()).not.toContain("联盟与党派");
+    expect(app.find("main").text()).not.toContain(
+      "ALLIANCES & THE WIDER POLITICAL FIELD",
+    );
+
+    await router.push("/rainbow-coalition#companions");
+    await flushPromises();
+    const field = app.find("#companions.coalition-political-field");
+    expect(field.exists()).toBe(true);
+    expect(field.find("h2").text()).toContain("联盟不是吞并");
+    expect(field.find("h2").text()).toContain("合作也不是隶属");
+    expect(field.find(".concept-image img").attributes("src")).toContain(
+      partyArt("people-assembly").src,
+    );
+    expect(app.find(".coalition-navigation").text()).toContain("联盟与党派");
+    const cards = field.findAll(".party-companions > article");
+    expect(cards).toHaveLength(party.companions.length);
+    for (const [index, organization] of party.companions.entries()) {
+      const card = cards[index]!;
+      expect(card.find("h3").text()).toContain(organization.name);
+      expect(card.find("h3").text()).toContain(organization.english);
+      for (const text of [
+        organization.kind,
+        organization.text,
+        organization.extra,
+        organization.status,
+      ])
+        expect(card.text()).toContain(text);
+      expect(
+        card
+          .findAll("button.linked")
+          .map((button) => button.text().split(" · ")[0]),
+      ).toEqual(organization.missionIds);
+      for (const id of organization.characterIds) {
+        const personLink = card
+          .findAll("a")
+          .find((link) => link.attributes("href")?.includes(characterPath(id)));
+        expect(personLink).toBeDefined();
+        expect(personLink!.text()).toBe(characterById(id)!.name);
+      }
+      const expectedSources = party.sources.filter((source) =>
+        organization.sourceIds?.includes(source.id),
+      );
+      expect(
+        card
+          .findAll(".historical-source")
+          .map((link) => link.attributes("href")),
+      ).toEqual(expectedSources.map((source) => source.url));
+    }
+    for (const link of field.findAll("a")) {
+      const href = link.attributes("href");
+      if (!href || !/^#?\//.test(href)) continue;
+      const resolved = router.resolve(href.replace(/^#/, ""));
+      expect(resolved.matched.length).toBeGreaterThan(0);
+      expect(resolved.name).not.toBe("not-found");
+    }
+  });
+
+  it("redirects the old political-field anchor with its query and highlights C3", async () => {
+    const { app, router } = await open(
+      "/parties?community=white-workers&ending=R4&note=retained#companions",
+    );
+    expect(router.currentRoute.value.path).toBe("/rainbow-coalition");
+    expect(router.currentRoute.value.query).toEqual({
+      community: "white-workers",
+      ending: "R4",
+      note: "retained",
+    });
+    expect(router.currentRoute.value.hash).toBe("#companions");
+    expect(app.find("#companions.coalition-political-field").exists()).toBe(
+      true,
+    );
+    expect(
+      app.find("#nav .nav-item.active").attributes("data-navigation-item"),
+    ).toBe("C3");
+    const chapterLink = app
+      .findAll(".coalition-navigation a")
+      .find((link) => link.text() === "联盟与党派");
+    expect(chapterLink).toBeDefined();
+    expect(chapterLink!.attributes("href")).toContain("#companions");
+    expect(chapterLink!.attributes("href")).toContain(
+      "community=white-workers",
+    );
+  });
+
   it("selects all eight community perspectives without losing the section anchor or unrelated parameters", async () => {
     const { app, router } = await open(
       "/rainbow-coalition?community=unknown&ending=R4&note=retained#coalition-communities",

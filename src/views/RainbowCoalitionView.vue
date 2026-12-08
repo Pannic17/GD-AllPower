@@ -10,6 +10,7 @@ import PlaceHero from "../components/PlaceHero.vue";
 import ConceptImage from "../components/ConceptImage.vue";
 import CharacterPortrait from "../components/CharacterPortrait.vue";
 import EntityLinks from "../components/EntityLinks.vue";
+import CoalitionPoliticalField from "../components/CoalitionPoliticalField.vue";
 
 const route = useRoute();
 const { open } = useConceptGallery();
@@ -32,6 +33,7 @@ const sections = [
   ["coalition-overview", "联盟概览"],
   ["coalition-communities", "社会基础"],
   ["coalition-work", "共同诉求"],
+  ["companions", "联盟与党派"],
   ["coalition-people", "人物与联络"],
   ["coalition-timeline", "联盟历程"],
   ["coalition-endings", "五条终章"],
@@ -125,7 +127,9 @@ const closingArt = coalitionArt("delegates");
             <dd>{{ coalition.identity.location }}</dd>
           </dl>
           <p class="coalition-motto">{{ coalition.identity.motto }}</p>
-          <RouterLink to="/parties#companions" class="place-text-link"
+          <RouterLink
+            :to="{ path: route.path, query: route.query, hash: '#companions' }"
+            class="place-text-link"
             >联盟与黑豹党的关系 →</RouterLink
           >
         </aside>
@@ -236,6 +240,7 @@ const closingArt = coalitionArt("delegates");
           </div>
         </div>
       </section>
+      <CoalitionPoliticalField />
       <section id="coalition-people" class="coalition-section">
         <header class="coalition-section-heading">
           <p class="place-kicker">THE PEOPLE BETWEEN COMMUNITIES</p>

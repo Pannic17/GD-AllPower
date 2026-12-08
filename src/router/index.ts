@@ -187,6 +187,12 @@ export function createArchiveRouter(
     },
   });
   router.beforeEach((to) => {
+    if (to.path === "/parties" && to.hash === "#companions")
+      return {
+        path: "/rainbow-coalition",
+        query: to.query,
+        hash: "#companions",
+      };
     if (to.path === "/characters" && to.hash === "#protagonist")
       return { path: "/protagonist", query: to.query, hash: "#protagonist" };
     if (to.path === "/city" && to.hash === "#story-settings")
