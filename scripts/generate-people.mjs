@@ -106,7 +106,7 @@ export async function generatePeople(root, archive, rightsNotice) {
       artIds.has(art.id) ||
       !art.alt ||
       !art.caption ||
-      !/^(characters\/simone\/[a-z-]+|portraits\/c05-special)\.webp$/.test(
+      !/^(characters\/simone\/[a-z-]+|portraits\/c05-[a-z-]+)\.webp$/.test(
         art.src,
       )
     )

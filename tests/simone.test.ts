@@ -86,11 +86,11 @@ describe("protagonist presentation and institution ordering", () => {
     await flushPromises();
     const gallery = app.find(".concept-lightbox");
     expect(gallery.attributes()).toHaveProperty("open");
-    expect(gallery.find("img").attributes("src")).toContain("c05-special.webp");
+    expect(gallery.find("img").attributes("src")).toContain("c05-afro.webp");
     await gallery.trigger("keydown", { key: "ArrowRight" });
     await flushPromises();
     expect(gallery.find("img").attributes("src")).toContain(
-      "/simone/street.webp",
+      "/simone/street-afro.webp",
     );
     await router.push("/characters");
     await flushPromises();
