@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { RouterLink, useRoute } from "vue-router";
+import { ref } from "vue";
+import { RouterLink } from "vue-router";
 import type { FactionEntry } from "../types/factions";
 import {
   factionAtlas,
@@ -11,21 +12,25 @@ import { characterById, finalRouteById } from "../data/archive";
 import { characterPath } from "../data/people";
 import FactionHistory from "./FactionHistory.vue";
 import ConceptImage from "./ConceptImage.vue";
-import CharacterPortrait from "./CharacterPortrait.vue";
+import FactionPeople from "./FactionPeople.vue";
 import EntityLinks from "./EntityLinks.vue";
+import { useScrollScenes } from "../composables/useScrollScenes";
 defineProps<{
   entry: FactionEntry;
   policeHeading?: boolean;
   pageHeading?: boolean;
 }>();
-const route = useRoute();
+const root = ref<HTMLElement>();
+const { enabled: motionEnabled } = useScrollScenes(root);
 const categoryName = (id: string) =>
   factionAtlas.categories.find((c) => c.id === id)?.title;
 </script>
 <template>
   <article
+    ref="root"
     :id="`faction-${entry.id}`"
     class="faction-dossier"
+    :class="{ 'motion-enabled': motionEnabled }"
     :data-institution="entry.id"
     :style="{ '--institution-color': entry.color.hex }"
   >
@@ -50,49 +55,11 @@ const categoryName = (id: string) =>
       </p>
       <component :is="pageHeading ? 'h1' : 'h2'">{{ entry.name }}</component>
       <p class="faction-tagline">{{ entry.tagline }}</p>
-      <RouterLink
-        class="faction-history-shortcut"
-        :to="{
-          path: route.path,
-          query: route.query,
-          hash: '#history-' + entry.id,
-        }"
-        >阅读历史背景与游戏映射 ↓</RouterLink
-      >
     </header>
-    <div class="faction-overview">
-      <ConceptImage :art="factionArt(entry)" />
-      <div>
-        <p class="faction-summary">{{ entry.summary }}</p>
-        <p v-for="text in entry.overview" :key="text">{{ text }}</p>
-      </div>
-    </div>
-    <section v-if="entry.politicalNetwork" class="faction-political-network">
-      <div class="faction-section-label">
-        <p class="eyebrow">THE FIRST POINT OF CONTACT</p>
-        <h3>{{ entry.politicalNetwork.title }}</h3>
-        <p>{{ entry.politicalNetwork.intro }}</p>
-      </div>
-      <div
-        v-for="(art, index) in entry.politicalNetwork.artworks"
-        :key="art.id"
-        class="faction-network-spread"
-        :class="{ reverse: index % 2 }"
-      >
-        <ConceptImage :art="art" />
-        <div>
-          <h4>{{ art.title }}</h4>
-          <p>{{ entry.politicalNetwork.paragraphs[index] }}</p>
-          <RouterLink :to="characterPath('C59')" class="place-text-link"
-            >阅读Clarence的人物档案 ↗</RouterLink
-          >
-        </div>
-      </div>
-      <p>{{ entry.politicalNetwork.paragraphs[2] }}</p>
-    </section>
+    <FactionPeople :entry="entry" />
     <div class="faction-section-label">
       <p class="eyebrow">STRUCTURE & DIFFERENCES</p>
-      <h3>内部人物与职责</h3>
+      <h3>内部职责</h3>
       <p>按剧情角色与联系介绍，不将所有人物视为同一派别。</p>
     </div>
     <div class="faction-structure">
@@ -116,30 +83,77 @@ const categoryName = (id: string) =>
         </div>
       </section>
     </div>
-    <div class="faction-art-spread">
-      <ConceptImage :art="factionArt(entry, 'interior')" />
+    <div class="faction-visual-heading">
       <div>
+        <p class="eyebrow">FIELD NOTES / NEW CARTHAGE</p>
+        <h3>势力与城市</h3>
+      </div>
+    </div>
+    <div class="faction-overview faction-postcard" data-scroll-scene>
+      <div class="faction-postcard-media">
+        <ConceptImage :art="factionArt(entry)" />
+      </div>
+      <div class="faction-postcard-copy">
+        <p class="eyebrow">POSITION & EVERYDAY LIFE</p>
+        <p class="faction-summary">{{ entry.summary }}</p>
+        <p v-for="text in entry.overview" :key="text">{{ text }}</p>
+      </div>
+    </div>
+    <section v-if="entry.politicalNetwork" class="faction-political-network">
+      <div class="faction-section-label">
+        <p class="eyebrow">THE FIRST POINT OF CONTACT</p>
+        <h3>{{ entry.politicalNetwork.title }}</h3>
+        <p>{{ entry.politicalNetwork.intro }}</p>
+      </div>
+      <div
+        v-for="(art, index) in entry.politicalNetwork.artworks"
+        :key="art.id"
+        class="faction-network-spread faction-postcard"
+        :class="{ reverse: index % 2, 'scene-reverse': index % 2 }"
+        data-scroll-scene
+      >
+        <div class="faction-postcard-media">
+          <ConceptImage :art="art" />
+        </div>
+        <div class="faction-postcard-copy">
+          <h4>{{ art.title }}</h4>
+          <p>{{ entry.politicalNetwork.paragraphs[index] }}</p>
+          <RouterLink :to="characterPath('C59')" class="place-text-link"
+            >阅读Clarence的人物档案 ↗</RouterLink
+          >
+        </div>
+      </div>
+      <p>{{ entry.politicalNetwork.paragraphs[2] }}</p>
+    </section>
+    <div
+      class="faction-art-spread faction-postcard scene-reverse"
+      data-scroll-scene
+    >
+      <div class="faction-postcard-media">
+        <ConceptImage :art="factionArt(entry, 'interior')" />
+      </div>
+      <div class="faction-postcard-copy">
         <p class="eyebrow">INSIDE THE INSTITUTION</p>
         <h3>{{ entry.scene.title }}</h3>
         <p>{{ entry.scene.text }}</p>
       </div>
     </div>
     <div class="faction-powers">
-      <section>
+      <section class="faction-note" data-scroll-scene>
         <p class="eyebrow">INTERESTS</p>
         <h3>目标与诉求</h3>
         <ul>
           <li v-for="item in entry.goals" :key="item">{{ item }}</li>
         </ul>
       </section>
-      <section>
+      <section class="faction-note" data-scroll-scene>
         <p class="eyebrow">RESOURCES</p>
         <h3>掌握的资源</h3>
         <ul>
           <li v-for="item in entry.resources" :key="item">{{ item }}</li>
         </ul>
       </section>
-      <section>
+      <section class="faction-note" data-scroll-scene>
         <p class="eyebrow">BOUNDARIES</p>
         <h3>权力与设定边界</h3>
         <ul>
@@ -152,7 +166,12 @@ const categoryName = (id: string) =>
       <h3>剧情中的变化</h3>
     </div>
     <ol class="faction-timeline">
-      <li v-for="phase in entry.phases" :key="phase.title">
+      <li
+        v-for="phase in entry.phases"
+        :key="phase.title"
+        class="faction-note"
+        data-scroll-scene
+      >
         <span>{{ phase.years }}</span>
         <div>
           <h4>{{ phase.title }}</h4>
@@ -172,32 +191,14 @@ const categoryName = (id: string) =>
         >{{ id }} · {{ finalRouteById(id)?.title }}</RouterLink
       >
     </div>
-    <div class="faction-section-label">
-      <p class="eyebrow">PEOPLE & ROLES</p>
-      <h3>相关人物</h3>
-      <p>人物按本条目的叙事联系列出，具体任职与独立身份以人物档案为准。</p>
-    </div>
-    <div class="faction-people">
-      <RouterLink
-        v-for="id in entry.characterIds"
-        :key="id"
-        :to="characterPath(id)"
-        class="faction-person"
-        ><CharacterPortrait :id="id" />
-        <div>
-          <strong>{{ characterById(id)?.name }}</strong><small>{{
-            characterById(id)?.role
-          }}</small
-          ><span>人物档案与关系 ↗</span>
-        </div></RouterLink
-      >
-    </div>
     <section class="faction-connections">
       <h3>与其他势力的联系</h3>
       <div>
         <RouterLink
           v-for="link in entry.connections"
           :key="link.targetId"
+          class="faction-note"
+          data-scroll-scene
           :to="factionPath(link.targetId)"
           ><span>{{ factionById(link.targetId)?.name }} ↗</span
           ><strong>{{ link.label }}</strong>

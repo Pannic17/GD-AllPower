@@ -147,3 +147,11 @@ content/chapter-art.json保存9组章节图，类型与读取位于types/chapter
 CoalitionRelationshipMap.vue接收modelValue与update:modelValue，复用coalition.groups的八组名称、颜色、类别及ID，在社会基础区域替换原卡片选择网格。SVG负责宽屏无箭头连线，HTML原生按钮负责选择与键盘操作；aria-pressed、aria-controls和对应连线同步。父页传入已处理未知参数回退的selectedGroup.id，community查询更新继续保留其他参数及页内锚点。
 
 组件使用局部容器查询：内容宽于790px采用放射图，450—790px使用双列协作连线，更窄时纵向排列；文字不会随整张图缩小。中央UPF及图注说明协作边界，不添加正式议会或成员资格。节点及详情复用原数据，不引入图表依赖或修改历史资料、人物职务与任务。
+
+### 势力详情的人物卡与明信片
+
+FactionPeople.vue位于每个FactionDossier根标题之后、内部职责及配图之前，人物仍取entry.characterIds；姓名/职位读story-data，人设读profileById的motivation及tagline。独立scoped样式控制放大肖像与响应式卡片。下载生成器复用同一人设来源与阅读顺序。
+
+FactionDossier以useScrollScenes绑定本页root，.faction-postcard[data-scroll-scene]用于图文，.faction-note用于说明卡。只对图片按钮施加转正、缩放和平移，图注与正文不倾斜。root.motion-enabled控制自动动效，不提供暂停开关；系统减弱动态效果和无API时呈现静态全文。路由切换通过详情root的key重建观察范围，复用既有清理逻辑与ConceptLightbox。
+
+FactionHistory根据sections.length展示，生成器允许任意条数和空列表，有内容时继续校验原型、人物、任务和来源。医学合并主题以空行保留分段，网页用pre-line阅读；大学混合事件拆分，历史主题数由数据决定。

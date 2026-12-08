@@ -11,6 +11,9 @@ export async function generateFactions(root, archive, rightsNotice) {
   const historicalPeople = JSON.parse(
     await readFile(path.join(root, "content/historical-people.json"), "utf8"),
   ).people;
+  const profiles = JSON.parse(
+    await readFile(path.join(root, "content/people.json"), "utf8"),
+  ).characters;
   const ids = new Set(),
     categories = new Set(data.categories.map((c) => c.id)),
     artIds = new Set(),
@@ -50,24 +53,29 @@ export async function generateFactions(root, archive, rightsNotice) {
       !e.scene?.text
     )
       throw new Error("Incomplete faction entry: " + e.id);
-    if (
-      !e.history?.intro ||
-      e.history.sections.length < 3 ||
-      !e.history.sources.length
-    )
+    if (!e.history || !Array.isArray(e.history.sections))
       throw new Error("Missing faction historical context: " + e.id);
-    const historicalSourceIds = new Set(e.history.sources.map((s) => s.id));
+    const historySources = e.history.sources || [];
     if (
-      historicalSourceIds.size !== e.history.sources.length ||
-      e.history.sources.some((s) => !s.title || !s.url.startsWith("https://"))
+      !Array.isArray(historySources) ||
+      (e.history.sections.length > 0 &&
+        (!e.history.intro?.trim() || !historySources.length))
+    )
+      throw new Error(
+        "Missing faction history introduction or sources: " + e.id,
+      );
+    const historicalSourceIds = new Set(historySources.map((s) => s.id));
+    if (
+      historicalSourceIds.size !== historySources.length ||
+      historySources.some((s) => !s.title || !s.url.startsWith("https://"))
     )
       throw new Error("Invalid faction history sources: " + e.id);
     for (const topic of e.history.sections) {
       if (
         !topic.title ||
         !topic.years ||
-        topic.realWorld.length < 60 ||
-        topic.adaptation.length < 60 ||
+        !topic.realWorld?.trim() ||
+        !topic.adaptation?.trim() ||
         !topic.sourceIds.length ||
         topic.sourceIds.some((id) => !historicalSourceIds.has(id)) ||
         topic.historicalPersonIds.some(
@@ -144,7 +152,21 @@ export async function generateFactions(root, archive, rightsNotice) {
     data.entries.map((e) => `- ${e.name}`).join("\n") +
     "\n\n";
   for (const e of data.entries) {
-    doc += `${e.parentId ? "### 州政府附属机构 ·" : "##"} ${e.name} / ${e.english}\n\n**${e.tagline}**\n\n代表色：${e.color.name}（${e.color.hex}，网页导览标识）\n\n${e.summary}\n\n${e.overview.join("\n\n")}\n\n### 内部人物与职责\n\n`;
+    doc += `## ${e.name} / ${e.english}\n\n**${e.tagline}**\n\n代表色：${e.color.name}（${e.color.hex}，网页导览标识）\n\n### 相关人物\n\n`;
+    for (const id of e.characterIds) {
+      const character = people(id);
+      const profile = profiles.find((person) => person.id === id);
+      const premise =
+        profile?.motivation?.trim() || profile?.tagline?.trim() || "";
+      const tagline = profile?.tagline?.trim() || "";
+      doc += `#### ${character.name} / ${id}\n\n职位：${character.role}\n\n`;
+      if (premise) doc += `人设：${premise}\n\n`;
+      if (tagline && tagline !== premise) doc += `人物主题：${tagline}\n\n`;
+    }
+    doc += "### 内部职责\n\n";
+    for (const part of e.structure)
+      doc += `#### ${part.title}\n\n${part.text}\n\n相关人物：${part.characterIds.map((id) => people(id).name).join("、")}\n\n`;
+    doc += `### 势力概览\n\n${e.summary}\n\n${e.overview.join("\n\n")}\n\n`;
     if (e.politicalNetwork)
       doc +=
         "### " +
@@ -158,8 +180,6 @@ export async function generateFactions(root, archive, rightsNotice) {
           .map((a) => "- " + a.title + "：public/" + a.src)
           .join("\n") +
         "\n\n";
-    for (const part of e.structure)
-      doc += `#### ${part.title}\n\n${part.text}\n\n相关人物：${part.characterIds.map((id) => people(id).name).join("、")}\n\n`;
     doc += `### ${e.scene.title}\n\n${e.scene.text}\n\n`;
     for (const [title, key] of [
       ["目标与诉求", "goals"],
@@ -170,12 +190,6 @@ export async function generateFactions(root, archive, rightsNotice) {
     doc += "### 剧情中的变化\n\n";
     for (const phase of e.phases)
       doc += `#### ${phase.title}（${phase.years}）\n\n${phase.text}\n\n对应任务：${missionList(phase.missionIds)}\n\n`;
-    doc +=
-      "### 相关人物\n\n" +
-      e.characterIds
-        .map((id) => `- **${people(id).name} / ${id}**：${people(id).role}`)
-        .join("\n") +
-      "\n\n";
     doc +=
       "### 与其他势力的联系\n\n" +
       e.connections
@@ -195,7 +209,8 @@ export async function generateFactions(root, archive, rightsNotice) {
           })
           .join("\n") +
         "\n\n";
-    doc += "### 历史背景与游戏设定的联系\n\n" + e.history.intro + "\n\n";
+    if (e.history.sections.length)
+      doc += "### 历史背景与游戏设定的联系\n\n" + e.history.intro + "\n\n";
     for (const topic of e.history.sections) {
       doc +=
         "#### " +

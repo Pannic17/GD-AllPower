@@ -4,8 +4,10 @@ import { createMemoryHistory } from "vue-router";
 import App from "../src/App.vue";
 import { createArchiveRouter } from "../src/router";
 import { factionAtlas, factionPath } from "../src/data/factions";
-import { characterPath } from "../src/data/people";
+import { characterById } from "../src/data/archive";
+import { characterPath, profileById } from "../src/data/people";
 import { useConceptGallery } from "../src/composables/useConceptGallery";
+import FactionDossier from "../src/components/FactionDossier.vue";
 
 let wrapper: VueWrapper | undefined;
 beforeAll(() => {
@@ -22,6 +24,7 @@ afterEach(() => {
   useConceptGallery().close();
   wrapper?.unmount();
   wrapper = undefined;
+  vi.unstubAllGlobals();
 });
 async function open(path: string) {
   const router = createArchiveRouter(createMemoryHistory());
@@ -212,6 +215,44 @@ describe("other powers directory and independent dossiers", () => {
         entry.id,
       );
       expect(app.find("main h1").text()).toContain(entry.name);
+      const people = app.find(".faction-people-section");
+      const structure = app.find(".faction-structure");
+      const overview = app.find(".faction-overview");
+      expect(people.find("h3").text()).toBe("相关人物");
+      expect(
+        people.element.compareDocumentPosition(structure.element) &
+          Node.DOCUMENT_POSITION_FOLLOWING,
+      ).toBeTruthy();
+      expect(
+        structure.element.compareDocumentPosition(overview.element) &
+          Node.DOCUMENT_POSITION_FOLLOWING,
+      ).toBeTruthy();
+      const peopleCards = people.findAll("a.faction-person");
+      expect(peopleCards.map((card) => card.attributes("href"))).toEqual(
+        entry.characterIds.map(characterPath),
+      );
+      for (const [index, id] of entry.characterIds.entries()) {
+        const card = peopleCards[index]!;
+        const character = characterById(id)!;
+        expect(card.find(".character-portrait img").exists()).toBe(true);
+        expect(card.find("strong").text()).toBe(character.name);
+        expect(card.find("small").text()).toBe(character.role);
+        const profile = profileById(id)!;
+        const premise = (profile.motivation || profile.tagline).trim();
+        expect(premise).not.toBe("");
+        expect(card.find(".faction-person-premise").text()).toBe(premise);
+        expect(card.text()).not.toContain("undefined");
+      }
+      const postcards = app.findAll(".faction-postcard[data-scroll-scene]");
+      expect(postcards).toHaveLength(
+        entry.artworks.length + (entry.politicalNetwork?.artworks.length || 0),
+      );
+      for (const postcard of postcards) {
+        expect(postcard.find("img").exists()).toBe(true);
+        expect(postcard.find("button").attributes("aria-label")).toContain(
+          "放大概念图",
+        );
+      }
       for (const item of [entry]) {
         const dossier = app.find(`#faction-${item.id}`);
         expect(dossier.exists()).toBe(true);
@@ -262,7 +303,10 @@ describe("other powers directory and independent dossiers", () => {
       }
     }
     expect(dossierCount).toBe(factionAtlas.entries.length);
-    expect(historyCount).toBe(factionAtlas.entries.length);
+    expect(historyCount).toBe(
+      factionAtlas.entries.filter((entry) => entry.history.sections.length > 0)
+        .length,
+    );
     expect(topicCount).toBe(
       factionAtlas.entries.reduce(
         (count, entry) => count + entry.history.sections.length,
@@ -292,6 +336,92 @@ describe("other powers directory and independent dossiers", () => {
     ]);
     expect(new Set(retainedArtworks.map((art) => art.src)).size).toBe(24);
   }, 15000);
+
+  it("automatically uses scroll motion while respecting reduced motion without exposing pause controls", async () => {
+    const preference = Object.assign(new EventTarget(), {
+      matches: true,
+      media: "(prefers-reduced-motion: reduce)",
+    });
+    vi.stubGlobal(
+      "matchMedia",
+      vi.fn(() => preference),
+    );
+    vi.stubGlobal(
+      "requestAnimationFrame",
+      vi.fn(() => 1),
+    );
+    vi.stubGlobal("cancelAnimationFrame", vi.fn());
+    const { app } = await open("/factions/bellandi");
+    const dossier = app.find(".faction-dossier");
+    const postcardCount = dossier.findAll(
+      ".faction-postcard[data-scroll-scene]",
+    ).length;
+    const content = dossier.text();
+    expect(postcardCount).toBeGreaterThan(1);
+    expect(dossier.classes()).not.toContain("motion-enabled");
+    expect(dossier.find(".faction-motion-toggle").exists()).toBe(false);
+    preference.matches = false;
+    preference.dispatchEvent(new Event("change"));
+    await flushPromises();
+    expect(dossier.classes()).toContain("motion-enabled");
+    expect(dossier.find(".faction-motion-toggle").exists()).toBe(false);
+    preference.matches = true;
+    preference.dispatchEvent(new Event("change"));
+    await flushPromises();
+    expect(dossier.classes()).not.toContain("motion-enabled");
+    expect(dossier.find(".faction-motion-toggle").exists()).toBe(false);
+    expect(
+      dossier.findAll(".faction-postcard[data-scroll-scene]"),
+    ).toHaveLength(postcardCount);
+    expect(dossier.find(".faction-overview").text()).toContain(
+      factionAtlas.entries.find((entry) => entry.id === "bellandi")!.summary,
+    );
+    expect(dossier.text()).toBe(content);
+  });
+
+  it("falls back to the complete static dossier when browser motion APIs are unavailable", async () => {
+    vi.stubGlobal("matchMedia", undefined);
+    vi.stubGlobal("requestAnimationFrame", undefined);
+    const { app } = await open("/factions/medicine");
+    const dossier = app.find(".faction-dossier");
+    expect(dossier.classes()).not.toContain("motion-enabled");
+    expect(dossier.find(".faction-motion-toggle").exists()).toBe(false);
+    expect(
+      dossier.findAll(".faction-postcard[data-scroll-scene]"),
+    ).toHaveLength(2);
+    expect(dossier.findAll(".faction-person")).toHaveLength(
+      factionAtlas.entries.find((entry) => entry.id === "medicine")!
+        .characterIds.length,
+    );
+    expect(dossier.find(".faction-overview").text()).toContain("Vivian");
+    expect(dossier.find(".faction-art-spread").text().length).toBeGreaterThan(
+      40,
+    );
+  });
+
+  it("renders historical context by its content rather than a three-topic template", async () => {
+    const router = createArchiveRouter(createMemoryHistory());
+    await router.push("/factions/fbi");
+    await router.isReady();
+    const entry = factionAtlas.entries.find((item) => item.id === "fbi")!;
+    for (const count of [0, 1, 4]) {
+      wrapper?.unmount();
+      const sections = Array.from({ length: count }, (_, index) => ({
+        ...entry.history.sections[index % entry.history.sections.length]!,
+        title: `Historical comparison ${index + 1}`,
+      }));
+      wrapper = mount(FactionDossier, {
+        props: { entry: { ...entry, history: { ...entry.history, sections } } },
+        global: { plugins: [router] },
+      });
+      await flushPromises();
+      expect(wrapper.findAll(".faction-history-topic")).toHaveLength(count);
+      expect(wrapper.find(".faction-history").exists()).toBe(count > 0);
+      if (count === 0)
+        expect(wrapper.find(".faction-history-shortcut").exists()).toBe(false);
+      expect(wrapper.find(".faction-people-section").exists()).toBe(true);
+    }
+  });
 
   it("retains medical ethics, distinct school identities and the federal military branch on their respective pages", async () => {
     const { app, router } = await open("/factions/medicine");

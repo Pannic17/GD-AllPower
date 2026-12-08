@@ -8,7 +8,11 @@ defineProps<{ entry: FactionEntry }>();
 const route = useRoute();
 </script>
 <template>
-  <section :id="'history-' + entry.id" class="faction-history">
+  <section
+    v-if="entry.history.sections.length"
+    :id="'history-' + entry.id"
+    class="faction-history"
+  >
     <header>
       <p class="eyebrow">HISTORY INTO FICTION</p>
       <h3>历史背景与游戏设定的联系</h3>
@@ -17,7 +21,8 @@ const route = useRoute();
     <article
       v-for="(topic, index) in entry.history.sections"
       :key="topic.title"
-      class="faction-history-topic"
+      class="faction-history-topic faction-note"
+      data-scroll-scene
     >
       <header>
         <span>{{ String(index + 1).padStart(2, "0") }}</span>
