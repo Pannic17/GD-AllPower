@@ -17,7 +17,9 @@ import { factionAtlas, factionPath } from "../data/factions";
 const route = useRoute();
 const mobileOpen = ref(false);
 const menuButton = ref<HTMLButtonElement>();
-const expandedGroups = ref(navigationGroups.map((g) => g.id));
+const expandedGroups = ref(
+  navigationGroups.filter((group) => !group.disabled).map((group) => group.id),
+);
 const current = computed(() => navigationForPath(route.path));
 function toggleGroup(id: string, event: Event) {
   const open = (event.target as HTMLDetailsElement).open;
@@ -67,97 +69,115 @@ watch(
       aria-label="主要栏目"
       @keydown.esc="closeMenu"
     >
-      <details
-        v-for="group in navigationGroups"
-        :key="group.id"
-        class="navigation-group"
-        :data-navigation-group="group.id"
-        :open="expandedGroups.includes(group.id)"
-        @toggle="toggleGroup(group.id, $event)"
-      >
-        <summary
-          class="navigation-group-heading"
-          :class="{
-            'group-active': group.items.some((item) =>
-              navigationItemActive(item, route.path),
-            ),
-          }"
+      <template v-for="group in navigationGroups" :key="group.id">
+        <div
+          v-if="group.disabled"
+          class="navigation-group navigation-group-placeholder"
+          :data-navigation-group="group.id"
+          role="group"
+          :aria-label="`${group.id} ${group.label}`"
+          aria-disabled="true"
         >
-          <span class="navigation-group-letter">{{ group.id }}</span>
-          <span>{{ group.label }}</span><span
-            class="navigation-chevron"
-            aria-hidden="true"
-            >⌄</span
-          >
-        </summary>
-        <div class="navigation-group-items">
-          <div
-            v-for="item in group.items"
-            :key="item.id"
-            class="navigation-entry"
-          >
-            <RouterLink
-              :to="item.path"
-              class="nav-item"
-              :data-navigation-item="item.id"
-              :class="{ active: navigationItemActive(item, route.path) }"
-              :aria-current="route.path === item.path ? 'page' : undefined"
-              ><span>{{ item.id }}</span
-              ><span>{{ item.label }}</span></RouterLink
-            >
-            <details
-              v-if="item.id === 'D1'"
-              class="chapter-quick-navigation"
-              :open="route.path.startsWith('/chapters/')"
-            >
-              <summary>章节快捷入口</summary>
-              <nav id="chapters" aria-label="章节导航">
-                <RouterLink
-                  v-for="chapter in chapters"
-                  :key="chapter.id"
-                  :to="chapterPath(chapter.id)"
-                  class="chapter-item"
-                  active-class="active"
-                  :aria-current="
-                    route.path === chapterPath(chapter.id) ? 'page' : undefined
-                  "
-                  :aria-label="`${chapterNumber(chapter.id)} · ${chapter.label} · ${chapter.title}`"
-                  ><span class="chapter-number">{{
-                    chapterNumber(chapter.id)
-                  }}</span
-                  ><span>{{ chapter.title }}</span></RouterLink
-                >
-              </nav>
-            </details>
-            <details
-              v-if="item.id === 'C2'"
-              class="faction-quick-navigation"
-              :open="route.path.startsWith('/factions/')"
-            >
-              <summary>势力快捷入口</summary>
-              <nav aria-label="势力导航">
-                <RouterLink
-                  v-for="faction in factionAtlas.entries"
-                  :key="faction.id"
-                  :to="factionPath(faction.id)"
-                  class="faction-nav-item"
-                  :style="{ '--institution-color': faction.color.hex }"
-                  active-class="active"
-                  :aria-current="
-                    route.path === factionPath(faction.id) ? 'page' : undefined
-                  "
-                  :aria-label="`阅读势力档案：${faction.name}`"
-                  ><span
-                    class="faction-navigation-dot"
-                    aria-hidden="true"
-                  ></span
-                  ><span>{{ faction.name }}</span></RouterLink
-                >
-              </nav>
-            </details>
+          <div class="navigation-group-heading">
+            <span class="navigation-group-letter">{{ group.id }}</span>
+            <span>{{ group.label }}</span>
           </div>
         </div>
-      </details>
+        <details
+          v-else
+          class="navigation-group"
+          :data-navigation-group="group.id"
+          :open="expandedGroups.includes(group.id)"
+          @toggle="toggleGroup(group.id, $event)"
+        >
+          <summary
+            class="navigation-group-heading"
+            :class="{
+              'group-active': group.items.some((item) =>
+                navigationItemActive(item, route.path),
+              ),
+            }"
+          >
+            <span class="navigation-group-letter">{{ group.id }}</span>
+            <span>{{ group.label }}</span><span
+              class="navigation-chevron"
+              aria-hidden="true"
+              >⌄</span
+            >
+          </summary>
+          <div class="navigation-group-items">
+            <div
+              v-for="item in group.items"
+              :key="item.id"
+              class="navigation-entry"
+            >
+              <RouterLink
+                :to="item.path"
+                class="nav-item"
+                :data-navigation-item="item.id"
+                :class="{ active: navigationItemActive(item, route.path) }"
+                :aria-current="route.path === item.path ? 'page' : undefined"
+                ><span>{{ item.id }}</span
+                ><span>{{ item.label }}</span></RouterLink
+              >
+              <details
+                v-if="item.id === 'D1'"
+                class="chapter-quick-navigation"
+                :open="route.path.startsWith('/chapters/')"
+              >
+                <summary>章节快捷入口</summary>
+                <nav id="chapters" aria-label="章节导航">
+                  <RouterLink
+                    v-for="chapter in chapters"
+                    :key="chapter.id"
+                    :to="chapterPath(chapter.id)"
+                    class="chapter-item"
+                    active-class="active"
+                    :aria-current="
+                      route.path === chapterPath(chapter.id)
+                        ? 'page'
+                        : undefined
+                    "
+                    :aria-label="`${chapterNumber(chapter.id)} · ${chapter.label} · ${chapter.title}`"
+                    ><span class="chapter-number">{{
+                      chapterNumber(chapter.id)
+                    }}</span
+                    ><span>{{ chapter.title }}</span></RouterLink
+                  >
+                </nav>
+              </details>
+              <details
+                v-if="item.id === 'C2'"
+                class="faction-quick-navigation"
+                :open="route.path.startsWith('/factions/')"
+              >
+                <summary>势力快捷入口</summary>
+                <nav aria-label="势力导航">
+                  <RouterLink
+                    v-for="faction in factionAtlas.entries"
+                    :key="faction.id"
+                    :to="factionPath(faction.id)"
+                    class="faction-nav-item"
+                    :style="{ '--institution-color': faction.color.hex }"
+                    active-class="active"
+                    :aria-current="
+                      route.path === factionPath(faction.id)
+                        ? 'page'
+                        : undefined
+                    "
+                    :aria-label="`阅读势力档案：${faction.name}`"
+                    ><span
+                      class="faction-navigation-dot"
+                      aria-hidden="true"
+                    ></span
+                    ><span>{{ faction.name }}</span></RouterLink
+                  >
+                </nav>
+              </details>
+            </div>
+          </div>
+        </details>
+      </template>
     </nav>
     <div class="sidebar-footer">
       <span class="stamp">FICTIONAL HISTORY</span>

@@ -7,6 +7,7 @@ export interface NavigationItem {
 export interface NavigationGroup {
   id: string;
   label: string;
+  disabled?: boolean;
   items: NavigationItem[];
 }
 export const navigationGroups: NavigationGroup[] = [
@@ -65,6 +66,12 @@ export const navigationGroups: NavigationGroup[] = [
       },
     ],
   },
+  {
+    id: "F",
+    label: "玩法介绍",
+    disabled: true,
+    items: [],
+  },
 ];
 export const navigationItemActive = (item: NavigationItem, path: string) =>
   [item.path, ...(item.additionalPaths || [])].some(
@@ -72,5 +79,6 @@ export const navigationItemActive = (item: NavigationItem, path: string) =>
   );
 export const navigationForPath = (path: string) =>
   navigationGroups
+    .filter((group) => !group.disabled)
     .flatMap((group) => group.items)
     .find((item) => navigationItemActive(item, path));

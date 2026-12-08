@@ -12,6 +12,12 @@
 .navigation-group {
   min-width: 0;
 }
+.navigation-group-placeholder {
+  opacity: 0.6;
+}
+.navigation-group-placeholder .navigation-group-heading {
+  cursor: default;
+}
 .navigation-group-heading {
   display: flex;
   align-items: center;

@@ -34,7 +34,11 @@ describe("grouped archive navigation", () => {
       app
         .findAll("[data-navigation-group]")
         .map((e) => e.attributes("data-navigation-group")),
-    ).toEqual(["A", "B", "C", "D", "E"]);
+    ).toEqual(["A", "B", "C", "D", "E", "F"]);
+    const gameplay = app.find('[data-navigation-group="F"]');
+    expect(gameplay.text()).toBe("F玩法介绍");
+    expect(gameplay.attributes("aria-disabled")).toBe("true");
+    expect(gameplay.findAll("a,button,summary,[tabindex]")).toHaveLength(0);
     expect(
       app
         .findAll("[data-navigation-item]")
