@@ -197,3 +197,9 @@ C3只说明Franklin遇害后的协调空缺及党内变化对合作条件的影�
 用户最新确认Clarence及BCPC不是Bellandi的一部分，应作为独立黑人建制派网络介绍，双方可以保持政治上的密切合作。此项取代早期将其写为家族内部黑人社区支点的设定，现行人物、任务、关系、城市、故事线及联盟文字均按独立合作修订；M04先接触Clarence、M21由其引介家族的顺序不变，1967年市议员及既有固定结局保持。
 
 角色档案统一展示组为地方政治势力，底层bellandi与black-establishment分别维护。黑人建制派后续可能增加更多角色，当前仅C59已具名，不预造人名、职位或命运，也不把整个网络等同于Clarence个人。势力页新增独立入口与两张原场景图，原型历史关系和虚构合作仍分别说明。
+
+## 2026-12-08：人物姓名与军警衔称统一
+
+用户确定Edward Harwood改为Edward Harrod，James R. Rhodeson改为Jame R. Rhode，Arthur Rosenfeld改为Arthur Ramsfield。现行完整名分别为J. Edward Harrod、Jame R. Rhode及Arthur Ramsfield；Jame依用户拼写，原J.缩写保留。州法院法官改为Judge Harold Lindberg，采用以berg结尾的北欧姓氏，与联邦军官Douglas Mercer明确分开。
+
+姓名中的General、Major General、Captain分别缩写为Gen.、Maj. Gen.、Capt.，州警总监姓名前缀采用Supt.。Judge和民选Sheriff是职务称呼，保留全称；职位字段继续完整说明职责及军警衔。稳定人物ID、旧slug与素材路径保留兼容，真实原型James Rhodes、J. Edgar Hoover等姓名及历史来源地址不变。更名同步现行剧情、肖像说明、历史改编联系和下载文档，不改变人物经历或任务。

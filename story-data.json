@@ -659,7 +659,7 @@
     },
     {
       "id": "C29",
-      "name": "J. Edward Harwood",
+      "name": "J. Edward Harrod",
       "prototype": "J. Edgar Hoover",
       "role": "FBI局长",
       "description": "FBI局长，Black Winter的联邦支持者。跨总统任期发挥影响，通过文件、会议和听证出场；游戏命运不自动套用历史原型。",
@@ -722,7 +722,7 @@
     },
     {
       "id": "C32",
-      "name": "General Douglas Mercer",
+      "name": "Gen. Douglas Mercer",
       "prototype": "综合虚构",
       "role": "联邦军队高级指挥官",
       "description": "最严重终章中的军事干预负责人",
@@ -753,7 +753,7 @@
     },
     {
       "id": "C34",
-      "name": "James R. Rhodeson",
+      "name": "Jame R. Rhode",
       "prototype": "James Rhodes，部分融合Ronald Reagan",
       "role": "1967年起州长，强硬治安政策推动者",
       "description": "V5.0保留人物；具体独立场景与最终命运待剧本深化。",
@@ -777,7 +777,7 @@
     },
     {
       "id": "C35",
-      "name": "Major General Charles R. Hargrove",
+      "name": "Maj. Gen. Charles R. Hargrove",
       "prototype": "综合虚构的国民警卫队高级军官",
       "role": "州国民警卫队司令、州军务长官",
       "description": "州国民警卫队司令、州军务长官。种族偏见与军事治安观为原创设定，参与大学、Blackwood、校园枪击及终章危机，不代表全体士兵。",
@@ -853,7 +853,7 @@
     },
     {
       "id": "C39",
-      "name": "Judge Harold Mercer",
+      "name": "Judge Harold Lindberg",
       "prototype": "综合虚构",
       "role": "州法院法官",
       "description": "V5.0保留人物；具体独立场景与最终命运待剧本深化。",
@@ -1040,7 +1040,7 @@
     },
     {
       "id": "C54",
-      "name": "Arthur Rosenfeld",
+      "name": "Arthur Ramsfield",
       "prototype": "综合虚构",
       "role": "地方银行及地产投资集团负责人",
       "description": "V5.0保留人物；具体独立场景与最终命运待剧本深化。",
@@ -1072,7 +1072,7 @@
     },
     {
       "id": "C56",
-      "name": "Captain Patrick Donnelly",
+      "name": "Capt. Patrick Donnelly",
       "prototype": "原创综合虚构警务人物，无单一历史原型",
       "role": "NCPD西区分局长，警衔上尉",
       "description": "熟人、人情与选择性执法。身世与具体行为为用户确认的游戏设定；结局依路线变化。",
@@ -1105,7 +1105,7 @@
     },
     {
       "id": "C58",
-      "name": "Superintendent Russell V. Vance",
+      "name": "Supt. Russell V. Vance",
       "prototype": "原创综合虚构警务人物，无单一历史原型",
       "role": "哥伦比亚州警总监，上校警衔",
       "description": "把政治判断写成执行程序。身世与具体行为为用户确认的游戏设定；结局依路线变化。",
@@ -2242,7 +2242,7 @@
       "id": "M54",
       "titleEn": "Black Winter",
       "title": "黑色寒冬",
-      "summary": "Hale、Harwood、Harrington、医学机构与部分地方政治人物的秘密关系逐渐公开，New Carthage陷入政治危机。",
+      "summary": "Hale、Harrod、Harrington、医学机构与部分地方政治人物的秘密关系逐渐公开，New Carthage陷入政治危机。",
       "historicalNote": "COINTELPRO曝光，1971",
       "type": "main",
       "actId": "VI",
@@ -2772,7 +2772,7 @@
       "id": "B19",
       "titleEn": "Federal Intervention",
       "title": "联邦干预",
-      "summary": "General Douglas Mercer率领的联邦军事力量介入危机，Hargrove参与州级行动。",
+      "summary": "Gen. Douglas Mercer率领的联邦军事力量介入危机，Hargrove参与州级行动。",
       "type": "branch",
       "actId": "VII",
       "routeId": "R5",
@@ -4113,7 +4113,7 @@
       "政治失败或继续活跃于政坛"
     ],
     [
-      "James Rhodeson",
+      "Jame R. Rhode",
       "州政府与地方运动的冲突",
       "继续执政或受到政治追责"
     ],
@@ -4143,7 +4143,7 @@
       "作证、受审、逃离或彻底决裂"
     ],
     [
-      "J. Edward Harwood",
+      "J. Edward Harrod",
       "联邦反情报体系",
       "政治丑闻、卸任或体系重组"
     ],
@@ -4240,7 +4240,7 @@
       "The Schoolhouse Door"
     ],
     [
-      "James Rhodeson",
+      "Jame R. Rhode",
       "M14—M59",
       "州级政治危机"
     ],
@@ -4270,7 +4270,7 @@
       "The Informant"
     ],
     [
-      "J. Edward Harwood",
+      "J. Edward Harrod",
       "M19—M54",
       "Black Winter"
     ],
@@ -4305,7 +4305,7 @@
       "警徽、社区与自己签过的报告"
     ],
     [
-      "Captain Patrick Donnelly",
+      "Capt. Patrick Donnelly",
       "M03、M13、M26、M38、M39、M54",
       "熟人、人情与选择性执法"
     ],
@@ -4315,7 +4315,7 @@
       "县域选票与拘留设施之外的等待"
     ],
     [
-      "Superintendent Russell V. Vance",
+      "Supt. Russell V. Vance",
       "M14、M31、M41、M54、M58、B05、B14、B19",
       "把政治判断写成执行程序"
     ],

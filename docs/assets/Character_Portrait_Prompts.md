@@ -220,7 +220,7 @@ Robert F. Kessler, white American man early forties, tousled dark hair, slim fac
 
 ### C29
 
-J. Edward Harwood, white American man early seventies, thinning neatly combed silver hair, broad lined face, dark three-piece suit, quiet institutional authority, original face not a real FBI director. IMPORTANT: visibly PAINTED oil-and-gouache illustration, NOT a photograph. Plain charcoal and muted dark red backdrop only; NO office interior, NO signs, NO text. Period 1960s clothing, original face.
+J. Edward Harrod, white American man early seventies, thinning neatly combed silver hair, broad lined face, dark three-piece suit, quiet institutional authority, original face not a real FBI director. IMPORTANT: visibly PAINTED oil-and-gouache illustration, NOT a photograph. Plain charcoal and muted dark red backdrop only; NO office interior, NO signs, NO text. Period 1960s clothing, original face.
 
 背景编辑提示词：EDIT TARGET: the attached existing fictional character portrait. Change ONLY its painted background from the present blue-gray to deep desaturated petroleum teal #314A50. Preserve the SAME exact person's face, age, hair, expression, pose, clothes, lighting, crop, brushwork and all foreground details. Keep the same vertical aspect ratio. Background should be a subtle textured flat painted field, no new objects or insignia, no text or watermark. This identifies the FBI reading group in a fictional narrative atlas; it does not alter the character.
 
@@ -260,7 +260,7 @@ George Whitmore, white American man early fifties, dark greying hair, broad face
 
 ### C34
 
-James Rhodeson, white American man late fifties, combed grey hair, square face, dark suit and simple tie, severe but realistic governor, no caricature, original face. IMPORTANT: visibly PAINTED oil-and-gouache illustration, NOT a photograph. Plain charcoal and muted dark red backdrop only; NO office interior, NO signs, NO text. Period 1960s clothing, original face.
+Jame R. Rhode, white American man late fifties, combed grey hair, square face, dark suit and simple tie, severe but realistic governor, no caricature, original face. IMPORTANT: visibly PAINTED oil-and-gouache illustration, NOT a photograph. Plain charcoal and muted dark red backdrop only; NO office interior, NO signs, NO text. Period 1960s clothing, original face.
 
 背景编辑提示词：Use case: precise-object-edit. Edit target: the supplied original FICTIONAL character portrait. CHANGE ONLY THE PAINTED BACKGROUND: replace the charcoal / dark red backdrop behind the person with a clearly visible muted burnt umber brown color field, approximately #654A39, slightly varied painterly texture with soft low-key lighting. Make the backdrop read as this color across the open space around the head and shoulders, not merely a tiny colored rim. Invariants: preserve the exact person, face, age, ethnicity, skin tone, gender presentation, hair, expression, pose, clothing, brush style, vertical composition and crop. Keep warm natural skin; do NOT tint or recolor the face or clothing. This is the same portrait with a different background, not a new identity. No words, no logos, no extra props, no colored border, no card frame. Opaque background. Maintain the sophisticated oil/gouache illustration. ALL POWER character asset C34.
 
@@ -300,7 +300,7 @@ Victor Langford, white American man mid fifties, silver side-part hair, compact 
 
 ### C39
 
-Harold Mercer, white American man in his sixties, receding grey hair, oval glasses, black judicial robe with white shirt, reflective state judge, sober neutral portrait. IMPORTANT: visibly PAINTED oil-and-gouache illustration, NOT a photograph. Plain charcoal and muted dark red backdrop only; NO office interior, NO signs, NO text. Period 1960s clothing, original face.
+Harold Lindberg, white American man in his sixties, receding grey hair, oval glasses, black judicial robe with white shirt, reflective state judge, sober neutral portrait. IMPORTANT: visibly PAINTED oil-and-gouache illustration, NOT a photograph. Plain charcoal and muted dark red backdrop only; NO office interior, NO signs, NO text. Period 1960s clothing, original face.
 
 背景编辑提示词：Use case: precise-object-edit. Edit target: the supplied original FICTIONAL character portrait. CHANGE ONLY THE PAINTED BACKGROUND: replace the charcoal / dark red backdrop behind the person with a clearly visible muted burnt umber brown color field, approximately #654A39, slightly varied painterly texture with soft low-key lighting. Make the backdrop read as this color across the open space around the head and shoulders, not merely a tiny colored rim. Invariants: preserve the exact person, face, age, ethnicity, skin tone, gender presentation, hair, expression, pose, clothing, brush style, vertical composition and crop. Keep warm natural skin; do NOT tint or recolor the face or clothing. This is the same portrait with a different background, not a new identity. No words, no logos, no extra props, no colored border, no card frame. Opaque background. Maintain the sophisticated oil/gouache illustration. ALL POWER character asset C39.
 
@@ -420,7 +420,7 @@ Charles Whitaker, white American man late fifties, silver side-part hair, sharp 
 
 ### C54
 
-Arthur Rosenfeld, white American man mid fifties, wavy greying brown hair, round eyeglasses and mild expression, charcoal banking suit and subdued patterned tie, local financier and property investor, no ethnic or financial stereotypes. IMPORTANT: visibly PAINTED oil-and-gouache illustration, NOT a photograph. Plain charcoal and muted dark red backdrop only; NO office interior, NO signs, NO text. Period 1960s clothing, original face.
+Arthur Ramsfield, white American man mid fifties, wavy greying brown hair, round eyeglasses and mild expression, charcoal banking suit and subdued patterned tie, local financier and property investor, no ethnic or financial stereotypes. IMPORTANT: visibly PAINTED oil-and-gouache illustration, NOT a photograph. Plain charcoal and muted dark red backdrop only; NO office interior, NO signs, NO text. Period 1960s clothing, original face.
 
 背景编辑提示词：Use case: precise-object-edit. Edit target: the supplied original FICTIONAL character portrait. CHANGE ONLY THE PAINTED BACKGROUND: replace the charcoal / dark red backdrop behind the person with a clearly visible muted antique brass ochre color field, approximately #665A39, slightly varied painterly texture with soft low-key lighting. Make the backdrop read as this color across the open space around the head and shoulders, not merely a tiny colored rim. Invariants: preserve the exact person, face, age, ethnicity, skin tone, gender presentation, hair, expression, pose, clothing, brush style, vertical composition and crop. Keep warm natural skin; do NOT tint or recolor the face or clothing. This is the same portrait with a different background, not a new identity. No words, no logos, no extra props, no colored border, no card frame. Opaque background. Maintain the sophisticated oil/gouache illustration. ALL POWER character asset C54.
 

@@ -10,7 +10,7 @@ Use case: precise-object-edit. Redesign the FACE and HAIR of this fictional char
 
 ## c56
 
-Captain Patrick Donnelly, original fictional Irish American white male precinct commander age 49 in 1967, broad weathered face, receding reddish brown hair graying at temples, skeptical gray eyes, plain dark navy municipal police dress tunic, white shirt and dark tie, subtle period captain bars no readable lettering. Solid muted midnight blue #354D6B painted background.
+Capt. Patrick Donnelly, original fictional Irish American white male precinct commander age 49 in 1967, broad weathered face, receding reddish brown hair graying at temples, skeptical gray eyes, plain dark navy municipal police dress tunic, white shirt and dark tie, subtle period captain bars no readable lettering. Solid muted midnight blue #354D6B painted background.
 
 网页资产：public/portraits/c56.webp
 
@@ -22,7 +22,7 @@ Sheriff Calvin D. Kincaid, original fictional white American male county sheriff
 
 ## c58
 
-Superintendent Russell V. Vance, original fictional white American male state police commander age 51 in 1967, narrow clean-shaven face, neatly parted dark graying hair, controlled unsmiling gaze, late-1960s slate uniform tunic white shirt dark tie, small plain metal insignia without lettering, no hat. Solid muted slate violet #514A68 painted background.
+Supt. Russell V. Vance, original fictional white American male state police commander age 51 in 1967, narrow clean-shaven face, neatly parted dark graying hair, controlled unsmiling gaze, late-1960s slate uniform tunic white shirt dark tie, small plain metal insignia without lettering, no hat. Solid muted slate violet #514A68 painted background.
 
 网页资产：public/portraits/c58.webp
 

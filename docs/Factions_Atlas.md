@@ -405,7 +405,7 @@ Clarence、BCPC、1967年市议员任期及与各方的合作为本作原创。M
 
 ### 相关人物
 
-#### J. Edward Harwood / C29
+#### J. Edward Harrod / C29
 
 职位：FBI局长
 
@@ -441,9 +441,9 @@ Clarence、BCPC、1967年市议员任期及与各方的合作为本作原创。M
 
 #### 跨越任期的联邦机构权力
 
-Harwood提供联邦层面的支持，体现机构在不同总统任期之间持续运转的权力。总统知情程度仍有未定部分。
+Harrod提供联邦层面的支持，体现机构在不同总统任期之间持续运转的权力。总统知情程度仍有未定部分。
 
-相关人物：J. Edward Harwood
+相关人物：J. Edward Harrod
 
 #### 地方协调与调查执行
 
@@ -459,7 +459,7 @@ O'Connor在PLP中担任安全事务主管，同时秘密接受FBI联络。秘密
 
 ### 势力概览
 
-以Harwood、Hale与Mitchell为核心的游戏联邦调查线。公开调查、秘密渗透与政治压迫在剧情中逐渐交汇。
+以Harrod、Hale与Mitchell为核心的游戏联邦调查线。公开调查、秘密渗透与政治压迫在剧情中逐渐交汇。
 
 FBI线最早从有组织犯罪调查进入城市。随着黑豹解放党成长，调查和政治反情报活动开始改变组织的生活：谁能被信任，哪些材料会被使用，个人困境怎样变成长期的控制关系。
 
@@ -533,9 +533,9 @@ M52确认线人身份，M53处理私人背叛，M54公开更广的关系网。�
 
 **真实历史：** COINTELPRO是FBI多个反情报项目的总称，针对不同政治团体实施扰乱、削弱或瓦解活动。黑豹党是其目标之一，但项目范围也涉及其他组织。理解这一历史，需要区分调查犯罪与试图改变合法政治活动、内部关系及公众形象的秘密行动。
 
-**游戏中的联系：** Harwood代表跨越总统任期的机构支持，Hale承担地方协调，Mitchell负责线人联络。M05、M19及后续任务把抽象制度转化为人物持续遭遇的压力。Black Winter借用这种制度背景，却把地方政治与医学利益织入原创网络；不存在一份真实COINTELPRO档案能够直接证明本作全部关系链。
+**游戏中的联系：** Harrod代表跨越总统任期的机构支持，Hale承担地方协调，Mitchell负责线人联络。M05、M19及后续任务把抽象制度转化为人物持续遭遇的压力。Black Winter借用这种制度背景，却把地方政治与医学利益织入原创网络；不存在一份真实COINTELPRO档案能够直接证明本作全部关系链。
 
-相关游戏人物：J. Edward Harwood、Richard Hale、Raymond Mitchell
+相关游戏人物：J. Edward Harrod、Richard Hale、Raymond Mitchell
 
 对应任务：M05 联邦事务、M19 释放特雷、M54 黑色寒冬
 
@@ -567,7 +567,7 @@ M52确认线人身份，M53处理私人背叛，M54公开更广的关系网。�
 
 **游戏中的联系：** M52—M54把线人身份与Black Winter的公开过程延伸至1972年，与医学调查及最后革命汇合。游戏中的曝光能改变舆论和部分反派命运，却不保证立即瓦解所有压迫力量。后来的真实国会调查可作为理解制度责任的补充材料，不能被当作游戏1972年已经发生的同一程序。
 
-相关游戏人物：William O'Connor、J. Edward Harwood、Richard Hale
+相关游戏人物：William O'Connor、J. Edward Harrod、Richard Hale
 
 对应任务：M52 告密者、M54 黑色寒冬、M60 最后的黑豹
 
@@ -578,7 +578,7 @@ M52确认线人身份，M53处理私人背叛，M54公开更广的关系网。�
 
 ### 历史与虚构
 
-FBI为真实机构名称；Harwood、Hale、Mitchell、Black Winter及具体责任链属于本作架空设定。真实COINTELPRO资料在历史映射中另列。
+FBI为真实机构名称；Harrod、Hale、Mitchell、Black Winter及具体责任链属于本作架空设定。真实COINTELPRO资料在历史映射中另列。
 
 主要任务索引：M05 联邦事务、M19 释放特雷、M34 犹大、M52 告密者、M53 背叛的代价、M54 黑色寒冬
 
@@ -603,7 +603,7 @@ FBI为真实机构名称；Harwood、Hale、Mitchell、Black Winter及具体责�
 
 人物主题：专业化、机构声誉与公共监督
 
-#### Captain Patrick Donnelly / C56
+#### Capt. Patrick Donnelly / C56
 
 职位：NCPD西区分局长，警衔上尉
 
@@ -629,9 +629,9 @@ Thomas K. Brennan自1961年担任NCPD全市局长，批准市警政策和部分�
 
 #### 西区分局与地方默契
 
-Captain Patrick Donnelly自1962年接管西区分局，隶属NCPD，以人情、利益输送和选择性执法维持地方控制。
+Capt. Patrick Donnelly自1962年接管西区分局，隶属NCPD，以人情、利益输送和选择性执法维持地方控制。
 
-相关人物：Captain Patrick Donnelly
+相关人物：Capt. Patrick Donnelly
 
 #### 基层警员与社区证词
 
@@ -727,7 +727,7 @@ M54逐项核对批准、执行和掩盖责任；仅R4中，人民政府尝试居
 
 **游戏中的联系：** Brennan借专业化维护机构声誉，却拒绝社区参与监督；Donnelly则以地方经验抵抗公开问责。R4的改革将居民投诉、纪律记录和情报共享放进具体政治冲突，是基于时代问题的架空市政实践。
 
-相关游戏人物：Thomas K. Brennan、Captain Patrick Donnelly、Robert Shaw
+相关游戏人物：Thomas K. Brennan、Capt. Patrick Donnelly、Robert Shaw
 
 对应任务：M13 人民的卫队、M54 黑色寒冬、B12 市政厅、B14 宪制危机
 
@@ -1208,7 +1208,7 @@ Caldwell等人物、秘密关系与调查过程属于虚构改编。真实塔斯
 
 人物主题：改革希望再次遭到打断
 
-#### General Douglas Mercer / C32
+#### Gen. Douglas Mercer / C32
 
 职位：联邦军队高级指挥官
 
@@ -1232,9 +1232,9 @@ Robert F. Kessler具有联邦司法部长、后任参议员身份，相关民权
 
 #### R5中的军事指挥
 
-Douglas Mercer是联邦军队高级指挥官，与州法院法官Harold Mercer不是同一人物。其直接军事介入仅限对应终章。
+Douglas Mercer是联邦军队高级指挥官，与州法院法官Harold Lindberg不是同一人物。其直接军事介入仅限对应终章。
 
-相关人物：General Douglas Mercer
+相关人物：Gen. Douglas Mercer
 
 ### 势力概览
 
@@ -1288,7 +1288,7 @@ Kessler、Jefferson和Noland分别处于不同政治阶段。入学平权、政�
 
 ### 与其他势力的联系
 
-- **FBI·联邦调查局 · 行政时代与机构连续性**：Harwood的机构权力跨越任期，但具体知情与责任仍按材料区分。
+- **FBI·联邦调查局 · 行政时代与机构连续性**：Harrod的机构权力跨越任期，但具体知情与责任仍按材料区分。
 - **哥伦比亚州政府 · 不同层级的合作与冲突**：入学平权和终章行动呈现不同关系，州武装的协同不等于始终处于相同指挥状态。
 
 ### 互斥终章关联
@@ -1340,7 +1340,7 @@ Kessler、Jefferson和Noland分别处于不同政治阶段。入学平权、政�
 
 **游戏中的联系：** M58借用营地与补偿金进军的意象；R5才进一步虚构临时人民政府、Noland讲话和Mercer率领的联邦军事介入。M58是共用前情，R5的国家级冲突则为条件分支。游戏并未确定所有授权细节，亦不存在真实1972年新迦太基共和国遭镇压的事件。
 
-相关游戏人物：Leon Brooks、Richard Noland、General Douglas Mercer
+相关游戏人物：Leon Brooks、Richard Noland、Gen. Douglas Mercer
 
 对应任务：M58 第二次补偿金进军、B18 总统讲话、B19 联邦干预、B20 共和国之殇
 
@@ -1375,7 +1375,7 @@ Kessler、Jefferson和Noland分别处于不同政治阶段。入学平权、政�
 
 人物主题：把校门当作政治舞台
 
-#### James R. Rhodeson / C34
+#### Jame R. Rhode / C34
 
 职位：1967年起州长，强硬治安政策推动者
 
@@ -1383,7 +1383,7 @@ Kessler、Jefferson和Noland分别处于不同政治阶段。入学平权、政�
 
 人物主题：以治安定义社会危机
 
-#### Major General Charles R. Hargrove / C35
+#### Maj. Gen. Charles R. Hargrove / C35
 
 职位：州国民警卫队司令、州军务长官
 
@@ -1407,7 +1407,7 @@ Kessler、Jefferson和Noland分别处于不同政治阶段。入学平权、政�
 
 人物主题：州级法律立场的组织者
 
-#### Judge Harold Mercer / C39
+#### Judge Harold Lindberg / C39
 
 职位：州法院法官
 
@@ -1419,33 +1419,33 @@ Kessler、Jefferson和Noland分别处于不同政治阶段。入学平权、政�
 
 #### 州行政与政治方向
 
-Whitmore与Rhodeson处于不同州长任期。前者以种族隔离维护旧秩序，后者以强硬治安政策回应学生运动、群众联盟和城市自治，将州级政治压力持续带入新迦太基。
+Whitmore与Rhode处于不同州长任期。前者以种族隔离维护旧秩序，后者以强硬治安政策回应学生运动、群众联盟和城市自治，将州级政治压力持续带入新迦太基。
 
-相关人物：George Whitmore、James R. Rhodeson
+相关人物：George Whitmore、Jame R. Rhode
 
 #### 国民警卫队与危机行动
 
 Hargrove担任州国民警卫队司令、州军务长官，进入武装清场及重大危机行动。他掌握的是州武装力量，与普通警务具有不同职责；具体行动及责任仍随任务和终章路线展开。
 
-相关人物：Major General Charles R. Hargrove
+相关人物：Maj. Gen. Charles R. Hargrove
 
 #### 检察、追诉与法院
 
-地方检察官Harrington、州检察长Langford与州法院法官Harold Mercer分别承担追诉和裁判职责。Robert与Audrey的案件需要同时面对真实伤害、证据争议及政治压力，不能以同一阵营概括所有人的司法责任。
+地方检察官Harrington、州检察长Langford与州法院法官Harold Lindberg分别承担追诉和裁判职责。Robert与Audrey的案件需要同时面对真实伤害、证据争议及政治压力，不能以同一阵营概括所有人的司法责任。
 
-相关人物：Edward Harrington、Victor Langford、Judge Harold Mercer
+相关人物：Edward Harrington、Victor Langford、Judge Harold Lindberg
 
 #### 州警与县警
 
 Vance负责州警的公路执法、跨地区增援与现场联络；民选县警长Kincaid管理县域警务、拘留设施和司法勤务。两者在政治上位于州政府一侧，仍各负其责，不与国民警卫队混同，也不统辖NCPD或决定法院判决。
 
-相关人物：Superintendent Russell V. Vance、Sheriff Calvin D. Kincaid
+相关人物：Supt. Russell V. Vance、Sheriff Calvin D. Kincaid
 
 ### 势力概览
 
 哥伦比亚州政府是新迦太基之外最直接的州级权力中心。州长、国民警卫队、检方与法院，从不同位置影响平权运动、社区自治和黑豹党的生存空间。
 
-Whitmore以隔离主义政治站在校门前，Rhodeson随后以强硬治安政策回应城市运动。Hargrove指挥州国民警卫队，检方和法院则通过具体案件影响组织的处境。随着社区建设走向全城政治，这些力量成为黑豹党必须面对的制度压力。
+Whitmore以隔离主义政治站在校门前，Rhode随后以强硬治安政策回应城市运动。Hargrove指挥州国民警卫队，检方和法院则通过具体案件影响组织的处境。随着社区建设走向全城政治，这些力量成为黑豹党必须面对的制度压力。
 
 州行政、州武装、检察与裁判可能相互配合，也分别承担自身决定的责任。州警与县警在其中负责执法、增援和司法勤务；他们在政治上位于州政府一侧，但不能据此将全部公共权力写成一条统一命令链。
 
@@ -1516,9 +1516,9 @@ Blackwood毁坏、校园枪击和政治追诉体现不同形式的国家暴力�
 
 **真实历史：** George Wallace在1963年阻挡黑人学生入学；加州州长Reagan后来在伯克利校园动荡中动用国民警卫队。两者不是同一州、同一届政府或同一事件，却都表明州政治可以把对社会运动的判断转化为具体行政与武装行动。
 
-**游戏中的联系：** Whitmore、Rhodeson与Hargrove分别承担不同的游戏位置。M01借鉴校门冲突，M14及后续州级危机借鉴治安政治。哥伦比亚州将多地参照放入一套虚构州级环境，不能因此把真实华莱士、里根和其他州长写成共同策划本作事件的集团。
+**游戏中的联系：** Whitmore、Rhode与Hargrove分别承担不同的游戏位置。M01借鉴校门冲突，M14及后续州级危机借鉴治安政治。哥伦比亚州将多地参照放入一套虚构州级环境，不能因此把真实华莱士、里根和其他州长写成共同策划本作事件的集团。
 
-相关游戏人物：George Whitmore、James R. Rhodeson、Major General Charles R. Hargrove
+相关游戏人物：George Whitmore、Jame R. Rhode、Maj. Gen. Charles R. Hargrove
 
 对应任务：M01 校门之前、M14 州议会、M41 北山大学的四名死者、M59 一切权力
 
@@ -1534,9 +1534,9 @@ Blackwood毁坏、校园枪击和政治追诉体现不同形式的国家暴力�
 
 **真实历史：** Alex Rackley于1969年因被怀疑为线人遭当地黑豹党成员杀害，这是需要承认具体实施者责任的真实犯罪。之后针对不同被告的审判、证词与公众声援又各有不同问题；Bobby Seale与Ericka Huggins的指控于1971年被撤销，不能将所有被告混为一体。
 
-**游戏中的联系：** M36、M37与M46借此讨论错误怀疑、实施者责任、领导责任及司法压迫。Harrington、Langford和法官Harold Mercer拥有不同职务，Robert在游戏中的处境也不能只用无辜或有罪概括全组织。游戏保留真实伤害的道德重量，同时让每项指控接受自己的证据检验。
+**游戏中的联系：** M36、M37与M46借此讨论错误怀疑、实施者责任、领导责任及司法压迫。Harrington、Langford和法官Harold Lindberg拥有不同职务，Robert在游戏中的处境也不能只用无辜或有罪概括全组织。游戏保留真实伤害的道德重量，同时让每项指控接受自己的证据检验。
 
-相关游戏人物：Robert Shaw、Edward Harrington、Victor Langford、Judge Harold Mercer
+相关游戏人物：Robert Shaw、Edward Harrington、Victor Langford、Judge Harold Lindberg
 
 对应任务：M36 错误的嫌疑人、M37 审判、M46 孤独的主席
 
@@ -1552,7 +1552,7 @@ Blackwood毁坏、校园枪击和政治追诉体现不同形式的国家暴力�
 
 **游戏中的联系：** M30—M32先让玩家认识Blackwood的共同生活，再面对毁坏与重建，综合借鉴繁荣黑人社区被摧毁及国家暴力侵入居民区的历史意象。游戏把这些参照压缩到自身年代，并安排Hargrove等虚构人物承担剧情责任；真实MOVE既不是PLP，也没有经历本作全部故事。
 
-相关游戏人物：Simone Carter、James R. Rhodeson、Major General Charles R. Hargrove
+相关游戏人物：Simone Carter、Jame R. Rhode、Maj. Gen. Charles R. Hargrove
 
 对应任务：M30 应许之地、M31 黑木区大屠杀、M32 从灰烬中重生
 
@@ -1561,7 +1561,7 @@ Blackwood毁坏、校园枪击和政治追诉体现不同形式的国家暴力�
 
 ### 历史与虚构
 
-哥伦比亚州为用户确认的架空州。Whitmore、Rhodeson、Hargrove等人的具体行为和责任属于游戏设定，不据真实原型自动推定现实隶属关系。
+哥伦比亚州为用户确认的架空州。Whitmore、Rhode、Hargrove等人的具体行为和责任属于游戏设定，不据真实原型自动推定现实隶属关系。
 
 主要任务索引：M01 校门之前、M14 州议会、M31 黑木区大屠杀、M37 审判、M41 北山大学的四名死者、M46 孤独的主席、M59 一切权力
 
@@ -1586,7 +1586,7 @@ Blackwood毁坏、校园枪击和政治追诉体现不同形式的国家暴力�
 
 人物主题：战争订单如何进入一座城市
 
-#### Arthur Rosenfeld / C54
+#### Arthur Ramsfield / C54
 
 职位：地方银行及地产投资集团负责人
 
@@ -1620,9 +1620,9 @@ Whitaker代表军工产业中的董事长角色。战争利润和就业依赖把
 
 #### 银行、贷款与地产
 
-Rosenfeld连接地方银行及地产投资，融资和土地事务会影响公共改革与居民留下的可能。
+Ramsfield连接地方银行及地产投资，融资和土地事务会影响公共改革与居民留下的可能。
 
-相关人物：Arthur Rosenfeld
+相关人物：Arthur Ramsfield
 
 #### 与地方家族的商业交叉
 
@@ -1636,7 +1636,7 @@ Vincent的建筑业务、Frank的港口商业与其他资本存在交集。交�
 
 资本线把战争和制度冲突落到可以被看见的生活条件上：一份工作依赖什么订单，一间商铺能否继续租下去，一处土地将被改造成谁使用的空间。企业人物并不需要与每个国家部门共用同一阴谋，才能产生强烈的结构性影响。
 
-Whitaker掌握军工企业集团，Rosenfeld连接地方银行与地产投资。Bellandi的建筑和土地生意与之存在交集，但家族、工业集团和金融利益仍保有不同目标。
+Whitaker掌握军工企业集团，Ramsfield连接地方银行与地产投资。Bellandi的建筑和土地生意与之存在交集，但家族、工业集团和金融利益仍保有不同目标。
 
 ### 城市也在另一张桌上被规划。
 
@@ -1715,9 +1715,9 @@ R3的自治经济与外部城市体系发生冲突，R4则把市政改革带入�
 
 **真实历史：** HOLC住宅风险地图及地方评估材料是研究住房歧视的重要档案，种族和族群判断进入了对街区的评价。里士满大学Mapping Inequality也提醒，银行与其他机构有自己的实践，不能把所有住房不平等仅归因于一套地图。长期的信贷和地产制度会影响哪些社区能够投资、留下或迁移。
 
-**游戏中的联系：** Rosenfeld及Bellandi的地产关系让土地、租金和融资成为具体叙事资源；M30与M49的合作经济提出另一种安排。红线划区在这里提供理解空间分配的补充背景，不代表游戏已经确认某幅真实地图、某项贷款或某位人物参与了该历史政策。
+**游戏中的联系：** Ramsfield及Bellandi的地产关系让土地、租金和融资成为具体叙事资源；M30与M49的合作经济提出另一种安排。红线划区在这里提供理解空间分配的补充背景，不代表游戏已经确认某幅真实地图、某项贷款或某位人物参与了该历史政策。
 
-相关游戏人物：Vincent Bellandi、Arthur Rosenfeld
+相关游戏人物：Vincent Bellandi、Arthur Ramsfield
 
 对应任务：M30 应许之地、M49 第二共同体、B08 两座城市、B09 独立的代价
 
@@ -1731,7 +1731,7 @@ R3的自治经济与外部城市体系发生冲突，R4则把市政改革带入�
 
 **游戏中的联系：** M25借鉴罢工，M49及R3、R4再把劳动、公共服务与资源分配带入共同体或市政治理。游戏中的经济冲突既来自资本和外部压力，也包括内部财政与居民选择；不将公社存续简化成财富数值，更不把所有失败都解释为同一个反派的幕后命令。
 
-相关游戏人物：Michael Kingwood、José Mendoza、Walter Freeman、Charles Whitaker、Arthur Rosenfeld
+相关游戏人物：Michael Kingwood、José Mendoza、Walter Freeman、Charles Whitaker、Arthur Ramsfield
 
 对应任务：M25 我也是一个人、M49 第二共同体、B08 两座城市、B13 人民的治理
 
