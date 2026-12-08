@@ -1,0 +1,343 @@
+{
+  "version": "1.0",
+  "note": "原创虚构故事线概念图，呈现阅读阶段的空间、生活与情绪；不是历史照片，不补定核心人物外貌或未决剧情。图片按所标年代理解，候选结局不代表必然发生。",
+  "lines": [
+    {
+      "storylineId": "SL01",
+      "slug": "revolution",
+      "title": "共同生活与组织的命运",
+      "artworks": [
+        {
+          "id": "storyline-revolution-founding-table",
+          "src": "storylines/revolution/founding-table.webp",
+          "title": "一张桌子上的四方合作",
+          "year": "1966—1967",
+          "stageId": "stage-sl01-2",
+          "missionIds": [
+            "M11",
+            "M12"
+          ],
+          "summary": "创立时的会议桌、日常物资与四个空座位，呈现合作如何变成组织。",
+          "alt": "一张桌子上的四方合作：创立时的会议桌、日常物资与四个空座位，呈现合作如何变成组织。",
+          "caption": "虚构故事线氛围 / 原创场景概念"
+        },
+        {
+          "id": "storyline-revolution-residents-assembly",
+          "src": "storylines/revolution/residents-assembly.webp",
+          "title": "共同体由谁决定",
+          "year": "1971—1972",
+          "stageId": "stage-sl01-5",
+          "missionIds": [
+            "M49",
+            "M50"
+          ],
+          "summary": "居民议会讨论住房与公共服务，自主与统一在日常协商中相遇。",
+          "alt": "共同体由谁决定：居民议会讨论住房与公共服务，自主与统一在日常协商中相遇。",
+          "caption": "虚构故事线氛围 / 原创场景概念"
+        },
+        {
+          "id": "storyline-revolution-office-after",
+          "src": "storylines/revolution/office-after.webp",
+          "title": "组织散去以后",
+          "year": "1972及以后",
+          "stageId": "stage-sl01-7",
+          "missionIds": [
+            "M60",
+            "E08"
+          ],
+          "summary": "统一组织结束，纸箱与尚未关闭的街区生活留下未完的公共事业。",
+          "alt": "组织散去以后：统一组织结束，纸箱与尚未关闭的街区生活留下未完的公共事业。",
+          "caption": "虚构故事线氛围 / 原创场景概念"
+        }
+      ]
+    },
+    {
+      "storylineId": "SL02",
+      "slug": "medicine",
+      "title": "档案、患者与公开的真相",
+      "artworks": [
+        {
+          "id": "storyline-medicine-clinic-records",
+          "src": "storylines/medicine/clinic-records.webp",
+          "title": "病历里的疑问",
+          "year": "1967—1969",
+          "stageId": "stage-sl02-2",
+          "missionIds": [
+            "M23",
+            "M24"
+          ],
+          "summary": "观察记录与治疗记录之间的空白，使医学权威成为可以核验的问题。",
+          "alt": "病历里的疑问：观察记录与治疗记录之间的空白，使医学权威成为可以核验的问题。",
+          "caption": "虚构故事线氛围 / 原创场景概念"
+        },
+        {
+          "id": "storyline-medicine-care-before-proof",
+          "src": "storylines/medicine/care-before-proof.webp",
+          "title": "先照顾活着的人",
+          "year": "1969",
+          "stageId": "stage-sl02-3",
+          "missionIds": [
+            "M31",
+            "M32"
+          ],
+          "summary": "灾后救护先于证据争夺，患者的生活始终是调查的中心。",
+          "alt": "先照顾活着的人：灾后救护先于证据争夺，患者的生活始终是调查的中心。",
+          "caption": "虚构故事线氛围 / 原创场景概念"
+        },
+        {
+          "id": "storyline-medicine-testimony-table",
+          "src": "storylines/medicine/testimony-table.webp",
+          "title": "患者自己的证言",
+          "year": "1972",
+          "stageId": "stage-sl02-5",
+          "missionIds": [
+            "M51"
+          ],
+          "summary": "记者、调查者与患者核验证词，公开调查仍尊重知情同意和隐私。",
+          "alt": "患者自己的证言：记者、调查者与患者核验证词，公开调查仍尊重知情同意和隐私。",
+          "caption": "虚构故事线氛围 / 原创场景概念"
+        }
+      ]
+    },
+    {
+      "storylineId": "SL03",
+      "slug": "betrayal",
+      "title": "门内的信任，门外的秘密",
+      "artworks": [
+        {
+          "id": "storyline-betrayal-shared-doorway",
+          "src": "storylines/betrayal/shared-doorway.webp",
+          "title": "曾经一起看门",
+          "year": "1965—1966",
+          "stageId": "stage-sl03-1",
+          "missionIds": [
+            "M03",
+            "M10"
+          ],
+          "summary": "互助住所的门口是早期友谊的空间，此时还没有被证实的背叛。",
+          "alt": "曾经一起看门：互助住所的门口是早期友谊的空间，此时还没有被证实的背叛。",
+          "caption": "虚构故事线氛围 / 原创场景概念"
+        },
+        {
+          "id": "storyline-betrayal-coalition-empty-chair",
+          "src": "storylines/betrayal/coalition-empty-chair.webp",
+          "title": "联盟中的空椅子",
+          "year": "1969",
+          "stageId": "stage-sl03-3",
+          "missionIds": [
+            "M33",
+            "M35"
+          ],
+          "summary": "跨社区联盟失去重要组织者，留下的空位让私人哀痛与公共责任相交。",
+          "alt": "联盟中的空椅子：跨社区联盟失去重要组织者，留下的空位让私人哀痛与公共责任相交。",
+          "caption": "虚构故事线氛围 / 原创场景概念"
+        },
+        {
+          "id": "storyline-betrayal-evidence-between-friends",
+          "src": "storylines/betrayal/evidence-between-friends.webp",
+          "title": "档案改变了共同记忆",
+          "year": "1972",
+          "stageId": "stage-sl03-5",
+          "missionIds": [
+            "M52",
+            "M53"
+          ],
+          "summary": "直到档案核验之后，旧日友谊才面对背叛及责任的最终追问。",
+          "alt": "档案改变了共同记忆：直到档案核验之后，旧日友谊才面对背叛及责任的最终追问。",
+          "caption": "虚构故事线氛围 / 原创场景概念"
+        }
+      ]
+    },
+    {
+      "storylineId": "SL04",
+      "slug": "justice",
+      "title": "记录、法庭与最后的责任",
+      "artworks": [
+        {
+          "id": "storyline-justice-legal-defense",
+          "src": "storylines/justice/legal-defense.webp",
+          "title": "法庭之外的责任",
+          "year": "1969—1970",
+          "stageId": "stage-sl04-2",
+          "missionIds": [
+            "M36",
+            "M37"
+          ],
+          "summary": "声援和辩护不能抹去组织内部真实发生的伤害，证据必须分别面对。",
+          "alt": "法庭之外的责任：声援和辩护不能抹去组织内部真实发生的伤害，证据必须分别面对。",
+          "caption": "虚构故事线氛围 / 原创场景概念"
+        },
+        {
+          "id": "storyline-justice-rejected-proposal",
+          "src": "storylines/justice/rejected-proposal.webp",
+          "title": "被搁置的制度方案",
+          "year": "1971",
+          "stageId": "stage-sl04-3",
+          "missionIds": [
+            "M47",
+            "M48"
+          ],
+          "summary": "选举与制度方案被否决，写作在留城期间开始；此处并非离别。",
+          "alt": "被搁置的制度方案：选举与制度方案被否决，写作在留城期间开始；此处并非离别。",
+          "caption": "虚构故事线氛围 / 原创场景概念"
+        },
+        {
+          "id": "storyline-justice-handover-ledger",
+          "src": "storylines/justice/handover-ledger.webp",
+          "title": "把最后的责任交代完",
+          "year": "1972",
+          "stageId": "stage-sl04-5",
+          "missionIds": [
+            "M60"
+          ],
+          "summary": "统一组织结束前，公共服务、资产和人员安排仍需有人承担责任。",
+          "alt": "把最后的责任交代完：统一组织结束前，公共服务、资产和人员安排仍需有人承担责任。",
+          "caption": "虚构故事线氛围 / 原创场景概念"
+        }
+      ]
+    },
+    {
+      "storylineId": "SL05",
+      "slug": "veterans",
+      "title": "从归乡到帐篷城市",
+      "artworks": [
+        {
+          "id": "storyline-veterans-homecoming-workshop",
+          "src": "storylines/veterans/homecoming-workshop.webp",
+          "title": "归乡之后仍要谋生",
+          "year": "1969",
+          "stageId": "stage-sl05-2",
+          "missionIds": [
+            "M27"
+          ],
+          "summary": "战争经历回到城市，修理厂成为老兵重建工作与互助关系的起点。",
+          "alt": "归乡之后仍要谋生：战争经历回到城市，修理厂成为老兵重建工作与互助关系的起点。",
+          "caption": "虚构故事线氛围 / 原创场景概念"
+        },
+        {
+          "id": "storyline-veterans-camp-kitchen",
+          "src": "storylines/veterans/camp-kitchen.webp",
+          "title": "帐篷里的公共生活",
+          "year": "1972",
+          "stageId": "stage-sl05-4",
+          "missionIds": [
+            "M58"
+          ],
+          "summary": "老兵营地依靠厨房、诊所与居民支援运行，多年的互助在此汇聚。",
+          "alt": "帐篷里的公共生活：老兵营地依靠厨房、诊所与居民支援运行，多年的互助在此汇聚。",
+          "caption": "虚构故事线氛围 / 原创场景概念"
+        },
+        {
+          "id": "storyline-veterans-cleared-camp",
+          "src": "storylines/veterans/cleared-camp.webp",
+          "title": "清场之后的问题",
+          "year": "1972",
+          "stageId": "stage-sl05-4",
+          "missionIds": [
+            "M58",
+            "M59"
+          ],
+          "summary": "清除营地没有解决住房、医疗与工作的诉求，城市危机继续扩大。",
+          "alt": "清场之后的问题：清除营地没有解决住房、医疗与工作的诉求，城市危机继续扩大。",
+          "caption": "虚构故事线氛围 / 原创场景概念"
+        }
+      ]
+    },
+    {
+      "storylineId": "SL06",
+      "slug": "bellandi",
+      "title": "服务处、地契与私人权力",
+      "artworks": [
+        {
+          "id": "storyline-bellandi-first-phone-call",
+          "src": "storylines/bellandi/first-phone-call.webp",
+          "title": "先认识能接电话的人",
+          "year": "1965—1967",
+          "stageId": "stage-sl06-1",
+          "missionIds": [
+            "M04"
+          ],
+          "summary": "Simone先进入Clarence的社区服务网络，再逐步看见背后的Bellandi机器。",
+          "alt": "先认识能接电话的人：Simone先进入Clarence的社区服务网络，再逐步看见背后的Bellandi机器。",
+          "caption": "虚构故事线氛围 / 原创场景概念"
+        },
+        {
+          "id": "storyline-bellandi-deeds-and-keys",
+          "src": "storylines/bellandi/deeds-and-keys.webp",
+          "title": "重建时谁拥有房屋",
+          "year": "1969",
+          "stageId": "stage-sl06-2",
+          "missionIds": [
+            "M32",
+            "M33"
+          ],
+          "summary": "临时住房、地契与重建合同将眼前的安置需求和长期所有权摆在一起。",
+          "alt": "重建时谁拥有房屋：临时住房、地契与重建合同将眼前的安置需求和长期所有权摆在一起。",
+          "caption": "虚构故事线氛围 / 原创场景概念"
+        },
+        {
+          "id": "storyline-bellandi-network-after",
+          "src": "storylines/bellandi/network-after.webp",
+          "title": "仍然有人接听",
+          "year": "1972及以后",
+          "stageId": "stage-sl06-5",
+          "missionIds": [
+            "E06"
+          ],
+          "summary": "仅对应可能出现的权力掮客身份；私人影响力延续不等于革命成功。",
+          "alt": "仍然有人接听：仅对应可能出现的权力掮客身份；私人影响力延续不等于革命成功。",
+          "caption": "虚构故事线氛围 / 原创场景概念"
+        }
+      ]
+    },
+    {
+      "storylineId": "SL07",
+      "slug": "black-winter",
+      "title": "自治的街区与反情报档案",
+      "artworks": [
+        {
+          "id": "storyline-black-winter-watched-block",
+          "src": "storylines/black-winter/watched-block.webp",
+          "title": "被观察的公共生活",
+          "year": "1966—1967",
+          "stageId": "stage-sl07-1",
+          "missionIds": [
+            "M13",
+            "M15",
+            "M19"
+          ],
+          "summary": "公开的社区服务逐渐成为政治调查对象，画面不提前揭示具体线人。",
+          "alt": "被观察的公共生活：公开的社区服务逐渐成为政治调查对象，画面不提前揭示具体线人。",
+          "caption": "虚构故事线氛围 / 原创场景概念"
+        },
+        {
+          "id": "storyline-black-winter-autonomous-city-block",
+          "src": "storylines/black-winter/autonomous-city-block.webp",
+          "title": "共同体的独立能力",
+          "year": "1971—1972",
+          "stageId": "stage-sl07-4",
+          "missionIds": [
+            "M49"
+          ],
+          "summary": "合作经济、诊所和居民协商让共同体拥有实际社会能力，也扩大政治冲突。",
+          "alt": "共同体的独立能力：合作经济、诊所和居民协商让共同体拥有实际社会能力，也扩大政治冲突。",
+          "caption": "虚构故事线氛围 / 原创场景概念"
+        },
+        {
+          "id": "storyline-black-winter-public-archive",
+          "src": "storylines/black-winter/public-archive.webp",
+          "title": "秘密进入公共视野",
+          "year": "1972",
+          "stageId": "stage-sl07-4",
+          "missionIds": [
+            "M52",
+            "M54"
+          ],
+          "summary": "档案公开连接私人背叛与跨机构责任，不把所有社会问题归于同一探员。",
+          "alt": "秘密进入公共视野：档案公开连接私人背叛与跨机构责任，不把所有社会问题归于同一探员。",
+          "caption": "虚构故事线氛围 / 原创场景概念"
+        }
+      ]
+    }
+  ]
+}

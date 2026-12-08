@@ -8,6 +8,7 @@ import MissionArticle from "../components/MissionArticle.vue";
 import EntityLinks from "../components/EntityLinks.vue";
 import RouteCards from "../components/RouteCards.vue";
 import ReadingMode from "../components/ReadingMode.vue";
+import StorylineConcepts from "../components/StorylineConcepts.vue";
 const route = useRoute();
 const line = computed(() => storylineBySlug(String(route.params.slug))!);
 const mode = useQueryField("mode");
@@ -37,6 +38,7 @@ const mode = useQueryField("mode");
     <span>这条线最终走向</span>
     <p>{{ line.ending }}</p>
   </div>
+  <StorylineConcepts :storyline-id="line.id" />
   <ReadingMode />
   <nav class="storyline-milestones" aria-label="本故事线的剧情阶段">
     <RouterLink

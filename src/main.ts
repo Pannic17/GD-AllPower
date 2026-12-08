@@ -16,6 +16,7 @@ import "./styles/merged-sections.css";
 import "./styles/settings.css";
 import "./styles/civic-symbols.css";
 import "./styles/chapter-art.css";
+import "./styles/storyline-art.css";
 
 const legacyPath = normalizeLegacyHash(location.hash);
 if (legacyPath)

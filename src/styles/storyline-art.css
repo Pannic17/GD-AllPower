@@ -1,0 +1,21 @@
+.storyline-art-summary {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  line-height: 1.9;
+  margin: 0.5rem 0;
+}
+.storyline-art-stage {
+  display: inline-block;
+  color: var(--accent);
+  font-size: 0.8rem;
+  line-height: 1.8;
+  margin-top: 0.3rem;
+}
+.storyline-art-stage:hover {
+  text-decoration: underline;
+}
+@media print {
+  .storyline-art-stage {
+    display: none;
+  }
+}
