@@ -1,0 +1,167 @@
+{
+  "title": "选举与路线：支持如何变成政治结果",
+  "note": "选择立场或调整条件，观察支持如何转化为政治结果。票份额为叙事示意，不是历史统计。",
+  "party": {
+    "title": "Two Lines · 党内路线投票",
+    "intro": "M47，Simone面对的不是一张能推翻全部经历的决定票。选择自己的立场，观察代表大会结果与政治关系之间的区别。",
+    "defaultChoice": "robert",
+    "options": [
+      {
+        "id": "trey",
+        "label": "支持Trey的共同体路线",
+        "trey": 71,
+        "robert": 25,
+        "abstain": 4,
+        "consequence": "Simone公开支持Trey的共同体方向。Trey获得更多明确支持；Robert承认大会结果，要求保留自己对制度责任与选举道路的意见。"
+      },
+      {
+        "id": "robert",
+        "label": "支持Robert的制度与选举路线",
+        "trey": 67,
+        "robert": 29,
+        "abstain": 4,
+        "consequence": "Robert知道Simone愿意支持自己的方案，但代表大会仍否决这一方向。他接受程序结果，保留正式记录，继续留在新迦太基。"
+      },
+      {
+        "id": "both",
+        "label": "要求保留两种路线，投弃权票",
+        "trey": 65,
+        "robert": 27,
+        "abstain": 8,
+        "consequence": "Simone要求保留分歧与未来合作的空间。弃权不等于没有政治后果；Trey仍取得多数，Robert的方案仍被否决。"
+      }
+    ],
+    "fixedResult": "Trey路线获得通过；Robert路线被否决。",
+    "boundary": "选择影响的是Simone如何表达立场，以及双方怎样理解这份支持。Robert在M47后仍留城，M60后才离开；示意比例不改变这些固定剧情。"
+  },
+  "municipal": {
+    "title": "联合人民阵线的市政选举",
+    "intro": "把服务、联盟、动员与外部阻碍分开调整。先看不同假设群体愿意支持谁，再看有多少人真正参与，最后汇总已投出的票。",
+    "boundary": "仅在M59的Route IV选举路径内讨论这一政治窗口，不是全体玩家必经的选举。沙盘结果不替正式任务裁定胜负，也不会阻止M60的统一组织覆灭。",
+    "defaultInputs": {
+      "services": 55,
+      "coalition": 50,
+      "mobilization": 55,
+      "pressure": 45
+    },
+    "controls": [
+      {
+        "id": "services",
+        "label": "社区服务的可靠程度",
+        "description": "供餐、医疗与住房能否持续兑现，影响居民对公共承诺的判断。"
+      },
+      {
+        "id": "coalition",
+        "label": "联盟协调与共同议程",
+        "description": "伙伴是否授权代表、认可共同议程，并愿意共同承担合作。"
+      },
+      {
+        "id": "mobilization",
+        "label": "投票参与与组织动员",
+        "description": "支持者能否完成登记、获取信息并实际参与投票。"
+      },
+      {
+        "id": "pressure",
+        "label": "外部阻碍与政治压力",
+        "description": "活动受限、资源不足及参与成本怎样削弱支持与实际参与。"
+      }
+    ],
+    "presets": [
+      {
+        "id": "coalition-built",
+        "label": "服务扎根，联盟协作",
+        "inputs": {
+          "services": 90,
+          "coalition": 85,
+          "mobilization": 80,
+          "pressure": 25
+        }
+      },
+      {
+        "id": "isolated",
+        "label": "服务尚强，联盟失联",
+        "inputs": {
+          "services": 85,
+          "coalition": 20,
+          "mobilization": 40,
+          "pressure": 65
+        }
+      }
+    ],
+    "groups": [
+      {
+        "id": "service-network",
+        "label": "公共服务参与网络",
+        "weight": 30,
+        "supportBase": 32,
+        "serviceEffect": 30,
+        "coalitionEffect": 16,
+        "pressureEffect": 10,
+        "turnoutBase": 32,
+        "mobilizationEffect": 36,
+        "coalitionTurnoutEffect": 12,
+        "pressureTurnoutEffect": 24
+      },
+      {
+        "id": "allied-organizations",
+        "label": "联盟组织的联系网络",
+        "weight": 25,
+        "supportBase": 25,
+        "serviceEffect": 13,
+        "coalitionEffect": 36,
+        "pressureEffect": 8,
+        "turnoutBase": 30,
+        "mobilizationEffect": 25,
+        "coalitionTurnoutEffect": 22,
+        "pressureTurnoutEffect": 16
+      },
+      {
+        "id": "unaffiliated",
+        "label": "尚未结盟的居民",
+        "weight": 30,
+        "supportBase": 22,
+        "serviceEffect": 25,
+        "coalitionEffect": 20,
+        "pressureEffect": 12,
+        "turnoutBase": 38,
+        "mobilizationEffect": 18,
+        "coalitionTurnoutEffect": 6,
+        "pressureTurnoutEffect": 15
+      },
+      {
+        "id": "established-network",
+        "label": "原有地方政治网络",
+        "weight": 15,
+        "supportBase": 12,
+        "serviceEffect": 12,
+        "coalitionEffect": 9,
+        "pressureEffect": 6,
+        "turnoutBase": 55,
+        "mobilizationEffect": 7,
+        "coalitionTurnoutEffect": 3,
+        "pressureTurnoutEffect": 5
+      }
+    ],
+    "method": "假设群体的有效参与量＝相对权重×本组参与率；其中支持UPF的部分＝有效参与量×本组支持率。只在有效参与量中计算两方得票，并保留未参与的人。群体权重与响应系数均是教学假设，不代表城市真实人口或选民调查。",
+    "outcomes": {
+      "window": {
+        "title": "出现市政治理的窗口",
+        "text": "在这组教学假设中，UPF取得已投出票的多数。票箱能够带来有限的公共制度空间；预算、州与联邦压力、联盟授权和组织责任仍需在后续任务中面对。"
+      },
+      "no-majority": {
+        "title": "支持尚未转化为多数",
+        "text": "在这组教学假设中，UPF没有取得已投出票的多数。服务获得认可，不等于联盟已经一致，也不等于支持者都能实际参与。比较参与率与支持率，查看缺口出现在哪里。"
+      },
+      "tied": {
+        "title": "两方票额持平，暂不裁定胜负",
+        "text": "这组教学假设形成持平结果。沙盘不补造计票争议、法律程序或新的游戏结局；调整条件，只观察两方票额如何变化。"
+      }
+    },
+    "precisionNote": "图表保留一位小数，可能使微弱差距显示为50.0%对50.0%；结果按未舍入的加权票额判定，不因此视为平票。",
+    "emptyVotes": {
+      "title": "没有有效参与票，暂不判定胜负",
+      "text": "50.0%对50.0%只是教学占位，不代表两方确有相同票额。需要有效参与量，才能比较选举结果。"
+    },
+    "aftermath": "选举胜出不等于革命永久胜利。Route IV的联合政府仍会遭遇宪制与治理危机，最终回到M60：统一黑豹解放党覆灭，社区项目与个人留下不同的遗产。"
+  }
+}

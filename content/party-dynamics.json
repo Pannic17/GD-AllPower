@@ -1,0 +1,301 @@
+{
+  "title": "走进组织的兴衰",
+  "introduction": "拖动时间，观察社区建设、权力变化与政治压力；再用投票和终章对照，比较不同道路的代价与遗产。",
+  "boundary": "以下为游戏叙事互动示意，含全篇剧透。曲线、影响档位及票份额不代表历史统计、正式游戏参数或路线触发公式。",
+  "chartNote": "曲线只表达相对趋势；节点按任务顺序排列，间距不代表等长时间。政治压力是叙事环境，不是现场通缉或任何机构的精确监视读数。",
+  "metrics": [
+    {
+      "id": "community",
+      "label": "社区服务与合作网络",
+      "color": "#82b39a",
+      "dash": ""
+    },
+    {
+      "id": "autonomy",
+      "label": "自主公共供给",
+      "color": "#c5a36d",
+      "dash": ""
+    },
+    {
+      "id": "pressure",
+      "label": "外部政治压力",
+      "color": "#cf918b",
+      "dash": "8 5"
+    },
+    {
+      "id": "organization",
+      "label": "统一组织能力",
+      "color": "#82b39a",
+      "dash": ""
+    },
+    {
+      "id": "strain",
+      "label": "党内张力",
+      "color": "#c5a36d",
+      "dash": "8 5"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "streets",
+      "years": "1963—1965",
+      "label": "创党之前",
+      "title": "社区先于政党存在",
+      "leadership": "统一PLP尚未成立",
+      "summary": "大学、街头、家庭和社会运动先构成人物的生活网络。不能把这些联系都画成已经形成的党组织。",
+      "missionIds": ["M01", "M03", "M08"],
+      "values": {
+        "community": 10,
+        "autonomy": 8,
+        "pressure": 20,
+        "organization": 0,
+        "strain": null
+      }
+    },
+    {
+      "id": "founding",
+      "years": "1966",
+      "label": "组织成立",
+      "title": "共同主张开始成为组织",
+      "leadership": "Trey领导，Robert共同创党",
+      "summary": "自卫、政治教育与组织规则逐步连到一起。早期街区联系为后来公共项目提供人手与合作入口。",
+      "missionIds": ["M11", "M12", "M13"],
+      "values": {
+        "community": 30,
+        "autonomy": 25,
+        "pressure": 30,
+        "organization": 40,
+        "strain": 18
+      }
+    },
+    {
+      "id": "golden",
+      "years": "1966—1967",
+      "label": "四方合作",
+      "title": "黄金时代来自分工合作",
+      "leadership": "Trey / Robert / Franklin / Ed",
+      "summary": "早餐、诊所与组织动员积累群众基础。四种权力来源暂时协同，分歧却并未消失。",
+      "missionIds": ["M15", "M17", "M18"],
+      "values": {
+        "community": 72,
+        "autonomy": 63,
+        "pressure": 44,
+        "organization": 82,
+        "strain": 22
+      }
+    },
+    {
+      "id": "prison",
+      "years": "1967",
+      "label": "Trey入狱",
+      "title": "精神权威缺席，职责开始变成争议",
+      "leadership": "Robert第一次接管",
+      "summary": "Robert维持行政，Franklin继续积累群众与财政权威，Ed掌握行动力量。社区仍能运转，但统一协调更加困难。",
+      "missionIds": ["M19", "M20"],
+      "values": {
+        "community": 76,
+        "autonomy": 68,
+        "pressure": 58,
+        "organization": 64,
+        "strain": 52
+      }
+    },
+    {
+      "id": "blackwood-before",
+      "years": "1968—1969",
+      "label": "Blackwood建设",
+      "title": "社区建设形成真正的社会基础",
+      "leadership": "Robert主持行政，三方竞争持续",
+      "summary": "住房、公共服务及合作关系构成可被居民使用的生活网络。增长也带来更大的政治关注和资源分配争议。",
+      "missionIds": ["M30"],
+      "values": {
+        "community": 90,
+        "autonomy": 84,
+        "pressure": 72,
+        "organization": 72,
+        "strain": 60
+      }
+    },
+    {
+      "id": "blackwood-after",
+      "years": "1969",
+      "label": "Blackwood灾难",
+      "title": "被摧毁的是设施，不是全部社会联系",
+      "leadership": "Robert仍承担行政；Franklin幸存",
+      "summary": "M31造成物质设施与正常供给的严重损失。此前认识的人、保存的技能和共同记忆仍可能支持救援与重建；Ed的地下网络相对更重要，不等于犯罪收入必然增加。",
+      "missionIds": ["M31", "M32"],
+      "values": {
+        "community": 35,
+        "autonomy": 20,
+        "pressure": 86,
+        "organization": 38,
+        "strain": 80
+      }
+    },
+    {
+      "id": "franklin",
+      "years": "1969",
+      "label": "Franklin遇害",
+      "title": "联盟失去组织者，信任受到重创",
+      "leadership": "Franklin在M34遇害",
+      "summary": "群众联盟与组织内部同时承受损失。渗透和政治迫害破坏信任，O'Connor的真实身份仍到M52才获得确证。",
+      "missionIds": ["M33", "M34", "M35"],
+      "values": {
+        "community": 30,
+        "autonomy": 18,
+        "pressure": 90,
+        "organization": 24,
+        "strain": 90
+      }
+    },
+    {
+      "id": "dark",
+      "years": "1969—1971",
+      "label": "Ed实际领导",
+      "title": "行动能力不能代替公共责任",
+      "leadership": "Ed从M38起实际掌权",
+      "summary": "地下资源能够应付眼前缺口，也侵蚀公共服务、纪律与信任。组织仍有行动力量，不能据此认定社区支持已经恢复。",
+      "missionIds": ["M38", "M39"],
+      "values": {
+        "community": 22,
+        "autonomy": 14,
+        "pressure": 92,
+        "organization": 30,
+        "strain": 94
+      }
+    },
+    {
+      "id": "return",
+      "years": "1970—1971",
+      "label": "Trey归来",
+      "title": "回归、驱逐与整顿是连续的过程",
+      "leadership": "M43获释；M45后第二次领导",
+      "summary": "Trey获释不等于Ed当场离开。访华、路线分裂和驱逐之后，组织才重新推进整顿；既有伤害不会自动消失。",
+      "missionIds": ["M43", "M44", "M45"],
+      "values": {
+        "community": 42,
+        "autonomy": 36,
+        "pressure": 93,
+        "organization": 52,
+        "strain": 48
+      }
+    },
+    {
+      "id": "two-lines",
+      "years": "1971",
+      "label": "Two Lines",
+      "title": "一次投票留下两条路线的遗产",
+      "leadership": "Trey领导；Robert方案被否决",
+      "summary": "Simone可以表达支持，但不能改变M47的固定决定。Robert淡出核心仍留在城市，选举路线要到相应终章才可能实践。",
+      "missionIds": ["M47", "M48"],
+      "values": {
+        "community": 60,
+        "autonomy": 54,
+        "pressure": 94,
+        "organization": 60,
+        "strain": 62
+      }
+    },
+    {
+      "id": "commonwealth",
+      "years": "1971—1972",
+      "label": "第二共同体",
+      "title": "重建积累了新的治理与合作能力",
+      "leadership": "Trey第二次领导",
+      "summary": "公共医疗、住房、合作经济与居民议事推进重建。服务的增长和医学真相、反情报调查同时发展，不能把守法建设画成犯罪。",
+      "missionIds": ["M49", "M50", "M51", "M52"],
+      "values": {
+        "community": 88,
+        "autonomy": 82,
+        "pressure": 97,
+        "organization": 82,
+        "strain": 38
+      }
+    },
+    {
+      "id": "trey-death",
+      "years": "1972",
+      "label": "Trey死亡",
+      "title": "最后一次整合来自失去共同领袖",
+      "leadership": "M55死亡；M57 Robert第二次接管",
+      "summary": "葬礼之后，Robert与Simone主持最后整合。Trey死亡不自动归因于Hale；他的死亡、Robert接管与最后行动有各自的任务节点。",
+      "missionIds": ["M55", "M56", "M57"],
+      "values": {
+        "community": 78,
+        "autonomy": 72,
+        "pressure": 98,
+        "organization": 58,
+        "strain": 64
+      }
+    },
+    {
+      "id": "finale",
+      "years": "1972",
+      "label": "最后革命",
+      "title": "终章规模取决于不同政治道路",
+      "leadership": "Robert与Simone主持最后行动",
+      "summary": "此处仅示意最后动员，不替五条路线规定同一高度。群众运动、自治共同体、市政政府与临时政权各有不同条件，不能由曲线总分自动选出结局。",
+      "missionIds": ["M58", "M59"],
+      "values": {
+        "community": 80,
+        "autonomy": 74,
+        "pressure": 100,
+        "organization": 70,
+        "strain": 60
+      }
+    },
+    {
+      "id": "collapse",
+      "years": "1972及以后",
+      "label": "统一组织覆灭",
+      "title": "党结束了，社会生活没有归零",
+      "leadership": "M60之后没有统一PLP继任中央",
+      "summary": "五条路线均回到组织覆灭。部分合作社、诊所、档案及人际联系可能继续存在；Robert此后赴好莱坞，Simone全部路线存活。",
+      "missionIds": ["M60", "E01", "E08"],
+      "values": {
+        "community": 46,
+        "autonomy": 34,
+        "pressure": 88,
+        "organization": 0,
+        "strain": null
+      }
+    }
+  ],
+  "routes": [
+    {
+      "id": "R1",
+      "focus": "组织网络薄弱",
+      "fracture": "司法追诉与反情报行动击穿核心联络和组织体系。",
+      "legacy": "幸存者、被保留下来的资料与少量地方联系可能继续存在；重建旧党并非自动结果。",
+      "foundation": "地方组织仍在运作，但群众动员、可持续项目与核心联络不足以共同承受追诉压力。"
+    },
+    {
+      "id": "R2",
+      "focus": "联盟形成但承诺不足",
+      "fracture": "紧急措施与长期目标分歧，使工会、学生及社区伙伴陆续退出。",
+      "legacy": "参加过运动的人带走经验与联系，但联盟难以继续形成统一的政治行动。",
+      "foundation": "跨街区、工会与学生力量能够形成全城动员；伙伴对共同目标、授权与长期风险仍有分歧。"
+    },
+    {
+      "id": "R3",
+      "focus": "互助供给与自治成熟",
+      "fracture": "外部限制与内部财政争议，使各社区逐步脱离中央组织。",
+      "legacy": "部分合作社、诊所及公共设施独立存续，自治的延续不等于统一PLP恢复。",
+      "foundation": "多个社区具备供给、合作经济与自治议事基础，能够建立共同代表会议。"
+    },
+    {
+      "id": "R4",
+      "focus": "可行制度通路与真实授权",
+      "fracture": "联合政府面对州与联邦压力、经济约束及内部政治裂化，最终倒台。",
+      "legacy": "市政改革的实践、政策经验与群众联系可能留下；赢得选举不能取消M60。",
+      "foundation": "联合人民阵线以广泛社会支持、合作议程及可行的选举授权进入市政机构。"
+    },
+    {
+      "id": "R5",
+      "focus": "双重权力与治理危机",
+      "fracture": "临时政权面对总统拒绝承认、联邦军事介入及革命联盟不可逆的裂化。",
+      "legacy": "更高的对抗烈度不保证更多制度遗产，幸存者必须面对组织和政权均已结束。",
+      "foundation": "公共治理能力、城市危机与相应政治承诺共同形成双重权力；人民委员会与旧市政府同时拥有实际治理能力。"
+    }
+  ]
+}

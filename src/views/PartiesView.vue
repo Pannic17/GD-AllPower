@@ -10,6 +10,7 @@ import EntityLinks from "../components/EntityLinks.vue";
 import CharacterPortrait from "../components/CharacterPortrait.vue";
 import PartyManifesto from "../components/PartyManifesto.vue";
 import BlackPantherHistory from "../components/BlackPantherHistory.vue";
+import PartyDynamics from "../components/PartyDynamics.vue";
 import PartyCurrents from "../components/PartyCurrents.vue";
 const route = useRoute();
 const sections = [
@@ -19,6 +20,7 @@ const sections = [
   ["governance", "成员与制度"],
   ["programs", "生存计划"],
   ["currents", "内部路线"],
+  ["party-dynamics", "互动推演"],
   ["leadership", "历程与领导权"],
   ["companions", "联盟与党派"],
   ["historical-party", "历史与虚构"],
@@ -164,6 +166,7 @@ const sections = [
         </div>
       </section>
       <PartyCurrents />
+      <PartyDynamics />
       <LeadershipSection />
       <section id="companions" class="party-section">
         <div class="party-image-spread">

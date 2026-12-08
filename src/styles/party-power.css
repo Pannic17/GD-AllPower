@@ -1,0 +1,381 @@
+.power-lab {
+  min-width: 0;
+}
+.power-lab-heading > h3 {
+  margin: 10px 0 18px;
+}
+.power-lab-heading > p:last-child {
+  max-width: 900px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.power-stage-controls,
+.power-disaster-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.power-stage-controls {
+  margin: 24px 0;
+}
+.power-stage-controls button,
+.power-disaster-controls button {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--muted);
+  padding: 10px 14px;
+  font-size: 12px;
+}
+.power-stage-controls button[aria-pressed="true"],
+.power-disaster-controls button[aria-pressed="true"] {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.power-disaster-controls {
+  padding: 15px 0;
+  margin-top: -10px;
+  border-bottom: 1px solid var(--border);
+}
+.power-disaster-controls > span {
+  margin-right: 12px;
+  color: var(--muted);
+  font-size: 11px;
+}
+.power-disaster-controls button {
+  padding: 7px 12px;
+  font-size: 11px;
+}
+.power-stage-intro {
+  margin: 25px 0;
+}
+.power-stage-intro .place-kicker {
+  margin: 0 0 12px;
+}
+.power-stage-intro h4 {
+  font: 700 clamp(19px, 2vw, 26px)/1.5 var(--sans);
+  margin: 0 0 14px;
+}
+.power-stage-intro > p:not(.place-kicker) {
+  margin: 10px 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+.power-stage-intro > .power-stage-leader {
+  color: var(--accent);
+  font-size: 12px;
+}
+.power-actor-controls {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+.power-actor-controls button {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  min-width: 0;
+  padding: 0 0 17px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  text-align: left;
+  transition: border-color 200ms ease;
+}
+.power-actor-controls button[aria-pressed="true"] {
+  border-color: var(--accent);
+}
+.power-actor-controls button[data-presence="lost"] .character-portrait img {
+  filter: saturate(0.2) brightness(0.65);
+}
+.power-actor-controls button[data-presence="limited"] .character-portrait img {
+  filter: saturate(0.5);
+}
+.power-actor-controls .character-portrait {
+  margin: 0 0 16px;
+  width: 100%;
+  height: clamp(130px, 12vw, 190px);
+  overflow: hidden;
+}
+.power-actor-controls .character-portrait img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+}
+.power-actor-controls button > span {
+  margin-right: 15px;
+  margin-left: 15px;
+}
+.power-actor-name {
+  font-size: clamp(13px, 1.4vw, 18px);
+  font-weight: 700;
+}
+.power-actor-role {
+  color: var(--muted);
+  margin-top: 6px;
+  min-height: 36px;
+  font-size: 10px;
+  line-height: 1.7;
+}
+.power-actor-status {
+  margin-top: 12px;
+  color: var(--accent);
+  font-size: 10px;
+}
+.power-actor-source {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.8;
+}
+.power-connectors {
+  display: block;
+  width: 100%;
+  height: 44px;
+  overflow: visible;
+}
+.power-connectors path {
+  fill: none;
+  stroke: var(--border);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+.power-connectors .is-limited {
+  stroke-dasharray: 4 4;
+  opacity: 0.65;
+}
+.power-event-hub {
+  position: relative;
+  padding: 21px;
+  text-align: center;
+  border: 1px solid var(--accent-fill);
+  background: var(--surface);
+}
+.power-event-hub.is-disaster {
+  border-color: var(--accent);
+}
+.power-event-hub strong {
+  display: block;
+  font: 700 clamp(16px, 1.8vw, 23px)/1.6 var(--sans);
+}
+.power-event-hub span {
+  display: block;
+  color: var(--muted);
+  margin-top: 8px;
+  font-size: 11px;
+}
+.power-impact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+.power-impact-grid article {
+  position: relative;
+  margin-top: 22px;
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-top-color: var(--power-axis);
+  background: var(--surface);
+}
+.power-impact-grid article::before {
+  content: "";
+  position: absolute;
+  width: 1px;
+  height: 22px;
+  left: 50%;
+  bottom: 100%;
+  background: var(--border);
+}
+.power-impact-grid article > p:first-child {
+  margin: 0 0 12px;
+  color: var(--power-axis);
+  font-size: 10px;
+}
+.power-impact-grid article h4 {
+  margin: 0 0 12px;
+  font-size: 15px;
+}
+.power-impact-grid article > p:last-child {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+.power-diagram-description {
+  color: var(--muted);
+  font-size: 10px;
+  margin: 16px 0 22px;
+}
+.power-actor-detail {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  gap: 32px;
+  padding: 25px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+.power-actor-reading .place-kicker {
+  margin: 0 0 10px;
+}
+.power-actor-reading h4 {
+  margin: 0 0 15px;
+  font-size: 21px;
+}
+.power-actor-reading > p:not(.place-kicker) {
+  margin: 0 0 15px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.power-actor-reading .place-text-link {
+  font-size: 11px;
+  margin: 0 0 15px;
+}
+.power-influence > p {
+  margin: 0 0 12px;
+  color: var(--muted);
+  font-size: 11px;
+}
+.power-influence dl {
+  margin: 0 0 16px;
+}
+.power-influence dl > div {
+  padding: 10px 0;
+  border-top: 1px solid var(--border);
+}
+.power-influence dt {
+  margin-bottom: 7px;
+  color: var(--power-axis);
+  font-size: 11px;
+}
+.power-influence dd {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  color: var(--muted);
+  font-size: 10px;
+}
+.power-influence-steps {
+  display: flex;
+  flex: 1;
+  gap: 5px;
+}
+.power-influence-steps i {
+  height: 6px;
+  flex: 1;
+  background: var(--border);
+}
+.power-influence-steps .filled {
+  background: var(--power-axis);
+}
+.power-influence > small {
+  display: block;
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.9;
+}
+.power-stage-missions {
+  margin-top: 19px;
+  font-size: 11px;
+  color: var(--muted);
+}
+.power-stage-missions > span {
+  display: inline-block;
+  margin-right: 15px;
+}
+@media (max-width: 900px) {
+  .power-actor-controls {
+    gap: 10px;
+  }
+  .power-actor-controls button > span {
+    margin-left: 11px;
+    margin-right: 11px;
+  }
+  .power-actor-detail {
+    gap: 22px;
+  }
+  .power-impact-grid {
+    gap: 12px;
+  }
+  .power-impact-grid article {
+    padding: 16px;
+  }
+}
+@media (max-width: 760px) {
+  .power-stage-controls {
+    gap: 7px;
+  }
+  .power-stage-controls button {
+    padding: 9px 11px;
+    font-size: 11px;
+  }
+  .power-disaster-controls > span {
+    width: 100%;
+    margin-bottom: 4px;
+  }
+  .power-actor-controls {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .power-actor-controls .character-portrait {
+    height: 150px;
+  }
+  .power-actor-controls button {
+    padding-bottom: 14px;
+  }
+  .power-actor-name {
+    font-size: 13px;
+  }
+  .power-actor-role {
+    font-size: 9px;
+    min-height: 45px;
+  }
+  .power-connectors {
+    display: none;
+  }
+  .power-event-hub {
+    margin-top: 22px;
+    padding: 17px;
+  }
+  .power-event-hub::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 100%;
+    width: 1px;
+    height: 23px;
+    background: var(--border);
+  }
+  .power-impact-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .power-impact-grid article {
+    margin-top: 15px;
+    padding: 17px;
+  }
+  .power-impact-grid article::before {
+    height: 15px;
+  }
+  .power-impact-grid article > p:first-child {
+    margin-bottom: 8px;
+  }
+  .power-impact-grid article h4 {
+    margin-bottom: 8px;
+  }
+  .power-actor-detail {
+    grid-template-columns: 1fr;
+    padding: 19px;
+    gap: 24px;
+  }
+  .power-stage-intro > p:not(.place-kicker) {
+    font-size: 12px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .power-actor-controls button {
+    transition: none;
+  }
+}

@@ -1,0 +1,440 @@
+.party-vote-lab {
+  min-width: 0;
+}
+.party-vote-lab .party-vote-note {
+  max-width: 940px;
+  font-size: 12px;
+  color: var(--muted);
+}
+.party-vote-modes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 25px 0 20px;
+}
+.party-vote-modes button {
+  display: inline-flex;
+  gap: 24px;
+  align-items: center;
+  padding: 13px 17px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text);
+  font-size: 12px;
+}
+.party-vote-modes button small {
+  font-size: 10px;
+  color: var(--muted);
+}
+.party-vote-modes button[aria-pressed="true"] {
+  border-color: var(--accent);
+  box-shadow: inset 0 -2px var(--accent-fill);
+}
+.party-vote-congress {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.2fr);
+  gap: 28px;
+  padding: clamp(20px, 2.6vw, 36px);
+  border: 1px solid var(--border);
+  background: var(--surface);
+}
+.party-vote-lab h4 {
+  margin: 0 0 17px;
+  font-size: 20px;
+  line-height: 1.55;
+}
+.party-vote-choice-panel > p:not(.place-kicker),
+.party-vote-city-intro > p {
+  margin: 0 0 21px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.party-vote-choice-panel .place-kicker {
+  font-size: 9px;
+  margin: 0 0 14px;
+}
+.party-vote-choices {
+  min-width: 0;
+  padding: 0;
+  margin: 24px 0 17px;
+  border: 0;
+}
+.party-vote-choices legend {
+  margin-bottom: 13px;
+  font-size: 12px;
+  color: var(--muted);
+}
+.party-vote-choices label {
+  display: flex;
+  gap: 11px;
+  align-items: start;
+  padding: 12px 0;
+  font-size: 13px;
+  cursor: pointer;
+}
+.party-vote-choices input {
+  flex-shrink: 0;
+  margin: 4px 0 0;
+  accent-color: var(--accent-fill);
+  width: 16px;
+  height: 16px;
+}
+.party-vote-reset,
+.party-vote-presets button {
+  padding: 9px 12px;
+  border: 1px solid var(--border);
+  color: var(--muted);
+  background: transparent;
+  font-size: 11px;
+}
+.party-vote-reset:hover,
+.party-vote-presets button:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+.party-vote-result-panel {
+  min-width: 0;
+  padding-left: 27px;
+  border-left: 1px solid var(--border);
+}
+.party-vote-chart-label {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 20px;
+  margin: 0 0 16px;
+  font-size: 12px;
+}
+.party-vote-chart-label > span {
+  color: var(--muted);
+  font-size: 10px;
+}
+.party-vote-congress-row {
+  margin-bottom: 18px;
+}
+.party-vote-row-heading {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+.party-vote-row-heading > strong {
+  font-size: 15px;
+}
+.party-vote-person {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+}
+.party-vote-person small {
+  display: block;
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 9px;
+}
+.party-vote-person .character-portrait {
+  width: 31px;
+  height: 40px;
+  flex-shrink: 0;
+  margin: 0;
+  overflow: hidden;
+}
+.party-vote-person img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+}
+.party-vote-bar {
+  background: var(--surface-deep);
+  height: 9px;
+  overflow: hidden;
+}
+.party-vote-bar > span {
+  display: block;
+  height: 100%;
+  background: var(--accent-fill);
+  transition: width 420ms ease;
+}
+.vote-robert .party-vote-bar > span {
+  background: #7c969f;
+}
+.vote-abstain .party-vote-bar > span {
+  background: #99918a;
+}
+.party-vote-outcome {
+  border-top: 1px solid var(--border);
+  padding-top: 18px;
+  margin-top: 23px;
+}
+.party-vote-outcome h4 {
+  font-size: 16px;
+  margin-bottom: 11px;
+  color: var(--accent);
+}
+.party-vote-outcome p,
+.party-vote-fixed-note {
+  font-size: 12px;
+  color: var(--muted);
+  margin: 0 0 16px;
+}
+.party-vote-fixed-note {
+  font-size: 10px;
+}
+.party-vote-city {
+  padding: clamp(20px, 2.6vw, 36px);
+  border: 1px solid var(--border);
+  background: var(--surface);
+}
+.party-vote-city-intro {
+  max-width: 1000px;
+}
+.party-vote-city-intro .party-vote-route-boundary {
+  font-size: 11px;
+  border-left: 2px solid var(--accent-fill);
+  padding-left: 15px;
+}
+.party-vote-presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin: 24px 0;
+}
+.party-vote-city-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  gap: clamp(25px, 3vw, 48px);
+  align-items: start;
+}
+.party-vote-sliders {
+  min-width: 0;
+  padding: 0;
+  margin: 0;
+  border: 0;
+}
+.party-vote-sliders legend {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 0 0 18px;
+  font-size: 13px;
+}
+.party-vote-sliders legend small {
+  font-size: 10px;
+  color: var(--muted);
+}
+.party-vote-slider {
+  margin-bottom: 22px;
+}
+.party-vote-slider > label {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  font-size: 12px;
+}
+.party-vote-slider output {
+  color: var(--accent);
+  font-size: 11px;
+  white-space: nowrap;
+}
+.party-vote-slider input {
+  display: block;
+  width: 100%;
+  margin: 14px 0 10px;
+  accent-color: var(--accent-fill);
+  min-height: 20px;
+}
+.party-vote-slider > p {
+  margin: 0;
+  font-size: 10px;
+  color: var(--muted);
+}
+.party-vote-city-result {
+  min-width: 0;
+}
+.party-vote-key-results {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0 0 30px;
+}
+.party-vote-key-results > div {
+  padding-top: 14px;
+  border-top: 2px solid var(--border);
+}
+.party-vote-key-results > div:last-child {
+  border-color: var(--accent-fill);
+}
+.party-vote-key-results dt {
+  font-size: 10px;
+  color: var(--muted);
+}
+.party-vote-key-results dd {
+  margin: 10px 0 0;
+  font: 700 clamp(24px, 2.8vw, 39px)/1.3 var(--serif);
+  color: var(--text);
+}
+.party-vote-key-results dd small {
+  font: 11px var(--sans);
+  margin-left: 3px;
+  color: var(--muted);
+}
+.party-vote-city-shares {
+  display: flex;
+  height: 23px;
+  position: relative;
+  background: var(--surface-deep);
+}
+.party-vote-city-shares > span {
+  display: block;
+  height: 100%;
+  transition: width 420ms ease;
+}
+.party-vote-city-shares .vote-share-upf {
+  background: var(--accent-fill);
+}
+.party-vote-city-shares .vote-share-other {
+  background: #77716b;
+}
+.party-vote-city-shares i {
+  position: absolute;
+  height: 35px;
+  top: -6px;
+  left: 50%;
+  width: 1px;
+  background: var(--text);
+}
+.party-vote-share-legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px 25px;
+  margin-top: 15px;
+  font-size: 11px;
+  color: var(--muted);
+}
+.party-vote-share-legend strong {
+  color: var(--text);
+  margin-left: 8px;
+}
+.party-vote-method {
+  margin-top: 19px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border);
+}
+.party-vote-method summary {
+  cursor: pointer;
+  color: var(--accent);
+  font-size: 12px;
+}
+.party-vote-method > p {
+  color: var(--muted);
+  font-size: 11px;
+}
+.party-vote-method table {
+  min-width: 560px;
+  font-size: 11px;
+}
+.party-vote-aftermath {
+  margin-top: 24px;
+  padding: 20px 23px;
+  background: var(--surface-deep);
+  border-left: 2px solid var(--accent-fill);
+}
+.party-vote-aftermath > strong {
+  font-size: 14px;
+}
+.party-vote-aftermath > p {
+  color: var(--muted);
+  font-size: 12px;
+}
+.party-vote-aftermath .place-text-link {
+  display: inline-block;
+  font-size: 11px;
+  margin: 0 0 12px;
+}
+.party-vote-lab .linked {
+  font-size: 10px;
+}
+@media (max-width: 1100px) {
+  .party-vote-congress {
+    gap: 20px;
+  }
+  .party-vote-result-panel {
+    padding-left: 20px;
+  }
+  .party-vote-city-layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .party-vote-sliders {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 28px;
+  }
+}
+@media (max-width: 760px) {
+  .party-vote-modes {
+    gap: 8px;
+  }
+  .party-vote-modes button {
+    gap: 12px;
+    padding: 11px;
+    font-size: 11px;
+  }
+  .party-vote-congress {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+  .party-vote-result-panel {
+    border-left: 0;
+    border-top: 1px solid var(--border);
+    padding: 22px 0 0;
+  }
+  .party-vote-lab h4 {
+    font-size: 18px;
+  }
+  .party-vote-choices label {
+    font-size: 12px;
+  }
+  .party-vote-choice-panel > p:not(.place-kicker),
+  .party-vote-city-intro > p {
+    font-size: 12px;
+  }
+  .party-vote-city {
+    padding: 20px;
+  }
+  .party-vote-sliders {
+    display: block;
+  }
+  .party-vote-outcome h4 {
+    font-size: 15px;
+  }
+  .party-vote-key-results {
+    gap: 10px;
+  }
+  .party-vote-key-results dt {
+    font-size: 9px;
+  }
+  .party-vote-key-results dd {
+    font-size: 25px;
+  }
+  .party-vote-share-legend {
+    display: grid;
+    gap: 8px;
+  }
+  .party-vote-aftermath {
+    padding: 18px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .party-vote-bar > span,
+  .party-vote-city-shares > span {
+    transition: none;
+  }
+}

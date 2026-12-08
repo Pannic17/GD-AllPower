@@ -26,6 +26,9 @@ import "./styles/relation-roles.css";
 import "./styles/party-presentation.css";
 import "./styles/party-timeline.css";
 import "./styles/black-panther-history.css";
+import "./styles/party-dynamics.css";
+import "./styles/party-power.css";
+import "./styles/party-votes.css";
 
 const legacyPath = normalizeLegacyHash(location.hash);
 if (legacyPath)

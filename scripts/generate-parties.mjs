@@ -1,8 +1,10 @@
 import { readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
+import { generatePartyLab } from "./generate-party-lab.mjs";
 import { generatePartyHistory } from "./generate-party-history.mjs";
 export async function generateParties(root, archive, rightsNotice) {
   const historyGuide = await generatePartyHistory(root, archive, rightsNotice);
+  const interactionLab = await generatePartyLab(root, archive);
   const party = JSON.parse(
     await readFile(path.join(root, "content/parties.json"), "utf8"),
   );
@@ -189,6 +191,8 @@ export async function generateParties(root, archive, rightsNotice) {
     doc += `**路线张力：** ${presentation.tension}\n\n关联任务：${missionNames(c.missionIds)}\n\n`;
   }
   doc +=
+    interactionLab.markdown +
+    "\n\n" +
     "## 组织历程与领导权时间轴\n\n以领导任期为主，跨任期的相关事件另列跨度；场景图为游戏原创概念图。\n\n";
   for (const { phase, leadership, art } of timeline) {
     doc += `### ${leadership.years} · ${phase.title}\n\n**${phase.leaderIds.length ? "阶段领导" : "组织状态"}：** ${leadership.leader}\n\n**${phase.leaderIds.length ? "领导阶段" : "尾声范围"}：** ${leadership.missions}\n\n`;
@@ -222,6 +226,8 @@ export async function generateParties(root, archive, rightsNotice) {
     doc.trimEnd() + "\n",
   );
   return {
+    partyInteractiveMilestones: interactionLab.milestoneCount,
+    partyInteractiveRoutes: interactionLab.routeCount,
     partyHistoryTopics: historyGuide.topicCount,
     partyHistorySources: historyGuide.sourceCount,
     partyConceptImages: keys.size,
