@@ -1,0 +1,1 @@
+import{H as e,V as t,Y as n}from"./index-B8lBDyFi.js";function r(r,i=``){let a=t(),o=e();return n({get:()=>String(a.query[r]||i),set:e=>{o.replace({path:a.path,hash:a.hash,query:{...a.query,[r]:e||void 0}})}})}export{r as t};
