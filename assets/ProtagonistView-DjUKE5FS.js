@@ -1,0 +1,1 @@
+import{st as e,tt as t,ut as n}from"./index-dbrMymYi.js";import{t as r}from"./CharacterView-DPbBowuT.js";var i=e({__name:`ProtagonistView`,setup(e){return(e,i)=>(n(),t(r,{protagonist:``}))}});export{i as default};
