@@ -54,6 +54,8 @@ Vite版使用开发／预览服务运行；旧的双击单文件方式已由应�
 | `docs/Factions_Atlas.md` | 自动生成的其他势力下载文档 |
 | `content/parties.json` | 党派与组织补全草案、原始资料引用和概念图 |
 | `docs/Party_Atlas.md` | 自动生成的完整党派设定文档 |
+| `docs/FOUNDATIONS.md` | 前序对话整理、版本取舍及现行设计基线 |
+| `docs/GAMEPLAY_SYSTEMS.md` | 金钱、关系、声望、通缉、监视、司法与建设系统讨论稿 |
 | `content/storylines.json` | 七条故事线的阶段、任务顺序及交汇关系 |
 | `src/` | TypeScript、Vue组件、路由、复用组件及样式 |
 | `scripts/generate-content.mjs` | 校验并生成数据与剧情文档 |
@@ -134,3 +136,9 @@ F栏/factions紧接党派介绍，十一类势力合在同一页：Bellandi家�
 逐幕主题图集：序章、七幕与尾声共9组30张原创概念图，普通篇章每组三张，第七幕含共同前奏和五条互斥路线。逐幕概览每幕配一张明信片封面和简介，完整图组在章节详情中展示并可放大，路线图组随分支选择切换；完整资产映射见docs/Chapter_Art_Atlas.md。
 
 不同故事线主题图集：七条故事线各有三张专属原创概念图，共21张，不复用逐幕或势力图片。不同故事线概览每线配一张明信片封面，图片与简介左右交错；各详情页集中展示图组、关联阅读阶段和完整剧情，支持图片放大与键盘浏览。元数据见content/storyline-art.json，网页资产在public/storylines/，本地原始PNG在art/storylines/。图集见docs/Storyline_Art_Atlas.md，内置生成工具的完整提示词见docs/assets/Storyline_Art_Prompts.md。
+
+## 基础文档与聊天资料
+
+FOUNDATIONS与GAMEPLAY_SYSTEMS由构建完整纳入主Narrative Bible，基础设定页提供锚点，完整文档页提供独立下载。资源机制仍为讨论稿，不更改60/21/8任务及任何固定人物命运；路线数值阈值仍待确定。
+
+原始聊天只保存在本地references/chatgpt-local，README为索引；包含读取接口返回的5组问答、V1.0共享回复完整可见正文及用户补充的V5后半部。三条长回复有明确截断标记，V2及更早未返回部分仍缺失。该目录忽略Git，不复制进网站，不把推理或内部工具记录加入原文档案。

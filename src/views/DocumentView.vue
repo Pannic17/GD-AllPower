@@ -28,6 +28,13 @@ function print() {
       :href="assetUrl('ALL_POWER_Narrative_Bible_V5.md')"
       download
       >下载完整Markdown</a
+    ><a class="linked" :href="assetUrl('ALL_POWER_Foundations.md')" download
+      >下载基础文档</a
+    ><a
+      class="linked"
+      :href="assetUrl('ALL_POWER_Gameplay_Systems_V1.md')"
+      download
+      >下载资源机制提案</a
     ><button class="print-button" @click="print">打印 / 保存PDF</button>
   </div>
   <div class="story document-body" v-html="documentHtml"></div>

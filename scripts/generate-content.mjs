@@ -8,6 +8,7 @@ import { generateParties } from './generate-parties.mjs';
 import { generateFactions } from './generate-factions.mjs';
 import { generateChapterArt } from './generate-chapter-art.mjs';
 import { generateStorylineArt } from './generate-storyline-art.mjs';
+import { includeFoundations } from './include-foundations.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const license = await readFile(path.join(root, 'LICENSE'), 'utf8');
@@ -39,6 +40,7 @@ let expansion;
 try { expansion = JSON.parse(await readFile(path.join(root, 'content/narrative-expansion.json'), 'utf8')); } catch (error) { if (error.code !== 'ENOENT') throw error; }
 if (expansion) for (const m of data.missions) Object.assign(m, expansion.missions[m.id] || {});
 let markdown = await readFile(path.join(root, 'ALL_POWER_Narrative_Bible_V5.md'), 'utf8');
+markdown = await includeFoundations(markdown, root);
 const narrativeStart = '<!-- NARRATIVE_EXPANSION_START -->';
 const narrativeEnd = '<!-- NARRATIVE_EXPANSION_END -->';
 if (expansion) {
