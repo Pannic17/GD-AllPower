@@ -16,6 +16,11 @@ import {
   profileBySlug,
 } from "../data/people";
 import { districtBySlug } from "../data/city";
+import {
+  factionPageEntry,
+  factionPath,
+  topFactionById,
+} from "../data/factions";
 
 const archiveCharacterName = (slug: string) =>
   characterById(profileBySlug(slug)?.id || "")?.name;
@@ -51,6 +56,11 @@ export const routes: RouteRecordRaw[] = [
     path: "/factions",
     component: () => import("../views/FactionsView.vue"),
     meta: { title: "其他势力" },
+  },
+  {
+    path: "/factions/:id",
+    component: () => import("../views/FactionView.vue"),
+    meta: { title: "势力档案" },
   },
   {
     path: "/rainbow-coalition",
@@ -187,6 +197,33 @@ export function createArchiveRouter(
     },
   });
   router.beforeEach((to) => {
+    if (to.path === "/factions") {
+      const prefix = to.hash.startsWith("#faction-")
+        ? "#faction-"
+        : to.hash.startsWith("#history-")
+          ? "#history-"
+          : "";
+      const id = prefix ? to.hash.slice(prefix.length) : "";
+      if (prefix && factionPageEntry(id)) {
+        const target = router.resolve(factionPath(id));
+        return {
+          path: target.path,
+          query: to.query,
+          hash: prefix === "#history-" ? to.hash : target.hash,
+        };
+      }
+    }
+    if (to.path.startsWith("/factions/")) {
+      const id = String(to.params.id);
+      if (!topFactionById(id) && factionPageEntry(id)) {
+        const target = router.resolve(factionPath(id));
+        return {
+          path: target.path,
+          query: to.query,
+          hash: to.hash || target.hash,
+        };
+      }
+    }
     if (to.path === "/parties" && to.hash === "#companions")
       return {
         path: "/rainbow-coalition",
@@ -197,17 +234,19 @@ export function createArchiveRouter(
       return { path: "/protagonist", query: to.query, hash: "#protagonist" };
     if (to.path === "/city" && to.hash === "#story-settings")
       return { path: "/overview", query: to.query, hash: "#story-settings" };
-    const valid = to.path.startsWith("/characters/")
-      ? profileBySlug(String(to.params.slug))
-      : to.path.startsWith("/districts/")
-        ? districtBySlug(String(to.params.slug))
-        : to.path.startsWith("/chapters/")
-          ? chapterBySlug(String(to.params.slug))
-          : to.path.startsWith("/storylines/")
-            ? storylineBySlug(String(to.params.slug))
-            : to.path.startsWith("/routes/")
-              ? finalRouteById(String(to.params.id))
-              : true;
+    const valid = to.path.startsWith("/factions/")
+      ? topFactionById(String(to.params.id))
+      : to.path.startsWith("/characters/")
+        ? profileBySlug(String(to.params.slug))
+        : to.path.startsWith("/districts/")
+          ? districtBySlug(String(to.params.slug))
+          : to.path.startsWith("/chapters/")
+            ? chapterBySlug(String(to.params.slug))
+            : to.path.startsWith("/storylines/")
+              ? storylineBySlug(String(to.params.slug))
+              : to.path.startsWith("/routes/")
+                ? finalRouteById(String(to.params.id))
+                : true;
     if (!valid)
       return {
         name: "not-found",
@@ -216,17 +255,19 @@ export function createArchiveRouter(
       };
   });
   router.afterEach((to) => {
-    const title = to.path.startsWith("/characters/")
-      ? archiveCharacterName(String(to.params.slug))
-      : to.path.startsWith("/districts/")
-        ? districtBySlug(String(to.params.slug))?.name
-        : to.path.startsWith("/chapters/")
-          ? chapterBySlug(String(to.params.slug))?.title
-          : to.path.startsWith("/storylines/")
-            ? storylineBySlug(String(to.params.slug))?.title
-            : to.path.startsWith("/routes/")
-              ? finalRouteById(String(to.params.id))?.title
-              : undefined;
+    const title = to.path.startsWith("/factions/")
+      ? topFactionById(String(to.params.id))?.name
+      : to.path.startsWith("/characters/")
+        ? archiveCharacterName(String(to.params.slug))
+        : to.path.startsWith("/districts/")
+          ? districtBySlug(String(to.params.slug))?.name
+          : to.path.startsWith("/chapters/")
+            ? chapterBySlug(String(to.params.slug))?.title
+            : to.path.startsWith("/storylines/")
+              ? storylineBySlug(String(to.params.slug))?.title
+              : to.path.startsWith("/routes/")
+                ? finalRouteById(String(to.params.id))?.title
+                : undefined;
     document.title = `${title || String(to.meta.title || "叙事档案")} | ALL POWER V5.0`;
   });
   return router;

@@ -135,3 +135,9 @@ content/chapter-art.json保存9组章节图，类型与读取位于types/chapter
 /rainbow-coalition为独立全宽栏目，C3位于C1党派介绍、C2其他势力之后。正文数据在content/rainbow-coalition.json，三张专属概念图元数据在content/rainbow-art.json；页面及交互由RainbowCoalitionView.vue维护。community选择社会基础，ending选择五条互斥终章预览，查询更新保留当前锚点和阅读位置，未知值回到有效默认项。
 
 群体、人物和历史参照读取既有ID，不创建新党籍、职位、任务或路线门槛。generate-rainbow.mjs校验人物、任务、路线、来源与图片，生成docs/Rainbow_Coalition.md及公开下载ALL_POWER_Rainbow_Coalition.md。专图接入共享ConceptLightbox；原始PNG只作本地创作存档，公开使用public/coalition中的WebP。历史和创作取舍见docs/Rainbow_Coalition_Sources.md，完整图片提示词见docs/Rainbow_Art_Prompts.md。
+
+## 2026-12-08：其他势力目录与详情路由
+
+/factions为简洁封面目录，q与kind查询继续搜索完整资料并恢复筛选；/factions/:id使用九个顶层稳定ID读取完整FactionDossier。factionPageEntry解析顶层归属，factionPath统一生成详情及附属机构锚点，topFactionById负责顶层路由校验。侧栏C2的势力快捷入口仅列九项，详情页自动展开，当前项高亮；未知ID进入404。
+
+旧/factions#faction-id与#history-id链接保留查询并跳到所属详情；state-police、county-police直达归入state页面。跨势力联系改为详情直达，州政府内机构仍用同页锚点。FactionDossier的pageHeading只将根标题提升为h1，嵌套机构保持h2，正文、历史映射和24幅专属图完整保留。目录可下载完整Factions_Atlas。

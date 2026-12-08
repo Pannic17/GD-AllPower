@@ -5,6 +5,7 @@ import {
   factionAtlas,
   factionArt,
   factionAnchor,
+  factionPath,
   factionById,
 } from "../data/factions";
 import { characterById, finalRouteById } from "../data/archive";
@@ -17,6 +18,7 @@ defineProps<{
   entry: FactionEntry;
   nested?: boolean;
   policeHeading?: boolean;
+  pageHeading?: boolean;
 }>();
 const route = useRoute();
 const categoryName = (id: string) =>
@@ -39,7 +41,7 @@ const categoryName = (id: string) =>
             (item) => item.category === 'law-enforcement',
           )"
           :key="police.id"
-          :to="{ path: '/factions', hash: factionAnchor(police.id) }"
+          :to="factionPath(police.id)"
           >{{ police.name }} ↗</RouterLink
         >
       </div>
@@ -48,7 +50,7 @@ const categoryName = (id: string) =>
       <p class="eyebrow">
         {{ entry.english }} / {{ categoryName(entry.category) }}
       </p>
-      <h2>{{ entry.name }}</h2>
+      <component :is="pageHeading ? 'h1' : 'h2'">{{ entry.name }}</component>
       <p class="faction-tagline">{{ entry.tagline }}</p>
       <RouterLink
         class="faction-history-shortcut"
@@ -69,7 +71,11 @@ const categoryName = (id: string) =>
       <RouterLink
         v-for="institution in entry.institutions"
         :key="institution.id"
-        :to="{ path: '/factions', hash: factionAnchor(institution.id) }"
+        :to="{
+          path: route.path,
+          query: route.query,
+          hash: factionAnchor(institution.id),
+        }"
         >{{ institution.name }} ↓</RouterLink
       >
     </nav>
@@ -204,7 +210,7 @@ const categoryName = (id: string) =>
         <RouterLink
           v-for="link in entry.connections"
           :key="link.targetId"
-          :to="{ path: '/factions', hash: factionAnchor(link.targetId) }"
+          :to="factionPath(link.targetId)"
           ><span>{{ factionById(link.targetId)?.name }} ↗</span
           ><strong>{{ link.label }}</strong>
           <p>{{ link.text }}</p></RouterLink

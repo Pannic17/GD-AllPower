@@ -12,6 +12,7 @@ import {
   navigationItemActive,
   navigationForPath,
 } from "../data/navigation";
+import { factionAtlas, factionPath } from "../data/factions";
 
 const route = useRoute();
 const mobileOpen = ref(false);
@@ -125,6 +126,32 @@ watch(
                     chapterNumber(chapter.id)
                   }}</span
                   ><span>{{ chapter.title }}</span></RouterLink
+                >
+              </nav>
+            </details>
+            <details
+              v-if="item.id === 'C2'"
+              class="faction-quick-navigation"
+              :open="route.path.startsWith('/factions/')"
+            >
+              <summary>势力快捷入口</summary>
+              <nav aria-label="势力导航">
+                <RouterLink
+                  v-for="faction in factionAtlas.entries"
+                  :key="faction.id"
+                  :to="factionPath(faction.id)"
+                  class="faction-nav-item"
+                  :style="{ '--institution-color': faction.color.hex }"
+                  active-class="active"
+                  :aria-current="
+                    route.path === factionPath(faction.id) ? 'page' : undefined
+                  "
+                  :aria-label="`阅读势力档案：${faction.name}`"
+                  ><span
+                    class="faction-navigation-dot"
+                    aria-hidden="true"
+                  ></span
+                  ><span>{{ faction.name }}</span></RouterLink
                 >
               </nav>
             </details>

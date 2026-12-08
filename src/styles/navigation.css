@@ -60,12 +60,14 @@
 .main-navigation .nav-item.active {
   border-left-color: var(--accent);
 }
-.chapter-quick-navigation {
+.chapter-quick-navigation,
+.faction-quick-navigation {
   margin: 0.15rem 0 0.3rem 0.7rem;
   padding-left: 0.6rem;
   border-left: 1px solid var(--border);
 }
-.chapter-quick-navigation > summary {
+.chapter-quick-navigation > summary,
+.faction-quick-navigation > summary {
   font-size: 0.68rem;
   color: var(--text-muted);
   cursor: pointer;
@@ -80,6 +82,39 @@
   font-size: 0.68rem;
   grid-template-columns: 25px minmax(0, 1fr);
   padding: 0.3rem 0;
+}
+.faction-quick-navigation > nav {
+  display: grid;
+  gap: 0.05rem;
+  padding-block: 0.4rem;
+}
+.faction-quick-navigation .faction-nav-item {
+  display: grid;
+  grid-template-columns: 10px minmax(0, 1fr);
+  gap: 8px;
+  align-items: baseline;
+  padding: 0.45rem 0;
+  color: var(--text-muted);
+  font-size: 0.68rem;
+  line-height: 1.7;
+  text-decoration: none;
+}
+.faction-navigation-dot {
+  width: 7px;
+  height: 7px;
+  margin-top: 0.3em;
+  border-radius: 50%;
+  background: var(--institution-color);
+}
+.faction-quick-navigation .faction-nav-item:is(:hover, :focus-visible),
+.faction-quick-navigation .faction-nav-item.active {
+  color: var(--text);
+}
+.faction-quick-navigation .faction-nav-item.active {
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: var(--institution-color);
+  text-underline-offset: 4px;
 }
 @media (max-width: 760px) {
   .sidebar-brand-row {

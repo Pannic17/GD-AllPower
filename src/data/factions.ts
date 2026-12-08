@@ -7,7 +7,21 @@ export const allFactionEntries: FactionEntry[] = factionAtlas.entries.flatMap(
 );
 export const factionById = (id: string) =>
   allFactionEntries.find((entry) => entry.id === id);
+export const topFactionById = (id: string) =>
+  factionAtlas.entries.find((entry) => entry.id === id);
+export const factionPageEntry = (id: string) =>
+  factionAtlas.entries.find(
+    (entry) =>
+      entry.id === id ||
+      entry.institutions?.some((institution) => institution.id === id),
+  );
 export const factionAnchor = (id: string) => "#faction-" + id;
+export function factionPath(id: string) {
+  const page = factionPageEntry(id);
+  return page
+    ? `/factions/${page.id}${page.id === id ? "" : factionAnchor(id)}`
+    : "/factions";
+}
 export const factionArt = (entry: FactionEntry, key = "exterior") =>
   entry.artworks.find((art) => art.key === key)!;
 export function filterFactions(query: string, category: string) {

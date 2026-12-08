@@ -19,26 +19,6 @@
   font-size: 12px;
   color: var(--muted);
 }
-.factions-jump {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 9px;
-  margin: 20px 0;
-}
-.factions-jump a {
-  display: inline-flex;
-  align-items: center;
-  gap: 9px;
-  font-size: 12px;
-  text-decoration: none;
-  padding: 8px 12px;
-  border: 1px solid var(--line);
-  color: var(--text);
-}
-.factions-jump a:hover {
-  border-color: var(--institution-color);
-  color: var(--accent);
-}
 .factions-toolbar select {
   max-width: 260px;
 }
@@ -49,7 +29,7 @@
   scroll-margin-top: 24px;
   min-width: 0;
 }
-.faction-dossier-heading h2 {
+.faction-dossier-heading :is(h1, h2) {
   font: 800 clamp(29px, 3vw, 43px)/1.5 var(--serif);
   margin: 12px 0;
 }
@@ -674,6 +654,227 @@
   color: var(--text);
   font-size: 0.85rem;
 }
-.faction-subinstitution .faction-dossier-heading h2 {
+.faction-subinstitution .faction-dossier-heading :is(h1, h2) {
   font-size: clamp(1.5rem, 2.4vw, 2rem);
+}
+
+.factions-directory {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  margin: 25px 0 38px;
+}
+.faction-directory-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--institution-color);
+  background: var(--surface);
+  color: var(--text);
+  text-decoration: none;
+  transition:
+    border-color 180ms ease,
+    transform 180ms ease;
+}
+.faction-directory-card:is(:hover, :focus-visible) {
+  border-color: var(--institution-color);
+  transform: translateY(-4px);
+}
+.faction-directory-card:focus-visible {
+  outline: 2px solid var(--institution-color);
+  outline-offset: 4px;
+}
+.faction-directory-cover {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: var(--surface-deep);
+}
+.faction-directory-cover img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+.faction-directory-copy {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 23px;
+}
+.faction-directory-copy .eyebrow {
+  color: var(--institution-color);
+  font-size: 9px;
+  letter-spacing: 0.09em;
+  line-height: 1.8;
+  margin: 0 0 13px;
+}
+.faction-directory-copy h2 {
+  margin: 0 0 15px;
+  font: 700 clamp(18px, 1.6vw, 23px)/1.5 var(--serif);
+}
+.faction-directory-summary {
+  margin: 0 0 20px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.9;
+}
+.faction-directory-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 13px;
+  margin-top: auto;
+  color: var(--muted);
+  font-size: 10px;
+}
+.faction-directory-meta > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.faction-directory-meta small {
+  font-size: 9px;
+}
+.faction-directory-read {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 22px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+  font-size: 12px;
+  color: var(--text);
+}
+.faction-directory-read > span {
+  color: var(--institution-color);
+  font-size: 17px;
+}
+.factions-directory-footer {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px 28px;
+  border-top: 1px solid var(--line);
+  padding: 25px 0;
+}
+.factions-directory-footer a {
+  color: var(--accent);
+  font-size: 12px;
+}
+.faction-detail-breadcrumb {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px 13px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.8;
+}
+.faction-detail-breadcrumb a {
+  color: var(--accent);
+}
+.faction-detail-eyebrow {
+  margin-top: 28px;
+  color: var(--institution-color);
+  font-size: 10px;
+}
+.faction-detail-page > .faction-dossier {
+  margin-top: 18px;
+  padding-top: 28px;
+}
+.faction-detail-navigation {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: stretch;
+  gap: 20px;
+  padding: 25px 0;
+  border-top: 1px solid var(--line);
+}
+.faction-detail-navigation a {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+  min-height: 55px;
+  color: var(--text);
+  text-decoration: none;
+}
+.faction-detail-navigation a:hover {
+  color: var(--accent);
+}
+.faction-detail-navigation small {
+  color: var(--accent);
+  font-size: 10px;
+}
+.faction-detail-navigation strong {
+  font-size: 12px;
+  line-height: 1.8;
+}
+.faction-detail-navigation .faction-detail-directory {
+  font-size: 12px;
+  color: var(--accent);
+  border-inline: 1px solid var(--border);
+  padding-inline: 23px;
+}
+.faction-detail-next {
+  text-align: right;
+}
+@media (max-width: 1150px) {
+  .factions-directory {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+}
+@media (max-width: 700px) {
+  .factions-directory {
+    grid-template-columns: 1fr;
+  }
+  .faction-directory-copy {
+    padding: 22px;
+  }
+  .faction-directory-copy h2 {
+    font-size: 22px;
+  }
+  .faction-detail-navigation {
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+  .faction-detail-navigation .faction-detail-directory {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    text-align: center;
+    border-inline: 0;
+    border-top: 1px solid var(--border);
+    padding-top: 16px;
+    min-height: 44px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .faction-directory-card {
+    transition: none;
+  }
+  .faction-directory-card:is(:hover, :focus-visible) {
+    transform: none;
+  }
+}
+@media print {
+  .factions-directory {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .faction-directory-card {
+    break-inside: avoid;
+  }
+  .faction-detail-breadcrumb,
+  .faction-detail-navigation,
+  .factions-directory-footer {
+    display: none;
+  }
+}
+
+@media (max-width: 700px) {
+  .factions-directory-heading .archive-no {
+    display: none;
+  }
 }

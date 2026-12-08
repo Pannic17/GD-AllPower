@@ -3,8 +3,9 @@ import { mount, flushPromises, type VueWrapper } from "@vue/test-utils";
 import { createMemoryHistory } from "vue-router";
 import App from "../src/App.vue";
 import { createArchiveRouter } from "../src/router";
-import { factionAtlas } from "../src/data/factions";
+import { factionAtlas, factionPath } from "../src/data/factions";
 import { useConceptGallery } from "../src/composables/useConceptGallery";
+
 let wrapper: VueWrapper | undefined;
 beforeAll(() => {
   window.scrollTo = vi.fn();
@@ -32,33 +33,140 @@ async function open(path: string) {
   await flushPromises();
   return { app: wrapper, router };
 }
-describe("single-page introduction to other powers", () => {
-  it("keeps federal and municipal police separate while nesting county and state police under the state government", async () => {
-    const { app, router } = await open("/factions?kind=law-enforcement");
+const directoryIds = (app: VueWrapper) =>
+  app
+    .findAll(".faction-directory-card")
+    .map((card) => card.attributes("data-institution"));
+
+describe("other powers directory and independent dossiers", () => {
+  it("offers nine concise illustrated destinations without embedding the full dossiers or the former jump row", async () => {
+    const { app } = await open("/factions");
+    expect(directoryIds(app)).toEqual(
+      factionAtlas.entries.map((entry) => entry.id),
+    );
+    expect(app.find(".faction-dossier").exists()).toBe(false);
+    expect(app.find(".faction-history").exists()).toBe(false);
+    expect(app.find(".factions-jump").exists()).toBe(false);
+    const cards = app.findAll(".faction-directory-card");
+    const covers = new Set<string>();
+    for (const [index, entry] of factionAtlas.entries.entries()) {
+      const card = cards[index]!;
+      expect(card.text()).toContain(entry.name);
+      expect(card.text()).toContain(entry.summary);
+      expect(card.findAll("img")).toHaveLength(1);
+      const cover = card.find("img").attributes("src");
+      expect(cover).toContain(
+        entry.artworks.find((art) => art.key === "exterior")!.src,
+      );
+      covers.add(cover!);
+      expect(card.attributes("href")).toBe(factionPath(entry.id));
+    }
+    expect(covers.size).toBe(9);
+    expect(app.find("main a[download]").attributes("href")).toContain(
+      "ALL_POWER_Factions_Atlas.md",
+    );
+    expect(
+      app
+        .findAll("#nav .nav-item")
+        .slice(6, 8)
+        .map((link) => link.text()),
+    ).toEqual(["C1党派介绍", "C2其他势力"]);
+  });
+
+  it("keeps content-wide search and type filters when entering a dossier and returning to the directory", async () => {
+    const { app, router } = await open("/factions?kind=knowledge");
+    expect(directoryIds(app)).toEqual(["university", "medicine"]);
+    await app.find('input[aria-label="搜索势力"]').setValue("John Caldwell");
+    await flushPromises();
+    expect(directoryIds(app)).toEqual(["medicine"]);
+    await app
+      .find('.faction-directory-card[data-institution="medicine"]')
+      .trigger("click");
+    await vi.waitFor(() =>
+      expect(router.currentRoute.value.path).toBe("/factions/medicine"),
+    );
+    await flushPromises();
+    expect(router.currentRoute.value.path).toBe("/factions/medicine");
+    expect(router.currentRoute.value.query).toEqual({
+      kind: "knowledge",
+      q: "John Caldwell",
+    });
+    expect(app.findAll(".faction-dossier")).toHaveLength(1);
+    await app.find(".faction-detail-directory").trigger("click");
+    await flushPromises();
+    expect(router.currentRoute.value.path).toBe("/factions");
+    expect(router.currentRoute.value.query).toEqual({
+      kind: "knowledge",
+      q: "John Caldwell",
+    });
+    expect(directoryIds(app)).toEqual(["medicine"]);
+
+    await router.push("/factions?q=Kincaid");
+    await flushPromises();
+    expect(directoryIds(app)).toEqual(["state"]);
+    await app
+      .find('.faction-directory-card[data-institution="state"]')
+      .trigger("click");
+    await flushPromises();
+    expect(router.currentRoute.value.path).toBe("/factions/state");
+    expect(app.find("#faction-state #faction-county-police").text()).toContain(
+      "Kincaid",
+    );
+    await app.find(".faction-detail-directory").trigger("click");
+    await flushPromises();
+    await app.find('input[aria-label="搜索势力"]').setValue("Russell V. Vance");
+    await flushPromises();
+    expect(directoryIds(app)).toEqual(["state"]);
+    await app
+      .find('input[aria-label="搜索势力"]')
+      .setValue("nothing-matches-this-world");
+    await flushPromises();
+    expect(directoryIds(app)).toEqual([]);
+    await app.find("main button.reset").trigger("click");
+    await flushPromises();
+    expect(directoryIds(app)).toHaveLength(9);
+    await app.find('input[aria-label="搜索势力"]').setValue("HOLC");
+    await flushPromises();
+    expect(directoryIds(app)).toEqual(["capital"]);
+  });
+
+  it("separates FBI and NCPD detail pages while keeping both state police institutions within the state dossier", async () => {
+    const { app, router } = await open("/factions/fbi");
     expect(
       app
         .findAll(".faction-dossier")
-        .map((e) => e.attributes("data-institution")),
-    ).toEqual(["fbi", "ncpd"]);
-    expect(app.findAll(".faction-group-heading")).toHaveLength(1);
-    expect(app.find("#faction-ncpd").text()).toContain("西区分局");
-    expect(app.find("#faction-county-police").exists()).toBe(false);
-    expect(app.find("#faction-state-police").exists()).toBe(false);
-    await router.push("/factions?kind=state");
+        .map((entry) => entry.attributes("data-institution")),
+    ).toEqual(["fbi"]);
+    expect(app.find("#faction-ncpd").exists()).toBe(false);
+    expect(app.find("#faction-fbi").text()).toContain("M52");
+    expect(app.find("#faction-fbi").text()).toContain("Trey死于街头犯罪");
+    expect(
+      factionAtlas.entries.find((entry) => entry.id === "fbi")!.characterIds,
+    ).toContain("C06");
+    await router.push("/factions/state");
     await flushPromises();
-    expect(app.findAll(".faction-dossier")).toHaveLength(1);
     const state = app.find("#faction-state");
+    expect(app.findAll(".faction-dossier")).toHaveLength(1);
+    expect(state.findAll(".faction-subinstitution")).toHaveLength(2);
     expect(state.find("#faction-county-police").text()).toContain("Kincaid");
     expect(state.find("#faction-state-police").text()).toContain("Vance");
-    expect(state.findAll(".faction-subinstitution")).toHaveLength(2);
-    expect(app.findAll(".factions-jump a")).toHaveLength(1);
-    await router.push("/factions?kind=law-enforcement");
+    expect(
+      app.find('.faction-nav-item[href="/factions/county-police"]').exists(),
+    ).toBe(false);
+    expect(
+      app.find('.faction-nav-item[href="/factions/state-police"]').exists(),
+    ).toBe(false);
+
+    await router.push("/factions/ncpd");
     await flushPromises();
+    expect(app.find("#faction-ncpd").text()).toContain("西区分局");
+    expect(app.find("#faction-county-police").exists()).toBe(false);
     expect(app.find(".faction-color-label").exists()).toBe(false);
-    const ellis = app.find(
-      '#faction-ncpd .faction-people a[href="/characters/nathaniel-ellis"]',
-    );
-    await ellis.trigger("click");
+    await app
+      .find(
+        '#faction-ncpd .faction-people a[href="/characters/nathaniel-ellis"]',
+      )
+      .trigger("click");
     await flushPromises();
     await vi.waitFor(() =>
       expect(router.currentRoute.value.path).toBe(
@@ -68,66 +176,121 @@ describe("single-page introduction to other powers", () => {
     await flushPromises();
     expect(app.find(".person-background").text()).toContain("M54");
   });
-  it("finds subordinate policing through its parent and preserves internal anchors", async () => {
-    const { app, router } = await open("/factions?q=Kincaid");
-    expect(app.findAll(".faction-dossier")).toHaveLength(1);
-    expect(app.find(".faction-dossier").attributes("data-institution")).toBe(
-      "state",
-    );
+
+  it("preserves all eleven dossiers, thirty-six sourced historical comparisons and twenty-four unique scene images across the nine pages", async () => {
+    const { app, router } = await open("/factions/bellandi");
+    let dossierCount = 0;
+    let historyCount = 0;
+    let topicCount = 0;
+    const artworks = new Set<string>();
+    for (const entry of factionAtlas.entries) {
+      await router.push(factionPath(entry.id));
+      await flushPromises();
+      expect(app.findAll(".faction-dossier")).toHaveLength(1);
+      expect(app.find(".faction-dossier").attributes("data-institution")).toBe(
+        entry.id,
+      );
+      expect(app.find("main h1").text()).toContain(entry.name);
+      for (const item of [entry, ...(entry.institutions || [])]) {
+        const dossier = app.find(`#faction-${item.id}`);
+        expect(dossier.exists()).toBe(true);
+        dossierCount++;
+        const paragraphs = [
+          item.summary,
+          ...item.overview,
+          ...item.structure.map((part) => part.text),
+          item.scene.text,
+          ...item.goals,
+          ...item.resources,
+          ...item.limits,
+          ...item.phases.map((phase) => phase.text),
+          item.boundary,
+          item.history.intro,
+          ...item.history.sections.flatMap((topic) => [
+            topic.realWorld,
+            topic.adaptation,
+          ]),
+          ...(item.politicalNetwork
+            ? [item.politicalNetwork.intro, ...item.politicalNetwork.paragraphs]
+            : []),
+        ];
+        for (const paragraph of paragraphs)
+          expect(dossier.text()).toContain(paragraph);
+      }
+      historyCount += app.findAll(".faction-history").length;
+      topicCount += app.findAll(".faction-history-topic").length;
+      for (const topic of app.findAll(".faction-history-topic")) {
+        expect(
+          topic.findAll(".faction-history-comparison>section"),
+        ).toHaveLength(2);
+        expect(
+          topic.findAll(".faction-history-sources a").length,
+        ).toBeGreaterThan(0);
+        expect(
+          topic
+            .findAll(".faction-history-sources a")
+            .every((link) => link.attributes("href")?.startsWith("https://")),
+        ).toBe(true);
+      }
+      for (const image of app.findAll(
+        ".faction-overview img,.faction-art-spread img,.faction-network-spread img",
+      )) {
+        const src = image.attributes("src")!;
+        expect(src).toContain("/factions/");
+        artworks.add(src);
+      }
+    }
+    expect(dossierCount).toBe(11);
+    expect(historyCount).toBe(11);
+    expect(topicCount).toBe(36);
+    expect(artworks.size).toBe(24);
+  }, 15000);
+
+  it("retains medical ethics, distinct school identities and the federal military branch on their respective pages", async () => {
+    const { app, router } = await open("/factions/medicine");
+    const medicine = app.find("#faction-medicine");
+    for (const text of [
+      "Vivian",
+      "患者同意",
+      "独立报道",
+      "Helen",
+      "不能相互替代",
+    ])
+      expect(medicine.text()).toContain(text);
     await app
-      .find('a[href="/factions#faction-county-police"]')
+      .find("#history-medicine .faction-history-missions button")
       .trigger("click");
     await flushPromises();
-    expect(router.currentRoute.value.hash).toBe("#faction-county-police");
-    expect(app.find("#faction-state #faction-county-police").exists()).toBe(
-      true,
-    );
-    await router.push("/factions?q=Vance");
-    await flushPromises();
-    expect(app.find("#faction-state").exists()).toBe(true);
-    expect(
-      app.find(".faction-dossier[data-institution=state-police]").exists(),
-    ).toBe(false);
-    expect(app.find("#faction-state #faction-state-police").exists()).toBe(
-      true,
-    );
-  });
-  it("shows all historical comparisons with sources and opens linked game tasks in place", async () => {
-    const { app, router } = await open("/factions");
-    expect(app.findAll(".faction-history")).toHaveLength(11);
-    expect(app.findAll(".faction-history-topic")).toHaveLength(36);
-    for (const topic of app.findAll(".faction-history-topic")) {
-      expect(topic.findAll(".faction-history-comparison>section")).toHaveLength(
-        2,
-      );
-      expect(
-        topic.findAll(".faction-history-sources a").length,
-      ).toBeGreaterThan(0);
-      expect(
-        topic
-          .findAll(".faction-history-sources a")
-          .every((a) => a.attributes("href")?.startsWith("https://")),
-      ).toBe(true);
-    }
-    const medicine = app.find("#history-medicine");
-    expect(medicine.text()).toContain("不能相互替代");
-    expect(app.find("#history-state").text()).toContain("1985年");
-    expect(app.find("#history-federal").text()).toContain("R5");
-    await medicine.find(".faction-history-missions button").trigger("click");
-    await flushPromises();
-    expect(router.currentRoute.value.path).toBe("/factions");
+    expect(router.currentRoute.value.path).toBe("/factions/medicine");
     expect(router.currentRoute.value.query.mission).toBe("M06");
     await app.find('button[aria-label="关闭详情"]').trigger("click");
     await flushPromises();
-    await app.find('input[aria-label="搜索势力"]').setValue("HOLC");
+    await router.push("/factions/university");
     await flushPromises();
-    expect(app.findAll(".faction-dossier")).toHaveLength(1);
-    expect(app.find(".faction-dossier").attributes("data-institution")).toBe(
-      "capital",
-    );
+    expect(app.find("#faction-university").text()).toContain("北山大学");
+    expect(app.find("#faction-university").text()).toContain("同一所学校");
+    await router.push("/factions/federal");
+    await flushPromises();
+    expect(
+      app
+        .findAll("#faction-federal .faction-routes a")
+        .map((link) => link.attributes("href")),
+    ).toEqual(["/routes/r5"]);
+    expect(app.find("#history-federal").text()).toContain("R5");
+    await router.push("/factions/state");
+    await flushPromises();
+    expect(app.find("#history-state").text()).toContain("1985年");
   });
-  it("opens each institution artwork in the keyboard gallery without leaving the shared page", async () => {
-    const { app, router } = await open("/factions");
+
+  it("opens task details and scene galleries inside the selected dossier, then closes them when leaving it", async () => {
+    const { app, router } = await open("/factions/fbi");
+    await app.find("#faction-fbi .faction-timeline button").trigger("click");
+    await flushPromises();
+    expect(router.currentRoute.value.path).toBe("/factions/fbi");
+    expect(router.currentRoute.value.query.mission).toBe("M05");
+    expect(app.find("dialog #detail-title").text()).toBe("联邦事务");
+    await app.find('button[aria-label="关闭详情"]').trigger("click");
+    await flushPromises();
     await app.find("#faction-fbi .faction-overview button").trigger("click");
     await flushPromises();
     const gallery = app.find("dialog.concept-lightbox");
@@ -140,108 +303,120 @@ describe("single-page introduction to other powers", () => {
     expect(gallery.find("img").attributes("src")).toContain(
       "/factions/fbi/interior.webp",
     );
-    expect(router.currentRoute.value.path).toBe("/factions");
-    await gallery.find('button[aria-label="关闭概念图"]').trigger("click");
+    expect(router.currentRoute.value.path).toBe("/factions/fbi");
+    await router.push("/factions/ncpd");
     await flushPromises();
     expect(gallery.attributes("open")).toBeUndefined();
   });
-  it("places all institutions after the party without separate detail links", async () => {
-    const { app, router } = await open("/factions");
-    expect(
-      app
-        .findAll("#nav .nav-item")
-        .slice(6, 8)
-        .map((a) => a.text()),
-    ).toEqual(["C1党派介绍", "C2其他势力"]);
+
+  it("follows cross-institution links directly to the related dossier and uses local anchors for subordinate police", async () => {
+    const { app, router } = await open(
+      "/factions/medicine?kind=knowledge&q=John%20Caldwell",
+    );
+    await app
+      .find('#faction-medicine .faction-connections a[href="/factions/fbi"]')
+      .trigger("click");
+    await flushPromises();
+    expect(router.currentRoute.value.path).toBe("/factions/fbi");
+    expect(router.currentRoute.value.query).toEqual({});
     expect(
       app
         .findAll(".faction-dossier")
-        .map((a) => a.attributes("data-institution")),
-    ).toEqual([
-      "bellandi",
-      "fbi",
-      "ncpd",
-      "university",
-      "medicine",
-      "federal",
-      "state",
-      "capital",
-      "community",
-    ]);
-    expect(app.findAll(".factions-jump a")).toHaveLength(9);
-    const arts = app.findAll(".faction-overview img,.faction-art-spread img");
-    expect(arts).toHaveLength(22);
-    expect(new Set(arts.map((img) => img.attributes("src"))).size).toBe(22);
-    expect(
-      arts.every((img) => img.attributes("src")?.includes("/factions/")),
-    ).toBe(true);
-    expect(
-      app
-        .findAll("main a")
-        .some((a) => a.attributes("href")?.startsWith("/factions/")),
-    ).toBe(false);
-    expect(app.find("main a[download]").attributes("href")).toContain(
-      "ALL_POWER_Factions_Atlas.md",
-    );
-    await router.push("/factions/fbi");
-    expect(router.currentRoute.value.name).toBe("not-found");
-  });
-  it("restores filters and clears them when following a cross-institution anchor", async () => {
-    const { app, router } = await open("/factions?kind=knowledge");
-    expect(app.findAll(".faction-dossier")).toHaveLength(2);
-    await app.find('input[aria-label="搜索势力"]').setValue("John Caldwell");
+        .map((entry) => entry.attributes("data-institution")),
+    ).toEqual(["fbi"]);
+    await router.push("/factions/state");
     await flushPromises();
-    expect(router.currentRoute.value.query.q).toBe("John Caldwell");
-    expect(app.findAll(".faction-dossier")).toHaveLength(1);
-    expect(app.find(".faction-dossier").attributes("data-institution")).toBe(
-      "medicine",
-    );
     await app
       .find(
-        '#faction-medicine .faction-connections a[href="/factions#faction-fbi"]',
+        '.faction-institution-nav a[href="/factions/state#faction-county-police"]',
       )
       .trigger("click");
     await flushPromises();
-    expect(router.currentRoute.value.path).toBe("/factions");
-    expect(router.currentRoute.value.hash).toBe("#faction-fbi");
-    expect(router.currentRoute.value.query).toEqual({});
-    expect(app.findAll(".faction-dossier")).toHaveLength(9);
+    expect(router.currentRoute.value.path).toBe("/factions/state");
+    expect(router.currentRoute.value.hash).toBe("#faction-county-police");
+    expect(app.find("#faction-state #faction-county-police").exists()).toBe(
+      true,
+    );
   });
-  it("preserves separate medical roles, distinct schools and the conditional federal ending", async () => {
-    const { app } = await open("/factions");
-    const medicine = app.find("#faction-medicine");
-    expect(medicine.text()).toContain("Vivian");
-    expect(medicine.text()).toContain("患者同意");
-    expect(medicine.text()).toContain("独立报道");
-    expect(medicine.text()).toContain("Helen");
-    expect(app.find("#faction-university").text()).toContain("北山大学");
-    expect(app.find("#faction-university").text()).toContain("同一所学校");
-    const endings = app
-      .findAll("#faction-federal .faction-routes a")
-      .map((a) => a.attributes("href"));
-    expect(endings).toEqual(["/routes/r5"]);
+
+  it("keeps legacy faction and history anchors, redirects subordinate institution paths, and rejects unknown detail identifiers", async () => {
+    const { app, router } = await open(
+      "/factions?q=Kincaid#faction-county-police",
+    );
+    expect(router.currentRoute.value.path).toBe("/factions/state");
+    expect(router.currentRoute.value.hash).toBe("#faction-county-police");
+    expect(router.currentRoute.value.query.q).toBe("Kincaid");
+    expect(app.find("#faction-state #faction-county-police").exists()).toBe(
+      true,
+    );
+    await router.push("/factions?kind=knowledge#history-medicine");
+    await flushPromises();
+    expect(router.currentRoute.value.path).toBe("/factions/medicine");
+    expect(router.currentRoute.value.hash).toBe("#history-medicine");
+    expect(router.currentRoute.value.query.kind).toBe("knowledge");
+    await router.push("/factions/state-police?source=bookmark");
+    await flushPromises();
+    expect(router.currentRoute.value.path).toBe("/factions/state");
+    expect(router.currentRoute.value.hash).toBe("#faction-state-police");
+    expect(router.currentRoute.value.query.source).toBe("bookmark");
+    await router.push("/factions/unknown-faction");
+    await flushPromises();
+    expect(router.currentRoute.value.name).toBe("not-found");
+  });
+
+  it("provides an active nine-item submenu and sequential dossier navigation without promoting subordinate police", async () => {
+    const { app, router } = await open("/factions/medicine?kind=knowledge");
+    const submenu = app.find(".faction-quick-navigation");
+    expect(submenu.attributes()).toHaveProperty("open");
+    const destinations = submenu.findAll(".faction-nav-item");
+    expect(destinations.map((link) => link.attributes("href"))).toEqual(
+      factionAtlas.entries.map((entry) => factionPath(entry.id)),
+    );
     expect(
-      factionAtlas.entries.find((e) => e.id === "fbi")!.characterIds,
-    ).toContain("C06");
-    expect(app.find("#faction-fbi").text()).toContain("M52");
-    expect(app.find("#faction-fbi").text()).toContain("Trey死于街头犯罪");
-  });
-  it("opens existing task details on the same page and recovers empty search results", async () => {
-    const { app, router } = await open("/factions");
-    await app.find("#faction-fbi .faction-timeline button").trigger("click");
+      destinations.filter((link) => link.attributes("aria-current") === "page"),
+    ).toHaveLength(1);
+    expect(submenu.find('[aria-current="page"]').attributes("href")).toBe(
+      "/factions/medicine",
+    );
+    expect(
+      app.find('.nav-item[data-navigation-item="C2"]').classes(),
+    ).toContain("active");
+    expect(document.title).toBe("医学机构与社区医生 | ALL POWER V5.0");
+    const previous = router.resolve(
+      app.find(".faction-detail-previous").attributes("href")!,
+    );
+    const next = router.resolve(
+      app.find(".faction-detail-next").attributes("href")!,
+    );
+    expect(previous.path).toBe("/factions/university");
+    expect(next.path).toBe("/factions/federal");
+    expect(previous.query.kind).toBe("knowledge");
+    expect(next.query.kind).toBe("knowledge");
+    await app.find(".faction-detail-next").trigger("click");
     await flushPromises();
-    expect(router.currentRoute.value.path).toBe("/factions");
-    expect(router.currentRoute.value.query.mission).toBe("M05");
-    expect(app.find("dialog #detail-title").text()).toBe("联邦事务");
-    await app.find('button[aria-label="关闭详情"]').trigger("click");
+    expect(router.currentRoute.value.path).toBe("/factions/federal");
+    expect(app.find("#faction-federal").exists()).toBe(true);
+
+    await app.find(".mobile-navigation-toggle").trigger("click");
+    expect(
+      app.find(".mobile-navigation-toggle").attributes("aria-expanded"),
+    ).toBe("true");
+    await app.find('.faction-nav-item[href="/factions/ncpd"]').trigger("click");
     await flushPromises();
-    await app
-      .find('input[aria-label="搜索势力"]')
-      .setValue("nothing-matches-this-world");
+    expect(router.currentRoute.value.path).toBe("/factions/ncpd");
+    expect(
+      app.find(".mobile-navigation-toggle").attributes("aria-expanded"),
+    ).toBe("false");
+    expect(
+      app
+        .find('.faction-quick-navigation [aria-current="page"]')
+        .attributes("href"),
+    ).toBe("/factions/ncpd");
+    await router.push("/factions/bellandi");
     await flushPromises();
-    expect(app.findAll(".faction-dossier")).toHaveLength(0);
-    await app.find("main button.reset").trigger("click");
+    expect(app.find(".faction-detail-previous").exists()).toBe(false);
+    await router.push("/factions/community");
     await flushPromises();
-    expect(app.findAll(".faction-dossier")).toHaveLength(9);
+    expect(app.find(".faction-detail-next").exists()).toBe(false);
   });
 });

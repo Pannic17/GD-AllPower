@@ -61,6 +61,13 @@ describe("character dossiers and historical people", () => {
     expect(app.find("#relationships").text()).toContain("Trey");
     await router.push("/factions?q=Redmond");
     await flushPromises();
+    await app
+      .find('.faction-directory-card[data-institution="bellandi"]')
+      .trigger("click");
+    await vi.waitFor(() =>
+      expect(router.currentRoute.value.path).toBe("/factions/bellandi"),
+    );
+    await flushPromises();
     expect(app.find("#faction-bellandi").text()).toContain("1979");
     expect(
       app.find("#faction-bellandi").findAll(".faction-history-topic"),
