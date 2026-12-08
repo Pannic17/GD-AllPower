@@ -29,7 +29,12 @@ const relations = computed(() =>
       (!faction.value ||
         profileById(otherId(r))?.factionId === faction.value) &&
       normalize(
-        [characterById(otherId(r))?.name, r.label, r.note].join(" "),
+        [
+          characterById(otherId(r))?.name,
+          characterById(otherId(r))?.role,
+          r.label,
+          r.note,
+        ].join(" "),
       ).includes(normalize(q.value.trim())),
   ),
 );
@@ -128,9 +133,15 @@ function reset() {
               ><RouterLink
                 :to="characterRelationsPath(id)"
                 :data-faction="profileById(id)!.factionId"
-                ><CharacterPortrait :id="id" /><span>{{
-                  characterById(id)?.name
-                }}</span></RouterLink
+                ><CharacterPortrait :id="id" /><span
+                  class="relationship-person-identity"
+                  ><span class="relationship-person-name">{{
+                    characterById(id)?.name
+                  }}</span
+                  ><small class="relationship-person-role">{{
+                    characterById(id)?.role
+                  }}</small></span
+                ></RouterLink
               ></template
             >
           </div>

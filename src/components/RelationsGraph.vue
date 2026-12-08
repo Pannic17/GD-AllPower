@@ -47,6 +47,28 @@ function names(name: string) {
     ? [words.slice(0, -1).join(" "), words.at(-1)]
     : [name];
 }
+function roleLines(role: string) {
+  const [prefix, ...translation] = role.split("，");
+  const label =
+    translation.length && !/[\u3400-\u9fff]/.test(prefix || "")
+      ? translation.join("，")
+      : role;
+  const lines: string[] = [];
+  let line = "",
+    width = 0;
+  for (const character of label) {
+    const weight = /[\x00-\x7f]/.test(character) ? 0.55 : 1;
+    if (line && width + weight > 17) {
+      lines.push(line);
+      line = "";
+      width = 0;
+    }
+    line += character;
+    width += weight;
+  }
+  if (line) lines.push(line);
+  return lines.length > 2 ? [lines[0], lines[1]!.slice(0, -1) + "…"] : lines;
+}
 </script>
 <template>
   <div
@@ -57,7 +79,7 @@ function names(name: string) {
   >
     <svg
       class="relations-graph"
-      viewBox="0 0 1000 680"
+      viewBox="0 0 1000 720"
       role="group"
       :aria-label="`${center.person.name}的人物关系图`"
     >
@@ -96,11 +118,16 @@ function names(name: string) {
         role="button"
         tabindex="0"
         :aria-label="`阅读${node.person.name}的人物档案与关系`"
+        :aria-description="node.person.role"
         @click="emit('select', node.id)"
         @keydown.enter.prevent="emit('select', node.id)"
         @keydown.space.prevent="emit('select', node.id)"
       >
-        <title>{{ node.person.name }}：{{ node.relation.label }}</title>
+        <title>
+          {{ node.person.name }} · {{ node.person.role }}：{{
+            node.relation.label
+          }}
+        </title>
         <circle :cx="node.x" :cy="node.y" r="41" />
         <image
           :href="assetUrl(node.profile.portrait.src)"
@@ -121,6 +148,21 @@ function names(name: string) {
             {{ name }}
           </tspan>
         </text>
+        <text
+          class="relations-node-role"
+          :x="node.x"
+          :y="node.y + 78 + (names(node.person.name).length - 1) * 19"
+          text-anchor="middle"
+        >
+          <tspan
+            v-for="(line, index) in roleLines(node.person.role)"
+            :key="index"
+            :x="node.x"
+            :dy="index ? 15 : 0"
+          >
+            {{ line }}
+          </tspan>
+        </text>
       </g>
       <g class="relations-center" :data-faction="center.profile.factionId">
         <circle cx="500" cy="335" r="61" />
@@ -137,9 +179,24 @@ function names(name: string) {
           {{ center.person.name }}
         </text>
         <text
-          class="relations-center-note"
+          class="relations-center-role"
           x="500"
           y="450"
+          text-anchor="middle"
+        >
+          <tspan
+            v-for="(line, index) in roleLines(center.person.role)"
+            :key="index"
+            x="500"
+            :dy="index ? 15 : 0"
+          >
+            {{ line }}
+          </tspan>
+        </text>
+        <text
+          class="relations-center-note"
+          x="500"
+          y="490"
           text-anchor="middle"
         >
           {{ neighbors.length }} 位关联人物

@@ -24,6 +24,7 @@ const connections = computed(() =>
       normalize(
         [
           characterById(entry.characterId)?.name,
+          characterById(entry.characterId)?.role,
           entry.label,
           entry.headline,
           entry.text,
@@ -101,6 +102,9 @@ function reset() {
         <div class="simone-personal-copy">
           <p class="simone-personal-label">{{ entry.label }}</p>
           <h3>{{ characterById(entry.characterId)?.name }}</h3>
+          <p class="simone-person-role">
+            {{ characterById(entry.characterId)?.role }}
+          </p>
           <h4>{{ entry.headline }}</h4>
           <p>{{ entry.text }}</p>
           <RouterLink

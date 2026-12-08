@@ -22,6 +22,7 @@ import "./styles/navigation.css";
 import "./styles/protagonist.css";
 import "./styles/simone-feature.css";
 import "./styles/simone-dossier.css";
+import "./styles/relation-roles.css";
 
 const legacyPath = normalizeLegacyHash(location.hash);
 if (legacyPath)

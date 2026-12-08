@@ -1,0 +1,48 @@
+.relationship-person-identity {
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+}
+.relationship-person-name {
+  font-weight: 600;
+}
+.relationship-person-role {
+  display: block;
+  color: var(--text-muted);
+  font-size: 11px;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+.relationship-pair {
+  align-items: stretch;
+}
+.relationship-pair > a {
+  align-items: flex-start;
+}
+.relationship-arrow {
+  align-self: center;
+}
+.relations-node .relations-node-role,
+.relations-center .relations-center-role {
+  fill: var(--accent);
+  font: 11.5px var(--sans);
+  font-weight: 400;
+}
+.relations-center .relations-center-role {
+  font-size: 12px;
+}
+.simone-personal-copy .simone-person-role {
+  margin: 0 0 12px;
+  color: var(--text-muted);
+  font-size: 11px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 650px) {
+  .relationship-pair > a {
+    align-items: center;
+  }
+  .relationship-person-role {
+    font-size: 10px;
+  }
+}
