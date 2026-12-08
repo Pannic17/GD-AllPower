@@ -16,14 +16,14 @@ Scene: Interior of a modest well-used restaurant backroom in 1967, a long dark-w
 
 网页资产：public/factions/bellandi/interior.webp
 
-## FBI与Black Winter网络 · 联邦办事处的雨夜
+## FBI·联邦调查局 · 联邦办事处的雨夜
 
 Use case: historical-scene. Create ONE brand-new original 16:9 landscape environment illustration for the ALL POWER narrative website, set in alternate-history America 1963–1972 and the fictional industrial port city of New Carthage, State of Columbia where applicable. Premium cinematic game environment art, painterly realism with delicate oil texture, lived-in surfaces, subtle analog grain, charcoal shadows, muted brick red, restrained teal and warm amber. Believable period architecture, furniture, clothing and vehicles. Broad cinematic composition, detailed foreground and convincing atmospheric depth. No readable text, typography, logos, seals, watermarks, modern devices, modern cars, tropical resort identity, weapons, violence, recognizable celebrities or named game characters. Anonymous adults only when people are present. No collage, frames or diagram. A fictional setting concept, not a real historical photograph. This must be a fresh distinct scene, not a recreation of an existing city postcard.
 Scene: A fictional federal field-office building at rain-soaked blue hour in 1968. Restrained mid-century stone and concrete facade, narrow illuminated office windows, a recessed unmarked entrance, a few period government-style sedans along a broad empty sidewalk. Slight low-angle wide view, wet paving reflecting subdued amber light, deep slate and petroleum teal shadows. Institutional ordinary bureaucracy, quietly imposing, no actual famous building, no agency logos, badges, guards or guns.
 
 网页资产：public/factions/fbi/exterior.webp
 
-## FBI与Black Winter网络 · 写进档案的人
+## FBI·联邦调查局 · 写进档案的人
 
 Use case: historical-scene. Create ONE brand-new original 16:9 landscape environment illustration for the ALL POWER narrative website, set in alternate-history America 1963–1972 and the fictional industrial port city of New Carthage, State of Columbia where applicable. Premium cinematic game environment art, painterly realism with delicate oil texture, lived-in surfaces, subtle analog grain, charcoal shadows, muted brick red, restrained teal and warm amber. Believable period architecture, furniture, clothing and vehicles. Broad cinematic composition, detailed foreground and convincing atmospheric depth. No readable text, typography, logos, seals, watermarks, modern devices, modern cars, tropical resort identity, weapons, violence, recognizable celebrities or named game characters. Anonymous adults only when people are present. No collage, frames or diagram. A fictional setting concept, not a real historical photograph. This must be a fresh distinct scene, not a recreation of an existing city postcard.
 Scene: 1969 fictional investigative records room, no people. Deep perspective along olive-gray steel filing cabinets, foreground desk holds anonymous closed manila folders, a rotary telephone, reel-to-reel tape machine and a shaded lamp. Glass interior office partition and a distant fluorescent strip, noir restraint with charcoal, dull teal and a muted red folder. No legible names, documents, IDs, operational map, surveillance instructions or emblems. Texture of long institutional memory.
