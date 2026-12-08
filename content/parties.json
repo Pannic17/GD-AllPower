@@ -164,6 +164,7 @@
       "closing": "让每一项主张，在人们的日常生活中接受检验。"
     }
   },
+  "ownershipCharacterIds": ["C05", "C01", "C02", "C03", "C04", "C06", "C13"],
   "offices": [
     {
       "characterId": "C01",

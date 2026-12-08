@@ -105,6 +105,20 @@ export async function generateParties(root, archive, rightsNotice) {
       throw new Error("Party timeline leader mismatch: " + entry.phaseId);
     return { phase, leadership, art };
   });
+  if (
+    !Array.isArray(party.ownershipCharacterIds) ||
+    !party.ownershipCharacterIds.length ||
+    new Set(party.ownershipCharacterIds).size !==
+      party.ownershipCharacterIds.length
+  )
+    throw new Error("Invalid party ownership selection");
+  const partyOwnership = party.ownershipCharacterIds.map((id) => {
+    const character = archive.characters.find((person) => person.id === id);
+    const record = archive.ownership.find((row) => row[0] === character?.name);
+    if (!character?.role || !record?.[1] || !record?.[2])
+      throw new Error("Incomplete party ownership record: " + id);
+    return { character, missions: record[1], climax: record[2] };
+  });
   const keys = new Set();
   for (const art of party.artworks) {
     if (keys.has(art.id) || !/^organizations\/[a-z-]+\.webp$/.test(art.src))
@@ -180,6 +194,11 @@ export async function generateParties(root, archive, rightsNotice) {
       doc += `**事件跨度：** ${phase.years}\n\n`;
     doc += `${phase.text}\n\n**任期记录：** ${leadership.note}\n\n场景图：${art.title}（${art.src}）\n\n关联任务：${missionNames(phase.missionIds)}\n\n`;
   }
+  doc +=
+    "## 党派核心人物的任务归属\n\n仅列党内核心成员与明确党务盟友；独立盟友不因此获得党内职务。\n\n| 人物 | 职位／身份 | 任务范围 | 人物高潮 |\n|---|---|---|---|\n";
+  for (const { character, missions, climax } of partyOwnership)
+    doc += `| ${character.name} | ${character.role} | ${missions} | ${climax} |\n`;
+  doc += "\n";
   doc += "## 联盟与其他党派\n\n";
   for (const c of party.companions)
     doc += `### ${c.name} / ${c.english}\n\n**性质：** ${c.kind}\n\n${c.text}\n\n${c.extra}\n\n**设定状态：** ${c.status}\n\n${c.missionIds.length ? `关联任务：${missionNames(c.missionIds)}\n\n` : ""}`;

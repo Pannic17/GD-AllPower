@@ -470,6 +470,20 @@ Robert在组织结束后才赴好莱坞。Simone在全部路线存活；合作�
 
 关联任务：E01 淡出、E08 革命之后
 
+## 党派核心人物的任务归属
+
+仅列党内核心成员与明确党务盟友；独立盟友不因此获得党内职务。
+
+| 人物 | 职位／身份 | 任务范围 | 人物高潮 |
+|---|---|---|---|
+| Simone Carter | Minister of Field Operations，行动事务部长 | 全部主线 | 最后革命与个人结局 |
+| Trey Maxwell | Supreme Chairman，最高主席 | M08—M19、M43—M55 | Death of a Panther |
+| Robert Shaw | Executive Chairman，执行主席 | M08—M60、E01 | Two Lines、The Last Chairman |
+| Franklin Humphrey | Minister of Community Affairs and Finance，社区事务与财政部长 | M11—M34 | Blackwood、Rainbow、Judas |
+| Ed Crawford | Minister of Defense，国防部长 | M11—M45 | King of the Panthers、The Exile |
+| William O'Connor | Chief of Security，安全事务主管 | M03—M53 | Judas、The Informant |
+| Audrey Dawson | 大学教师、独立政治盟友 | M17—M54 | Free Audrey |
+
 ## 联盟与其他党派
 
 ### 联合人民阵线 / United People's Front / UPF

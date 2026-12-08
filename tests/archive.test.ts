@@ -5,6 +5,7 @@ import App from "../src/App.vue";
 import { createArchiveRouter } from "../src/router";
 import { archive, chapters, chapterPath } from "../src/data/archive";
 import { legacyPages, normalizeLegacyHash } from "../src/router/legacy";
+import { partyOwnership } from "../src/data/parties";
 import { city } from "../src/data/city";
 import { useConceptGallery } from "../src/composables/useConceptGallery";
 
@@ -93,7 +94,7 @@ describe("archive navigation and content", () => {
       "E2剧情文档",
     ]);
   });
-  it("preserves leadership stages and all ownership rows inside the party introduction", async () => {
+  it("preserves leadership stages and party-related ownership rows inside the party introduction", async () => {
     const { app, router } = await open("/leadership?line=C02");
     expect(router.currentRoute.value.path).toBe("/parties");
     expect(router.currentRoute.value.hash).toBe("#leadership");
@@ -102,7 +103,7 @@ describe("archive navigation and content", () => {
       archive.leadership.length,
     );
     expect(app.findAll("#leadership tbody tr")).toHaveLength(
-      archive.ownership.length,
+      partyOwnership.length,
     );
     expect(app.find(".party-navigation").text()).toContain("历程与领导权");
     expect(app.find("#phases").exists()).toBe(true);

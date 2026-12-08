@@ -3,10 +3,10 @@ import { mount, flushPromises, type VueWrapper } from "@vue/test-utils";
 import { createMemoryHistory } from "vue-router";
 import App from "../src/App.vue";
 import { createArchiveRouter } from "../src/router";
-import { party } from "../src/data/parties";
+import { party, partyOwnership } from "../src/data/parties";
 import { partyTimeline } from "../src/data/party-timeline";
 import { archive, characterById } from "../src/data/archive";
-import { peopleData } from "../src/data/people";
+import { peopleData, characterPath } from "../src/data/people";
 import { useConceptGallery } from "../src/composables/useConceptGallery";
 let wrapper: VueWrapper | undefined;
 beforeAll(() => {
@@ -259,17 +259,51 @@ describe("party introduction and family classification", () => {
       history.findAll('.party-final-routes a[href*="/routes/"]'),
     ).toHaveLength(5);
   });
-  it("keeps all ownership records accessible behind the compact timeline disclosure", async () => {
+  it("shows only party-related ownership records with their established positions", async () => {
     const { app } = await open("/parties");
     const ownership = app.find("details.party-history-ownership");
     expect(ownership.attributes("open")).toBeUndefined();
-    expect(ownership.findAll("tbody tr")).toHaveLength(
-      archive.ownership.length,
-    );
+    expect(ownership.findAll("tbody tr")).toHaveLength(partyOwnership.length);
     await ownership.find("summary").trigger("click");
     expect(ownership.attributes()).toHaveProperty("open");
-    for (const row of archive.ownership)
-      expect(ownership.text()).toContain(row[0]);
+    expect(ownership.findAll("thead th").map((cell) => cell.text())).toEqual([
+      "人物",
+      "职位／身份",
+      "任务范围",
+      "人物高潮",
+    ]);
+    expect(partyOwnership.map((row) => row.character.id)).toEqual([
+      "C05",
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C06",
+      "C13",
+    ]);
+    for (const [index, row] of partyOwnership.entries()) {
+      const cells = ownership.findAll("tbody tr")[index]!.findAll("td");
+      expect(cells.map((cell) => cell.text())).toEqual([
+        row.character.name,
+        row.character.role,
+        row.missions,
+        row.climax,
+      ]);
+      expect(cells[0]!.find("a").attributes("href")).toContain(
+        characterPath(row.character.id),
+      );
+    }
+    for (const excluded of [
+      "Richard Hale",
+      "Vivian Carter",
+      "Leon Brooks",
+      "Clarence 'Clay' Redmond",
+      "Richard Noland",
+    ]) {
+      expect(ownership.text()).not.toContain(excluded);
+      expect(archive.ownership.some((row) => row[0] === excluded)).toBe(true);
+    }
+    expect(ownership.text()).toContain("大学教师、独立政治盟友");
   });
   it("opens timeline scenes in the shared concept gallery", async () => {
     const { app, router } = await open("/parties");

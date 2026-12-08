@@ -2,6 +2,7 @@
 import { RouterLink } from "vue-router";
 import { archive, assetUrl, characterById } from "../data/archive";
 import { characterPath } from "../data/people";
+import { partyOwnership } from "../data/parties";
 import { partyTimeline } from "../data/party-timeline";
 import { useConceptGallery } from "../composables/useConceptGallery";
 import CharacterPortrait from "./CharacterPortrait.vue";
@@ -133,9 +134,9 @@ const { open } = useConceptGallery();
       <details class="party-history-ownership">
         <summary>
           <span
-            ><small>PEOPLE IN THE TIMELINE</small
+            ><small>PARTY MEMBERS & ALLIES</small
             ><strong>核心人物的任务归属</strong
-            ><span>{{ archive.ownership.length }} 组人物与剧情记录</span></span
+            ><span>{{ partyOwnership.length }} 位党派相关人物</span></span
           ><span class="party-history-expand" aria-hidden="true">＋</span>
         </summary>
         <div class="table-wrap">
@@ -143,13 +144,23 @@ const { open } = useConceptGallery();
             <thead>
               <tr>
                 <th>人物</th>
+                <th>职位／身份</th>
                 <th>任务范围</th>
                 <th>人物高潮</th>
               </tr>
             </thead>
             <tbody>
-              <tr v-for="row in archive.ownership" :key="row[0]">
-                <td v-for="(cell, index) in row" :key="index">{{ cell }}</td>
+              <tr v-for="row in partyOwnership" :key="row.character.id">
+                <td>
+                  <RouterLink
+                    :to="characterPath(row.character.id)"
+                    class="party-ownership-person"
+                    >{{ row.character.name }}</RouterLink
+                  >
+                </td>
+                <td>{{ row.character.role }}</td>
+                <td>{{ row.missions }}</td>
+                <td>{{ row.climax }}</td>
               </tr>
             </tbody>
           </table>
