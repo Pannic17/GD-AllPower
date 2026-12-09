@@ -15,8 +15,6 @@ const router = useRouter();
 const q = useQueryField("q");
 const kind = useQueryField("kind");
 const visible = computed(() => filterFactions(q.value, kind.value));
-const categoryName = (id: string) =>
-  factionAtlas.categories.find((category) => category.id === id)?.title;
 function reset() {
   void router.replace({ path: "/factions" });
 }
@@ -78,12 +76,6 @@ function reset() {
         <p class="eyebrow">{{ entry.english }}</p>
         <h2>{{ entry.name }}</h2>
         <p class="faction-directory-summary">{{ entry.summary }}</p>
-        <div class="faction-directory-meta">
-          <span
-            ><i class="faction-color-dot" aria-hidden="true"></i
-            >{{ categoryName(entry.category) }}</span
-          >
-        </div>
         <span class="faction-directory-read"
           >阅读完整档案 <span aria-hidden="true">↗</span></span
         >

@@ -498,14 +498,6 @@
   }
 }
 
-.faction-color-dot {
-  display: inline-block;
-  flex: 0 0 9px;
-  width: 9px;
-  height: 9px;
-  border-radius: 50%;
-  background: var(--institution-color);
-}
 .faction-overview .concept-image,
 .faction-art-spread .concept-image {
   border-bottom: 3px solid var(--institution-color);
@@ -642,28 +634,11 @@
   font-size: 12px;
   line-height: 1.9;
 }
-.faction-directory-meta {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 8px 13px;
-  margin-top: auto;
-  color: var(--muted);
-  font-size: 10px;
-}
-.faction-directory-meta > span {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-}
-.faction-directory-meta small {
-  font-size: 9px;
-}
 .faction-directory-read {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  margin-top: 22px;
+  margin-top: auto;
   padding-top: 16px;
   border-top: 1px solid var(--border);
   font-size: 12px;
