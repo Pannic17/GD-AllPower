@@ -43,7 +43,7 @@
       "years": "1965—1966",
       "start": 3,
       "end": 10,
-      "synopsis": "Simone 与 O'Connor 建立街头友谊，并进入 Bellandi 家族的关系网络。Marcus K 的思想与死亡促成政治启蒙；她在 Velvet District 建立互助住所，开始把个人财富转化为共同生存的保障。"
+      "synopsis": "Simone 与 O'Connor 建立街头友谊，并与 Clarence 的独立黑人社区服务网络展开合作，逐步认识它与 Bellandi 家族的政治及商业联系。Marcus K 的思想与死亡促成政治启蒙；她在 Velvet District 建立互助住所，开始把个人财富转化为共同生存的保障。"
     },
     {
       "id": "II",
@@ -1566,7 +1566,7 @@
       "id": "M21",
       "titleEn": "The Machine",
       "title": "政治机器",
-      "summary": "Anthony Bellandi Jr.成为市长，邀请Simone参与社区改革。地方政府与黑豹党建立有限合作关系。",
+      "summary": "Anthony Bellandi Jr.就任市长，Clarence引介Simone参加正式社区改革会谈。她以PLP代表身份与家族核心建立直接往来，地方政府、黑豹党与独立黑人建制派在各自权限内展开有限合作。",
       "historicalNote": "Thomas D'Alesandro III就任市长，1967",
       "type": "main",
       "actId": "III",
@@ -2919,7 +2919,7 @@
       "id": "E06",
       "titleEn": "The Broker",
       "title": "权力掮客",
-      "summary": "Simone进入Bellandi家族的政商网络，同时保留地下社会影响力，成为黑白通吃的人物。",
+      "summary": "在这一候选结局中，Simone以独立掮客身份进入Bellandi家族的政商合作网络，同时保留地下社会影响力，成为黑白通吃的人物。",
       "category": "社会身份",
       "type": "epilogue",
       "actId": "E",

@@ -86,11 +86,16 @@ describe("other powers directory and independent dossiers", () => {
     )!;
     expect(establishment.name).toBe("黑人建制派网络");
     expect(family.characterIds).not.toContain("C59");
+    expect(family.characterIds).not.toContain("C05");
+    expect(profileById("C05")!.factionId).toBe("party");
     expect(establishment.characterIds).toContain("C59");
     expect(establishment.characterIds).not.toContain("C48");
     const { app, router } = await open("/factions/bellandi");
     expect(
       app.find(`.faction-people a[href="${characterPath("C59")}"]`).exists(),
+    ).toBe(false);
+    expect(
+      app.find(`.faction-people a[href="${characterPath("C05")}"]`).exists(),
     ).toBe(false);
     expect(app.find(".faction-political-network").exists()).toBe(false);
     const partnership = app.find(

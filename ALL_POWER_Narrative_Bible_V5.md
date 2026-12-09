@@ -72,7 +72,7 @@ Simone Carter依靠夜生活行业、街头帮派和地下经济生存。妹妹V
 
 ### 第一幕 — The Streets / 街头岁月（1965—1966）
 
-Simone 与 O'Connor 建立街头友谊，并进入 Bellandi 家族的关系网络。Marcus K 的思想与死亡促成政治启蒙；她在 Velvet District 建立互助住所，开始把个人财富转化为共同生存的保障。
+Simone 与 O'Connor 建立街头友谊，并与 Clarence 的独立黑人社区服务网络展开合作，逐步认识它与 Bellandi 家族的政治及商业联系。Marcus K 的思想与死亡促成政治启蒙；她在 Velvet District 建立互助住所，开始把个人财富转化为共同生存的保障。
 
 ### 第二幕 — The Golden Age / 黄金时代（1966—1967）
 
@@ -597,12 +597,12 @@ Robert第二次接管是组织责任的回归，不是重新成为Trey式精神�
 
 ### 第一幕 — The Streets / 街头岁月（1965—1966）
 
-Simone 与 O'Connor 建立街头友谊，并进入 Bellandi 家族的关系网络。Marcus K 的思想与死亡促成政治启蒙；她在 Velvet District 建立互助住所，开始把个人财富转化为共同生存的保障。
+Simone 与 O'Connor 建立街头友谊，并与 Clarence 的独立黑人社区服务网络展开合作，逐步认识它与 Bellandi 家族的政治及商业联系。Marcus K 的思想与死亡促成政治启蒙；她在 Velvet District 建立互助住所，开始把个人财富转化为共同生存的保障。
 
 | ID | 任务名称 | 任务简介 | 历史原型 / 创作性质 | 关联人物 | 历史索引 |
 |---|---|---|---|---|---|
 | M03 | **Street Kings** 街头之王 | Simone处理West End的帮派冲突，结识年轻的O'Connor，两人逐渐成为街头伙伴。 | 1960年代奥克兰街头帮派 | Simone Carter、William O'Connor | 纯虚构 / 主题背景 |
-| M04 | **The Family Business** 家族生意 | Simone首先通过黑人社区联络人Clarence接触Bellandi政治机器，处理商业与街头纠纷，逐渐认识合法生意、选民服务和家族权力的联系。 | D'Alesandro家族、地方政治机器 | Simone Carter、Clarence Clay Redmond | H04 |
+| M04 | **The Family Business** 家族生意 | Simone先接触Clarence的独立黑人社区服务网络，通过其与Bellandi家族的合作渠道处理商业与街头纠纷，逐渐认识选民服务、合法生意和地方政治之间的联系。 | D'Alesandro家族、地方政治机器 | Simone Carter、Clarence Clay Redmond | H04 |
 | M05 | **Federal Business** 联邦事务 | 联邦探员Richard Hale与Raymond Mitchell开始调查当地犯罪集团。O'Connor因个人犯罪问题被捕，随后获释。 | FBI有组织犯罪调查；O'Neal被招募经历 | Simone Carter、William O'Connor、Richard Hale、Raymond Mitchell | H05、H24 |
 | M06 | **Sunday Dinner** 周日的晚餐 | Vivian在家庭聚餐中看到Isaiah的医疗登记卡。随后谈及Leon即将参军的决定。 | 塔斯基吉实验早期伏笔 | Simone Carter、Vivian Carter、Isaiah Walker、Leon Brooks | H03 |
 | M07 | **A Ticket to Saigon** 前往西贡的车票 | Leon正式参军。Jefferson政府扩大越南战争，Simone第一次感受到战争对街区家庭的影响。 | 1965年越战升级 | Simone Carter、Leon Brooks、Lawrence B. Jefferson | H09 |
@@ -633,7 +633,7 @@ Robert 维护中央秩序，Franklin 掌握公共财政与群众支持，Ed 控�
 | ID | 任务名称 | 任务简介 | 历史原型 / 创作性质 | 关联人物 | 历史索引 |
 |---|---|---|---|---|---|
 | M20 | **Three Men, One Party** 三个人，一个党 | Robert接管党务，Franklin与Ed开始争取更大的政治权力。O'Connor升任安全事务主管。 | 牛顿入狱后的组织权力变化 | Simone Carter、Robert Shaw、Franklin Humphrey、Ed Crawford、William O'Connor | H15、H24 |
-| M21 | **The Machine** 政治机器 | Anthony Bellandi Jr.成为市长，邀请Simone参与社区改革。地方政府与黑豹党建立有限合作关系。 | Thomas D'Alesandro III就任市长，1967 | Simone Carter、Anthony Bellandi Jr.、Anthony Bellandi Sr.、Elizabeth Bellandi | H04、H16 |
+| M21 | **The Machine** 政治机器 | Anthony Bellandi Jr.就任市长，Clarence引介Simone参加正式社区改革会谈。她以PLP代表身份与家族核心建立直接往来，地方政府、黑豹党与独立黑人建制派在各自权限内展开有限合作。 | Thomas D'Alesandro III就任市长，1967 | Simone Carter、Anthony Bellandi Jr.、Anthony Bellandi Sr.、Elizabeth Bellandi、Clarence Clay Redmond | H04、H16 |
 | M22 | **War Profits** 战争利润 | Simone接触军工集团负责人Charles Whitaker，发现越战为地方资本带来的巨大经济利益。 | 越战时期的军工经济 | Simone Carter、Charles Whitaker、Lawrence B. Jefferson | H09 |
 | M23 | **The Missing Records** 消失的记录 | Vivian在大学研究中重新发现Isaiah的医疗项目，注意到患者长期缺乏有效治疗记录。 | 塔斯基吉梅毒实验 | Simone Carter、Vivian Carter、Isaiah Walker、Professor Samuel Bennett | H03 |
 | M24 | **In the Name of Science** 以科学之名 | Vivian向Caldwell询问研究伦理问题，却遭到回避与学术压力。她首次将发现的实验细节告诉Simone。 | 塔斯基吉实验内部伦理争议 | Simone Carter、Vivian Carter、Dr. John Caldwell | H03 |
@@ -814,7 +814,7 @@ R5是对抗程度最高的路线，也是国家级政治人物直接进入主线
 | E03 | Years Behind Bars / 铁窗岁月 | 法律处境 | Simone遭到判刑，在监狱中得知旧组织已经裂化，随后获释返回城市。 |
 | E04 | The Pardoned / 被特赦者 | 法律处境 | 政治和解、公众舆论或Bellandi家族关系促成Simone获特赦。 |
 | E05 | Not Guilty / 无罪释放 | 法律处境 | 针对Simone的指控因证据及司法程序而被撤销，或者最终未能定罪。 |
-| E06 | The Broker / 权力掮客 | 社会身份 | Simone进入Bellandi家族的政商网络，同时保留地下社会影响力，成为黑白通吃的人物。 |
+| E06 | The Broker / 权力掮客 | 社会身份 | 在这一候选结局中，Simone以独立掮客身份进入Bellandi家族的政商合作网络，同时保留地下社会影响力，成为黑白通吃的人物。 |
 | E07 | The Survivor / 幸存者 | 社会身份 | Simone以独立身份重新开始生活，不再隶属于任何统一政党。 |
 | E08 | After the Revolution / 革命之后 | 世界状态 | 昔日党员形成新的帮派、合作社及政治组织，Simone重新进入开放世界。 |
 
@@ -913,7 +913,7 @@ M31借鉴1921年塔尔萨与1985年MOVE事件的不同意象。1985年MOVE事件
 | George Whitmore | Jonathan F. Kessler | 州权与联邦平权冲突 | M01大学入学事件，不是共同阴谋关系。 |
 | Jame R. Rhode | Maj. Gen. Charles R. Hargrove | 州政府与州武装 | 州级指挥体系；联邦化后的法律关系需另写。 |
 | Gen. Douglas Mercer | Maj. Gen. Charles R. Hargrove | 军事干预协同 | R5中联邦与州行动协同，并非默认同一指挥链。 |
-| Simone Carter | Anthony Bellandi Sr. | 早期政商合作 | Bellandi并非统一反派阵营。 |
+| Simone Carter | Anthony Bellandi Sr. | 经Clarence引介的政商往来 | M04先接触Clarence，M21后才与Bellandi Sr.建立直接关系；合作不构成家族归属。 |
 | Simone Carter | Anthony Bellandi Jr. | 有限市政合作 | 社区建设与地方机器存在合作与冲突。 |
 | Simone Carter | Elizabeth Bellandi | 长期政治联系 | 可能影响政治和解及E06，但非固定必然结果。 |
 | Audrey Dawson | Trey Maxwell | 长期思想伙伴与密切政治合作 | Audrey与Trey长期直接讨论社会主义共同体、群众自治及妇女与性少数解放，彼此信任并能够公开提出分歧。M50延续这段交流；Audrey保有独立身份。 |
@@ -1042,17 +1042,17 @@ Simone与Bellandi家族的个人权力线，与PLP的组织权力线可能发生
 
 原对话中的不可移植引用标记已移除，改为上述可访问链接；链接仅支持各自注明的史实，不为虚构剧情背书。
 
-## 新增人物C59：Clarence与Bellandi的黑人社区网络
+## 新增人物C59：Clarence与独立黑人建制派网络
 
 Redmond出生于1931年的美国南方，幼年随家人迁入新迦太基。父亲在铁路与货运系统谋生，母亲靠洗衣、清洁和教会互助撑起家庭。他见过有手艺的人因肤色进不了工会，也见过邻居为了一个市政职位反复找中间人递话；由此相信政治必须落实到工资、学校和公共服务。出生年份与家庭经历均为本作原创设定。
 
 他通过夜校继续学习，做过社区文书和青年辅导工作。1960年代初，他参与反隔离示威、选民登记和教会组织的法律援助，熟悉街头动员的勇气，也亲眼看过游行结束后居民继续被房租和失业困住。1963年故事开场时，他32岁，仍是会替人填写表格、联系学校和寻找律师的基层组织者。
 
-1965—1967年，他与Bellandi政治机器建立长期合作，逐渐成为家族联系黑人选民、教会和社区项目的重要中间人。他发展的黑人公民进步委员会（Black Civic Progress Council，BCPC）是这套机器中的社区组织与选举网络：帮助培训青年、联系雇主、申请公开岗位，也为地方竞选协调支持。委员会成员并非Bellandi血亲，其社会基础也不能被家族完全支配。
+1965—1967年，他发展的黑人公民进步委员会（Black Civic Progress Council，BCPC）逐步形成独立的社区组织与选举网络：帮助培训青年、联系雇主、申请公开岗位，也为地方竞选协调支持。他与Bellandi政治机器建立长期合作，双方通过学校、就业和选民动员开展政治协商。BCPC不是家族的内部机构，组织、人事与社区支持基础不从属于Bellandi。
 
-M04中，Simone最初接触的人就是Clarence。他在服务处接下商户与工人的诉求，再把问题转交到家族掌握的商业和市政关系。他给Simone一件需要街头判断的工作，同时观察她能否守住约定、处理居民损失。Simone先认识这位能办事的黑人联络人，随后才理解他背后的整套Bellandi网络。
+M04中，Simone最初接触的人就是Clarence。她先进入他的独立社区服务处，看见商户与工人的诉求，再根据具体事务接触他与Bellandi之间的商业和市政合作渠道。他给Simone一件需要街头判断的工作，同时观察她能否守住约定、处理居民损失。Simone先认识这位独立的黑人社区组织者，随后才理解他与家族之间既密切又需要协商的政治关系。
 
-1967年，他以家族支持、黑人选民网络与自身民权资历当选市议员。M21由他安排Simone参加正式市政会谈，才把她引到Bellandi Jr.与Sr.面前。他需要家族资源，也能以选票与社区信誉议价；市议员身份让服务、预算与政治交换同时进入公开问责范围。
+1967年，他依靠黑人选民网络、自身民权资历与包括Bellandi在内的政治盟友支持当选市议员。M21由他安排Simone参加正式市政会谈，才把她引到Bellandi Jr.与Sr.面前。他可以争取家族资源，也以独立选票与社区信誉议价；市议员身份让服务、预算与政治合作同时进入公开问责范围。
 
 他的权力来自提出议案、争取委员会支持、推动预算表决和组织选票。他会为学校修缮、反歧视招聘与青年培训谈判，也愿意与Bellandi市政机器交换有限支持。一次妥协可能真的保住一批岗位，却也使某个承包商获得更多接近权力的机会。他的难题，是居民如何继续监督那些以帮助居民为名形成的政治关系。
 
@@ -1062,7 +1062,7 @@ Robert的选举主张使两人拥有共同语言，却保留重要差别：Redmo
 
 最后革命使他必须选择自己的公共承诺能承受多少政治风险。R4中，他可能支持有公开纲领、审计与民选问责的联合政府；R5中，他拒绝承认以双重权力取代现有选举授权的临时政权，同时反对不受监督的军事镇压。组织覆灭后，他仍可能为诊所、就业项目和被拘留居民奔走，也必须面对幸存者对其妥协的质问。他的最终选举前途不预先定为市长。
 
-**固定接触顺序：** M04先接触Clarence；M21再由Clarence引介Bellandi Jr.、Sr.的正式市政会谈。Clarence属于Bellandi势力，保留黑人建制派的社会基础。
+**固定接触与归属：** M04先接触Clarence的独立服务网络；M21再由他引介Bellandi Jr.、Sr.的正式市政会谈。Clarence及BCPC独立于Bellandi，双方保持密切政治合作。Simone属于PLP，不列入家族势力；E06为组织覆灭后进入政商合作网络的候选个人去向。
 
 <!-- GAMEPLAY_FOUNDATIONS_START -->
 
@@ -1145,6 +1145,8 @@ V1.0明确提出Political Surveillance独立于普通犯罪通缉，并列出以
 | Leon及老兵组织 | 退伍经历、互助与具体公共诉求 | 工作、住房、医疗和反战合作形成长期关系 |
 | Clarence与独立黑人建制派网络 | 选民服务、社区组织与民选代表权 | M04先接触Clarence，M21由其引介Bellandi；合作不构成家族隶属 |
 | Bellandi家族 | 地方政党、商业及市政关系 | 与黑人建制派密切协作；家族资源与社区选民基础分别接受各自问责 |
+
+Simone属于黑豹解放党，不列入Bellandi家族势力，也不因与Clarence合作而加入BCPC。M04的最初联系与M21的家族引介分别发生；E04的政治和解通路及E06的独立掮客身份仍是条件性个人结局，不能反推早年家族归属。
 
 Clarence及BCPC是独立的黑人建制派网络，与Bellandi家族保持密切政治合作，但不从属于家族。他有自身民权经历和社区支持，不预定成为市长。角色目录将两类人归为地方政治势力，并分别维护底层归属；黑人建制派可在后续设定中增加角色。其体态采用最新丰满肖像，不能退回早期外观。
 
@@ -1844,7 +1846,7 @@ Bellandi家族内部也出现争论。父亲强调既有关系的稳定，Vincen
 
 合作可以接受、拒绝或限定于具体项目，但任务都以一场公开说明会结束。Simone必须向居民解释资源从哪里来、谁能决定用途。她获得了一条通向市政权力的通路，也因此需要承担更高的透明责任。
 
-Redmond带来一份青年就业项目的候补名单参加市政会谈。市长希望把社区改革变成新政府的成绩，Redmond要求培训岗位按公开条件录用，并争取黑人组织在执行中的席位。Simone发现，与Bellandi合作的地方力量中，还有一位依靠独立黑人选民网络、熟悉街区并提出自身条件的议员；她必须分别回应居民需要、党内自主和市政的资金规则。
+Redmond带来一份青年就业项目的候补名单参加市政会谈。市长希望把社区改革变成新政府的成绩，Redmond要求培训岗位按公开条件录用，并争取黑人组织在执行中的席位。Simone看见这位熟悉的社区组织者如今以独立议员身份向市长提出条件；早年的合作没有抹去他自己的选民授权，她仍须分别回应居民需要、党内自主与市政资金规则。
 
 > **市长：** 我能给你们一笔预算，但市民也有权知道它去了哪里。
 >
@@ -3046,13 +3048,13 @@ Robert的告别可以在她已经拥有自由身份时于车站完成，Vivian�
 
 ### E06 — The Broker / 权力掮客
 
-Simone继续留在Bellandi家族的政商网络中。她熟悉工会、商户、合作社与地下关系，能够让许多彼此不愿直接交谈的人重新坐到一起。
+统一PLP覆灭之后，在这条候选个人去向中，Simone选择以独立掮客身份进入Bellandi家族的政商合作网络。她熟悉工会、商户、合作社与地下关系，能够让许多彼此不愿直接交谈的人重新坐到一起。这是革命之后对个人影响力的安排，不意味着她此前已经属于家族。
 
 过去她把这种能力用于PLP，如今它可能成为个人权力的基础。年轻政客希望得到居民信任，企业需要处理街区关系，旧成员则来寻找工作、保护或一条通向合法生活的路。
 
 她能够促成真实帮助，也可能让公共事务重新依赖少数人的私人电话。Vivian不因姐妹关系替她背书，独立合作社也坚持合同与账目应当公开，避免新的中间人重新垄断全部资源。
 
-Simone回到早年见Bellandi Sr.的地方，发现自己如今坐在被等待的一边。相同的餐桌与不同的身份使她必须面对：她究竟扩大了普通人说话的空间，还是只成为更了解他们的新权力人物。
+Simone回到M21经Clarence引介、与Bellandi Sr.正式会谈的市政空间，发现自己如今也成为别人等待的联络者。曾经的来访者开始替各方安排会面，使她必须面对：她究竟扩大了普通人说话的空间，还是只成为更了解他们的新权力人物。
 
 尾声允许黑白社会影响并存，却不把“获得更多个人权力”自动写成革命成功。她可以与特赦、未被定罪或获释等法律处境组合，但统一PLP不会因此重新出现。
 

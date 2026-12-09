@@ -203,3 +203,7 @@ C3只说明Franklin遇害后的协调空缺及党内变化对合作条件的影�
 用户确定Edward Harwood改为Edward Harrod，James R. Rhodeson改为Jame R. Rhode，Arthur Rosenfeld改为Arthur Ramsfield。现行完整名分别为J. Edward Harrod、Jame R. Rhode及Arthur Ramsfield；Jame依用户拼写，原J.缩写保留。州法院法官改为Judge Harold Lindberg，采用以berg结尾的北欧姓氏，与联邦军官Douglas Mercer明确分开。
 
 姓名中的General、Major General、Captain分别缩写为Gen.、Maj. Gen.、Capt.，州警总监姓名前缀采用Supt.。Judge和民选Sheriff是职务称呼，保留全称；职位字段继续完整说明职责及军警衔。稳定人物ID、旧slug与素材路径保留兼容，真实原型James Rhodes、J. Edgar Hoover等姓名及历史来源地址不变。更名同步现行剧情、肖像说明、历史改编联系和下载文档，不改变人物经历或任务。
+
+## 2026-12-09：Simone与Bellandi的合作不构成势力归属
+
+用户要求将主角从Bellandi家族势力移除，并清理黑人建制派独立后遗留的旧叙述。家族相关人物名单仅保留C48—C52；Simone仍属PLP，也不移入BCPC。M04先接触Clarence独立服务网络，M21才经其引介与家族核心正式往来。现行人物、第一幕概述、M21与E06扩写、地图标注及完整剧情文档按此统一；C59旧附录不再写为家族内部组织。E04、E06及家族内部不同立场的剧情保留，E06是组织覆灭后的候选个人去向，不反推主角早年家族身份。
