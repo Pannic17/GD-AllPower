@@ -37,6 +37,23 @@ describe("party power narrative snapshots", () => {
         (actor) => actor.characterId === "C02",
       )!.explanation,
     ).toContain("直到M60");
+    const last = getPowerSnapshot("last");
+    expect(last.leader).toContain("M57");
+    expect(
+      last.actors.find((actor) => actor.characterId === "C01")!.presence,
+    ).toBe("lost");
+    expect(
+      last.actors.find((actor) => actor.characterId === "C02")!.presence,
+    ).toBe("active");
+    expect(
+      last.actors.find((actor) => actor.characterId === "C04")!.status,
+    ).toContain("未恢复");
+    expect(last.hubNote).toContain("UPF");
+    const dissolved = getPowerSnapshot("dissolved");
+    expect(
+      dissolved.actors.every((actor) => actor.influence.administration === 0),
+    ).toBe(true);
+    expect(dissolved.leader).toContain("没有统一PLP继任者");
     for (const stage of powerStages) {
       const snapshot = getPowerSnapshot(stage.id);
       expect(snapshot.actors.map((actor) => actor.characterId)).toEqual([
@@ -70,5 +87,24 @@ describe("party power narrative snapshots", () => {
     expect(app.find(".power-diagram-description").text()).toContain(
       "不是行政隶属关系",
     );
+    await app
+      .findAll(".power-stage-controls button")
+      .find((button) => button.text() === "Trey死后")!
+      .trigger("click");
+    expect(app.find(".power-stage-intro").text()).toContain("M57");
+    expect(
+      app
+        .find('.power-actor-controls [data-character="C01"]')
+        .attributes("data-presence"),
+    ).toBe("lost");
+    expect(app.find(".power-event-hub").text()).toContain("Simone");
+    await app
+      .findAll(".power-stage-controls button")
+      .find((button) => button.text() === "组织覆灭")!
+      .trigger("click");
+    expect(app.find(".power-stage-intro").text()).toContain(
+      "没有统一PLP继任者",
+    );
+    expect(app.find(".power-event-hub").text()).toContain("不代表仍有现任中央");
   });
 });
