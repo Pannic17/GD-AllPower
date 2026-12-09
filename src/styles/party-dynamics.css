@@ -596,3 +596,95 @@
   outline: 1px solid var(--accent);
   outline-offset: 3px;
 }
+
+.party-development .party-development-grid {
+  grid-template-columns: 1fr;
+}
+.party-chart-scroll {
+  overflow-x: auto;
+  padding-bottom: 8px;
+}
+.party-chart-scroll:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+.party-chart-canvas {
+  min-width: 680px;
+}
+.party-chart-axis-title {
+  margin: 0 0 12px 1.6%;
+  color: var(--text);
+  font-size: 18px;
+  font-weight: 700;
+}
+.party-development .party-trend-plot {
+  display: block;
+}
+.party-development .party-trend-plot svg {
+  width: 100%;
+  height: clamp(350px, 44vw, 570px);
+}
+.party-chart-axis {
+  stroke: var(--text-muted);
+  stroke-width: 1.2;
+  vector-effect: non-scaling-stroke;
+}
+.party-chart-event-line {
+  stroke: var(--text-muted);
+  opacity: 0.35;
+  stroke-dasharray: 6 5;
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+.party-curve-events {
+  height: 91px;
+  position: relative;
+  color: var(--text);
+  font-size: 12px;
+}
+.party-curve-events > span {
+  position: absolute;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  line-height: 1.8;
+}
+.party-curve-events > .last {
+  transform: translateX(-100%);
+}
+.party-curve-years {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 1.6% 20px;
+  font-size: 17px;
+  font-weight: 700;
+}
+.party-development .party-chart-legend {
+  margin: 16px 0 10px;
+}
+.party-curve-caption {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.8;
+}
+.party-development .party-stage-readout {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 32px;
+}
+.party-stage-copy p {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.9;
+}
+.party-stage-copy .party-stage-leadership {
+  color: var(--accent);
+}
+@media (max-width: 760px) {
+  .party-development .party-stage-readout {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .party-development .party-trend-plot svg {
+    height: 365px;
+  }
+}

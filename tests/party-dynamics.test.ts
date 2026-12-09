@@ -112,20 +112,27 @@ describe("interactive party development and collapse", () => {
     await jump.setValue(String(collapse));
     expect((range.element as HTMLInputElement).value).toBe(String(collapse));
     expect(
+      app.find('button[aria-label="下一个叙事阶段"]').attributes("disabled"),
+    ).toBeUndefined();
+    expect(
+      app.findAll(".party-chart-legend li").map((item) => item.text()),
+    ).toEqual(["社区建设", "政党力量", "犯罪经济依赖"]);
+    expect(
+      app.findAll(".party-stage-readout dd").map((item) => item.text()),
+    ).toEqual(["中", "统一组织不存在", "中"]);
+    expect(app.findAll("path[data-trend]")).toHaveLength(3);
+    expect(trendPath("community")).toContain("C");
+    expect(trendPath("community")).toContain("L");
+    expect(app.find(".party-stage-readout").text()).toContain("M60");
+    await jump.setValue(String(partyDynamics.milestones.length - 1));
+    expect(
       app.find('button[aria-label="下一个叙事阶段"]').attributes(),
     ).toHaveProperty("disabled");
-    const organization = app
-      .findAll(".party-lab-segment button")
-      .find((button) => button.text() === "组织兴衰与党内张力")!;
-    await organization.trigger("click");
-    expect(
-      app.findAll(".party-stage-readout dd").map((reading) => reading.text()),
-    ).toEqual(["统一组织不存在", "不适用"]);
-    expect(app.find(".party-stage-readout").text()).toContain("M60");
+    expect(app.find(".party-stage-readout").text()).toContain("革命之后");
     const endpoint = partyDynamics.milestones[collapse]!;
     expect(endpoint.values.organization).toBe(0);
     expect(endpoint.values.community).toBeGreaterThan(0);
-    expect(endpoint.values.strain).toBeNull();
+    expect(endpoint.values.crime).toBeGreaterThan(0);
     for (const point of partyDynamics.milestones)
       for (const value of Object.values(point.values))
         if (value !== null) {
@@ -133,14 +140,14 @@ describe("interactive party development and collapse", () => {
           expect(value).toBeGreaterThanOrEqual(0);
           expect(value).toBeLessThanOrEqual(100);
         }
-    const original = partyDynamics.milestones[3]!.values.strain;
+    const original = partyDynamics.milestones[3]!.values.organization;
     try {
-      partyDynamics.milestones[3]!.values.strain = null;
-      const path = trendPath("strain");
+      partyDynamics.milestones[3]!.values.organization = null;
+      const path = trendPath("organization");
       expect(path).not.toMatch(/NaN|Infinity/);
       expect(path.match(/M/g)).toHaveLength(2);
     } finally {
-      partyDynamics.milestones[3]!.values.strain = original;
+      partyDynamics.milestones[3]!.values.organization = original;
     }
   });
 

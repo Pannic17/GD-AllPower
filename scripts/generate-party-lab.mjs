@@ -9,7 +9,30 @@ export async function generatePartyLab(root, archive) {
     await readFile(path.join(root, "content/party-votes.json"), "utf8"),
   );
   const missionIds = new Set(archive.missions.map((mission) => mission.id));
-  const keys = ["community", "autonomy", "pressure", "organization", "strain"];
+  const keys = ["community", "organization", "crime"];
+  for (const [index, point] of data.milestones.entries()) {
+    if (
+      !Number.isFinite(point.position) ||
+      point.position < 0 ||
+      point.position > 100 ||
+      (index > 0 && point.position <= data.milestones[index - 1].position)
+    )
+      throw new Error("Invalid curve position: " + point.id);
+  }
+  if (
+    data.metrics.map((metric) => metric.id).join(",") !== keys.join(",") ||
+    data.milestones[0].position !== 0 ||
+    data.milestones.at(-1).position !== 100
+  )
+    throw new Error("Invalid three-series development curve");
+  for (const event of data.events)
+    if (
+      !data.milestones.some((point) => point.id === event.milestoneId) ||
+      !Number.isFinite(event.position) ||
+      event.position < 0 ||
+      event.position > 100
+    )
+      throw new Error("Invalid development event");
   if (
     data.milestones.length < 10 ||
     new Set(data.milestones.map((point) => point.id)).size !==
@@ -24,7 +47,7 @@ export async function generatePartyLab(root, archive) {
       throw new Error("Invalid party lab mission: " + point.id);
     for (const key of keys) {
       const value = point.values[key];
-      if (value === null && key === "strain") continue;
+      if (value === null) continue;
       if (
         typeof value !== "number" ||
         !Number.isFinite(value) ||

@@ -1,38 +1,26 @@
 {
   "title": "走进组织的兴衰",
-  "introduction": "拖动时间，观察社区建设、权力变化与政治压力；再用投票和终章对照，比较不同道路的代价与遗产。",
+  "introduction": "拖动时间，观察社区建设、政党力量与犯罪经济依赖的不同走势；再用投票和终章对照，比较不同道路的代价与遗产。",
   "boundary": "以下为游戏叙事互动示意，含全篇剧透。曲线、影响档位及票份额不代表历史统计、正式游戏参数或路线触发公式。",
-  "chartNote": "曲线只表达相对趋势；节点按任务顺序排列，间距不代表等长时间。政治压力是叙事环境，不是现场通缉或任何机构的精确监视读数。",
+  "chartNote": "按用户指定参考图拟合的理想叙事趋势，不是历史统计或正式游戏参数。横向间距强调事件转折，不表示等长年份；最后革命的峰值不规定五条路线拥有相同规模。政党覆灭后的犯罪依赖指幸存街头网络的经济处境，不是已经不存在的PLP账目。",
   "metrics": [
     {
       "id": "community",
-      "label": "社区服务与合作网络",
-      "color": "#82b39a",
+      "label": "社区建设",
+      "color": "#62A48B",
       "dash": ""
-    },
-    {
-      "id": "autonomy",
-      "label": "自主公共供给",
-      "color": "#c5a36d",
-      "dash": ""
-    },
-    {
-      "id": "pressure",
-      "label": "外部政治压力",
-      "color": "#cf918b",
-      "dash": "8 5"
     },
     {
       "id": "organization",
-      "label": "统一组织能力",
-      "color": "#82b39a",
+      "label": "政党力量",
+      "color": "#93A8C1",
       "dash": ""
     },
     {
-      "id": "strain",
-      "label": "党内张力",
-      "color": "#c5a36d",
-      "dash": "8 5"
+      "id": "crime",
+      "label": "犯罪经济依赖",
+      "color": "#C69C60",
+      "dash": "9 6"
     }
   ],
   "milestones": [
@@ -45,12 +33,11 @@
       "summary": "大学、街头、家庭和社会运动先构成人物的生活网络。不能把这些联系都画成已经形成的党组织。",
       "missionIds": ["M01", "M03", "M08"],
       "values": {
-        "community": 10,
-        "autonomy": 8,
-        "pressure": 20,
+        "community": 6,
         "organization": 0,
-        "strain": null
-      }
+        "crime": 70
+      },
+      "position": 0
     },
     {
       "id": "founding",
@@ -61,12 +48,11 @@
       "summary": "自卫、政治教育与组织规则逐步连到一起。早期街区联系为后来公共项目提供人手与合作入口。",
       "missionIds": ["M11", "M12", "M13"],
       "values": {
-        "community": 30,
-        "autonomy": 25,
-        "pressure": 30,
-        "organization": 40,
-        "strain": 18
-      }
+        "community": 42,
+        "organization": 25,
+        "crime": 55
+      },
+      "position": 16
     },
     {
       "id": "golden",
@@ -77,12 +63,11 @@
       "summary": "早餐、诊所与组织动员积累群众基础。四种权力来源暂时协同，分歧却并未消失。",
       "missionIds": ["M15", "M17", "M18"],
       "values": {
-        "community": 72,
-        "autonomy": 63,
-        "pressure": 44,
-        "organization": 82,
-        "strain": 22
-      }
+        "community": 82,
+        "organization": 65,
+        "crime": 28
+      },
+      "position": 28
     },
     {
       "id": "prison",
@@ -93,12 +78,11 @@
       "summary": "Robert维持行政，Franklin继续积累群众与财政权威，Ed掌握行动力量。社区仍能运转，但统一协调更加困难。",
       "missionIds": ["M19", "M20"],
       "values": {
-        "community": 76,
-        "autonomy": 68,
-        "pressure": 58,
-        "organization": 64,
-        "strain": 52
-      }
+        "community": 90,
+        "organization": 77,
+        "crime": 21
+      },
+      "position": 33
     },
     {
       "id": "blackwood-before",
@@ -109,12 +93,11 @@
       "summary": "住房、公共服务及合作关系构成可被居民使用的生活网络。增长也带来更大的政治关注和资源分配争议。",
       "missionIds": ["M30"],
       "values": {
-        "community": 90,
-        "autonomy": 84,
-        "pressure": 72,
+        "community": 93,
         "organization": 72,
-        "strain": 60
-      }
+        "crime": 15
+      },
+      "position": 36
     },
     {
       "id": "blackwood-after",
@@ -125,12 +108,11 @@
       "summary": "M31造成物质设施与正常供给的严重损失。此前认识的人、保存的技能和共同记忆仍可能支持救援与重建；Ed的地下网络相对更重要，不等于犯罪收入必然增加。",
       "missionIds": ["M31", "M32"],
       "values": {
-        "community": 35,
-        "autonomy": 20,
-        "pressure": 86,
-        "organization": 38,
-        "strain": 80
-      }
+        "community": 23,
+        "organization": 44,
+        "crime": 25
+      },
+      "position": 38.5
     },
     {
       "id": "franklin",
@@ -141,12 +123,11 @@
       "summary": "群众联盟与组织内部同时承受损失。渗透和政治迫害破坏信任，O'Connor的真实身份仍到M52才获得确证。",
       "missionIds": ["M33", "M34", "M35"],
       "values": {
-        "community": 30,
-        "autonomy": 18,
-        "pressure": 90,
-        "organization": 24,
-        "strain": 90
-      }
+        "community": 49,
+        "organization": 50,
+        "crime": 70
+      },
+      "position": 52
     },
     {
       "id": "dark",
@@ -157,12 +138,11 @@
       "summary": "地下资源能够应付眼前缺口，也侵蚀公共服务、纪律与信任。组织仍有行动力量，不能据此认定社区支持已经恢复。",
       "missionIds": ["M38", "M39"],
       "values": {
-        "community": 22,
-        "autonomy": 14,
-        "pressure": 92,
-        "organization": 30,
-        "strain": 94
-      }
+        "community": 18,
+        "organization": 35,
+        "crime": 90
+      },
+      "position": 58
     },
     {
       "id": "return",
@@ -170,15 +150,14 @@
       "label": "Trey归来",
       "title": "回归、驱逐与整顿是连续的过程",
       "leadership": "M43获释；M45后第二次领导",
-      "summary": "Trey获释不等于Ed当场离开。访华、路线分裂和驱逐之后，组织才重新推进整顿；既有伤害不会自动消失。",
+      "summary": "Trey获释不等于Ed当场离开。社区与公共供给仍处低谷，犯罪经济依赖在Ed时期积累至高位；访华、驱逐与整顿之后，第二次建设才逐步展开。党仍有行动和协调力量，不能把它等同于群众支持。",
       "missionIds": ["M43", "M44", "M45"],
       "values": {
-        "community": 42,
-        "autonomy": 36,
-        "pressure": 93,
-        "organization": 52,
-        "strain": 48
-      }
+        "community": 17,
+        "organization": 58,
+        "crime": 95
+      },
+      "position": 64
     },
     {
       "id": "two-lines",
@@ -189,12 +168,11 @@
       "summary": "Simone可以表达支持，但不能改变M47的固定决定。Robert淡出核心仍留在城市，选举路线要到相应终章才可能实践。",
       "missionIds": ["M47", "M48"],
       "values": {
-        "community": 60,
-        "autonomy": 54,
-        "pressure": 94,
-        "organization": 60,
-        "strain": 62
-      }
+        "community": 52,
+        "organization": 77,
+        "crime": 62
+      },
+      "position": 73
     },
     {
       "id": "commonwealth",
@@ -205,12 +183,11 @@
       "summary": "公共医疗、住房、合作经济与居民议事推进重建。服务的增长和医学真相、反情报调查同时发展，不能把守法建设画成犯罪。",
       "missionIds": ["M49", "M50", "M51", "M52"],
       "values": {
-        "community": 88,
-        "autonomy": 82,
-        "pressure": 97,
+        "community": 82,
         "organization": 82,
-        "strain": 38
-      }
+        "crime": 23
+      },
+      "position": 77
     },
     {
       "id": "trey-death",
@@ -222,27 +199,25 @@
       "missionIds": ["M55", "M56", "M57"],
       "values": {
         "community": 78,
-        "autonomy": 72,
-        "pressure": 98,
-        "organization": 58,
-        "strain": 64
-      }
+        "organization": 78,
+        "crime": 18
+      },
+      "position": 79
     },
     {
       "id": "finale",
       "years": "1972",
-      "label": "最后革命",
+      "label": "最终革命",
       "title": "终章规模取决于不同政治道路",
       "leadership": "Robert与Simone主持最后行动",
       "summary": "此处仅示意最后动员，不替五条路线规定同一高度。群众运动、自治共同体、市政政府与临时政权各有不同条件，不能由曲线总分自动选出结局。",
       "missionIds": ["M58", "M59"],
       "values": {
-        "community": 80,
-        "autonomy": 74,
-        "pressure": 100,
-        "organization": 70,
-        "strain": 60
-      }
+        "community": 100,
+        "organization": 93,
+        "crime": 27
+      },
+      "position": 88
     },
     {
       "id": "collapse",
@@ -253,11 +228,25 @@
       "summary": "五条路线均回到组织覆灭。部分合作社、诊所、档案及人际联系可能继续存在；Robert此后赴好莱坞，Simone全部路线存活。",
       "missionIds": ["M60", "E01", "E08"],
       "values": {
-        "community": 46,
-        "autonomy": 34,
-        "pressure": 88,
+        "community": 35,
         "organization": 0,
-        "strain": null
+        "crime": 55
+      },
+      "position": 97.5
+    },
+    {
+      "id": "aftermath",
+      "years": "1972及以后",
+      "label": "革命之后",
+      "title": "统一政党归零，社会遗产继续分流",
+      "leadership": "没有新的统一PLP领导体系",
+      "summary": "部分合作社、公共服务和居民联系可能独立存续，Ed旧部等地下力量也可能重新活动。社区建设余量与犯罪依赖的回升只是不同路线共有问题的示意，不替每个街区预定同一结局；Robert于E01离城，Simone始终存活。",
+      "missionIds": ["E01", "E08"],
+      "position": 100,
+      "values": {
+        "community": 23,
+        "organization": 0,
+        "crime": 61
       }
     }
   ],
@@ -296,6 +285,45 @@
       "fracture": "临时政权面对总统拒绝承认、联邦军事介入及革命联盟不可逆的裂化。",
       "legacy": "更高的对抗烈度不保证更多制度遗产，幸存者必须面对组织和政权均已结束。",
       "foundation": "公共治理能力、城市危机与相应政治承诺共同形成双重权力；人民委员会与旧市政府同时拥有实际治理能力。"
+    }
+  ],
+  "caption": "政党最终覆灭，但社区建设成果与犯罪势力会以不同形式延续。",
+  "events": [
+    {
+      "milestoneId": "blackwood-after",
+      "position": 36,
+      "label": "轰炸",
+      "row": 0
+    },
+    {
+      "milestoneId": "franklin",
+      "position": 52,
+      "label": "Franklin死亡",
+      "row": 1
+    },
+    {
+      "milestoneId": "return",
+      "position": 64,
+      "label": "Trey回归",
+      "row": 0
+    },
+    {
+      "milestoneId": "trey-death",
+      "position": 79,
+      "label": "Trey死亡",
+      "row": 2
+    },
+    {
+      "milestoneId": "finale",
+      "position": 88,
+      "label": "最终革命",
+      "row": 0
+    },
+    {
+      "milestoneId": "collapse",
+      "position": 97.5,
+      "label": "覆灭",
+      "row": 1
     }
   ]
 }
