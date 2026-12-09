@@ -164,6 +164,17 @@ export const routes: RouteRecordRaw[] = [
     alias: "/story",
     meta: { title: "剧情文档" },
   },
+  { path: "/gameplay", redirect: "/gameplay/resources" },
+  {
+    path: "/gameplay/resources",
+    component: () => import("../views/ResourceGameplayView.vue"),
+    meta: { title: "资源与行动机制" },
+  },
+  {
+    path: "/gameplay/community",
+    component: () => import("../views/CommunityGameplayView.vue"),
+    meta: { title: "社区建设" },
+  },
   {
     path: "/license",
     component: () => import("../views/LicenseView.vue"),

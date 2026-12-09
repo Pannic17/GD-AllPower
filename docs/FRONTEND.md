@@ -162,3 +162,8 @@ FactionHistory根据sections.length展示，生成器允许任意条数和空列
 /factions/black-establishment使用普通FactionDossier，与/factions/bellandi并列，双方通过connections表达合作。原两张black-network图片沿用历史路径和ID以兼容画廊，生成器只对这两项迁移路径作精确许可，不把路径当作当代归属。每组仍为两图，总量24张、网页20张；生成器按记录验证唯一性和数量关系，不再锁定九组上限。
 
 人物展示组local-politics包含两个独立factionIds，当前黑人建制派具名人物仅C59。后续可在同一数据结构新增角色，不用把网络当作Clarence个人或Bellandi的下属。旧人物分组和底层分组锚点由CharactersView保留别名，原查询参数映射继续有效。
+
+
+### F1与F2玩法介绍
+
+/gameplay/resources与/gameplay/community分别为资源与行动机制、社区建设，F栏启用两项并保留原分组导航行为。内容分别由content/resource-gameplay.json与content/community-gameplay.json维护；纯函数describePressure和computeCommunityPlan负责阅读示例，不读写玩家存档。通缉、已知政治监视和案件独立，建设检查空间、人手、供应、治理与运营支持。generate-gameplay.mjs验证图片和任务链接，生成两份网页同源Markdown下载；既有完整讨论稿继续保留。

@@ -25,7 +25,7 @@ async function open(path: string) {
 }
 
 describe("grouped archive navigation", () => {
-  it("groups all fifteen destinations and keeps chapter and finale routes in their parent sections", async () => {
+  it("groups all seventeen destinations and keeps chapter and finale routes in their parent sections", async () => {
     const { app, router } = await open("/chapters/act-2");
     expect(
       app.find(".nav-item.active").attributes("data-navigation-item"),
@@ -36,9 +36,9 @@ describe("grouped archive navigation", () => {
         .map((e) => e.attributes("data-navigation-group")),
     ).toEqual(["A", "B", "C", "D", "E", "F"]);
     const gameplay = app.find('[data-navigation-group="F"]');
-    expect(gameplay.text()).toBe("F玩法介绍");
-    expect(gameplay.attributes("aria-disabled")).toBe("true");
-    expect(gameplay.findAll("a,button,summary,[tabindex]")).toHaveLength(0);
+    expect(gameplay.text()).toContain("F玩法介绍");
+    expect(gameplay.attributes("aria-disabled")).toBeUndefined();
+    expect(gameplay.findAll("a")).toHaveLength(2);
     expect(
       app
         .findAll("[data-navigation-item]")
@@ -59,6 +59,8 @@ describe("grouped archive navigation", () => {
       "D4",
       "E1",
       "E2",
+      "F1",
+      "F2",
     ]);
     expect(app.findAll(".chapter-number").map((e) => e.text())).toEqual([
       "0",

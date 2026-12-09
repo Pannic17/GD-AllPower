@@ -24,7 +24,8 @@ const route = useRoute();
         route.path === '/map' ||
         route.path === '/parties' ||
         route.path === '/rainbow-coalition' ||
-        route.path === '/overview',
+        route.path === '/overview' ||
+        route.path.startsWith('/gameplay'),
     }"
   >
     <header class="topbar">

@@ -69,8 +69,10 @@ export const navigationGroups: NavigationGroup[] = [
   {
     id: "F",
     label: "玩法介绍",
-    disabled: true,
-    items: [],
+    items: [
+      { id: "F1", label: "资源与行动机制", path: "/gameplay/resources" },
+      { id: "F2", label: "社区建设", path: "/gameplay/community" },
+    ],
   },
 ];
 export const navigationItemActive = (item: NavigationItem, path: string) =>

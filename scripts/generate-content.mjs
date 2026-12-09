@@ -11,6 +11,7 @@ import { generateStorylineArt } from './generate-storyline-art.mjs';
 import { includeFoundations } from './include-foundations.mjs';
 import { generateProtagonist } from './generate-protagonist.mjs';
 import { generateRainbowCoalition } from './generate-rainbow.mjs';
+import { generateGameplay } from './generate-gameplay.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const license = await readFile(path.join(root, 'LICENSE'), 'utf8');
@@ -138,4 +139,5 @@ const factionStats = await generateFactions(root, data, rightsNotice);
 const chapterArtStats = await generateChapterArt(root, data, rightsNotice);
 const storylineArtStats = await generateStorylineArt(root, data, rightsNotice);
 const coalitionStats = await generateRainbowCoalition(root, data, rightsNotice);
-console.log(JSON.stringify({main:counts[0],branches:counts[1],epilogues:counts[2],storylines:data.storylines.length,characters:data.characters.length,historicalMappings:data.histories.length,...cityStats,...peopleStats,...protagonistStats,...partyStats,...factionStats,...chapterArtStats,...storylineArtStats,...coalitionStats,status:'validated'}));
+const gameplayStats = await generateGameplay(root, data, rightsNotice);
+console.log(JSON.stringify({main:counts[0],branches:counts[1],epilogues:counts[2],storylines:data.storylines.length,characters:data.characters.length,historicalMappings:data.histories.length,...cityStats,...peopleStats,...protagonistStats,...partyStats,...factionStats,...chapterArtStats,...storylineArtStats,...coalitionStats,...gameplayStats,status:'validated'}));
