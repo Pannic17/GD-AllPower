@@ -70,7 +70,7 @@ export const navigationGroups: NavigationGroup[] = [
     id: "F",
     label: "玩法介绍",
     items: [
-      { id: "F1", label: "资源与行动机制", path: "/gameplay/resources" },
+      { id: "F1", label: "行动资源", path: "/gameplay/resources" },
       { id: "F2", label: "社区建设", path: "/gameplay/community" },
     ],
   },

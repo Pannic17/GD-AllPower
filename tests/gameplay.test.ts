@@ -67,7 +67,7 @@ describe("gameplay systems and community readiness", () => {
 
   it("opens F1 and F2 through the live navigation and updates their teaching interactions", async () => {
     const { app, router } = await open("/gameplay/resources");
-    expect(app.find("main h1").text()).toContain("资源与行动机制");
+    expect(app.find("main h1").text()).toContain("行动资源");
     expect(
       app
         .find('.nav-item[data-navigation-item="F1"]')

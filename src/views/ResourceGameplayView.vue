@@ -67,7 +67,7 @@ function customState() {
     <div class="gp-content">
       <nav class="gp-page-nav" aria-label="玩法介绍">
         <RouterLink to="/gameplay/resources" aria-current="page"
-          >F1 资源与行动机制</RouterLink
+          >F1 行动资源</RouterLink
         ><RouterLink to="/gameplay/community">F2 社区建设</RouterLink
         ><a :href="assetUrl('ALL_POWER_Gameplay_Resources.md')" download
           >下载本页文档 ↓</a

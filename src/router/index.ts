@@ -168,7 +168,7 @@ export const routes: RouteRecordRaw[] = [
   {
     path: "/gameplay/resources",
     component: () => import("../views/ResourceGameplayView.vue"),
-    meta: { title: "资源与行动机制" },
+    meta: { title: "行动资源" },
   },
   {
     path: "/gameplay/community",

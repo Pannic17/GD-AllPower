@@ -93,7 +93,7 @@ describe("archive navigation and content", () => {
       "D4任务档案",
       "E1历史映射",
       "E2剧情文档",
-      "F1资源与行动机制",
+      "F1行动资源",
       "F2社区建设",
     ]);
   });

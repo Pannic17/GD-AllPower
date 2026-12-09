@@ -166,4 +166,4 @@ FactionHistory根据sections.length展示，生成器允许任意条数和空列
 
 ### F1与F2玩法介绍
 
-/gameplay/resources与/gameplay/community分别为资源与行动机制、社区建设，F栏启用两项并保留原分组导航行为。内容分别由content/resource-gameplay.json与content/community-gameplay.json维护；纯函数describePressure和computeCommunityPlan负责阅读示例，不读写玩家存档。通缉、已知政治监视和案件独立，建设检查空间、人手、供应、治理与运营支持。generate-gameplay.mjs验证图片和任务链接，生成两份网页同源Markdown下载；既有完整讨论稿继续保留。
+/gameplay/resources与/gameplay/community分别为行动资源、社区建设，F栏启用两项并保留原分组导航行为。内容分别由content/resource-gameplay.json与content/community-gameplay.json维护；纯函数describePressure和computeCommunityPlan负责阅读示例，不读写玩家存档。通缉、已知政治监视和案件独立，建设检查空间、人手、供应、治理与运营支持。generate-gameplay.mjs验证图片和任务链接，生成两份网页同源Markdown下载；既有完整讨论稿继续保留。

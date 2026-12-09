@@ -54,7 +54,7 @@ function resetPlan() {
           <RouterLink to="/gameplay/community#community-planner"
             >试着筹备一个项目 ↓</RouterLink
           >
-          <RouterLink to="/gameplay/resources">F1 资源与机制 →</RouterLink>
+          <RouterLink to="/gameplay/resources">F1 行动资源 →</RouterLink>
         </div>
       </div>
       <button
@@ -68,7 +68,7 @@ function resetPlan() {
 
     <div class="gp-content">
       <nav class="gp-page-nav" aria-label="玩法介绍">
-        <RouterLink to="/gameplay/resources">F1 资源与行动机制</RouterLink
+        <RouterLink to="/gameplay/resources">F1 行动资源</RouterLink
         ><RouterLink to="/gameplay/community" aria-current="page"
           >F2 社区建设</RouterLink
         ><a :href="assetUrl('ALL_POWER_Community_Gameplay.md')" download
@@ -381,7 +381,7 @@ function resetPlan() {
         <h2>组织有它的终点，生活还要继续。</h2>
         <p>社区遗产由仍在工作的人、留下的资产与继续履行的合作共同组成。</p>
         <div class="gp-inline-links">
-          <RouterLink to="/gameplay/resources">F1 资源与机制</RouterLink
+          <RouterLink to="/gameplay/resources">F1 行动资源</RouterLink
           ><RouterLink to="/parties">党派发展与权力更迭</RouterLink
           ><RouterLink to="/endings">终章与结尾</RouterLink>
         </div>
