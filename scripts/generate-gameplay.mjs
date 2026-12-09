@@ -5,6 +5,7 @@ export async function generateGameplay(root, archive, notice) {
   const read = async (file) =>
     JSON.parse(await readFile(path.join(root, file), "utf8"));
   const resources = await read("content/resource-gameplay.json");
+  const core = await read("content/core-action-levels.json");
   const community = await read("content/community-gameplay.json");
   const missionIds = new Set(archive.missions.map((mission) => mission.id));
   const validate = async (value) => {
@@ -23,6 +24,7 @@ export async function generateGameplay(root, archive, notice) {
     for (const item of Object.values(value))
       if (item && typeof item === "object") await validate(item);
   };
+  await validate(core);
   await validate(resources);
   await validate(community);
   for (const items of [
@@ -35,7 +37,7 @@ export async function generateGameplay(root, archive, notice) {
     if (new Set(items.map((item) => item.id)).size !== items.length)
       throw new Error("Duplicate gameplay identifier");
   }
-  if (resources.wantedLevels.length !== 6 || resources.watchLevels.length !== 5)
+  if (resources.wantedLevels.length !== 6 || resources.watchLevels.length !== 6)
     throw new Error("Invalid pressure demonstration levels");
   for (const preset of resources.pressurePresets) {
     if (
@@ -44,10 +46,39 @@ export async function generateGameplay(root, archive, notice) {
       preset.wanted > 5 ||
       !Number.isInteger(preset.watch) ||
       preset.watch < 0 ||
-      preset.watch > 4
+      preset.watch > 5
     )
       throw new Error("Invalid pressure preset");
   }
+  if (
+    core.systems.map((system) => system.id).join(",") !==
+      "wanted,surveillance,reputation" ||
+    core.systems.some(
+      (system) =>
+        system.levels.map((level) => level.value).join(",") !== "0,1,2,3,4,5",
+    )
+  )
+    throw new Error("Invalid core action level ladders");
+  const watchTitles = core.systems
+    .find((system) => system.id === "surveillance")
+    .levels.map((level) => level.title);
+  if (watchTitles.join("|") !== resources.watchLevels.join("|"))
+    throw new Error("Surveillance scales must share the same names");
+  const city = await read("content/city.json");
+  if (
+    core.contexts.districts.some(
+      (district) =>
+        !city.districts.some((existing) => existing.id === district.id),
+    )
+  )
+    throw new Error("Unknown core reputation district");
+  for (const scenario of core.scenarios)
+    if (
+      Object.values(scenario.values).some(
+        (value) => !Number.isInteger(value) || value < 0 || value > 5,
+      )
+    )
+      throw new Error("Invalid core action scenario");
   const missionLinks = (ids = []) =>
     ids
       .map(
@@ -64,6 +95,25 @@ export async function generateGameplay(root, archive, notice) {
     "\n\n> " +
     resources.status +
     "\n\n";
+  f1 += `## ${core.title}\n\n${core.intro}\n\n> ${core.boundary}\n\n`;
+  for (const system of core.systems) {
+    f1 += `### ${system.title} / ${system.english}\n\n${system.summary}\n\n${system.question}\n\n**记录范围：** ${system.scope}\n\n**上升原因：**\n\n${system.raise.map((text) => "- " + text).join("\n")}\n\n**回应与修复：**\n\n${system.lower.map((text) => "- " + text).join("\n")}\n\n${system.boundary}\n\n`;
+    for (const item of system.levels) {
+      f1 += `#### ${item.value}级 · ${item.title} / ${item.english}\n\n**可见表现：** ${item.scene}\n\n**直接影响：** ${item.effect}\n\n**怎样应对：** ${item.response}\n\n**规则边界：** ${item.limits}\n\n`;
+      if (item.monitoringImpact)
+        f1 += `**对监视的影响：** ${item.monitoringImpact}\n\n`;
+      if (item.reputationImpact)
+        f1 += `**对声望的影响：** ${item.reputationImpact}\n\n`;
+    }
+  }
+  f1 += `### 声望的观察范围\n\n地区：${core.contexts.districts.map((item) => item.label).join("、")}。群体：${core.contexts.groups.map((item) => item.label).join("、")}。评价对象：${core.contexts.subjects.map((item) => item.label).join("／")}。每种组合分别记录，切换视角不把别人的评价复制过来。\n\n### 监视与声望的情境组合\n\n`;
+  for (const item of core.scenarios)
+    f1 += `#### ${item.title}\n\n已知监视${item.values.surveillance}级、当前声望${item.values.reputation}级。${item.description}\n\n${item.lesson}\n\n`;
+  f1 +=
+    core.comparison.map((text) => "- " + text).join("\n") +
+    "\n\n" +
+    core.closing +
+    "\n\n## 其他行动资源与系统联系\n\n";
   for (const item of resources.resources) {
     f1 += `## ${item.title} / ${item.english}\n\n${item.summary}\n\n**记录什么：** ${item.records}\n\n**玩家怎样参与：** ${item.choices}\n\n**边界：** ${item.boundary}\n\n**剧情示例：** ${item.example}\n\n${missionLinks([item.missionId])}\n\n`;
   }
@@ -71,7 +121,7 @@ export async function generateGameplay(root, archive, notice) {
   for (const item of resources.accounts)
     f1 += `### ${item.title}\n\n${item.owner}\n\n${item.income}\n\n${item.spending}\n\n${item.limit}\n\n`;
   f1 +=
-    "## 现场通缉、已知政治监视与案件\n\n这些状态分别记录。下面是阅读示意，不是已经确定的平衡参数或历史警务制度。\n\n";
+    "## 即时通缉与持续政治关注\n\n通缉参考GTA：追捕结束星级清零，不生成犯罪记录。1—3星对当地声望的负面权重极小，4—5星会推高监视。网页中三项等级分别选择，通缉仅展示影响说明，不自动改动监视或声望；具体权重仍待验证。\n\n";
   f1 +=
     "| 建议通缉级别 | 现场状态 |\n|---|---|\n" +
     resources.wantedLevels
@@ -83,7 +133,7 @@ export async function generateGameplay(root, archive, notice) {
     resources.watchLevels.join(" → ") +
     "。暂无迹象不保证没有调查，机构之间也不共享全知进度。\n\n";
   for (const preset of resources.pressurePresets)
-    f1 += `### ${preset.title}\n\n现场${preset.wanted}级；已知迹象为${resources.watchLevels[preset.watch]}；${preset.activeCase ? "存在" : "本示例未登记"}待处理案件。${preset.note}\n\n`;
+    f1 += `### ${preset.title}\n\n现场${preset.wanted}级；已知迹象为${resources.watchLevels[preset.watch]}。${preset.note}\n\n`;
   f1 += "## 资源循环\n\n";
   for (const loop of resources.loops)
     f1 += `### ${loop.title}\n\n${loop.steps.join(" → ")}\n\n${loop.text}\n\n`;

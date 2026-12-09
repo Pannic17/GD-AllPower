@@ -31,6 +31,7 @@ import "./styles/party-power.css";
 import "./styles/party-votes.css";
 import "./styles/rainbow-coalition.css";
 import "./styles/gameplay.css";
+import "./styles/action-resource-levels.css";
 
 const legacyPath = normalizeLegacyHash(location.hash);
 if (legacyPath)

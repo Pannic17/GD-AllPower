@@ -2,6 +2,7 @@
 import { computed, ref } from "vue";
 import { RouterLink } from "vue-router";
 import { assetUrl } from "../data/archive";
+import ActionResourceLevels from "../components/ActionResourceLevels.vue";
 import {
   describePressure,
   resourceGameplay as data,
@@ -17,25 +18,22 @@ const selectedLoop = computed(() =>
 );
 const wanted = ref(0);
 const watch = ref(2);
-const activeCase = ref(false);
 const presetNote = ref(data.pressurePresets[0]!.note);
 const pressure = computed(() =>
   describePressure({
     wanted: wanted.value,
     watch: watch.value,
-    activeCase: activeCase.value,
   }),
 );
 function applyPreset(id: string) {
   const preset = data.pressurePresets.find((item) => item.id === id)!;
   wanted.value = preset.wanted;
   watch.value = preset.watch;
-  activeCase.value = preset.activeCase;
   presetNote.value = preset.note;
 }
 function customState() {
   presetNote.value =
-    "自定义阅读状态：这三层可以独立变化，不是游戏最终的平衡参数或自动结局公式。";
+    "自定义阅读状态：两项分别选择。通缉只展示行为限制及其对监视、声望的影响说明，不直接修改另两项等级。";
 }
 </script>
 
@@ -53,12 +51,13 @@ function customState() {
       <div class="gp-hero-copy">
         <p class="gp-kicker">F1 / RESOURCES & CONSEQUENCES</p>
         <h1>
-          <span lang="en">{{ data.english }}</span
-          >{{ data.title }}
+          <span lang="en">{{ data.english }}</span>{{ data.title }}
         </h1>
         <p>{{ data.intro }}</p>
         <div class="gp-inline-links">
-          <RouterLink to="/gameplay/resources#resources"
+          <RouterLink to="/gameplay/resources#core-action-levels"
+            >通缉、监视与声望 ↓</RouterLink
+          ><RouterLink to="/gameplay/resources#resources"
             >认识十类系统 ↓</RouterLink
           ><RouterLink to="/gameplay/community">走进社区建设 ↗</RouterLink>
         </div>
@@ -73,6 +72,7 @@ function customState() {
           >下载本页文档 ↓</a
         >
       </nav>
+      <ActionResourceLevels />
       <p class="gp-status">{{ data.status }}</p>
 
       <section id="resources" class="gp-section">
@@ -95,8 +95,9 @@ function customState() {
               aria-controls="resource-dossier"
               @click="resourceId = resource.id"
             >
-              <small>{{ resource.english }}</small
-              ><strong>{{ resource.title }}</strong>
+              <small>{{ resource.english }}</small><strong>{{
+                resource.title
+              }}</strong>
             </button>
           </div>
           <article
@@ -167,10 +168,10 @@ function customState() {
       </section>
 
       <section id="pressure" class="gp-section">
-        <p class="gp-kicker">THREE LAYERS OF PRESSURE</p>
-        <h2>追捕可以结束，<br />后果还在继续。</h2>
+        <p class="gp-kicker">IMMEDIATE HEAT / LASTING ATTENTION</p>
+        <h2>追捕结束，星级清零。<br />政治关注另有节奏。</h2>
         <p class="gp-lead">
-          切换示例，再分别调整现场、已知调查和案件状态，观察它们为什么不能被压成一条警报值。
+          切换示例，再分别选择现场通缉和已知监视。通缉只说明对监视、声望与行为的影响，不改动其他等级；追捕结束不保留犯罪记录。
         </p>
         <div class="gp-preset-buttons" role="group" aria-label="压力情境示例">
           <button
@@ -210,14 +211,8 @@ function customState() {
                 :value="index"
               >
                 {{ item }}
-              </option></select
-            ><label class="gp-check"
-              ><input
-                v-model="activeCase"
-                type="checkbox"
-                @change="customState"
-              />存在待处理司法案件</label
-            >
+              </option>
+            </select>
             <p class="gp-lab-note">
               监视等级是玩家已知信息；机构之间不共享一条全知进度条。
             </p>
@@ -231,8 +226,12 @@ function customState() {
               <dd>{{ pressure.pursuit }}</dd>
               <dt>政治调查 · {{ pressure.political }}</dt>
               <dd>{{ pressure.investigation }}</dd>
-              <dt>司法程序</dt>
-              <dd>{{ pressure.judicial }}</dd>
+              <dt>犯罪记录</dt>
+              <dd>{{ pressure.criminalRecord }}</dd>
+              <dt>对监视的影响</dt>
+              <dd>{{ pressure.surveillanceImpact }}</dd>
+              <dt>对声望的影响</dt>
+              <dd>{{ pressure.reputationImpact }}</dd>
             </dl>
             <p class="gp-boundary">{{ pressure.military }}</p>
           </div>
@@ -257,8 +256,9 @@ function customState() {
         <div id="resource-loop" class="gp-loop" aria-live="polite">
           <ol>
             <li v-for="(step, index) in selectedLoop.steps" :key="step">
-              <small>{{ String(index + 1).padStart(2, "0") }}</small
-              ><strong>{{ step }}</strong
+              <small>{{ String(index + 1).padStart(2, "0") }}</small><strong>{{
+                step
+              }}</strong
               ><span aria-hidden="true">→</span>
             </li>
           </ol>

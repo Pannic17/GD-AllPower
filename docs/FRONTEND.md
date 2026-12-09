@@ -166,4 +166,15 @@ FactionHistory根据sections.length展示，生成器允许任意条数和空列
 
 ### F1与F2玩法介绍
 
-/gameplay/resources与/gameplay/community分别为行动资源、社区建设，F栏启用两项并保留原分组导航行为。内容分别由content/resource-gameplay.json与content/community-gameplay.json维护；纯函数describePressure和computeCommunityPlan负责阅读示例，不读写玩家存档。通缉、已知政治监视和案件独立，建设检查空间、人手、供应、治理与运营支持。generate-gameplay.mjs验证图片和任务链接，生成两份网页同源Markdown下载；既有完整讨论稿继续保留。
+/gameplay/resources与/gameplay/community分别为行动资源、社区建设，F栏启用两项并保留原分组导航行为。内容分别由content/resource-gameplay.json与content/community-gameplay.json维护；纯函数describePressure和computeCommunityPlan负责阅读示例，不读写玩家存档。通缉为即时追捕反馈，不生成犯罪记录；低星仅极轻微影响声望，高星推高监视。剧情司法程序不作为常驻资源；建设检查空间、人手、供应、治理与运营支持。generate-gameplay.mjs验证图片和任务链接，生成两份网页同源Markdown下载；既有完整讨论稿继续保留。
+
+
+ActionResourceLevels.vue在F1旧十类说明区之前展示两个模块：通缉单独展示，监视和声望可以在第二模块组合。内容由content/core-action-levels.json维护，样式隔离为cal-前缀。core-action-levels.ts分别维护通缉、监视和按地区/群体/对象索引的声望；三个选择器互不覆盖，选择通缉只更新后果说明，结束追捕只令通缉归零，不改监视与声望，也不建立案件状态。旧压力观察台同步使用相同0—5监视刻度，生成器校验双处名称一致并将所有详细说明写入下载文档。
+
+### 2026-12-09：用户最新通缉机制与独立组合控件
+
+本项覆盖旧实现中activeCase、追捕后保留犯罪记录及三项完全独立的解释。通缉采用GTA式0—5星即时响应，结束后不留犯罪记录。1—3星对声望只有极轻微负面影响，4—5星推高政治监视；这里仅展示影响方向，不设固定增减量。
+
+content/core-action-levels.json的每级通缉以effect说明游戏内行为影响，monitoringImpact说明对监视的影响，reputationImpact说明对声望的影响。三个选择器互不覆盖，第二模块的监视与当前地区／群体／评价对象声望可手动组合；结束追捕只将wanted归零，保留两个选定等级。切换档位是阅读，不累计惩罚或自动提交其他等级变化。下方情境仅载入监视与声望，不修改上方通缉；兼容数据中的旧wanted字段不参与该操作或下载情境说明。
+
+resource-gameplay.json的pressurePresets不再包含activeCase，aftermath改为追捕结束无犯罪记录而政治监视延续。cases稳定ID暂留以兼容现有资料生成，展示名改为剧情司法程序：它是任务维度，不进入常驻资源。法庭、M52线人确证、军事干预条件及固定结局沿用现有叙事；原始聊天记录不改写。
