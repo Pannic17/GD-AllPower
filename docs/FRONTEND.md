@@ -169,7 +169,7 @@ FactionHistory根据sections.length展示，生成器允许任意条数和空列
 /gameplay/resources与/gameplay/community分别为行动资源、社区建设，F栏启用两项并保留原分组导航行为。内容分别由content/resource-gameplay.json与content/community-gameplay.json维护；纯函数describePressure和computeCommunityPlan负责阅读示例，不读写玩家存档。通缉为即时追捕反馈，不生成犯罪记录；低星仅极轻微影响声望，高星推高监视。剧情司法程序不作为常驻资源；建设检查空间、人手、供应、治理与运营支持。generate-gameplay.mjs验证图片和任务链接，生成两份网页同源Markdown下载；既有完整讨论稿继续保留。
 
 
-ActionResourceLevels.vue在F1旧十类说明区之前呈现监视与声望两张主卡，通缉说明单独保留。内容由content/core-action-levels.json维护，样式隔离为cal-前缀。core-action-levels.ts维护通缉、主角与政党共用的一项监视和一个统一声望，不维护群体数值或地区／群体／对象选择；结束追捕只将通缉归零，不建立案件状态。两卡后设置全宽预设区，下载文档同步同级群体反应。
+ActionResourceLevels.vue在F1旧十类说明区之前呈现监视与人民声望两张主卡，通缉说明单独保留。内容由content/core-action-levels.json维护，样式隔离为cal-前缀。core-action-levels.ts维护通缉、主角与政党共用的一项监视和一个人民声望，不维护群体数值或地区／群体／对象选择；结束追捕只将通缉归零，不建立案件状态。两卡后设置全宽预设区，下载文档同步社区支持、其他势力评价与每级监视风险。
 
 ### 2026-12-09：用户最新通缉机制与独立组合控件
 
@@ -216,3 +216,11 @@ UI使用绿色表示监视、蓝色表示声望，保留中性炭黑卡片和图
 11个scenarios的kind、missionId、stageLabel保留，values统一为surveillance与reputation两个数字；M31固定{surveillance:1,reputation:5}，其他阶段先取原community快照值，仍标可调整方案。生成器和下载只输出两个值及同级反应，不保留旧reputations对象或四项各5文案。私人关系不进入声望状态。
 
 监视绿色、声望蓝色，各为一张主卡，下方全宽11预设保留。二者默认最低1级，无0级按钮；声望后果中的四方反应不产生筛选或额外控件。通缉复点归零、不改其他控件、无犯罪记录、图标无选中框及键盘焦点保持，旧记录作为历史由本项覆盖。
+
+### 2026-12-10：COMMUNITY REPUTATION与逐级monitoringImpact
+
+systems.reputation及资源说明改为COMMUNITY REPUTATION，仍只保存一个reputation数值。五级scene、effect和response描述人民信任、志愿参与、议事和互助韧性；每级新增monitoringImpact字符串，1—2解释影响较低但不排除调查，3解释可能开始受关注，4—5解释广泛支持、动员与自治能力可能被视为统治威胁。它是文案风险，不是固定加级函数或自动状态更新。
+
+reputationResponses.community保留社区具体后果，其他三个字段仅表示评价和印象，不再写声望自动带来学校、合同、供应、雇佣、会谈或执法便利；这些依赖具体关系、承诺与剧情。FBI警方对群众基础的重视不表示友好、协助或降低监视。monitoringResponses原样保持。
+
+11预设的values、ID、kind、missionId与stageLabel保持，仅调整不相容的description和lesson；M31仍固定{surveillance:1,reputation:5}，不能被一般高声望风险覆盖。生成器同步五级monitoringImpact与新后果文本，控件独立、默认最低1级、绿蓝两卡、全宽预设、无选中框与通缉复点归零保持。历史记录只追加覆盖说明，不改原始聊天或其他剧情。

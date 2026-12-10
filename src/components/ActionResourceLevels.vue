@@ -262,7 +262,7 @@ function resetSocialStates() {
         <p class="cal-kicker">POLITICAL PRESSURE / SHARED REPUTATION</p>
         <h3 id="core-social-title">监视与声望：两项等级，不同反应</h3>
         <p>
-          Simone与政党共用一个监视等级和一个声望等级。两项分别选择；同一声望下，社区、联盟与教育界、政商和执法机构会有不同反应。
+          Simone与政党共用一个监视等级和一个社区声望等级。声望主要体现人民的信任、支持与参与；群众影响扩大也可能引起政府警惕。两项分别选择，其他势力只显示评价变化。
         </p>
       </header>
       <div class="cal-indicator-panels cal-social-cards">
@@ -359,9 +359,17 @@ function resetSocialStates() {
             只有一个共用声望等级，1—5级单独选择，重复点击保持当前等级。
           </p>
           <p class="cal-card-effect">{{ levelFor("reputation").effect }}</p>
+          <p
+            class="cal-reputation-pressure"
+            aria-live="polite"
+            aria-atomic="true"
+          >
+            <strong>人民支持与政治监视</strong>
+            {{ levelFor("reputation").monitoringImpact }}
+          </p>
           <dl
             class="cal-reputation-responses"
-            aria-label="同一声望等级下四类社会力量的反应"
+            aria-label="社区人民的支持与其他势力的评价"
             aria-live="polite"
             aria-atomic="true"
           >
@@ -445,8 +453,9 @@ function resetSocialStates() {
             >
               <dt>{{ system.title }}</dt>
               <dd>
-                <strong>{{ valueFor(system.id) }}</strong
-                ><span> / 5 · {{ levelFor(system.id).title }}</span>
+                <strong>{{ valueFor(system.id) }}</strong><span>
+                  / 5 · {{ levelFor(system.id).title }}</span
+                >
                 <p class="cal-combination-effect">
                   {{ levelFor(system.id).effect }}
                 </p>
@@ -454,7 +463,7 @@ function resetSocialStates() {
             </div>
           </dl>
           <div class="cal-combination-reactions">
-            <p class="cal-reactions-heading">当前声望下，各方怎样回应</p>
+            <p class="cal-reactions-heading">人民支持与其他势力的评价</p>
             <dl class="cal-reputation-responses">
               <div
                 v-for="reaction in reputationReactions"

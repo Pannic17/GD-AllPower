@@ -43,6 +43,12 @@ describe("one shared reputation with group reactions", () => {
       await choice.trigger("click");
       await choice.trigger("click");
       expect(reputation.attributes("data-level")).toBe("4");
+      const level = coreActionLevels.systems
+        .find((system) => system.id === "reputation")!
+        .levels.find((item) => item.value === 4)!;
+      expect(app.get(".cal-reputation-pressure").text()).toContain(
+        level.monitoringImpact,
+      );
       const expected = coreActionLevels.reputationResponses.find(
         (item) => item.value === 4,
       )!;

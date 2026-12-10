@@ -946,6 +946,29 @@
     display: block;
   }
 }
+.cal-reputation-pressure {
+  margin: 0 0 18px;
+  padding: 14px 16px;
+  border-left: 2px solid var(--cal-surveillance);
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.9;
+}
+.cal-reputation-pressure > strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--cal-surveillance);
+  font-size: 11px;
+}
+.cal-reputation-responses > [data-reputation-reaction="community"] {
+  grid-column: 1 / -1;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border-soft);
+}
+.cal-reputation-responses > [data-reputation-reaction="community"] > dt {
+  font-size: 13px;
+  font-weight: 700;
+}
 .cal-reputation-responses {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
