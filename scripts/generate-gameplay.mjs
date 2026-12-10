@@ -139,6 +139,13 @@ export async function generateGameplay(root, archive, notice) {
       scenario.values.reputation > 5
     )
       throw new Error("Invalid core action scenario");
+  if (
+    core.scenarios.filter((item) => item.kind === "story-stage").length !== 8 ||
+    core.scenarios.filter((item) => item.kind === "reading").length !== 4
+  )
+    throw new Error(
+      "Core action presets require eight story stages and four reading examples",
+    );
   const bombingPreset = core.scenarios.find(
     (item) => item.kind === "story-stage" && item.missionId === "M31",
   );

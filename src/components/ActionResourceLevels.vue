@@ -16,9 +16,6 @@ const selectedScenario = ref("");
 const wantedFeedback = ref(
   "选择星级，查看即时追捕及影响说明。再次点击当前星级可结束追捕，不会修改下方监视或声望。",
 );
-const feedback = ref(
-  "监视与声望分别选择，在同一屏比较政治压力与不同社会力量的反应。",
-);
 const wantedSystem = content.systems.find((system) => system.id === "wanted")!;
 const surveillanceSystem = content.systems.find(
   (system) => system.id === "surveillance",
@@ -33,9 +30,6 @@ type ScenarioEntry = (typeof content.scenarios)[number] & {
   stageLabel?: string;
 };
 const scenarios = content.scenarios as ScenarioEntry[];
-const selectedPreset = computed(() =>
-  scenarios.find((scenario) => scenario.id === selectedScenario.value),
-);
 const scenarioGroups = computed(() =>
   [
     {
@@ -84,7 +78,6 @@ const combinedSituation = computed(() => {
     text: "居民参与仍以少量接触或尝试为主，项目较依赖既有人员。当前监视以观察或调查为主，影响有限并不意味着无人关注；其他组织仍独立判断具体合作。",
   };
 });
-const scenarioDescription = computed(() => selectedPreset.value?.description);
 const monitoringResponse = computed(() =>
   content.monitoringResponses.find(
     (response) => response.value === valueFor("surveillance"),
@@ -133,13 +126,11 @@ function chooseLevel(id: string, value: number) {
     return;
   }
   selectedScenario.value = "";
-  feedback.value = `已将${definitionFor(id).title}选为${value}级。另一项保持原值，各方反应已刷新。`;
 }
 function loadScenario(id: string) {
   const wanted = state.value.wanted;
   state.value = { ...applyActionScenario(state.value, id), wanted };
   selectedScenario.value = id;
-  feedback.value = scenarios.find((scenario) => scenario.id === id)!.lesson;
 }
 function endPursuit() {
   state.value = stopImmediatePursuit(state.value);
@@ -149,7 +140,6 @@ function endPursuit() {
 function resetSocialStates() {
   state.value = { ...createActionDemoState(), wanted: state.value.wanted };
   selectedScenario.value = "";
-  feedback.value = "监视与声望均已恢复初始等级，保留上方手选的通缉星级。";
 }
 </script>
 
@@ -369,28 +359,6 @@ function resetSocialStates() {
               }}</small>
             </button>
           </div>
-        </div>
-        <div class="cal-feedback" aria-live="polite" aria-atomic="true">
-          <div
-            v-if="selectedPreset"
-            class="cal-selected-preset"
-            :data-selected-preset-kind="selectedPreset.kind || 'reading'"
-          >
-            <p class="cal-preset-kind">
-              {{
-                selectedPreset.kind === "story-stage"
-                  ? "剧情节点"
-                  : "自由组合示例"
-              }}<span v-if="selectedPreset.stageLabel">
-                · {{ selectedPreset.stageLabel }}</span
-              ><span v-if="selectedPreset.missionId">
-                · {{ selectedPreset.missionId }}</span
-              >
-            </p>
-            <h4>{{ selectedPreset.title }}</h4>
-            <p class="cal-scenario-description">{{ scenarioDescription }}</p>
-          </div>
-          <p>{{ feedback }}</p>
         </div>
         <div class="cal-scenario-actions">
           <button type="button" class="cal-reset" @click="resetSocialStates">

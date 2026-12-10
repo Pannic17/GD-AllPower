@@ -246,3 +246,10 @@ systems.surveillance和systems.reputation新增changeGuide，包含increase、de
 ActionResourceLevels的两张社会等级卡通过socialSystems同一模板渲染，使用共同cal-social-card布局，仅图标与识别色不同。独立选择、默认最低1级、图标点亮与无框样式不改。预设仍为两卡的下一节点。
 
 LevelChangeGuide改为普通section与标题／文字列表，不再使用details或summary；它们统一位于core-level-changes，置于预设之后、core-level-detail之前。卡片内不再输出反应dl、升降说明或RouterLink。cal-reputation-pressure仅在core-level-detail中读取当前monitoringImpact；四方反应只在综合后果渲染一次。既有11预设、M31的1／5及25种组合只读展示不变。
+
+
+## 2026-12-10：八个剧情阶段与固定四列／两列预设
+
+core.scenarios现为8个story-stage与4个reading，总计12项；构建校验两类数量并保留M31固定1／5校验。ActionResourceLevels不再保存selectedPreset、scenarioDescription或额外feedback文本，移除cal-feedback／cal-selected-preset渲染，但保留selectedScenario高亮、独立手选及通缉反馈。
+
+预设网格不再使用auto-fit或420px单列规则，统一显式repeat(4,minmax(0,1fr))，在cal-root容器宽度900px及以下改repeat(2,minmax(0,1fr))。界面剧情阶段按数据中的用户顺序显示。description和lesson仍为资料及按钮提示提供内容，不再在按钮下重复输出。

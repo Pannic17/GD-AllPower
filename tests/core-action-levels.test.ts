@@ -120,6 +120,63 @@ describe("one shared reputation with group reactions", () => {
     }
   });
 
+  it("shows the requested eight stages and four examples without an extra selected-preset panel", async () => {
+    const app = mount(ActionResourceLevels);
+    try {
+      const stageGroup = app.get(
+        '.cal-preset-group[data-preset-kind="story-stage"]',
+      );
+      expect(
+        stageGroup.findAll("button strong").map((item) => item.text()),
+      ).toEqual([
+        "黑豹党成立",
+        "Trey入狱前",
+        "Trey入狱后",
+        "Blackwood轰炸前",
+        "Blackwood轰炸后",
+        "Trey获释后",
+        "结局前",
+        "结局后",
+      ]);
+      expect(
+        app
+          .get('.cal-preset-group[data-preset-kind="reading"]')
+          .findAll("button"),
+      ).toHaveLength(4);
+      const wanted = app.get('[data-core-metric="wanted"]');
+      await wanted.findAll(".cal-step")[2]!.trigger("click");
+      const presets = app.findAll("button[data-scenario-id]");
+      expect(presets).toHaveLength(12);
+      for (const button of presets) {
+        const scenario = coreActionLevels.scenarios.find(
+          (item) => item.id === button.attributes("data-scenario-id"),
+        )!;
+        await button.trigger("click");
+        expect(button.attributes("aria-pressed")).toBe("true");
+        expect(
+          app.findAll('.cal-scenario-buttons button[aria-pressed="true"]'),
+        ).toHaveLength(1);
+        expect(
+          app.get('[data-core-metric="surveillance"]').attributes("data-level"),
+        ).toBe(String(scenario.values.surveillance));
+        expect(
+          app.get('[data-core-metric="reputation"]').attributes("data-level"),
+        ).toBe(String(scenario.values.reputation));
+        expect(wanted.attributes("data-level")).toBe("3");
+        expect(app.findAll(".cal-feedback, .cal-selected-preset")).toHaveLength(
+          0,
+        );
+      }
+      await app.get(".cal-reset").trigger("click");
+      expect(
+        app.findAll('.cal-scenario-buttons button[aria-pressed="true"]'),
+      ).toHaveLength(0);
+      expect(wanted.attributes("data-level")).toBe("3");
+    } finally {
+      app.unmount();
+    }
+  });
+
   it("loads the confirmed post-bombing snapshot as monitoring one and reputation five", async () => {
     const app = mount(ActionResourceLevels);
     try {

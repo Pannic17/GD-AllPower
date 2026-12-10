@@ -400,7 +400,7 @@
       "kind": "story-stage",
       "missionId": "M11",
       "stageLabel": "阶段方案",
-      "title": "M11 · 黑豹党成立",
+      "title": "黑豹党成立",
       "description": "新增阶段方案：组织刚成立，一些居民与潜在参与者开始接触，人民信任仍在积累；数值可调整。",
       "values": {
         "surveillance": 1,
@@ -409,12 +409,25 @@
       "lesson": "成立不等于公共服务、联盟授权或组织治理成熟；其他势力仅评价其初步群众基础，这是可调整快照。"
     },
     {
+      "id": "stage-before-m19",
+      "kind": "story-stage",
+      "missionId": "M18",
+      "stageLabel": "阶段方案",
+      "title": "Trey入狱前",
+      "description": "可调整阶段方案：M18四方合作的高点，首批公共服务趋于稳定，社区支持扩大；持续调查与内部经济分歧仍然存在。",
+      "values": {
+        "surveillance": 2,
+        "reputation": 4
+      },
+      "lesson": "快照位于M19被捕之前，不提前触发入狱或Robert接管。2／4是本轮可调整阅读方案，广泛支持不等于消除分歧或取得政府认可。"
+    },
+    {
       "id": "stage-m19",
       "kind": "story-stage",
       "missionId": "M19",
       "stageLabel": "阶段方案",
-      "title": "M19 · Trey入狱",
-      "description": "新增阶段方案：Trey入狱时已形成一定人民支持，政治关注增强；这组数值仍可调整。",
+      "title": "Trey入狱后",
+      "description": "可调整阶段方案：Trey入狱后，Robert接下日常领导工作，已有人民支持与更强政治关注并存；数值可调整。",
       "values": {
         "surveillance": 3,
         "reputation": 3
@@ -422,11 +435,24 @@
       "lesson": "人民声望不裁定有罪，也不取消入狱与后续交接；Robert仍按固定主线接管，声望不会自动改变机构立场。"
     },
     {
+      "id": "stage-before-m31",
+      "kind": "story-stage",
+      "missionId": "M30",
+      "stageLabel": "阶段方案",
+      "title": "Blackwood轰炸前",
+      "description": "可调整阶段方案：M30社区庆典展示早餐、诊所、合作社和居民会议的成果，政府与资本已把自治经验视作政治问题；轰炸尚未发生。",
+      "values": {
+        "surveillance": 4,
+        "reputation": 4
+      },
+      "lesson": "4／4是对繁荣与政治压力并存的可调整阅读方案，不是轰炸的触发阈值。M31仍按既有剧情发生，不能由监视等级补定授权或指挥链。"
+    },
+    {
       "id": "stage-m31",
       "kind": "story-stage",
       "missionId": "M31",
       "stageLabel": "已确认节点",
-      "title": "M31 · Blackwood轰炸之后",
+      "title": "Blackwood轰炸后",
       "description": "轰炸之后，人民声望达到最高5级，监视回到1级；毁坏的住房、设施与灾后救援仍然存在。",
       "values": {
         "surveillance": 1,
@@ -435,24 +461,11 @@
       "lesson": "这是已确认的1／5固定快照，不被高人民声望可能增加监视的说明覆盖；人民支持不修复物损，也不使政府或警方友好、结盟或免罪。"
     },
     {
-      "id": "stage-m34",
-      "kind": "story-stage",
-      "missionId": "M34",
-      "stageLabel": "阶段方案",
-      "title": "M34 · Franklin遇害之后",
-      "description": "新增阶段方案：Franklin遇害后，既有人民支持仍在，社区与组织承受失去他的压力；数值可调整。",
-      "values": {
-        "surveillance": 4,
-        "reputation": 4
-      },
-      "lesson": "M34死亡保持固定，不能因声望提前确认线人身份、取得执法帮助或提前完成Ed的最高领导接管。"
-    },
-    {
       "id": "stage-m43",
       "kind": "story-stage",
       "missionId": "M43",
       "stageLabel": "阶段方案",
-      "title": "M43 · Trey获释归来",
+      "title": "Trey获释后",
       "description": "新增阶段方案：Trey获释归来，进入整顿与重建，人民信任和志愿参与仍需持续维护；数值可调整。",
       "values": {
         "surveillance": 3,
@@ -461,24 +474,24 @@
       "lesson": "这不是重建完成，人民支持也不直接换取机构合作；访华、驱逐Ed与第二次领导进程按主线展开。"
     },
     {
-      "id": "stage-m55",
+      "id": "stage-before-ending",
       "kind": "story-stage",
-      "missionId": "M55",
+      "missionId": "M58",
       "stageLabel": "阶段方案",
-      "title": "M55 · Trey死亡之后",
-      "description": "新增阶段方案：Trey死亡引发社区哀悼与最后一次团结，人民支持仍在，组织进入领导过渡；数值可调整。",
+      "title": "结局前",
+      "description": "可调整阶段方案：M58老兵营地清除引发政治危机，Robert已在M57重新接管，组织准备进入M59的终章议程；人民支持与政治压力并存。",
       "values": {
         "surveillance": 4,
         "reputation": 4
       },
-      "lesson": "Trey死亡保持固定，Robert到M57才正式重新接管；人民支持不补定凶手，也不赋予其他势力协助义务。"
+      "lesson": "4／4仅用于进入M59前的比较，不替玩家决定五条路线，也不取消Trey之死。终章规模取决于此前建设、联盟与实际授权，监视或声望不单独解锁路线。"
     },
     {
       "id": "stage-m60",
       "kind": "story-stage",
       "missionId": "M60",
       "stageLabel": "阶段方案",
-      "title": "M60 · 统一组织覆灭",
+      "title": "结局后",
       "description": "新增阶段方案：统一组织覆灭后，一些居民信任、志愿联系和互助项目留下遗产；数值可随具体路线调整。",
       "values": {
         "surveillance": 3,
@@ -495,7 +508,7 @@
     "网页控件仍独立：选择声望不会改监视读数。M31轰炸后的监视1／人民声望5为已确认快照，不受一般风险说明覆盖。",
     "不按地区、群体或对象分值，私人关系不是另一条声望；高监视不提前揭露线人，不自动触发军队、人物死亡或终章。"
   ],
-  "closing": "主角与政党共用一个人民声望和一项监视，均默认1级。高声望主要增强社区支持，可能引起政治监视，但不会自动改网页读数；其他势力仅改变评价。两卡下保留全宽11预设，M31固定1／5，其余阶段可调；监视绿色、声望蓝色，通缉复点归零且不留犯罪记录。",
+  "closing": "主角与政党共用一个人民声望和一项监视，均默认1级。高声望主要增强社区支持，可能引起政治监视，但不会自动改网页读数；其他势力仅改变评价。两卡下保留全宽12预设，M31固定1／5，其余阶段可调；监视绿色、声望蓝色，通缉复点归零且不留犯罪记录。",
   "reputationResponses": [
     {
       "value": 1,
