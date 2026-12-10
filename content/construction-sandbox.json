@@ -1,0 +1,103 @@
+{
+  "title": "把一笔资金，变成街区里的变化。",
+  "intro": "你有一笔有限的个人资金。留下多少、转入组织多少，再把组织资金投向哪些项目，由你决定。每次建设都会真实扣除组织资金，并保留项目的累计投入。",
+  "initialFunds": 6000,
+  "personalExpense": 300,
+  "investmentSteps": [100, 500],
+  "note": "金额和阶段阈值仅为网页沙盘示例，不是正式游戏价格。画面展示设施投入；医护、人手、物资与居民授权仍需另外落实。",
+  "projects": [
+    {
+      "id": "clinic",
+      "title": "社区医疗",
+      "summary": "把一栋破败房屋逐步改造为居民能够使用的医疗空间。",
+      "stages": [
+        {
+          "id": "derelict",
+          "title": "破败房屋",
+          "threshold": 0,
+          "description": "门窗与屋面失修，房间尚不具备公共服务条件。",
+          "capacity": "尚未开放",
+          "image": "gameplay/construction/clinic-0.webp"
+        },
+        {
+          "id": "clinic",
+          "title": "社区诊所",
+          "threshold": 1800,
+          "description": "修缮完成并配置基础诊疗设施；开展门诊仍需合适医护、药品与使用授权。",
+          "capacity": "基础门诊空间",
+          "image": "gameplay/construction/clinic-1.webp"
+        },
+        {
+          "id": "medical-center",
+          "title": "社区医疗中心",
+          "threshold": 4200,
+          "description": "扩展诊疗、候诊与健康教育空间，持续运作仍依赖专业人员与稳定供应。",
+          "capacity": "多功能社区医疗空间",
+          "image": "gameplay/construction/clinic-2.webp"
+        }
+      ]
+    },
+    {
+      "id": "kitchen",
+      "title": "早餐与社区厨房",
+      "summary": "从闲置厨房开始，为供餐准备空间与设备。",
+      "stages": [
+        {
+          "id": "unused",
+          "title": "闲置厨房",
+          "threshold": 0,
+          "description": "厨房积尘，水电和设备需要检查，尚不能稳定备餐。",
+          "capacity": "尚未供餐",
+          "image": "gameplay/construction/kitchen-0.webp"
+        },
+        {
+          "id": "breakfast",
+          "title": "早餐供餐点",
+          "threshold": 900,
+          "description": "基础厨房与用餐空间修缮到位，食材和轮值人员仍需持续安排。",
+          "capacity": "基础备餐空间",
+          "image": "gameplay/construction/kitchen-1.webp"
+        },
+        {
+          "id": "community-kitchen",
+          "title": "社区厨房",
+          "threshold": 2200,
+          "description": "增加储存、备餐和共享用餐空间，不把一次投入等同于永续供给。",
+          "capacity": "共同备餐与用餐空间",
+          "image": "gameplay/construction/kitchen-2.webp"
+        }
+      ]
+    },
+    {
+      "id": "housing",
+      "title": "互助住房",
+      "summary": "逐步修缮闲置房间，为临时安置与共同居住准备条件。",
+      "stages": [
+        {
+          "id": "unused",
+          "title": "闲置房间",
+          "threshold": 0,
+          "description": "房间破旧，基本居住安全与使用条件尚未落实。",
+          "capacity": "尚未安置",
+          "image": "gameplay/construction/housing-0.webp"
+        },
+        {
+          "id": "temporary",
+          "title": "临时互助住所",
+          "threshold": 1200,
+          "description": "基础修缮与生活设施到位，入住安排仍需居民同意与共同规则。",
+          "capacity": "临时安置空间",
+          "image": "gameplay/construction/housing-1.webp"
+        },
+        {
+          "id": "stable",
+          "title": "稳定互助住房",
+          "threshold": 2800,
+          "description": "改善长期居住与共享设施，维护、权属与居民议事仍是持续责任。",
+          "capacity": "共同居住空间",
+          "image": "gameplay/construction/housing-2.webp"
+        }
+      ]
+    }
+  ]
+}

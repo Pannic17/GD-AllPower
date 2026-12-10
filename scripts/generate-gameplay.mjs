@@ -7,6 +7,7 @@ export async function generateGameplay(root, archive, notice) {
   const resources = await read("content/resource-gameplay.json");
   const core = await read("content/core-action-levels.json");
   const community = await read("content/community-gameplay.json");
+  const construction = await read("content/construction-sandbox.json");
   const missionIds = new Set(archive.missions.map((mission) => mission.id));
   const validate = async (value) => {
     if (!value || typeof value !== "object") return;
@@ -174,6 +175,36 @@ export async function generateGameplay(root, archive, notice) {
     throw new Error(
       "Money systems must consistently describe personal and organization funds",
     );
+  if (
+    !Number.isSafeInteger(construction.initialFunds) ||
+    construction.initialFunds <= 0 ||
+    !Number.isSafeInteger(construction.personalExpense) ||
+    construction.personalExpense <= 0 ||
+    construction.personalExpense > construction.initialFunds ||
+    construction.projects?.map((project) => project.id).join("|") !==
+      "clinic|kitchen|housing"
+  )
+    throw new Error("Invalid construction sandbox budget or projects");
+  for (const project of construction.projects) {
+    if (project.stages?.length !== 3 || project.stages[0].threshold !== 0)
+      throw new Error("Construction projects require three ascending stages");
+    for (const [index, stage] of project.stages.entries()) {
+      if (
+        !stage.title ||
+        !stage.description ||
+        !stage.capacity ||
+        !Number.isSafeInteger(stage.threshold) ||
+        stage.threshold < 0 ||
+        (index > 0 && stage.threshold <= project.stages[index - 1].threshold) ||
+        typeof stage.image !== "string"
+      )
+        throw new Error("Invalid construction stage");
+      const target = path.resolve(root, "public", stage.image);
+      if (!target.startsWith(path.resolve(root, "public") + path.sep))
+        throw new Error("Invalid construction image path");
+      await access(target);
+    }
+  }
   const missionLinks = (ids = []) =>
     ids
       .map(
@@ -238,9 +269,19 @@ export async function generateGameplay(root, archive, notice) {
   for (const step of money.flow) f1 += `**${step.title}：** ${step.text}\n\n`;
   for (const account of money.accounts)
     f1 += `### ${account.title}\n\n${account.summary}\n\n**资金进入：** ${account.income}\n\n**用途：**\n\n${account.uses.map((use) => "- " + use).join("\n")}\n\n${account.boundary}\n\n`;
+  f1 += `### 资金分配与建设沙盘\n\n${construction.intro}\n\n本轮网页示例预算为 $${construction.initialFunds.toLocaleString("en-US")}，全部先进入个人资金。玩家选择转入组织的金额，再用组织余额分批建设项目；个人生活与交通示例每次支出 $${construction.personalExpense}，只扣除个人资金。\n\n`;
+  f1 +=
+    "项目累计投入与个人已消费是支出统计，不是额外账户。每次建设实际扣除组织资金，三个项目分别保留投入进度，达到下列累计金额时切换相应阶段图片。预算有限，不能一次完成所有项目；重新分配可重置这一轮网页沙盘。\n\n";
+  for (const project of construction.projects) {
+    f1 += `#### ${project.title}\n\n${project.summary}\n\n| 建设阶段 | 累计投入（网页示例） | 场所条件 |\n| --- | ---: | --- |\n`;
+    for (const stage of project.stages)
+      f1 += `| ${stage.title} | $${stage.threshold.toLocaleString("en-US")} | ${stage.description} |\n`;
+    f1 += "\n";
+  }
+  f1 += `${construction.note} 沙盘不推进正式剧情，也不自动改变通缉、监视或声望。\n\n`;
   f1 += `### ${money.storyFunding.title}\n\n${money.storyFunding.text}\n\n${money.storyFunding.boundary}\n\n`;
   for (const rule of money.rules) f1 += `**${rule.title}：** ${rule.text}\n\n`;
-  f1 += `> ${money.closing}\n\n网页资金演示中的数字只用于理解收入与转入，不代表正式任务价格或筹款门槛。\n\n`;
+  f1 += `> ${money.closing}\n\n网页沙盘中的金额与阶段阈值只用于理解分配和建设，不代表正式任务价格或筹款门槛。\n\n`;
   f1 += "## 其他行动资源与系统联系\n\n";
   for (const item of resources.resources.filter(
     (resource) => resource.id !== "money",

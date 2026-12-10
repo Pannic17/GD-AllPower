@@ -33,6 +33,7 @@ import "./styles/rainbow-coalition.css";
 import "./styles/gameplay.css";
 import "./styles/action-resource-levels.css";
 import "./styles/money-system.css";
+import "./styles/construction-sandbox.css";
 
 const legacyPath = normalizeLegacyHash(location.hash);
 if (legacyPath)

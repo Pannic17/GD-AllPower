@@ -1,0 +1,387 @@
+.construction-sandbox {
+  container-type: inline-size;
+  --construction-personal: #c6a271;
+  --construction-organization: #90b49b;
+  --construction-invested: #cf918b;
+  --construction-spent: #92adb1;
+  margin: 52px 0;
+  padding-top: 36px;
+  border-top: 1px solid var(--border);
+}
+.construction-heading h3 {
+  font-size: clamp(26px, 3vw, 38px);
+  text-wrap: balance;
+}
+.construction-heading > p:last-child {
+  max-width: 60em;
+}
+.construction-finances {
+  margin-top: 30px;
+  padding: 28px;
+  border: 1px solid var(--border);
+  background: var(--surface-deep);
+}
+.construction-budget-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.construction-budget-heading h4 {
+  margin: 0;
+  font-size: 18px;
+}
+.construction-budget-heading strong {
+  color: var(--construction-personal);
+}
+.construction-sandbox button {
+  padding: 11px 16px;
+  border: 1px solid var(--border);
+  color: var(--text);
+  background: var(--surface);
+  cursor: pointer;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.construction-sandbox button:hover {
+  border-color: var(--accent);
+}
+.construction-sandbox button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.construction-sandbox :is(button, input):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+.construction-finances .construction-balances {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin: 24px 0;
+}
+.construction-balances dt {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+.construction-finances .construction-balances dd {
+  margin: 6px 0 0;
+  font-size: clamp(26px, 3vw, 40px);
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+.construction-balances [data-money-balance="personal"] dd {
+  color: var(--construction-personal);
+}
+.construction-balances [data-money-balance="organization"] dd {
+  color: var(--construction-organization);
+}
+.construction-finance-controls {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 20px;
+}
+.construction-sandbox label {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+.construction-input-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 12px;
+}
+.construction-sandbox input {
+  width: 100%;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 0;
+  color: var(--text);
+  background: var(--surface);
+  font-size: 16px;
+}
+.construction-input-row > button {
+  background: var(--accent-fill);
+}
+.construction-sandbox .construction-feedback {
+  color: var(--text);
+  font-size: 14px;
+  margin: 16px 0 0;
+}
+.construction-allocation {
+  display: flex;
+  height: 8px;
+  overflow: hidden;
+  background: var(--surface);
+  margin-top: 26px;
+}
+.construction-allocation > span {
+  display: block;
+  height: 100%;
+  transition: width 0.3s ease;
+}
+[data-allocation="personal"] {
+  --allocation-color: var(--construction-personal);
+}
+[data-allocation="organization"] {
+  --allocation-color: var(--construction-organization);
+}
+[data-allocation="invested"] {
+  --allocation-color: var(--construction-invested);
+}
+[data-allocation="spent"] {
+  --allocation-color: var(--construction-spent);
+}
+.construction-allocation > span {
+  background: var(--allocation-color);
+}
+.construction-allocation-key {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.construction-sandbox .construction-allocation-key li {
+  font-size: 14px;
+}
+.construction-allocation-key strong {
+  display: block;
+  color: var(--allocation-color);
+  font-weight: 600;
+}
+.construction-project-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 28px 0;
+}
+.construction-project-list button {
+  display: grid;
+  grid-template-columns: 88px minmax(0, 1fr);
+  align-items: center;
+  gap: 14px;
+  padding: 10px;
+  min-width: 0;
+  text-align: left;
+}
+.construction-project-list button[aria-pressed="true"] {
+  border-color: var(--accent);
+  background: var(--accent-tint);
+}
+.construction-project-list img {
+  display: block;
+  width: 88px;
+  height: 88px;
+  object-fit: cover;
+}
+.construction-project-list strong {
+  display: block;
+  font-size: 16px;
+}
+.construction-project-list small {
+  display: block;
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 12px;
+}
+.construction-project-layout {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  align-items: start;
+  gap: 32px;
+}
+.construction-scene {
+  min-width: 0;
+  margin: 0;
+  scroll-margin-top: 32px;
+}
+.construction-stage-images {
+  position: relative;
+  aspect-ratio: 1;
+  overflow: hidden;
+  background: var(--surface-deep);
+  border: 1px solid var(--border);
+}
+.construction-stage-image {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  opacity: 0;
+  transition: opacity 0.55s ease;
+}
+.construction-stage-image.is-current {
+  opacity: 1;
+}
+.construction-scene-label {
+  position: absolute;
+  left: 16px;
+  bottom: 16px;
+  padding: 7px 12px;
+  background: #272626dd;
+  color: var(--text);
+  font-size: 14px;
+}
+.construction-scene figcaption {
+  margin-top: 10px;
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.8;
+}
+.construction-project-panel {
+  min-width: 0;
+}
+.construction-project-panel h4 {
+  font-size: 28px;
+  margin: 0 0 16px;
+}
+.construction-capacity {
+  padding-left: 14px;
+  border-left: 2px solid var(--construction-organization);
+  color: var(--muted);
+}
+.construction-stage-list {
+  margin: 24px 0;
+  padding: 0;
+  list-style: none;
+}
+.construction-stage-list li {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  padding: 0 0 20px 22px;
+  border-left: 1px solid var(--border);
+  color: var(--muted);
+}
+.construction-stage-list li::before {
+  position: absolute;
+  content: "";
+  left: -5px;
+  top: 7px;
+  width: 9px;
+  height: 9px;
+  border: 1px solid var(--border);
+  background: var(--page);
+  border-radius: 50%;
+}
+.construction-stage-list li.is-reached::before {
+  background: var(--construction-organization);
+  border-color: var(--construction-organization);
+}
+.construction-stage-list li.is-current strong {
+  color: var(--construction-organization);
+}
+.construction-stage-list span {
+  font-size: 14px;
+}
+.construction-progress {
+  height: 6px;
+  background: var(--surface);
+}
+.construction-progress > span {
+  display: block;
+  height: 100%;
+  background: var(--construction-organization);
+  transition: width 0.3s ease;
+}
+.construction-sandbox .construction-progress-note {
+  font-size: 14px;
+  color: var(--muted);
+}
+.construction-investment {
+  margin-top: 24px;
+}
+.construction-project-funds {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+.construction-project-funds strong {
+  color: var(--construction-organization);
+}
+.construction-quick-amounts {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.construction-quick-amounts button {
+  padding: 5px 12px;
+}
+.construction-sandbox .construction-build-next {
+  width: 100%;
+  margin-top: 14px;
+  background: var(--accent-fill);
+}
+.construction-sandbox .construction-shortfall {
+  font-size: 14px;
+  color: var(--muted);
+}
+.construction-boundary {
+  margin: 28px 0 0;
+  color: var(--muted);
+}
+.money-story-summary.money-story {
+  display: block;
+  margin-top: 42px;
+  max-width: 60em;
+}
+@container (max-width: 1000px) {
+  .construction-project-layout {
+    grid-template-columns: 1fr;
+  }
+  .construction-finance-controls {
+    grid-template-columns: 1fr;
+  }
+  .construction-personal-expense {
+    justify-self: start;
+  }
+}
+@container (max-width: 650px) {
+  .construction-finances {
+    padding: 22px 18px;
+  }
+  .construction-project-list button {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    align-content: start;
+  }
+  .construction-project-list img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+  }
+  .construction-project-list strong {
+    font-size: 14px;
+  }
+  .construction-allocation-key {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@container (max-width: 420px) {
+  .construction-input-row {
+    grid-template-columns: 1fr;
+  }
+  .construction-project-list {
+    gap: 8px;
+  }
+  .construction-project-list button {
+    padding: 7px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .construction-stage-image,
+  .construction-progress > span,
+  .construction-allocation > span {
+    transition: none;
+  }
+}
