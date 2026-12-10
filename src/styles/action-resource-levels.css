@@ -1,4 +1,8 @@
 .cal-root {
+  --cal-body-size: var(--gp-reading-size, 16px);
+  --cal-body-leading: var(--gp-reading-leading, 1.9);
+  --cal-meta-size: var(--gp-meta-size, 12px);
+  --cal-label-size: var(--gp-label-size, 14px);
   container-type: inline-size;
   --cal-wanted: #c6a271;
   --cal-surveillance: #90b49b;
@@ -10,12 +14,12 @@
 .cal-lead {
   max-width: 860px;
   color: var(--muted);
-  font-size: 15px !important;
+  font-size: var(--cal-body-size) !important;
 }
 .cal-kicker {
   margin: 0 0 12px;
   color: var(--accent);
-  font-size: 10px !important;
+  font-size: var(--cal-meta-size) !important;
   letter-spacing: 0.12em;
   font-weight: 800;
   text-transform: uppercase;
@@ -33,7 +37,7 @@
 .cal-module-heading > p:last-child {
   max-width: 980px;
   color: var(--muted);
-  font-size: 13px;
+  font-size: var(--cal-body-size);
 }
 .cal-wanted-grid {
   display: grid;
@@ -53,13 +57,13 @@
 .cal-wanted-control .cal-wanted-feedback {
   margin: 16px 0 0;
   color: var(--muted);
-  font-size: 10px;
+  font-size: var(--cal-meta-size);
   line-height: 1.9;
 }
 .cal-wanted-detail .cal-wanted-scene {
   margin: 0 0 22px;
   color: var(--muted);
-  font-size: 12px;
+  font-size: var(--cal-body-size);
 }
 .cal-cards {
   display: grid;
@@ -85,7 +89,7 @@
 }
 .cal-card .cal-kicker {
   color: var(--cal-signal);
-  font-size: 8px !important;
+  font-size: var(--cal-meta-size) !important;
   min-height: 29px;
 }
 .cal-card-heading h3 {
@@ -96,7 +100,7 @@
   color: var(--muted);
   min-height: 52px;
   margin-bottom: 10px;
-  font-size: 12px;
+  font-size: var(--cal-body-size);
 }
 .cal-grade-heading {
   display: flex;
@@ -113,13 +117,13 @@
   font-weight: 800;
 }
 .cal-grade-heading > strong span {
-  font-size: 12px;
+  font-size: var(--cal-label-size);
   color: var(--muted);
   font-weight: 500;
 }
 .cal-grade-heading > span {
   color: var(--text);
-  font-size: 12px;
+  font-size: var(--cal-label-size);
   text-align: right;
 }
 .cal-meter {
@@ -149,7 +153,7 @@
 }
 .cal-card .cal-meter-hint {
   color: var(--muted);
-  font-size: 10px;
+  font-size: var(--cal-meta-size);
   line-height: 1.8;
   margin: -4px 0 16px;
 }
@@ -175,14 +179,14 @@
   fill-opacity: 0.25;
 }
 .cal-step-number {
-  font-size: 8px;
+  font-size: var(--cal-meta-size);
   line-height: 1;
   opacity: 0.8;
 }
 .cal-card .cal-scope {
   color: var(--muted);
-  font-size: 10px;
-  line-height: 1.85;
+  font-size: var(--cal-body-size);
+  line-height: var(--cal-body-leading);
   margin: 0 0 22px;
   min-height: 56px;
 }
@@ -230,7 +234,7 @@
 }
 .cal-detail-header > p:last-child {
   color: var(--muted);
-  font-size: 12px;
+  font-size: var(--cal-body-size);
 }
 .cal-cause-grid {
   display: grid;
@@ -243,7 +247,7 @@
   padding-top: 12px;
 }
 .cal-cause-grid h4 {
-  font-size: 13px;
+  font-size: 18px;
   line-height: 1.7;
   margin: 10px 0 14px;
 }
@@ -253,8 +257,8 @@
 }
 .cal-cause-grid li {
   color: var(--muted);
-  font-size: 12px;
-  line-height: 1.9;
+  font-size: var(--cal-body-size);
+  line-height: var(--cal-body-leading);
 }
 .cal-cause-grid li + li {
   margin-top: 8px;
@@ -264,7 +268,7 @@
   padding-left: 18px;
   margin: 26px 0 0;
   color: var(--muted);
-  font-size: 11px !important;
+  font-size: var(--cal-body-size) !important;
 }
 .cal-scenarios {
   margin: 34px 0;
@@ -287,7 +291,7 @@
   background: var(--surface);
   border: 1px solid var(--border);
   color: var(--text);
-  font-size: 12px;
+  font-size: var(--cal-label-size);
   cursor: pointer;
   line-height: 1.6;
 }
@@ -305,12 +309,12 @@
 }
 .cal-state-summary dt {
   color: var(--muted);
-  font-size: 10px;
+  font-size: var(--cal-label-size);
 }
 .cal-state-summary dd {
   margin: 9px 0 0;
-  line-height: 1.8;
-  font-size: 11px;
+  line-height: var(--cal-body-leading);
+  font-size: var(--cal-body-size);
 }
 .cal-state-summary strong {
   font-size: 28px;
@@ -319,8 +323,8 @@
 .cal-combination-effect {
   margin: 12px 0 0;
   color: var(--text);
-  font-size: 12px;
-  line-height: 1.9;
+  font-size: var(--cal-body-size);
+  line-height: var(--cal-body-leading);
 }
 .cal-state-summary [data-summary-metric="wanted"] strong {
   color: var(--cal-wanted);
@@ -344,7 +348,7 @@
   border: 1px solid var(--border);
   background: var(--surface);
   color: var(--text);
-  font-size: 11px;
+  font-size: var(--cal-label-size);
   line-height: 1.6;
 }
 .cal-scenario-actions .cal-stop {
@@ -355,7 +359,7 @@
 .cal-scenario-actions > span {
   color: var(--muted);
   flex: 1 1 300px;
-  font-size: 10px;
+  font-size: var(--cal-meta-size);
   line-height: 1.9;
 }
 .cal-comparison {
@@ -365,7 +369,7 @@
 .cal-comparison li {
   margin: 10px 0;
   color: var(--muted);
-  font-size: 12px;
+  font-size: var(--cal-body-size);
 }
 .cal-closing {
   margin-top: 26px;
@@ -376,8 +380,8 @@
 .cal-boundary {
   margin-top: 26px;
   color: var(--muted);
-  font-size: 10px !important;
-  line-height: 1.9;
+  font-size: var(--cal-body-size) !important;
+  line-height: var(--cal-body-leading);
 }
 @container (max-width: 900px) {
   .cal-cards {
@@ -515,8 +519,8 @@
 }
 .cal-card-effect {
   color: var(--muted);
-  font-size: 12px;
-  line-height: 1.9;
+  font-size: var(--cal-body-size);
+  line-height: var(--cal-body-leading);
   margin: 0 0 22px;
 }
 .cal-monitoring-responses {
@@ -583,13 +587,13 @@
   padding-top: 12px;
   border-top: 1px solid var(--border-soft);
   color: var(--muted);
-  font-size: 11px;
-  line-height: 1.9;
+  font-size: var(--cal-body-size);
+  line-height: var(--cal-body-leading);
 }
 .cal-institution-response > span {
   display: block;
   color: var(--cal-surveillance);
-  font-size: 10px;
+  font-size: var(--cal-label-size);
   margin-bottom: 5px;
 }
 @container (max-width: 600px) {
@@ -728,12 +732,12 @@
   margin-top: 26px;
 }
 .cal-preset-group > header h4 {
-  font-size: 16px;
+  font-size: 18px;
   margin: 0 0 8px;
 }
 .cal-preset-group > header p {
   margin: 0;
-  font-size: 11px;
+  font-size: var(--cal-body-size);
   color: var(--muted);
 }
 .cal-preset-group .cal-scenario-buttons {
@@ -753,7 +757,7 @@
 }
 .cal-preset-kind {
   color: var(--muted);
-  font-size: 9px !important;
+  font-size: var(--cal-meta-size) !important;
   line-height: 1.8;
   letter-spacing: 0.06em;
 }
@@ -761,13 +765,13 @@
   color: var(--accent);
 }
 .cal-scenario-buttons button strong {
-  font-size: 12px;
+  font-size: var(--cal-label-size);
   line-height: 1.75;
   font-weight: 600;
 }
 .cal-scenario-buttons button small {
   color: var(--muted);
-  font-size: 9px;
+  font-size: var(--cal-meta-size);
   line-height: 1.8;
 }
 .cal-state-summary [data-summary-metric="surveillance"] > dt {
@@ -799,14 +803,14 @@
   padding: 14px 16px;
   border-left: 2px solid var(--cal-surveillance);
   color: var(--muted);
-  font-size: 12px;
-  line-height: 1.9;
+  font-size: var(--cal-body-size);
+  line-height: var(--cal-body-leading);
 }
 .cal-reputation-pressure > strong {
   display: block;
   margin-bottom: 6px;
   color: var(--cal-surveillance);
-  font-size: 11px;
+  font-size: var(--cal-body-size);
 }
 .cal-reputation-responses > [data-reputation-reaction="community"] {
   grid-column: 1 / -1;
@@ -814,7 +818,7 @@
   border-bottom: 1px solid var(--border-soft);
 }
 .cal-reputation-responses > [data-reputation-reaction="community"] > dt {
-  font-size: 13px;
+  font-size: 18px;
   font-weight: 700;
 }
 .cal-reputation-responses {
@@ -830,14 +834,14 @@
 }
 .cal-reputation-responses dt {
   color: var(--cal-reputation);
-  font-size: 11px;
+  font-size: 18px;
   line-height: 1.8;
 }
 .cal-reputation-responses dd {
   margin: 8px 0 0;
   color: var(--muted);
-  font-size: 11px;
-  line-height: 1.9;
+  font-size: var(--cal-body-size);
+  line-height: var(--cal-body-leading);
 }
 .cal-reputation-main > .cal-detail-trigger {
   margin-top: auto;
@@ -855,7 +859,7 @@
 .cal-reactions-heading {
   margin: 0 0 18px;
   color: var(--cal-reputation);
-  font-size: 13px;
+  font-size: 18px;
   font-weight: 600;
 }
 .cal-combination-reactions > .cal-reputation-responses {
@@ -883,7 +887,7 @@
   margin: 0 0 24px;
   padding: 20px 0 0;
   color: var(--cal-guide-signal);
-  font-size: 18px;
+  font-size: 22px;
   font-weight: 600;
   line-height: 1.7;
 }
@@ -901,7 +905,7 @@
 .cal-change-direction > h5 {
   margin: 0 0 14px;
   color: var(--cal-guide-signal);
-  font-size: 12px;
+  font-size: 18px;
   line-height: 1.8;
 }
 .cal-change-list {
@@ -921,44 +925,44 @@
 .cal-change-item-heading h6 {
   margin: 0;
   color: var(--text);
-  font-size: 11px;
+  font-size: var(--cal-body-size);
   font-weight: 600;
-  line-height: 1.8;
+  line-height: var(--cal-body-leading);
 }
 .cal-change-source {
   color: var(--cal-guide-signal);
   border: 1px solid var(--border-soft);
   padding: 1px 5px;
-  font-size: 8px;
+  font-size: var(--cal-meta-size);
   line-height: 1.7;
   white-space: nowrap;
 }
 .cal-change-list p {
   margin: 7px 0 0;
-  color: var(--muted);
-  font-size: 11px;
-  line-height: 1.9;
+  color: var(--text);
+  font-size: var(--cal-body-size);
+  line-height: var(--cal-body-leading);
 }
 .cal-change-timing {
   margin: 22px 0 0;
   padding-left: 12px;
   border-left: 2px solid var(--cal-guide-signal);
-  color: var(--muted);
-  font-size: 10px;
-  line-height: 1.9;
+  color: var(--text);
+  font-size: var(--cal-body-size);
+  line-height: var(--cal-body-leading);
 }
 .cal-change-timing > strong {
   display: block;
   margin-bottom: 5px;
   color: var(--cal-guide-signal);
-  font-size: 10px;
+  font-size: var(--cal-body-size);
   font-weight: 600;
 }
 .cal-change-boundary {
   margin: 12px 0 0;
-  color: var(--muted);
-  font-size: 10px;
-  line-height: 1.9;
+  color: var(--text);
+  font-size: var(--cal-body-size);
+  line-height: var(--cal-body-leading);
 }
 @container cal-change-guide (max-width: 390px) {
   .cal-change-columns {
@@ -990,8 +994,8 @@
 .cal-consequence-scene {
   margin: 16px 0 0;
   color: var(--muted);
-  font-size: 12px;
-  line-height: 1.9;
+  font-size: var(--cal-body-size);
+  line-height: var(--cal-body-leading);
 }
 .cal-combined-situation {
   margin-top: 24px;
@@ -1006,8 +1010,8 @@
 .cal-combined-situation p {
   margin: 0;
   color: var(--muted);
-  font-size: 13px;
-  line-height: 1.9;
+  font-size: var(--cal-body-size);
+  line-height: var(--cal-body-leading);
 }
 .cal-consequence-reactions > div {
   padding: 20px;
@@ -1024,7 +1028,7 @@
 .cal-evaluation-response > span {
   display: block;
   color: var(--cal-reputation);
-  font-size: 10px;
+  font-size: var(--cal-label-size);
   margin-bottom: 5px;
 }
 .cal-consequence-note {
@@ -1032,8 +1036,8 @@
   padding-top: 18px;
   border-top: 1px solid var(--border);
   color: var(--muted);
-  font-size: 11px;
-  line-height: 1.9;
+  font-size: var(--cal-body-size);
+  line-height: var(--cal-body-leading);
 }
 @container (max-width: 600px) {
   .cal-consequence-reactions {

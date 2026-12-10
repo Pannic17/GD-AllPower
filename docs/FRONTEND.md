@@ -258,3 +258,8 @@ core.scenarios现为8个story-stage与4个reading，总计12项；构建校验�
 ## 2026-12-10：升降说明置于综合后果之后
 
 ActionResourceLevels的主要节点顺序改为cal-indicator-panels → cal-scenarios → core-level-detail → core-level-changes。core-level-changes整块移动到core-level-detail闭合之后，保留LevelChangeGuide的数据、标题和可见文字。此项覆盖此前的节点顺序；12项预设、独立选择、只读综合后果和M31固定1／5均不变。
+
+
+## 2026-12-10：行动资源正文统一字号
+
+字号调整限定F1：gameplay.css以gp-resources-page变量和选择器设置正文16px/1.9、辅助12px及标签14px，不扩展到F2或全站。action-resource-levels.css以cal-body-size、cal-body-leading、cal-meta-size和cal-label-size统一显式字号，覆盖原先10—13px的正文声明；旧important声明同步使用对应变量。等级变化正文、生效和边界采用正文色与16px；标题和标签保留层级。只调整排版，不改数据、状态和交互。

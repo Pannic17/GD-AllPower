@@ -639,3 +639,48 @@
     padding: 20px 0;
   }
 }
+
+.gp-resources-page {
+  --gp-reading-size: 16px;
+  --gp-reading-leading: 1.9;
+  --gp-meta-size: 12px;
+  --gp-label-size: 14px;
+}
+.gp-resources-page .gp-section :where(p, li, dd),
+.gp-resources-page .gp-closing > p:not(.gp-kicker),
+.gp-resources-page .gp-status,
+.gp-resources-page .gp-boundary {
+  font-size: var(--gp-reading-size);
+  line-height: var(--gp-reading-leading);
+}
+.gp-resources-page
+  :is(
+    .gp-page-nav a,
+    .gp-inline-links a,
+    .gp-preset-buttons button,
+    .gp-resource-picker button strong,
+    .gp-controls > label,
+    .gp-controls select,
+    .gp-example a,
+    .gp-text-link,
+    .gp-callout a,
+    .gp-loop li strong
+  ) {
+  font-size: var(--gp-label-size);
+}
+.gp-resources-page dt {
+  font-size: var(--gp-label-size);
+}
+.gp-resources-page
+  :is(
+    .gp-kicker,
+    .gp-image figcaption,
+    .gp-resource-picker button small,
+    .gp-example small,
+    .gp-loop li small
+  ) {
+  font-size: var(--gp-meta-size);
+}
+.gp-resources-page :is(.gp-lab-note, .gp-design-note) {
+  font-size: var(--gp-meta-size) !important;
+}
