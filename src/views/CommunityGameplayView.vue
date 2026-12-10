@@ -46,8 +46,7 @@ function resetPlan() {
       <div class="gp-hero-copy">
         <p class="gp-kicker">F2 / COMMUNITY BUILDING</p>
         <h1>
-          <span lang="en">{{ content.english }}</span
-          >{{ content.title }}
+          <span lang="en">{{ content.english }}</span>{{ content.title }}
         </h1>
         <p>{{ content.subtitle }}</p>
         <div class="gp-inline-links">
@@ -262,7 +261,7 @@ function resetPlan() {
       <section class="gp-section" aria-labelledby="community-accounts-title">
         <p class="gp-kicker">OWNERSHIP, BUDGETS & OBLIGATIONS</p>
         <h2 id="community-accounts-title">谁出钱，也要说明钱属于谁。</h2>
-        <div class="gp-grid">
+        <div class="gp-grid gp-community-account-grid">
           <article
             v-for="account in content.accounts"
             :key="account.title"
@@ -273,7 +272,7 @@ function resetPlan() {
           </article>
         </div>
         <RouterLink class="gp-text-link" to="/gameplay/resources#money"
-          >在F1查看金钱、资产与收入来源 →</RouterLink
+          >在F1查看个人资金与组织资金 →</RouterLink
         >
       </section>
 

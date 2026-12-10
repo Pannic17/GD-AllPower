@@ -3,11 +3,13 @@ import { computed, ref } from "vue";
 import { RouterLink } from "vue-router";
 import { assetUrl } from "../data/archive";
 import ActionResourceLevels from "../components/ActionResourceLevels.vue";
+import MoneySystem from "../components/MoneySystem.vue";
 import { resourceGameplay as data } from "../data/resource-gameplay";
 
-const resourceId = ref(data.resources[0]!.id);
+const otherResources = data.resources.filter((item) => item.id !== "money");
+const resourceId = ref(otherResources[0]!.id);
 const selectedResource = computed(() =>
-  data.resources.find((item) => item.id === resourceId.value)!,
+  otherResources.find((item) => item.id === resourceId.value)!,
 );
 const loopId = ref(data.loops[0]!.id);
 const selectedLoop = computed(() =>
@@ -34,9 +36,10 @@ const selectedLoop = computed(() =>
         <p>{{ data.intro }}</p>
         <div class="gp-inline-links">
           <RouterLink to="/gameplay/resources#core-action-levels"
-            >通缉、监视与声望 ↓</RouterLink
+            >三种力量 ↓</RouterLink
+          ><RouterLink to="/gameplay/resources#money">金钱系统 ↓</RouterLink
           ><RouterLink to="/gameplay/resources#resources"
-            >认识十类系统 ↓</RouterLink
+            >其他资源与机制 ↓</RouterLink
           ><RouterLink to="/gameplay/community">走进社区建设 ↗</RouterLink>
         </div>
       </div>
@@ -51,10 +54,10 @@ const selectedLoop = computed(() =>
         >
       </nav>
       <ActionResourceLevels />
-      <p class="gp-status">{{ data.status }}</p>
+      <MoneySystem />
 
       <section id="resources" class="gp-section">
-        <p class="gp-kicker">TEN SYSTEMS / ONE CITY</p>
+        <p class="gp-kicker">OTHER RESOURCES / LIFE IN THE CITY</p>
         <h2>你得到的力量，<br />总有它的边界。</h2>
         <p class="gp-lead">
           点击一项资源，查看它记录什么、怎样影响行动，以及它无法替你完成的事情。
@@ -66,7 +69,7 @@ const selectedLoop = computed(() =>
             aria-label="选择资源机制"
           >
             <button
-              v-for="resource in data.resources"
+              v-for="resource in otherResources"
               :key="resource.id"
               type="button"
               :aria-pressed="resourceId === resource.id"
@@ -106,41 +109,6 @@ const selectedLoop = computed(() =>
                 >阅读 {{ selectedResource.missionId }} 任务 →</RouterLink
               >
             </div>
-          </article>
-        </div>
-      </section>
-
-      <section id="money" class="gp-section">
-        <div class="gp-split">
-          <div>
-            <p class="gp-kicker">ONE CURRENCY / THREE RESPONSIBILITIES</p>
-            <h2>钱从哪里来，<br />也属于这笔账。</h2>
-            <p class="gp-lead">
-              余额之外，记录谁有权决定用途。捐赠、借款和批准支出，会留下不同的责任。
-            </p>
-          </div>
-          <figure class="gp-image">
-            <img
-              :src="assetUrl('storylines/justice/handover-ledger.webp')"
-              alt="原创虚构概念图：组织交接中的账目、记录与责任。"
-              width="1672"
-              height="941"
-              loading="lazy"
-            />
-            <figcaption>账目连接资源，也连接公共责任。</figcaption>
-          </figure>
-        </div>
-        <div class="gp-grid gp-account-grid">
-          <article
-            v-for="account in data.accounts"
-            :key="account.title"
-            class="gp-card"
-          >
-            <p class="gp-kicker">{{ account.owner }}</p>
-            <h3>{{ account.title }}</h3>
-            <p>{{ account.income }}</p>
-            <p>{{ account.spending }}</p>
-            <strong class="gp-boundary">{{ account.limit }}</strong>
           </article>
         </div>
       </section>

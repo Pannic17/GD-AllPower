@@ -150,6 +150,30 @@ export async function generateGameplay(root, archive, notice) {
     throw new Error(
       "The confirmed post-bombing snapshot must have monitoring one and reputation five",
     );
+  const money = resources.moneySystem;
+  if (
+    !money?.title ||
+    !money.intro ||
+    money.flow?.length !== 3 ||
+    money.accounts?.map((account) => account.id).join("|") !==
+      "personal|organization" ||
+    money.accounts.some(
+      (account) =>
+        !account.summary ||
+        !account.income ||
+        !account.uses?.length ||
+        !account.boundary,
+    ) ||
+    !money.storyFunding?.title ||
+    !money.storyFunding.text ||
+    !money.storyFunding.boundary ||
+    money.rules?.length !== 4 ||
+    !money.closing ||
+    community.accounts.length !== 2
+  )
+    throw new Error(
+      "Money systems must consistently describe personal and organization funds",
+    );
   const missionLinks = (ids = []) =>
     ids
       .map(
@@ -208,14 +232,21 @@ export async function generateGameplay(root, archive, notice) {
     core.comparison.map((text) => "- " + text).join("\n") +
     "\n\n" +
     core.closing +
-    `\n\n> **${core.levelCoda.lines.join(" ")}**\n\n` +
-    "## 其他行动资源与系统联系\n\n";
-  for (const item of resources.resources) {
+    `\n\n> **${core.levelCoda.lines.join(" ")}**\n\n`;
+  f1 += `## ${money.title} / ${money.english}\n\n${money.intro}\n\n`;
+  f1 += "### 资金流向\n\n";
+  for (const step of money.flow) f1 += `**${step.title}：** ${step.text}\n\n`;
+  for (const account of money.accounts)
+    f1 += `### ${account.title}\n\n${account.summary}\n\n**资金进入：** ${account.income}\n\n**用途：**\n\n${account.uses.map((use) => "- " + use).join("\n")}\n\n${account.boundary}\n\n`;
+  f1 += `### ${money.storyFunding.title}\n\n${money.storyFunding.text}\n\n${money.storyFunding.boundary}\n\n`;
+  for (const rule of money.rules) f1 += `**${rule.title}：** ${rule.text}\n\n`;
+  f1 += `> ${money.closing}\n\n网页资金演示中的数字只用于理解收入与转入，不代表正式任务价格或筹款门槛。\n\n`;
+  f1 += "## 其他行动资源与系统联系\n\n";
+  for (const item of resources.resources.filter(
+    (resource) => resource.id !== "money",
+  )) {
     f1 += `## ${item.title} / ${item.english}\n\n${item.summary}\n\n**记录什么：** ${item.records}\n\n**玩家怎样参与：** ${item.choices}\n\n**边界：** ${item.boundary}\n\n**剧情示例：** ${item.example}\n\n${missionLinks([item.missionId])}\n\n`;
   }
-  f1 += "## 一种美元，三种责任\n\n";
-  for (const item of resources.accounts)
-    f1 += `### ${item.title}\n\n${item.owner}\n\n${item.income}\n\n${item.spending}\n\n${item.limit}\n\n`;
   f1 += "## 资源循环\n\n";
   for (const loop of resources.loops)
     f1 += `### ${loop.title}\n\n${loop.steps.join(" → ")}\n\n${loop.text}\n\n`;

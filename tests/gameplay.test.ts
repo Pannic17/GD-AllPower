@@ -76,6 +76,19 @@ describe("gameplay systems and community readiness", () => {
     expect(app.find("main h1").text()).toContain("行动资源");
     const coreSection = app.get("#core-action-levels").element;
     const resourceSection = app.get("#resources").element;
+    const moneySection = app.get("#money").element;
+    expect(coreSection.nextElementSibling).toBe(moneySection);
+    expect(app.findAll("#money")).toHaveLength(1);
+    expect(app.findAll(".gp-resource-picker button")).toHaveLength(9);
+    expect(
+      app
+        .findAll(".gp-resource-picker button")
+        .some((button) => button.text().includes("金钱与资产")),
+    ).toBe(false);
+    expect(
+      moneySection.compareDocumentPosition(resourceSection) &
+        Node.DOCUMENT_POSITION_FOLLOWING,
+    ).toBeTruthy();
     expect(
       coreSection.compareDocumentPosition(resourceSection) &
         Node.DOCUMENT_POSITION_FOLLOWING,
@@ -105,6 +118,7 @@ describe("gameplay systems and community readiness", () => {
     await flushPromises();
     expect(router.currentRoute.value.path).toBe("/gameplay/community");
     expect(document.title).toBe("社区建设 | ALL POWER V5.0");
+    expect(app.findAll(".gp-community-account-grid .gp-card")).toHaveLength(2);
     await app.find("#community-project").setValue("clinic");
     for (const checkbox of app
       .findAll('.gp-community-planner input[type="checkbox"]')

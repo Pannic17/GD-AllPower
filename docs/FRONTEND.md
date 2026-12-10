@@ -268,3 +268,10 @@ ActionResourceLevels的主要节点顺序改为cal-indicator-panels → cal-scen
 ## 2026-12-10：合并旧压力观察台并保留收束句
 
 ResourceGameplayView移除describePressure、独立wanted/watch状态及旧#pressure交互节；resource-gameplay.ts仅导出资料。旧wantedLevels/watchLevels/pressurePresets数据和生成器输出／校验移除，压力资源循环仍保留。ActionResourceLevels读取core.wantedNotes并入通缉模块，读取levelCoda两行在等级部分尾部渲染footer#pressure，以兼容旧锚点。下载文档在通缉条目下输出合并说明，不再追加旧观察台副本。单一等级状态、12预设、章节顺序与固定剧情不变。
+
+
+## 2026-12-10：独立金钱篇章与双资金交互示例
+
+MoneySystem组件位于ActionResourceLevels之后，以resource-gameplay.moneySystem的三步flow、两项accounts、storyFunding和四项rules渲染。原顶层resources.accounts删除；金钱在resources资料中保留稳定ID，但从通用机制选择器和生成文档的“其他资源”列表中过滤，避免重复。头图增加#money入口，旧#money锚点保持。
+
+资金示例的纯函数位于src/data/money-system.ts，只保存personal与organization两项余额；收入只加personal，转入守恒且不能超额，网页筹资示例只对照当前organization余额。1200／0初始、200收入、600目标均为网页演示常量，不是正式剧情数值或存档；不设计提现、消费扣款或正式任务预算锁定方式。生成器校验双资金并同步F1/F2下载；社区预算仍是组织支出的用途记录，不恢复第三钱包。
