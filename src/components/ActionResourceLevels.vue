@@ -8,79 +8,109 @@ import {
   applyActionScenario,
   stopImmediatePursuit,
   type CoreMetricId,
+  type ReputationAudienceId,
 } from "../data/core-action-levels";
 
+type SocialFocusId = "surveillance" | ReputationAudienceId;
 const state = ref(createActionDemoState());
-const focusedId = ref<"surveillance" | "reputation">("surveillance");
+const focusedId = ref<SocialFocusId>("surveillance");
 const selectedScenario = ref("");
 const wantedFeedback = ref(
-  "选择星级，查看当下的追捕表现及影响说明。这里不会自动修改监视或声望等级。",
+  "选择星级，查看即时追捕及影响说明。再次点击当前星级可结束追捕，不会修改下方监视或声望。",
 );
 const feedback = ref(
-  "分别选择监视和声望等级，在同一屏比较政治压力与社区合作处境。",
+  "监视与四类声望分别选择，在同一屏比较政治压力与不同社会力量的评价。",
 );
 const wantedSystem = content.systems.find((system) => system.id === "wanted")!;
-const socialSystems = content.systems.filter(
-  (system) => system.id !== "wanted",
+const surveillanceSystem = content.systems.find(
+  (system) => system.id === "surveillance",
+)!;
+const reputationSystem = content.systems.find(
+  (system) => system.id === "reputation",
+)!;
+const audiences = content.reputationAudiences;
+const valueFor = (id: string, audienceId?: string) =>
+  currentActionLevel(
+    state.value,
+    id as CoreMetricId,
+    audienceId as ReputationAudienceId | undefined,
+  );
+const definitionFor = (id: string, audienceId?: string) =>
+  id === "reputation" && audienceId
+    ? audiences.find((audience) => audience.id === audienceId)!
+    : content.systems.find((system) => system.id === id)!;
+const levelFor = (id: string, audienceId?: string) =>
+  definitionFor(id, audienceId).levels.find(
+    (level) => level.value === valueFor(id, audienceId),
+  )!;
+const wantedLevel = computed(() =>
+  wantedSystem.levels.find((level) => level.value === valueFor("wanted"))!,
 );
-const valueFor = (id: string) =>
-  currentActionLevel(state.value, id as CoreMetricId);
-const levelFor = (id: string) =>
-  content.systems
-    .find((system) => system.id === id)!
-    .levels.find((level) => level.value === valueFor(id))!;
-const currentTitle = (id: string) => levelFor(id).title;
-const wantedLevel = computed(() => levelFor("wanted"));
-const focusedSystem = computed(() =>
-  socialSystems.find((system) => system.id === focusedId.value)!,
+const focusedIsSurveillance = computed(
+  () => focusedId.value === "surveillance",
 );
-const focusedLevel = computed(() => levelFor(focusedId.value));
+const focusedAudience = computed(() =>
+  audiences.find((audience) => audience.id === focusedId.value),
+);
+const focusedDefinition = computed(() =>
+  focusedIsSurveillance.value ? surveillanceSystem : focusedAudience.value!,
+);
+const focusedGeneral = computed(() =>
+  focusedIsSurveillance.value ? surveillanceSystem : reputationSystem,
+);
+const focusedLevels = computed(() =>
+  focusedDefinition.value.levels.filter((level) => level.value >= 1),
+);
+const focusedValue = computed(() =>
+  focusedIsSurveillance.value
+    ? valueFor("surveillance")
+    : valueFor("reputation", focusedId.value),
+);
+const focusedLevel = computed(() =>
+  focusedLevels.value.find((level) => level.value === focusedValue.value)!,
+);
 const scenarioDescription = computed(
   () =>
     content.scenarios.find((scenario) => scenario.id === selectedScenario.value)
       ?.description,
 );
-const wantedSurveillanceImpact = computed(
-  () => wantedLevel.value.monitoringImpact,
+const monitoringResponse = computed(() =>
+  content.monitoringResponses.find(
+    (response) => response.value === valueFor("surveillance"),
+  )!,
 );
-const wantedReputationImpact = computed(
-  () => wantedLevel.value.reputationImpact,
-);
-const contextLabel = computed(() => {
-  const label = (list: readonly { id: string; label: string }[], id: string) =>
-    list.find((item) => item.id === id)?.label || id;
-  return `${label(content.contexts.districts, state.value.district)} · ${label(content.contexts.groups, state.value.group)} · 对${label(content.contexts.subjects, state.value.subject)}的评价`;
-});
 
-function chooseLevel(id: string, value: number) {
+function chooseLevel(id: string, value: number, audienceId?: string) {
   if (id === "wanted" && valueFor(id) === value) {
     endPursuit();
     return;
   }
-  state.value = setActionLevel(state.value, id as CoreMetricId, value);
+  state.value = setActionLevel(
+    state.value,
+    id as CoreMetricId,
+    value,
+    audienceId as ReputationAudienceId | undefined,
+  );
   if (id === "wanted") {
-    wantedFeedback.value = `已选择${value}星：${currentTitle("wanted")}。下方监视与声望保持原有选择，影响说明随星级刷新。`;
+    wantedFeedback.value = `已选择${value}星：${wantedLevel.value.title}。下方监视与四类声望保持原有选择。再次点击当前星级可归零。`;
     return;
   }
-  focusedId.value = id as "surveillance" | "reputation";
+  focusedId.value =
+    id === "surveillance"
+      ? "surveillance"
+      : (audienceId as ReputationAudienceId);
   selectedScenario.value = "";
-  feedback.value = `已将${content.systems.find((system) => system.id === id)!.title}选为${value}级。另一项保留原值，可以继续组合阅读。`;
+  feedback.value = `已将${definitionFor(id, audienceId).title}选为${value}级。其余等级保持原值，组合后果已刷新。`;
 }
-function focusSystem(id: string) {
-  focusedId.value = id as "surveillance" | "reputation";
+function focusDetails(id: string) {
+  focusedId.value = id as SocialFocusId;
 }
-function changeContext(
-  context: "district" | "group" | "subject",
-  event: Event,
-) {
-  state.value = {
-    ...state.value,
-    [context]: (event.target as HTMLSelectElement).value,
-  };
-  focusedId.value = "reputation";
-  selectedScenario.value = "";
-  feedback.value =
-    "已切换声望评价范围。不同街区、群体与评价对象分别保存阅读状态，Simone个人的信任不能替代PLP的组织声望。";
+function chooseFocusedLevel(value: number) {
+  chooseLevel(
+    focusedIsSurveillance.value ? "surveillance" : "reputation",
+    value,
+    focusedIsSurveillance.value ? undefined : focusedId.value,
+  );
 }
 function loadScenario(id: string) {
   const wanted = state.value.wanted;
@@ -93,13 +123,13 @@ function loadScenario(id: string) {
 function endPursuit() {
   state.value = stopImmediatePursuit(state.value);
   wantedFeedback.value =
-    "当前追捕结束，通缉归零，不保留犯罪记录。下方监视和声望保持你所选择的状态。";
+    "当前追捕结束，通缉归零，不保留犯罪记录。监视与四类声望保持你所选择的状态。";
 }
 function resetSocialStates() {
   state.value = { ...createActionDemoState(), wanted: state.value.wanted };
   focusedId.value = "surveillance";
   selectedScenario.value = "";
-  feedback.value = "已重置监视与声望的阅读状态，保留上方手选的通缉星级。";
+  feedback.value = "监视与四类声望均已恢复初始等级，保留上方手选的通缉星级。";
 }
 </script>
 
@@ -149,7 +179,7 @@ function resetSocialStates() {
               class="cal-step"
               :class="{ 'is-filled': step <= valueFor('wanted') }"
               :aria-pressed="valueFor('wanted') === step"
-              :aria-label="`通缉${step}星：${wantedSystem.levels.find((level) => level.value === step)!.title}`"
+              :aria-label="`通缉${step}星：${wantedSystem.levels.find((level) => level.value === step)!.title}${valueFor('wanted') === step ? '；再次选择结束追捕' : ''}`"
               @click="chooseLevel('wanted', step)"
             >
               <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
@@ -180,9 +210,9 @@ function resetSocialStates() {
             <dt>游戏内行为</dt>
             <dd>{{ wantedLevel.effect }}</dd>
             <dt>对监视的影响</dt>
-            <dd>{{ wantedSurveillanceImpact }}</dd>
+            <dd>{{ wantedLevel.monitoringImpact }}</dd>
             <dt>对声望的影响</dt>
-            <dd>{{ wantedReputationImpact }}</dd>
+            <dd>{{ wantedLevel.reputationImpact }}</dd>
             <dt>可以怎样应对</dt>
             <dd>{{ wantedLevel.response }}</dd>
           </dl>
@@ -211,152 +241,157 @@ function resetSocialStates() {
       aria-labelledby="core-social-title"
     >
       <header class="cal-module-heading">
-        <p class="cal-kicker">POLITICAL PRESSURE / COMMUNITY TRUST</p>
-        <h3 id="core-social-title">监视与声望：组织怎样继续生活</h3>
+        <p class="cal-kicker">POLITICAL PRESSURE / FOUR FIELDS OF REPUTATION</p>
+        <h3 id="core-social-title">一份监视，四种社会评价</h3>
         <p>
-          两项等级独立选择。高监视可以与高声望并存，也可以在低监视下失去社区信任；自由组合，比较它们各自带来的处境。
+          Simone与政党共用监视和声望。监视只有一个等级，声望分为四类，同时呈现、分别选择；社区的信任、盟友的认可、政商评价与执法机构的态度可以各不相同。
         </p>
       </header>
-      <div class="cal-cards" aria-label="分别选择监视和声望等级">
+      <article
+        class="cal-card cal-surveillance-card"
+        data-core-metric="surveillance"
+        :data-level="valueFor('surveillance')"
+      >
+        <div class="cal-card-heading">
+          <p class="cal-kicker">{{ surveillanceSystem.english }}</p>
+          <h3>{{ surveillanceSystem.title }}</h3>
+          <p>{{ surveillanceSystem.summary }}</p>
+        </div>
+        <div class="cal-surveillance-controls">
+          <div class="cal-grade-heading">
+            <strong>{{ valueFor("surveillance") }}<span> / 5</span></strong
+            ><span>{{ levelFor("surveillance").title }}</span>
+          </div>
+          <div class="cal-meter" role="group" aria-label="调整共用监视等级">
+            <button
+              v-for="step in 5"
+              :key="step"
+              type="button"
+              class="cal-step"
+              :class="{ 'is-filled': step <= valueFor('surveillance') }"
+              :aria-pressed="valueFor('surveillance') === step"
+              :aria-label="`监视${step}级：${surveillanceSystem.levels.find((level) => level.value === step)!.title}`"
+              @click="chooseLevel('surveillance', step)"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M2 12s3.8-7 10-7 10 7 10 7-3.8 7-10 7S2 12 2 12Z" />
+                <circle cx="12" cy="12" r="3.4" />
+                <circle class="cal-pupil" cx="12" cy="12" r=".8" /></svg
+              ><span class="cal-step-number">{{ step }}</span>
+            </button>
+          </div>
+          <p class="cal-meter-hint">1—5级单独选择，重复点击保持当前等级。</p>
+        </div>
+        <p class="cal-card-effect">{{ levelFor("surveillance").effect }}</p>
+        <dl class="cal-monitoring-responses">
+          <div>
+            <dt>政府和商业的当前反应</dt>
+            <dd>{{ monitoringResponse.governmentBusiness }}</dd>
+          </div>
+          <div>
+            <dt>FBI和警方的当前反应</dt>
+            <dd>{{ monitoringResponse.fbiPolice }}</dd>
+          </div>
+        </dl>
+        <button
+          type="button"
+          class="cal-detail-trigger"
+          :aria-pressed="focusedId === 'surveillance'"
+          aria-controls="core-level-detail"
+          @click="focusDetails('surveillance')"
+        >
+          详细了解监视等级 <span aria-hidden="true">↗</span>
+        </button>
+      </article>
+
+      <div class="cal-reputation-heading">
+        <p class="cal-kicker">FOUR AUDIENCES / SHARED REPUTATION</p>
+        <h4>四类声望，全部在场。</h4>
+        <p>
+          每一类都有自己的等级与合作后果。调整其中一项，不会覆盖另外三类，也不会改动监视。
+        </p>
+      </div>
+      <div
+        class="cal-reputation-grid"
+        aria-label="四类声望等级，同时显示并独立选择"
+      >
         <article
-          v-for="system in socialSystems"
-          :key="system.id"
-          class="cal-card"
-          :data-core-metric="system.id"
-          :data-level="valueFor(system.id)"
-          :class="{ 'is-focused': focusedId === system.id }"
+          v-for="audience in audiences"
+          :key="audience.id"
+          class="cal-card cal-reputation-card"
+          data-core-metric="reputation"
+          :data-reputation-audience="audience.id"
+          :data-level="valueFor('reputation', audience.id)"
         >
           <div class="cal-card-heading">
-            <p class="cal-kicker">{{ system.english }}</p>
-            <h3>{{ system.title }}</h3>
-            <p>{{ system.summary }}</p>
+            <p class="cal-kicker">{{ audience.english }}</p>
+            <h3>{{ audience.title }}</h3>
+            <p>{{ audience.summary }}</p>
           </div>
           <div class="cal-grade-heading">
-            <strong>{{ valueFor(system.id) }}<span> / 5</span></strong
-            ><span>{{ currentTitle(system.id) }}</span>
+            <strong
+              >{{ valueFor("reputation", audience.id)
+              }}<span> / 5</span></strong
+            ><span>{{ levelFor("reputation", audience.id).title }}</span>
           </div>
           <div
             class="cal-meter"
             role="group"
-            :aria-label="`调整${system.title}`"
+            :aria-label="`调整${audience.title}声望`"
           >
             <button
               v-for="step in 5"
               :key="step"
               type="button"
               class="cal-step"
-              :class="{ 'is-filled': step <= valueFor(system.id) }"
-              :aria-pressed="valueFor(system.id) === step"
-              :aria-label="`${system.title}${step}级：${system.levels.find((level) => level.value === step)!.title}`"
-              @click="chooseLevel(system.id, step)"
+              :class="{
+                'is-filled': step <= valueFor('reputation', audience.id),
+              }"
+              :aria-pressed="valueFor('reputation', audience.id) === step"
+              :aria-label="`${audience.title}${step}级：${audience.levels.find((level) => level.value === step)!.title}`"
+              @click="chooseLevel('reputation', step, audience.id)"
             >
-              <svg
-                v-if="system.id === 'surveillance'"
-                viewBox="0 0 24 24"
-                aria-hidden="true"
-                focusable="false"
-              >
-                <path d="M2 12s3.8-7 10-7 10 7 10 7-3.8 7-10 7S2 12 2 12Z" />
-                <circle cx="12" cy="12" r="3.4" />
-                <circle class="cal-pupil" cx="12" cy="12" r=".8" />
-              </svg>
-              <svg
-                v-else
-                viewBox="0 0 24 24"
-                aria-hidden="true"
-                focusable="false"
-              >
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
                 <circle cx="9" cy="7" r="3" />
                 <path
                   d="M3 19v-2.5A5.5 5.5 0 0 1 8.5 11h1A5.5 5.5 0 0 1 15 16.5V19M16 4.5a3 3 0 0 1 0 5.7M18 12a5 5 0 0 1 3 4.5V19"
-                />
-              </svg>
-              <span class="cal-step-number">{{ step }}</span>
+                /></svg
+              ><span class="cal-step-number">{{ step }}</span>
             </button>
           </div>
-          <p class="cal-meter-hint">{{ system.interactionHelp }}</p>
-          <p class="cal-scope">
-            {{ system.id === "reputation" ? contextLabel : system.scope }}
+          <p class="cal-card-effect">
+            {{ levelFor("reputation", audience.id).effect }}
           </p>
           <button
             type="button"
             class="cal-detail-trigger"
-            :aria-pressed="focusedId === system.id"
+            :aria-pressed="focusedId === audience.id"
             aria-controls="core-level-detail"
-            @click="focusSystem(system.id)"
+            @click="focusDetails(audience.id)"
           >
-            详细了解{{ system.title }} <span aria-hidden="true">↗</span>
+            详细了解{{ audience.title }} <span aria-hidden="true">↗</span>
           </button>
         </article>
       </div>
-
-      <fieldset class="cal-reputation-context">
-        <legend>声望：由谁评价，评价谁？</legend>
-        <p>
-          声望属于具体关系。切换范围后，显示该街区、该群体对当前对象的独立阅读状态。
-        </p>
-        <div class="cal-context-fields">
-          <label for="core-reputation-district"
-            >所在地区<select
-              id="core-reputation-district"
-              :value="state.district"
-              @change="changeContext('district', $event)"
-            >
-              <option
-                v-for="item in content.contexts.districts"
-                :key="item.id"
-                :value="item.id"
-              >
-                {{ item.label }}
-              </option>
-            </select></label
-          >
-          <label for="core-reputation-group"
-            >评价群体<select
-              id="core-reputation-group"
-              :value="state.group"
-              @change="changeContext('group', $event)"
-            >
-              <option
-                v-for="item in content.contexts.groups"
-                :key="item.id"
-                :value="item.id"
-              >
-                {{ item.label }}
-              </option>
-            </select></label
-          >
-          <label for="core-reputation-subject"
-            >评价对象<select
-              id="core-reputation-subject"
-              :value="state.subject"
-              @change="changeContext('subject', $event)"
-            >
-              <option
-                v-for="item in content.contexts.subjects"
-                :key="item.id"
-                :value="item.id"
-              >
-                {{ item.label }}
-              </option>
-            </select></label
-          >
-        </div>
-      </fieldset>
+      <p class="cal-shared-note">
+        监视与四类声望最低为1级。图标只点亮所选等级，重复选择不会清零；每类声望均为主角与政党共同面对的评价。
+      </p>
 
       <section
         class="cal-scenarios"
         aria-labelledby="core-level-scenarios-title"
       >
-        <p class="cal-kicker">COMBINE THE TWO / READ THE CONSEQUENCES</p>
-        <h3 id="core-level-scenarios-title">你的组织，正处在怎样的城市中？</h3>
+        <p class="cal-kicker">FIVE READINGS / ONE POLITICAL FIELD</p>
+        <h3 id="core-level-scenarios-title">
+          五项读数，拼出同一座城市的处境。
+        </h3>
         <p>
-          下方按你手选的监视与声望呈现各自后果。情境按钮只载入这两项的阅读组合，保留上方通缉星级。
+          情境按钮一次载入监视与四类声望的阅读组合，保留上方通缉星级；五项后果始终同时展示。
         </p>
         <div
           class="cal-scenario-buttons"
           role="group"
-          aria-label="载入监视和声望的阅读组合"
+          aria-label="载入监视和四类声望的阅读组合"
         >
           <button
             v-for="scenario in content.scenarios"
@@ -371,18 +406,43 @@ function resetSocialStates() {
         </div>
         <div class="cal-feedback" aria-live="polite" aria-atomic="true">
           <dl class="cal-state-summary">
-            <div
-              v-for="system in socialSystems"
-              :key="system.id"
-              :data-summary-metric="system.id"
-            >
-              <dt>{{ system.title }}</dt>
+            <div data-summary-metric="surveillance">
+              <dt>{{ surveillanceSystem.title }}</dt>
               <dd>
-                <strong>{{ valueFor(system.id) }}</strong><span>
-                  / 5 · {{ currentTitle(system.id) }}</span
+                <strong>{{ valueFor("surveillance") }}</strong
+                ><span> / 5 · {{ levelFor("surveillance").title }}</span>
+                <p class="cal-combination-effect">
+                  {{ levelFor("surveillance").effect }}
+                </p>
+              </dd>
+            </div>
+            <div
+              v-for="audience in audiences"
+              :key="audience.id"
+              data-summary-metric="reputation"
+              :data-reputation-audience="audience.id"
+            >
+              <dt>{{ audience.title }}</dt>
+              <dd>
+                <strong>{{ valueFor("reputation", audience.id) }}</strong
+                ><span>
+                  / 5 · {{ levelFor("reputation", audience.id).title }}</span
                 >
                 <p class="cal-combination-effect">
-                  {{ levelFor(system.id).effect }}
+                  {{ levelFor("reputation", audience.id).effect }}
+                </p>
+                <p
+                  v-if="audience.id === 'government-business'"
+                  class="cal-institution-response"
+                >
+                  <span>当前监视反应</span
+                  >{{ monitoringResponse.governmentBusiness }}
+                </p>
+                <p
+                  v-if="audience.id === 'fbi-police'"
+                  class="cal-institution-response"
+                >
+                  <span>当前监视反应</span>{{ monitoringResponse.fbiPolice }}
                 </p>
               </dd>
             </div>
@@ -394,39 +454,51 @@ function resetSocialStates() {
         </div>
         <div class="cal-scenario-actions">
           <button type="button" class="cal-reset" @click="resetSocialStates">
-            重置监视与声望</button
-          ><span
-            >等级选择用于组合阅读，不是一次新的犯罪或政治行动，也不会自动联动改写另一项。</span
-          >
+            重置监视与四类声望</button
+          ><span>等级选择用于组合阅读，单项选择不会自动联动改写其它等级。</span>
         </div>
       </section>
 
       <article
         id="core-level-detail"
         class="cal-detail"
-        :data-detail-metric="focusedId"
+        :data-detail-metric="
+          focusedIsSurveillance ? 'surveillance' : 'reputation'
+        "
+        :data-reputation-audience="
+          focusedIsSurveillance ? undefined : focusedId
+        "
         aria-live="polite"
         aria-atomic="true"
       >
         <header class="cal-detail-header">
-          <p class="cal-kicker">{{ focusedSystem.english }} / LEVEL BY LEVEL</p>
-          <h3>{{ focusedSystem.question }}</h3>
-          <p>{{ focusedSystem.scope }}</p>
+          <p class="cal-kicker">
+            {{ focusedDefinition.english }} / LEVEL BY LEVEL
+          </p>
+          <h3>{{ focusedDefinition.title }}：逐级了解</h3>
+          <p>
+            {{
+              focusedIsSurveillance
+                ? surveillanceSystem.scope
+                : focusedAudience!.summary
+            }}
+          </p>
         </header>
         <div class="cal-detail-grid">
           <nav
             class="cal-level-index"
-            :aria-label="`${focusedSystem.title}分级说明`"
+            :aria-label="`${focusedDefinition.title}分级说明`"
           >
             <button
-              v-for="level in focusedSystem.levels"
+              v-for="level in focusedLevels"
               :key="level.value"
               type="button"
-              :aria-pressed="valueFor(focusedId) === level.value"
+              :aria-pressed="focusedValue === level.value"
               aria-controls="core-current-level"
-              @click="chooseLevel(focusedId, level.value)"
+              @click="chooseFocusedLevel(level.value)"
             >
-              <span class="cal-level-number">{{ level.value }}</span><span
+              <span class="cal-level-number">{{ level.value }}</span
+              ><span
                 ><strong>{{ level.title }}</strong
                 ><small>{{ level.english }}</small></span
               >
@@ -453,7 +525,7 @@ function resetSocialStates() {
           <section>
             <h4>为什么会上升</h4>
             <ul>
-              <li v-for="item in focusedSystem.raise" :key="item">
+              <li v-for="item in focusedGeneral.raise" :key="item">
                 {{ item }}
               </li>
             </ul>
@@ -461,19 +533,19 @@ function resetSocialStates() {
           <section>
             <h4>
               {{
-                focusedId === "reputation"
-                  ? "哪些行为会损害信任"
-                  : "怎样降低或承受压力"
+                focusedIsSurveillance
+                  ? "怎样降低或承受压力"
+                  : "哪些行为会损害评价"
               }}
             </h4>
             <ul>
-              <li v-for="item in focusedSystem.lower" :key="item">
+              <li v-for="item in focusedGeneral.lower" :key="item">
                 {{ item }}
               </li>
             </ul>
           </section>
         </div>
-        <p class="cal-system-boundary">{{ focusedSystem.boundary }}</p>
+        <p class="cal-system-boundary">{{ focusedGeneral.boundary }}</p>
       </article>
     </section>
     <ul class="cal-comparison">

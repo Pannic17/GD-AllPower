@@ -12,45 +12,53 @@ export const coreActionLevels = {
   })),
 };
 export type CoreMetricId = "wanted" | "surveillance" | "reputation";
+export const REPUTATION_AUDIENCE_IDS = [
+  "community",
+  "alliance-education",
+  "government-business",
+  "fbi-police",
+] as const;
+export type ReputationAudienceId = (typeof REPUTATION_AUDIENCE_IDS)[number];
 export interface ActionDemoState {
   wanted: number;
   surveillance: number;
-  reputations: Record<string, number>;
-  district: string;
-  group: string;
-  subject: string;
+  reputations: Record<ReputationAudienceId, number>;
 }
 const bounded = (value: number, min = 0) =>
   Number.isFinite(value) ? Math.max(min, Math.min(5, Math.round(value))) : min;
-export const reputationKey = (
-  state: Pick<ActionDemoState, "district" | "group" | "subject">,
-) => `${state.district}:${state.group}:${state.subject}`;
 
 export function createActionDemoState(): ActionDemoState {
   return {
     wanted: 0,
     surveillance: 1,
-    reputations: {},
-    district: source.contexts.districts[0]!.id,
-    group: source.contexts.groups[0]!.id,
-    subject: source.contexts.subjects[0]!.id,
+    reputations: {
+      community: 1,
+      "alliance-education": 1,
+      "government-business": 1,
+      "fbi-police": 1,
+    },
   };
 }
-export function currentActionLevel(state: ActionDemoState, id: CoreMetricId) {
+export function currentActionLevel(
+  state: ActionDemoState,
+  id: CoreMetricId,
+  audience: ReputationAudienceId = "community",
+) {
   return id === "reputation"
-    ? bounded(state.reputations[reputationKey(state)] ?? 1, 1)
+    ? bounded(state.reputations[audience] ?? 1, 1)
     : bounded(state[id], id === "wanted" ? 0 : 1);
 }
 export function setActionLevel(
   state: ActionDemoState,
   id: CoreMetricId,
   value: number,
+  audience: ReputationAudienceId = "community",
 ): ActionDemoState {
   const next = bounded(value, id === "wanted" ? 0 : 1);
   if (id === "reputation")
     return {
       ...state,
-      reputations: { ...state.reputations, [reputationKey(state)]: next },
+      reputations: { ...state.reputations, [audience]: next },
     };
   return { ...state, [id]: next };
 }
@@ -62,11 +70,8 @@ export function applyActionScenario(
   if (!scenario) return state;
   return {
     ...state,
-    surveillance: scenario.values.surveillance,
-    reputations: {
-      ...state.reputations,
-      [reputationKey(state)]: scenario.values.reputation,
-    },
+    surveillance: bounded(scenario.values.surveillance, 1),
+    reputations: { ...scenario.values.reputations },
   };
 }
 export function stopImmediatePursuit(state: ActionDemoState): ActionDemoState {

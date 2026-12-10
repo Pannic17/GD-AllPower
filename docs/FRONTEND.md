@@ -169,7 +169,7 @@ FactionHistory根据sections.length展示，生成器允许任意条数和空列
 /gameplay/resources与/gameplay/community分别为行动资源、社区建设，F栏启用两项并保留原分组导航行为。内容分别由content/resource-gameplay.json与content/community-gameplay.json维护；纯函数describePressure和computeCommunityPlan负责阅读示例，不读写玩家存档。通缉为即时追捕反馈，不生成犯罪记录；低星仅极轻微影响声望，高星推高监视。剧情司法程序不作为常驻资源；建设检查空间、人手、供应、治理与运营支持。generate-gameplay.mjs验证图片和任务链接，生成两份网页同源Markdown下载；既有完整讨论稿继续保留。
 
 
-ActionResourceLevels.vue在F1旧十类说明区之前展示两个模块：通缉单独展示，监视和声望可以在第二模块组合。内容由content/core-action-levels.json维护，样式隔离为cal-前缀。core-action-levels.ts分别维护通缉、监视和按地区/群体/对象索引的声望；三个选择器互不覆盖，选择通缉只更新后果说明，结束追捕只令通缉归零，不改监视与声望，也不建立案件状态。旧压力观察台同步使用相同1—5监视刻度，生成器校验双处名称一致并将所有详细说明写入下载文档。
+ActionResourceLevels.vue在F1旧十类说明区之前展示两个模块：通缉单独展示，一项监视与四类声望在第二模块同时呈现。内容由content/core-action-levels.json维护，样式隔离为cal-前缀。core-action-levels.ts分别维护通缉、主角与政党共用的监视和四项固定声望，不再维护地区、群体或对象选择；各选择互不覆盖，结束追捕只将通缉归零，不建立案件状态。旧压力观察台使用相同1—5监视刻度，下载文档同步全部具体说明。
 
 ### 2026-12-09：用户最新通缉机制与独立组合控件
 
@@ -186,3 +186,17 @@ resource-gameplay.json的pressurePresets不再包含activeCase，aftermath改为
 监视默认1级，声望默认和未建立的地区／群体／评价对象分组均为1级。监视与声望有效值钳制到1—5，点击当前值仍保持；通缉有效状态为0—5，点击当前1—5星切换到0，点击另一星级则切换到该值。通缉归零不改动监视、声望或其他分组。resource-gameplay.json的watchLevels按1—5顺序保存五个标题，pressurePresets.watch继续保存实际等级值，读取标题时须按等级减一映射，不把1级当作数组下标1。
 
 选中样式仅点亮图标，移除选中外框、阴影及底色；focus-visible保留键盘焦点提示。原有两个模块与监视／声望组合、剧情边界及固定结局保持，历史记录不改写。
+
+### 2026-12-10：移除对象维度，主角与政党共用状态
+
+用户最新要求覆盖此前subject、contexts.subjects和地区／群体／对象三维声望记录。core-action-levels.json删除contexts.subjects，不再选择Simone或PLP；监视为二者共用的一项状态，声望仅以地区和群体索引，二者读取相同的对应等级。切换地区或群体保留各自声望，但不再产生个人与政党两条记录。
+
+监视默认1级，声望默认及未建立的地区／群体组合均为1级。interactionHelp与下载文档同步共享状态说明。人物关系里的私人信任、现实利益和未履行承诺继续保留，它们不进入声望键或另一条个人等级。共用状态不改变机构职责、剧情信息边界或固定结局。两个模块、1—5图标、无选中框、通缉复点归零、不自动联动另两项及无犯罪记录保持；旧设计记录只作为历史，本项覆盖其对象维度。
+
+### 2026-12-10：固定四类声望数据与两方监视反应
+
+用户最新要求覆盖旧contexts、地区／群体声望键及所有筛选。core-action-levels.json删除contexts，新增reputationAudiences数组，稳定ID依次为community、alliance-education、government-business、fbi-police，对应用户原文四个标题。每项包含summary及五级levels，各级具有value、title、english、scene、effect、response、limits；四卡同时展示自己的专属详情，不复用通用声望levels充当四方后果。
+
+新增monitoringResponses五行，以value=1—5读取governmentBusiness与fbiPolice两列具体反应。监视仍为一项共享状态，四类声望以各自ID保存，全部默认及最低1级。scenarios.values只包含surveillance和reputations四ID字典，不再包含wanted或单一reputation。场景仅载入五项阅读示例，不改通缉，不计算正式涨跌。
+
+政府商业与执法反应不等于所有机构全面同谋，社区和联盟教育不作为统一监视机构。监视不自动扣声望，执法高声望不自动降监视、不代表结盟或免罪。保留通缉复点归零、无犯罪记录、图标仅点亮与键盘焦点；私人关系和全部固定剧情保持。下载内容同步四类20级说明及五行监视反应，旧记录作为历史保留。

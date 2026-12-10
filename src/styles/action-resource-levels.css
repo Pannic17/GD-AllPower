@@ -83,13 +83,6 @@
 .cal-card[data-core-metric="reputation"] {
   --cal-signal: var(--cal-reputation);
 }
-.cal-card.is-focused {
-  background: linear-gradient(
-    180deg,
-    color-mix(in srgb, var(--cal-signal) 8%, var(--surface)),
-    var(--surface) 45%
-  );
-}
 .cal-card .cal-kicker {
   color: var(--cal-signal);
   font-size: 8px !important;
@@ -215,47 +208,7 @@
 .cal-detail-trigger[aria-pressed="true"] {
   color: var(--cal-signal);
 }
-.cal-reputation-context {
-  border: 1px solid var(--border);
-  background: var(--surface-deep);
-  padding: 20px 24px 24px;
-  margin: 28px 0;
-  min-width: 0;
-}
-.cal-reputation-context legend {
-  padding: 0 10px;
-  margin-left: -10px;
-  font-size: 14px;
-  font-weight: 700;
-}
-.cal-reputation-context > p {
-  color: var(--muted);
-  font-size: 11px;
-  margin: 0 0 20px;
-}
-.cal-context-fields {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 18px;
-}
-.cal-context-fields label {
-  color: var(--muted);
-  font-size: 11px;
-  line-height: 1.7;
-  min-width: 0;
-}
-.cal-context-fields select {
-  display: block;
-  width: 100%;
-  padding: 11px 10px;
-  margin-top: 8px;
-  color: var(--text);
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 0;
-  font-size: 12px;
-}
-.cal-root :is(button, a, select):focus-visible {
+.cal-root :is(button, a):focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 4px;
 }
@@ -411,8 +364,7 @@
   line-height: 1.6;
 }
 .cal-scenario-buttons button[aria-pressed="true"] {
-  border-color: var(--accent);
-  background: var(--accent-tint);
+  color: var(--accent);
 }
 .cal-feedback {
   background: var(--surface-deep);
@@ -580,13 +532,9 @@
     padding-left: 20px;
     padding-right: 20px;
   }
-  .cal-context-fields,
   .cal-detail-grid,
   .cal-cause-grid {
     grid-template-columns: 1fr;
-  }
-  .cal-reputation-context {
-    padding: 20px;
   }
   .cal-level-index {
     display: grid;
@@ -651,5 +599,133 @@
   }
   .cal-level-index {
     display: none;
+  }
+}
+.cal-surveillance-card.cal-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 0 32px;
+  margin-top: 28px;
+}
+.cal-surveillance-card > .cal-card-heading {
+  grid-column: 1;
+  grid-row: 1;
+}
+.cal-surveillance-controls {
+  grid-column: 2;
+  grid-row: 1;
+  min-width: 0;
+}
+.cal-surveillance-card .cal-grade-heading {
+  padding-top: 0;
+  border-top: 0;
+}
+.cal-surveillance-card .cal-card-effect,
+.cal-surveillance-card .cal-monitoring-responses,
+.cal-surveillance-card .cal-detail-trigger {
+  grid-column: 1 / -1;
+}
+.cal-card-effect {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.9;
+  margin: 0 0 22px;
+}
+.cal-monitoring-responses {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin: 0 0 24px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border-soft);
+}
+.cal-monitoring-responses dt {
+  color: var(--cal-surveillance);
+  font-size: 11px;
+  line-height: 1.8;
+}
+.cal-monitoring-responses dd {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.9;
+}
+.cal-reputation-heading {
+  margin: 34px 0 24px;
+}
+.cal-reputation-heading h4 {
+  margin: 0 0 14px;
+  font-size: clamp(22px, 2.4vw, 30px);
+}
+.cal-reputation-heading > p:last-child,
+.cal-shared-note {
+  color: var(--muted);
+  font-size: 12px;
+}
+.cal-reputation-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+.cal-reputation-card.cal-card {
+  display: flex;
+}
+.cal-reputation-card .cal-card-heading > p:last-child {
+  min-height: 0;
+  margin-bottom: 20px;
+}
+.cal-reputation-card .cal-kicker {
+  min-height: 0;
+}
+.cal-reputation-card .cal-card-effect {
+  flex: 1;
+}
+.cal-shared-note {
+  margin: 20px 0 0;
+  font-size: 10px;
+  line-height: 1.9;
+}
+.cal-state-summary > [data-summary-metric="surveillance"] {
+  grid-column: 1 / -1;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--border);
+}
+.cal-institution-response {
+  margin: 14px 0 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--border-soft);
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.9;
+}
+.cal-institution-response > span {
+  display: block;
+  color: var(--cal-surveillance);
+  font-size: 10px;
+  margin-bottom: 5px;
+}
+@container (max-width: 600px) {
+  .cal-surveillance-card.cal-card {
+    display: flex;
+    gap: 0;
+  }
+  .cal-reputation-grid,
+  .cal-monitoring-responses {
+    grid-template-columns: 1fr;
+  }
+  .cal-surveillance-controls {
+    width: 100%;
+  }
+  .cal-surveillance-card .cal-grade-heading {
+    padding-top: 14px;
+    border-top: 1px solid var(--border-soft);
+  }
+}
+@media print {
+  .cal-reputation-grid {
+    display: block;
+  }
+  .cal-surveillance-card.cal-card {
+    display: block;
   }
 }
