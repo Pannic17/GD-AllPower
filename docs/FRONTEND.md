@@ -200,3 +200,11 @@ resource-gameplay.json的pressurePresets不再包含activeCase，aftermath改为
 新增monitoringResponses五行，以value=1—5读取governmentBusiness与fbiPolice两列具体反应。监视仍为一项共享状态，四类声望以各自ID保存，全部默认及最低1级。scenarios.values只包含surveillance和reputations四ID字典，不再包含wanted或单一reputation。场景仅载入五项阅读示例，不改通缉，不计算正式涨跌。
 
 政府商业与执法反应不等于所有机构全面同谋，社区和联盟教育不作为统一监视机构。监视不自动扣声望，执法高声望不自动降监视、不代表结盟或免罪。保留通缉复点归零、无犯罪记录、图标仅点亮与键盘焦点；私人关系和全部固定剧情保持。下载内容同步四类20级说明及五行监视反应，旧记录作为历史保留。
+
+### 2026-12-10：预设分类、剧情节点元数据与绿蓝配色
+
+scenarios增加kind：四个原有情境为reading，七个新增剧情快照为story-stage。阶段项另带missionId与stageLabel，节点为M11、M19、M31、M34、M43、M55、M60；values继续仅包含surveillance和四ID的reputations，不包含wanted。预设手动载入，不联动通缉或执行正式涨跌结算。
+
+M31标为“已确认节点”，验证surveillance=1且四类reputations均为5；这是本次用户确认的固定状态。其余阶段标“阶段方案”，description和lesson说明本轮新增、可调整，不能表述成旧定稿。下载文档同步kind、任务链接、标签和全部五项快照，M31边界保留轰炸物损、救援及机构非结盟／非豁免。
+
+UI使用绿色表示监视、蓝色表示声望，保留中性炭黑卡片和图标点亮而无选中外框。预设组件位于两张主卡之后，独立占满宽度，按阅读示例／剧情阶段分组；四类声望仍同时显示，不恢复任何范围或对象筛选。历史记录保留，本项覆盖最新布局、识别色和M31固定节点。

@@ -12,6 +12,26 @@ import {
 } from "../src/data/core-action-levels";
 
 describe("shared monitoring and four visible reputations", () => {
+  it("places the presets immediately below both panels and loads the confirmed post-bombing snapshot", async () => {
+    const app = mount(ActionResourceLevels);
+    try {
+      const panels = app.get(".cal-indicator-panels").element;
+      expect(panels.nextElementSibling).toBe(app.get(".cal-scenarios").element);
+      expect(app.find("fieldset").exists()).toBe(false);
+      const wanted = app.get('[data-core-metric="wanted"]');
+      await wanted.findAll(".cal-step")[2]!.trigger("click");
+      await app.get('[data-preset-mission="M31"]').trigger("click");
+      expect(wanted.attributes("data-level")).toBe("3");
+      expect(
+        app.get('[data-core-metric="surveillance"]').attributes("data-level"),
+      ).toBe("1");
+      for (const card of app.findAll(".cal-reputation-card"))
+        expect(card.attributes("data-level")).toBe("5");
+      expect(app.get(".cal-scenarios").text()).toContain("M31");
+    } finally {
+      app.unmount();
+    }
+  });
   it("shows every audience together without location or subject selectors", async () => {
     const app = mount(ActionResourceLevels);
     try {

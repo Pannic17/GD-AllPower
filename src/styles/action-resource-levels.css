@@ -1,7 +1,7 @@
 .cal-root {
   container-type: inline-size;
   --cal-wanted: #c6a271;
-  --cal-surveillance: #cf918b;
+  --cal-surveillance: #90b49b;
   --cal-reputation: #92adb1;
 }
 .cal-root .cal-heading h2 {
@@ -726,6 +726,223 @@
     display: block;
   }
   .cal-surveillance-card.cal-card {
+    display: block;
+  }
+}
+.cal-indicator-panels {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 28px;
+  align-items: stretch;
+}
+.cal-indicator-panels > .cal-card {
+  min-width: 0;
+}
+.cal-indicator-panels > .cal-surveillance-card.cal-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-top: 0;
+}
+.cal-reputation-main.cal-card {
+  --cal-signal: var(--cal-reputation);
+  display: flex;
+  flex-direction: column;
+}
+.cal-indicator-panels > .cal-card > .cal-card-heading {
+  grid-column: auto;
+  grid-row: auto;
+}
+.cal-indicator-panels > .cal-card > .cal-card-heading h3 {
+  color: var(--cal-signal);
+}
+.cal-indicator-panels .cal-surveillance-controls {
+  grid-column: auto;
+  grid-row: auto;
+}
+.cal-indicator-panels .cal-monitoring-responses {
+  grid-template-columns: 1fr;
+  gap: 22px;
+}
+.cal-indicator-panels .cal-surveillance-card > .cal-detail-trigger {
+  margin-top: auto;
+}
+.cal-reputation-main .cal-reputation-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+.cal-reputation-main .cal-reputation-row.cal-card {
+  padding: 16px 0 0;
+  border: 0;
+  border-top: 1px solid var(--border-soft);
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+}
+.cal-audience-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+}
+.cal-audience-heading h4 {
+  color: var(--cal-reputation);
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.7;
+}
+.cal-audience-heading > span {
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.8;
+}
+.cal-audience-heading strong {
+  color: var(--cal-reputation);
+  font-size: 19px;
+  margin-right: 3px;
+}
+.cal-reputation-row .cal-meter {
+  margin: 9px -5px 7px;
+}
+.cal-reputation-row .cal-meter button {
+  min-height: 40px;
+}
+.cal-reputation-row .cal-meter svg {
+  width: 21px;
+  height: 21px;
+}
+.cal-reputation-row .cal-card-effect {
+  margin: 0 0 6px;
+  font-size: 11px;
+  line-height: 1.85;
+}
+.cal-reputation-main .cal-reputation-row > .cal-detail-trigger {
+  margin: 0;
+  padding: 8px 0 12px;
+  border: 0;
+  color: var(--cal-reputation);
+  font-size: 10px;
+}
+.cal-main-card-note {
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.9;
+  margin: 12px 0 22px;
+}
+.cal-indicator-panels + .cal-scenarios {
+  width: 100%;
+  margin-top: 28px;
+}
+.cal-preset-group {
+  margin-top: 26px;
+}
+.cal-preset-group > header h4 {
+  font-size: 16px;
+  margin: 0 0 8px;
+}
+.cal-preset-group > header p {
+  margin: 0;
+  font-size: 11px;
+  color: var(--muted);
+}
+.cal-preset-group .cal-scenario-buttons {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+  margin: 16px 0 22px;
+}
+.cal-preset-group .cal-scenario-buttons button {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  text-align: left;
+}
+.cal-preset-kind {
+  color: var(--muted);
+  font-size: 9px !important;
+  line-height: 1.8;
+  letter-spacing: 0.06em;
+}
+.cal-preset-group[data-preset-kind="story-stage"] .cal-preset-kind,
+.cal-selected-preset[data-selected-preset-kind="story-stage"]
+  > .cal-preset-kind {
+  color: var(--accent);
+}
+.cal-scenario-buttons button strong {
+  font-size: 12px;
+  line-height: 1.75;
+  font-weight: 600;
+}
+.cal-scenario-buttons button small {
+  color: var(--muted);
+  font-size: 9px;
+  line-height: 1.8;
+}
+.cal-selected-preset {
+  border-top: 1px solid var(--border);
+  padding-top: 20px;
+  margin-top: 20px;
+}
+.cal-selected-preset > .cal-preset-kind {
+  margin: 0 0 8px;
+}
+.cal-selected-preset h4 {
+  margin: 0 0 10px;
+  font-size: 16px;
+}
+.cal-selected-preset .cal-scenario-description {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+.cal-detail {
+  --cal-detail-signal: var(--cal-reputation);
+}
+.cal-detail[data-detail-metric="surveillance"] {
+  --cal-detail-signal: var(--cal-surveillance);
+}
+.cal-detail
+  :is(
+    .cal-kicker,
+    .cal-detail-header h3,
+    .cal-current-level h4,
+    .cal-current-level dt,
+    .cal-level-number
+  ),
+.cal-detail .cal-level-index button[aria-pressed="true"] {
+  color: var(--cal-detail-signal);
+}
+.cal-detail .cal-system-boundary {
+  border-left-color: var(--cal-detail-signal);
+}
+.cal-detail .cal-current-level {
+  border-top: 2px solid var(--cal-detail-signal);
+}
+.cal-state-summary [data-summary-metric="surveillance"] > dt {
+  color: var(--cal-surveillance);
+}
+.cal-state-summary [data-summary-metric="reputation"] > dt {
+  color: var(--cal-reputation);
+}
+.cal-card :is(button, a):focus-visible {
+  outline-color: var(--cal-signal);
+}
+@container (max-width: 760px) {
+  .cal-indicator-panels {
+    grid-template-columns: 1fr;
+  }
+}
+@container (max-width: 420px) {
+  .cal-preset-group .cal-scenario-buttons {
+    grid-template-columns: 1fr;
+  }
+}
+@media print {
+  .cal-indicator-panels {
     display: block;
   }
 }

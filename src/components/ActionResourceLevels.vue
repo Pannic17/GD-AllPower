@@ -29,6 +29,31 @@ const reputationSystem = content.systems.find(
   (system) => system.id === "reputation",
 )!;
 const audiences = content.reputationAudiences;
+type ScenarioEntry = (typeof content.scenarios)[number] & {
+  kind?: "reading" | "story-stage";
+  missionId?: string;
+  stageLabel?: string;
+};
+const scenarios = content.scenarios as ScenarioEntry[];
+const selectedPreset = computed(() =>
+  scenarios.find((scenario) => scenario.id === selectedScenario.value),
+);
+const scenarioGroups = computed(() =>
+  [
+    {
+      kind: "story-stage",
+      title: "剧情阶段",
+      description: "载入故事节点的监视与四类声望，比较组织所处的政治环境。",
+      items: scenarios.filter((scenario) => scenario.kind === "story-stage"),
+    },
+    {
+      kind: "reading",
+      title: "自由组合示例",
+      description: "用独立设定的等级组合，观察不同社会评价怎样并存。",
+      items: scenarios.filter((scenario) => scenario.kind !== "story-stage"),
+    },
+  ].filter((group) => group.items.length > 0),
+);
 const valueFor = (id: string, audienceId?: string) =>
   currentActionLevel(
     state.value,
@@ -247,135 +272,137 @@ function resetSocialStates() {
           Simone与政党共用监视和声望。监视只有一个等级，声望分为四类，同时呈现、分别选择；社区的信任、盟友的认可、政商评价与执法机构的态度可以各不相同。
         </p>
       </header>
-      <article
-        class="cal-card cal-surveillance-card"
-        data-core-metric="surveillance"
-        :data-level="valueFor('surveillance')"
-      >
-        <div class="cal-card-heading">
-          <p class="cal-kicker">{{ surveillanceSystem.english }}</p>
-          <h3>{{ surveillanceSystem.title }}</h3>
-          <p>{{ surveillanceSystem.summary }}</p>
-        </div>
-        <div class="cal-surveillance-controls">
-          <div class="cal-grade-heading">
-            <strong>{{ valueFor("surveillance") }}<span> / 5</span></strong
-            ><span>{{ levelFor("surveillance").title }}</span>
-          </div>
-          <div class="cal-meter" role="group" aria-label="调整共用监视等级">
-            <button
-              v-for="step in 5"
-              :key="step"
-              type="button"
-              class="cal-step"
-              :class="{ 'is-filled': step <= valueFor('surveillance') }"
-              :aria-pressed="valueFor('surveillance') === step"
-              :aria-label="`监视${step}级：${surveillanceSystem.levels.find((level) => level.value === step)!.title}`"
-              @click="chooseLevel('surveillance', step)"
-            >
-              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                <path d="M2 12s3.8-7 10-7 10 7 10 7-3.8 7-10 7S2 12 2 12Z" />
-                <circle cx="12" cy="12" r="3.4" />
-                <circle class="cal-pupil" cx="12" cy="12" r=".8" /></svg
-              ><span class="cal-step-number">{{ step }}</span>
-            </button>
-          </div>
-          <p class="cal-meter-hint">1—5级单独选择，重复点击保持当前等级。</p>
-        </div>
-        <p class="cal-card-effect">{{ levelFor("surveillance").effect }}</p>
-        <dl class="cal-monitoring-responses">
-          <div>
-            <dt>政府和商业的当前反应</dt>
-            <dd>{{ monitoringResponse.governmentBusiness }}</dd>
-          </div>
-          <div>
-            <dt>FBI和警方的当前反应</dt>
-            <dd>{{ monitoringResponse.fbiPolice }}</dd>
-          </div>
-        </dl>
-        <button
-          type="button"
-          class="cal-detail-trigger"
-          :aria-pressed="focusedId === 'surveillance'"
-          aria-controls="core-level-detail"
-          @click="focusDetails('surveillance')"
-        >
-          详细了解监视等级 <span aria-hidden="true">↗</span>
-        </button>
-      </article>
-
-      <div class="cal-reputation-heading">
-        <p class="cal-kicker">FOUR AUDIENCES / SHARED REPUTATION</p>
-        <h4>四类声望，全部在场。</h4>
-        <p>
-          每一类都有自己的等级与合作后果。调整其中一项，不会覆盖另外三类，也不会改动监视。
-        </p>
-      </div>
-      <div
-        class="cal-reputation-grid"
-        aria-label="四类声望等级，同时显示并独立选择"
-      >
+      <div class="cal-indicator-panels cal-social-cards">
         <article
-          v-for="audience in audiences"
-          :key="audience.id"
-          class="cal-card cal-reputation-card"
-          data-core-metric="reputation"
-          :data-reputation-audience="audience.id"
-          :data-level="valueFor('reputation', audience.id)"
+          class="cal-card cal-surveillance-card"
+          data-core-metric="surveillance"
+          :data-level="valueFor('surveillance')"
         >
           <div class="cal-card-heading">
-            <p class="cal-kicker">{{ audience.english }}</p>
-            <h3>{{ audience.title }}</h3>
-            <p>{{ audience.summary }}</p>
+            <p class="cal-kicker">{{ surveillanceSystem.english }}</p>
+            <h3>{{ surveillanceSystem.title }}</h3>
+            <p>{{ surveillanceSystem.summary }}</p>
           </div>
-          <div class="cal-grade-heading">
-            <strong
-              >{{ valueFor("reputation", audience.id)
-              }}<span> / 5</span></strong
-            ><span>{{ levelFor("reputation", audience.id).title }}</span>
+          <div class="cal-surveillance-controls">
+            <div class="cal-grade-heading">
+              <strong>{{ valueFor("surveillance") }}<span> / 5</span></strong
+              ><span>{{ levelFor("surveillance").title }}</span>
+            </div>
+            <div class="cal-meter" role="group" aria-label="调整共用监视等级">
+              <button
+                v-for="step in 5"
+                :key="step"
+                type="button"
+                class="cal-step"
+                :class="{ 'is-filled': step <= valueFor('surveillance') }"
+                :aria-pressed="valueFor('surveillance') === step"
+                :aria-label="`监视${step}级：${surveillanceSystem.levels.find((level) => level.value === step)!.title}`"
+                @click="chooseLevel('surveillance', step)"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M2 12s3.8-7 10-7 10 7 10 7-3.8 7-10 7S2 12 2 12Z" />
+                  <circle cx="12" cy="12" r="3.4" />
+                  <circle class="cal-pupil" cx="12" cy="12" r=".8" /></svg
+                ><span class="cal-step-number">{{ step }}</span>
+              </button>
+            </div>
+            <p class="cal-meter-hint">1—5级单独选择，重复点击保持当前等级。</p>
           </div>
-          <div
-            class="cal-meter"
-            role="group"
-            :aria-label="`调整${audience.title}声望`"
-          >
-            <button
-              v-for="step in 5"
-              :key="step"
-              type="button"
-              class="cal-step"
-              :class="{
-                'is-filled': step <= valueFor('reputation', audience.id),
-              }"
-              :aria-pressed="valueFor('reputation', audience.id) === step"
-              :aria-label="`${audience.title}${step}级：${audience.levels.find((level) => level.value === step)!.title}`"
-              @click="chooseLevel('reputation', step, audience.id)"
-            >
-              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                <circle cx="9" cy="7" r="3" />
-                <path
-                  d="M3 19v-2.5A5.5 5.5 0 0 1 8.5 11h1A5.5 5.5 0 0 1 15 16.5V19M16 4.5a3 3 0 0 1 0 5.7M18 12a5 5 0 0 1 3 4.5V19"
-                /></svg
-              ><span class="cal-step-number">{{ step }}</span>
-            </button>
-          </div>
-          <p class="cal-card-effect">
-            {{ levelFor("reputation", audience.id).effect }}
-          </p>
+          <p class="cal-card-effect">{{ levelFor("surveillance").effect }}</p>
+          <dl class="cal-monitoring-responses">
+            <div>
+              <dt>政府和商业的当前反应</dt>
+              <dd>{{ monitoringResponse.governmentBusiness }}</dd>
+            </div>
+            <div>
+              <dt>FBI和警方的当前反应</dt>
+              <dd>{{ monitoringResponse.fbiPolice }}</dd>
+            </div>
+          </dl>
           <button
             type="button"
             class="cal-detail-trigger"
-            :aria-pressed="focusedId === audience.id"
+            :aria-pressed="focusedId === 'surveillance'"
             aria-controls="core-level-detail"
-            @click="focusDetails(audience.id)"
+            @click="focusDetails('surveillance')"
           >
-            详细了解{{ audience.title }} <span aria-hidden="true">↗</span>
+            详细了解监视等级 <span aria-hidden="true">↗</span>
           </button>
         </article>
+        <article
+          class="cal-card cal-reputation-main"
+          data-resource-family="reputation"
+        >
+          <div class="cal-card-heading">
+            <p class="cal-kicker">FOUR AUDIENCES / SHARED REPUTATION</p>
+            <h3>声望等级</h3>
+            <p>
+              四类评价始终同时显示，各自选择1—5级；主角与政党共同面对这些评价，调整一类不会覆盖其余等级。
+            </p>
+          </div>
+          <div
+            class="cal-reputation-grid"
+            aria-label="四类声望，同时显示并独立选择"
+          >
+            <article
+              v-for="audience in audiences"
+              :key="audience.id"
+              class="cal-card cal-reputation-card cal-reputation-row"
+              data-core-metric="reputation"
+              :data-reputation-audience="audience.id"
+              :data-level="valueFor('reputation', audience.id)"
+            >
+              <div class="cal-audience-heading">
+                <h4>{{ audience.title }}</h4>
+                <span
+                  ><strong>{{ valueFor("reputation", audience.id) }}</strong> /
+                  5 · {{ levelFor("reputation", audience.id).title }}</span
+                >
+              </div>
+              <div
+                class="cal-meter"
+                role="group"
+                :aria-label="`调整${audience.title}声望`"
+              >
+                <button
+                  v-for="step in 5"
+                  :key="step"
+                  type="button"
+                  class="cal-step"
+                  :class="{
+                    'is-filled': step <= valueFor('reputation', audience.id),
+                  }"
+                  :aria-pressed="valueFor('reputation', audience.id) === step"
+                  :aria-label="`${audience.title}${step}级：${audience.levels.find((level) => level.value === step)!.title}`"
+                  @click="chooseLevel('reputation', step, audience.id)"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <circle cx="9" cy="7" r="3" />
+                    <path
+                      d="M3 19v-2.5A5.5 5.5 0 0 1 8.5 11h1A5.5 5.5 0 0 1 15 16.5V19M16 4.5a3 3 0 0 1 0 5.7M18 12a5 5 0 0 1 3 4.5V19"
+                    /></svg
+                  ><span class="cal-step-number">{{ step }}</span>
+                </button>
+              </div>
+              <p class="cal-card-effect">
+                {{ levelFor("reputation", audience.id).effect }}
+              </p>
+              <button
+                type="button"
+                class="cal-detail-trigger"
+                :aria-pressed="focusedId === audience.id"
+                aria-controls="core-level-detail"
+                @click="focusDetails(audience.id)"
+              >
+                查看{{ audience.title }}分级 <span aria-hidden="true">↗</span>
+              </button>
+            </article>
+          </div>
+          <p class="cal-main-card-note">
+            四类声望最低为1级，重复选择保持当前等级，不会清零。
+          </p>
+        </article>
       </div>
-      <p class="cal-shared-note">
-        监视与四类声望最低为1级。图标只点亮所选等级，重复选择不会清零；每类声望均为主角与政党共同面对的评价。
-      </p>
 
       <section
         class="cal-scenarios"
@@ -383,34 +410,58 @@ function resetSocialStates() {
       >
         <p class="cal-kicker">FIVE READINGS / ONE POLITICAL FIELD</p>
         <h3 id="core-level-scenarios-title">
-          五项读数，拼出同一座城市的处境。
+          从剧情节点出发，也可以自由组合。
         </h3>
         <p>
-          情境按钮一次载入监视与四类声望的阅读组合，保留上方通缉星级；五项后果始终同时展示。
+          选择剧情阶段或自由组合示例，一次载入监视与四类声望；上方通缉保持你的选择，下方并列呈现五项后果。
         </p>
         <div
-          class="cal-scenario-buttons"
-          role="group"
-          aria-label="载入监视和四类声望的阅读组合"
+          v-for="group in scenarioGroups"
+          :key="group.kind"
+          class="cal-preset-group"
+          :data-preset-kind="group.kind"
         >
-          <button
-            v-for="scenario in content.scenarios"
-            :key="scenario.id"
-            type="button"
-            :aria-pressed="selectedScenario === scenario.id"
-            :title="scenario.description"
-            @click="loadScenario(scenario.id)"
+          <header>
+            <h4>{{ group.title }}</h4>
+            <p>{{ group.description }}</p>
+          </header>
+          <div
+            class="cal-scenario-buttons"
+            role="group"
+            :aria-label="`载入${group.title}`"
           >
-            {{ scenario.title }}
-          </button>
+            <button
+              v-for="scenario in group.items"
+              :key="scenario.id"
+              type="button"
+              :aria-pressed="selectedScenario === scenario.id"
+              :title="scenario.description"
+              :data-scenario-id="scenario.id"
+              :data-scenario-kind="scenario.kind || 'reading'"
+              :data-preset-id="scenario.id"
+              :data-preset-kind="scenario.kind"
+              :data-preset-mission="scenario.missionId"
+              @click="loadScenario(scenario.id)"
+            >
+              <span class="cal-preset-kind">{{
+                scenario.kind === "story-stage" ? "剧情节点" : "自由组合示例"
+              }}</span><strong>{{ scenario.title }}</strong
+              ><small v-if="scenario.stageLabel || scenario.missionId">{{
+                [scenario.stageLabel, scenario.missionId]
+                  .filter(Boolean)
+                  .join(" · ")
+              }}</small>
+            </button>
+          </div>
         </div>
         <div class="cal-feedback" aria-live="polite" aria-atomic="true">
           <dl class="cal-state-summary">
             <div data-summary-metric="surveillance">
               <dt>{{ surveillanceSystem.title }}</dt>
               <dd>
-                <strong>{{ valueFor("surveillance") }}</strong
-                ><span> / 5 · {{ levelFor("surveillance").title }}</span>
+                <strong>{{ valueFor("surveillance") }}</strong><span>
+                  / 5 · {{ levelFor("surveillance").title }}</span
+                >
                 <p class="cal-combination-effect">
                   {{ levelFor("surveillance").effect }}
                 </p>
@@ -424,8 +475,7 @@ function resetSocialStates() {
             >
               <dt>{{ audience.title }}</dt>
               <dd>
-                <strong>{{ valueFor("reputation", audience.id) }}</strong
-                ><span>
+                <strong>{{ valueFor("reputation", audience.id) }}</strong><span>
                   / 5 · {{ levelFor("reputation", audience.id).title }}</span
                 >
                 <p class="cal-combination-effect">
@@ -447,9 +497,25 @@ function resetSocialStates() {
               </dd>
             </div>
           </dl>
-          <p v-if="scenarioDescription" class="cal-scenario-description">
-            {{ scenarioDescription }}
-          </p>
+          <div
+            v-if="selectedPreset"
+            class="cal-selected-preset"
+            :data-selected-preset-kind="selectedPreset.kind || 'reading'"
+          >
+            <p class="cal-preset-kind">
+              {{
+                selectedPreset.kind === "story-stage"
+                  ? "剧情节点"
+                  : "自由组合示例"
+              }}<span v-if="selectedPreset.stageLabel">
+                · {{ selectedPreset.stageLabel }}</span
+              ><span v-if="selectedPreset.missionId">
+                · {{ selectedPreset.missionId }}</span
+              >
+            </p>
+            <h4>{{ selectedPreset.title }}</h4>
+            <p class="cal-scenario-description">{{ scenarioDescription }}</p>
+          </div>
           <p>{{ feedback }}</p>
         </div>
         <div class="cal-scenario-actions">
@@ -497,8 +563,7 @@ function resetSocialStates() {
               aria-controls="core-current-level"
               @click="chooseFocusedLevel(level.value)"
             >
-              <span class="cal-level-number">{{ level.value }}</span
-              ><span
+              <span class="cal-level-number">{{ level.value }}</span><span
                 ><strong>{{ level.title }}</strong
                 ><small>{{ level.english }}</small></span
               >

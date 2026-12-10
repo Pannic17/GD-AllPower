@@ -28,6 +28,7 @@ export async function generateGameplay(root, archive, notice) {
   await validate(resources);
   await validate(community);
   for (const items of [
+    core.scenarios,
     resources.resources,
     resources.loops,
     resources.pressurePresets,
@@ -97,6 +98,9 @@ export async function generateGameplay(root, archive, notice) {
     throw new Error("Incomplete institutional monitoring responses");
   for (const scenario of core.scenarios)
     if (
+      !["reading", "story-stage"].includes(scenario.kind) ||
+      (scenario.kind === "story-stage" &&
+        (!missionIds.has(scenario.missionId) || !scenario.stageLabel)) ||
       !Number.isInteger(scenario.values.surveillance) ||
       scenario.values.surveillance < 1 ||
       scenario.values.surveillance > 5 ||
@@ -107,6 +111,17 @@ export async function generateGameplay(root, archive, notice) {
       )
     )
       throw new Error("Invalid core action scenario");
+  const bombingPreset = core.scenarios.find(
+    (item) => item.kind === "story-stage" && item.missionId === "M31",
+  );
+  if (
+    !bombingPreset ||
+    bombingPreset.values.surveillance !== 1 ||
+    Object.values(bombingPreset.values.reputations).some((value) => value !== 5)
+  )
+    throw new Error(
+      "The confirmed post-bombing snapshot must have monitoring one and all reputations five",
+    );
   const missionLinks = (ids = []) =>
     ids
       .map(
@@ -148,7 +163,7 @@ export async function generateGameplay(root, archive, notice) {
   }
   f1 += "### 监视与四类声望的情境组合\n\n";
   for (const item of core.scenarios)
-    f1 += `#### ${item.title}\n\n已知监视${item.values.surveillance}级；${core.reputationAudiences.map((a) => a.title + item.values.reputations[a.id] + "级").join("，")}。${item.description}\n\n${item.lesson}\n\n`;
+    f1 += `#### ${item.title}\n\n${item.kind === "story-stage" ? `**剧情节点 · ${item.stageLabel}** ${missionLinks([item.missionId])}` : "**自由组合示例**"}\n\n已知监视${item.values.surveillance}级；${core.reputationAudiences.map((a) => a.title + item.values.reputations[a.id] + "级").join("，")}。${item.description}\n\n${item.lesson}\n\n`;
   f1 +=
     core.comparison.map((text) => "- " + text).join("\n") +
     "\n\n" +

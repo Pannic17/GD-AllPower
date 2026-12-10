@@ -482,7 +482,8 @@
           "fbi-police": 1
         }
       },
-      "lesson": "四类评价分别来自具体经历。居民受损不会使所有合作方同时转向；这组数值仅为阅读示例，不是事件自动结算公式。"
+      "lesson": "四类评价分别来自具体经历。居民受损不会使所有合作方同时转向；这组数值仅为阅读示例，不是事件自动结算公式。",
+      "kind": "reading"
     },
     {
       "id": "public-service",
@@ -497,7 +498,8 @@
           "fbi-police": 2
         }
       },
-      "lesson": "社区与联盟支持可以和较高监视并存。监视主要呈现政府商业与执法反应，不自动扣除社区或联盟声望；数值仅供阅读对照。"
+      "lesson": "社区与联盟支持可以和较高监视并存。监视主要呈现政府商业与执法反应，不自动扣除社区或联盟声望；数值仅供阅读对照。",
+      "kind": "reading"
     },
     {
       "id": "after-pursuit",
@@ -512,7 +514,8 @@
           "fbi-police": 4
         }
       },
-      "lesson": "FBI和警方的专业认可不等于政治结盟，也不会自动降低监视。四类声望分别保留，不以一种认可替代另一方授权；这不是正式结局条件。"
+      "lesson": "FBI和警方的专业认可不等于政治结盟，也不会自动降低监视。四类声望分别保留，不以一种认可替代另一方授权；这不是正式结局条件。",
+      "kind": "reading"
     },
     {
       "id": "fragmented-support",
@@ -527,7 +530,134 @@
           "fbi-police": 3
         }
       },
-      "lesson": "正式会谈、学校合作与居民信任需要不同工作，任何一项都不能一键兑换其他三项。所有数字只帮助比较这一阅读情境。"
+      "lesson": "正式会谈、学校合作与居民信任需要不同工作，任何一项都不能一键兑换其他三项。所有数字只帮助比较这一阅读情境。",
+      "kind": "reading"
+    },
+    {
+      "id": "stage-m11",
+      "kind": "story-stage",
+      "missionId": "M11",
+      "stageLabel": "阶段方案",
+      "title": "M11 · 黑豹党成立",
+      "description": "新增阶段方案：组织刚成立，社区与潜在盟友开始接触，制度和执法认可仍有限；数值可调整。",
+      "values": {
+        "surveillance": 1,
+        "reputations": {
+          "community": 2,
+          "alliance-education": 2,
+          "government-business": 1,
+          "fbi-police": 1
+        }
+      },
+      "lesson": "成立不等于公共服务、联盟授权或组织治理已经成熟；这是本轮新增的初始快照，不是此前定稿。"
+    },
+    {
+      "id": "stage-m19",
+      "kind": "story-stage",
+      "missionId": "M19",
+      "stageLabel": "阶段方案",
+      "title": "M19 · Trey入狱",
+      "description": "新增阶段方案：Trey入狱时已有社区与盟友基础，政治关注增强；本组数值可调整。",
+      "values": {
+        "surveillance": 3,
+        "reputations": {
+          "community": 3,
+          "alliance-education": 3,
+          "government-business": 2,
+          "fbi-police": 1
+        }
+      },
+      "lesson": "入狱事件与后续领导交接按固定主线展开，声望不裁定有罪，也不表示Robert已在本节点完成接管。"
+    },
+    {
+      "id": "stage-m31",
+      "kind": "story-stage",
+      "missionId": "M31",
+      "stageLabel": "已确认节点",
+      "title": "M31 · Blackwood轰炸之后",
+      "description": "轰炸之后，四类声望达到最高5级，监视回到1级；毁坏的住房、设施与灾后救援仍然存在。",
+      "values": {
+        "surveillance": 1,
+        "reputations": {
+          "community": 5,
+          "alliance-education": 5,
+          "government-business": 5,
+          "fbi-police": 5
+        }
+      },
+      "lesson": "这是用户已确认的节点规则；声望峰值不修复物质损失，政府商业及FBI警方的高声望也不等于结盟、司法豁免或取消后续悲剧。"
+    },
+    {
+      "id": "stage-m34",
+      "kind": "story-stage",
+      "missionId": "M34",
+      "stageLabel": "阶段方案",
+      "title": "M34 · Franklin遇害之后",
+      "description": "新增阶段方案：Franklin遇害后，既有群众基础仍在，联盟协调承压，政治关注加深；数值可调整。",
+      "values": {
+        "surveillance": 4,
+        "reputations": {
+          "community": 4,
+          "alliance-education": 3,
+          "government-business": 2,
+          "fbi-police": 2
+        }
+      },
+      "lesson": "M34的死亡事件保持固定，不以预设提前确认线人身份，也不把Ed在此刻写成已完成最高领导接管。"
+    },
+    {
+      "id": "stage-m43",
+      "kind": "story-stage",
+      "missionId": "M43",
+      "stageLabel": "阶段方案",
+      "title": "M43 · Trey获释归来",
+      "description": "新增阶段方案：Trey获释归来，组织进入整顿与重建过程；各方合作仍需重新积累，数值可调整。",
+      "values": {
+        "surveillance": 3,
+        "reputations": {
+          "community": 3,
+          "alliance-education": 3,
+          "government-business": 2,
+          "fbi-police": 2
+        }
+      },
+      "lesson": "本节点不是重建完成；后续访华、驱逐Ed与第二次领导进程继续按主线展开。"
+    },
+    {
+      "id": "stage-m55",
+      "kind": "story-stage",
+      "missionId": "M55",
+      "stageLabel": "阶段方案",
+      "title": "M55 · Trey死亡之后",
+      "description": "新增阶段方案：Trey死亡引发哀悼与最后一次团结，组织进入领导过渡；本组数值可调整。",
+      "values": {
+        "surveillance": 4,
+        "reputations": {
+          "community": 4,
+          "alliance-education": 4,
+          "government-business": 2,
+          "fbi-police": 2
+        }
+      },
+      "lesson": "Trey死亡保持固定，Robert到M57才正式重新接管；此预设不补定凶手、阴谋归因或新的继任职位。"
+    },
+    {
+      "id": "stage-m60",
+      "kind": "story-stage",
+      "missionId": "M60",
+      "stageLabel": "阶段方案",
+      "title": "M60 · 统一组织覆灭",
+      "description": "新增阶段方案：统一组织覆灭后，项目与各方关系留下不同程度的遗产；数值可随具体终章路线调整。",
+      "values": {
+        "surveillance": 3,
+        "reputations": {
+          "community": 3,
+          "alliance-education": 2,
+          "government-business": 2,
+          "fbi-police": 2
+        }
+      },
+      "lesson": "M60不等于所有成员死亡或全部关系清零；Simone存活、Robert在E01离城保持固定，数值不是新的胜利条件。"
     }
   ],
   "comparison": [
@@ -538,5 +668,5 @@
     "监视主要展示政府和商业、FBI和警方的反应；监视升高不自动扣除四类声望，执法高声望也不自动降低监视。",
     "剧情中的法庭、政治追诉与法律尾声按任务表现，不由普通追捕生成，也不作为常驻资源。高监视不提前揭露线人，不自动触发军队、人物死亡或终章。"
   ],
-  "closing": "主角与政党共用一项监视和四类声望，全部默认1级；四类声望同时展示，分别保留。情境按钮仅载入阅读示例，不改变通缉，也不计算正式涨跌。再次点击当前通缉星级或结束追捕都只将通缉归零，不留犯罪记录。选择器只点亮图标、不加选中框，具体权重仍待设计验证。"
+  "closing": "主角与政党共用一项监视和四类声望，默认1级、分别保留。下方预设分为阅读示例与剧情阶段，手动载入且不改通缉；M31轰炸后监视1级、四类声望5级为已确认规则，其余阶段数值为本轮新增可调整方案。监视用绿色、声望用蓝色，图标只点亮、不加选中框；通缉复点归零且不留犯罪记录。"
 }

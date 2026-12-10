@@ -4,8 +4,13 @@ type ActionLevel = (typeof source.systems)[number]["levels"][number] & {
   monitoringImpact?: string;
   reputationImpact?: string;
 };
+type ActionScenario = (typeof source.scenarios)[number] & {
+  missionId?: string;
+  stageLabel?: string;
+};
 export const coreActionLevels = {
   ...source,
+  scenarios: source.scenarios.map((scenario): ActionScenario => scenario),
   systems: source.systems.map((system) => ({
     ...system,
     levels: system.levels.map((level): ActionLevel => level),
