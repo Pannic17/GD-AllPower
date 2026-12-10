@@ -66,28 +66,19 @@ export async function generateGameplay(root, archive, notice) {
     .levels.map((level) => level.title);
   if (watchTitles.join("|") !== resources.watchLevels.join("|"))
     throw new Error("Surveillance scales must share the same names");
-  const audienceIds = [
-    "community",
-    "alliance-education",
-    "government-business",
-    "fbi-police",
-  ];
   if (
-    core.reputationAudiences.map((item) => item.id).join("|") !==
-    audienceIds.join("|")
+    core.reputationResponses.map((item) => item.value).join(",") !==
+      "1,2,3,4,5" ||
+    core.reputationResponses.some((item) =>
+      [
+        "community",
+        "allianceEducation",
+        "governmentBusiness",
+        "fbiPolice",
+      ].some((key) => typeof item[key] !== "string" || !item[key].trim()),
+    )
   )
-    throw new Error("Invalid reputation audiences");
-  for (const audience of core.reputationAudiences) {
-    if (audience.levels.map((level) => level.value).join(",") !== "1,2,3,4,5")
-      throw new Error("Invalid audience reputation levels");
-    for (const level of audience.levels)
-      if (
-        ["title", "scene", "effect", "response", "limits"].some(
-          (key) => typeof level[key] !== "string" || !level[key].trim(),
-        )
-      )
-        throw new Error("Incomplete audience reputation description");
-  }
+    throw new Error("Incomplete group reactions for unified reputation");
   if (
     core.monitoringResponses.map((item) => item.value).join(",") !==
       "1,2,3,4,5" ||
@@ -104,11 +95,11 @@ export async function generateGameplay(root, archive, notice) {
       !Number.isInteger(scenario.values.surveillance) ||
       scenario.values.surveillance < 1 ||
       scenario.values.surveillance > 5 ||
-      Object.keys(scenario.values.reputations).sort().join("|") !==
-        [...audienceIds].sort().join("|") ||
-      Object.values(scenario.values.reputations).some(
-        (value) => !Number.isInteger(value) || value < 1 || value > 5,
-      )
+      Object.keys(scenario.values).sort().join("|") !==
+        "reputation|surveillance" ||
+      !Number.isInteger(scenario.values.reputation) ||
+      scenario.values.reputation < 1 ||
+      scenario.values.reputation > 5
     )
       throw new Error("Invalid core action scenario");
   const bombingPreset = core.scenarios.find(
@@ -117,10 +108,10 @@ export async function generateGameplay(root, archive, notice) {
   if (
     !bombingPreset ||
     bombingPreset.values.surveillance !== 1 ||
-    Object.values(bombingPreset.values.reputations).some((value) => value !== 5)
+    bombingPreset.values.reputation !== 5
   )
     throw new Error(
-      "The confirmed post-bombing snapshot must have monitoring one and all reputations five",
+      "The confirmed post-bombing snapshot must have monitoring one and reputation five",
     );
   const missionLinks = (ids = []) =>
     ids
@@ -151,19 +142,16 @@ export async function generateGameplay(root, archive, notice) {
     }
   }
   f1 +=
-    "### 监视引起的两类机构反应\n\n监视由主角和政党共用，主要反映政府和商业、FBI和警方的反应。社区与联盟教育的态度由各自声望说明，不因监视选择自动扣减。\n\n";
+    "### 监视引起的两类机构反应\n\n监视由主角和政党共用，主要反映政府和商业、FBI和警方的反应。声望是另一项统一等级，不因监视选择自动扣减。\n\n";
   for (const item of core.monitoringResponses)
     f1 += `#### 监视${item.value}级\n\n**政府和商业：** ${item.governmentBusiness}\n\n**FBI和警方：** ${item.fbiPolice}\n\n`;
   f1 +=
-    "### 四类声望同时显示\n\n四类均评价主角与政党这一共同体，不设置个人、政党、地区或群体筛选。四项等级分别选择，始终同时显示。\n\n";
-  for (const audience of core.reputationAudiences) {
-    f1 += `### ${audience.title} / ${audience.english}\n\n${audience.summary}\n\n`;
-    for (const item of audience.levels)
-      f1 += `#### ${item.value}级 · ${item.title}\n\n**可见表现：** ${item.scene}\n\n**群体反应：** ${item.effect}\n\n**怎样回应：** ${item.response}\n\n**规则边界：** ${item.limits}\n\n`;
-  }
-  f1 += "### 监视与四类声望的情境组合\n\n";
+    "### 统一声望下的四类反应\n\n主角与政党共用一个声望值。社区内、联盟内和教育业、政府和商业、FBI和警方只呈现不同后果，不设置各自等级或筛选。\n\n";
+  for (const item of core.reputationResponses)
+    f1 += `#### 声望${item.value}级\n\n**社区内：** ${item.community}\n\n**联盟内和教育业：** ${item.allianceEducation}\n\n**政府和商业：** ${item.governmentBusiness}\n\n**FBI和警方：** ${item.fbiPolice}\n\n`;
+  f1 += "### 监视与声望的情境组合\n\n";
   for (const item of core.scenarios)
-    f1 += `#### ${item.title}\n\n${item.kind === "story-stage" ? `**剧情节点 · ${item.stageLabel}** ${missionLinks([item.missionId])}` : "**自由组合示例**"}\n\n已知监视${item.values.surveillance}级；${core.reputationAudiences.map((a) => a.title + item.values.reputations[a.id] + "级").join("，")}。${item.description}\n\n${item.lesson}\n\n`;
+    f1 += `#### ${item.title}\n\n${item.kind === "story-stage" ? `**剧情节点 · ${item.stageLabel}** ${missionLinks([item.missionId])}` : "**自由组合示例**"}\n\n监视${item.values.surveillance}级、统一声望${item.values.reputation}级。${item.description}\n\n${item.lesson}\n\n`;
   f1 +=
     core.comparison.map((text) => "- " + text).join("\n") +
     "\n\n" +

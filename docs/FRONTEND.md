@@ -169,7 +169,7 @@ FactionHistory根据sections.length展示，生成器允许任意条数和空列
 /gameplay/resources与/gameplay/community分别为行动资源、社区建设，F栏启用两项并保留原分组导航行为。内容分别由content/resource-gameplay.json与content/community-gameplay.json维护；纯函数describePressure和computeCommunityPlan负责阅读示例，不读写玩家存档。通缉为即时追捕反馈，不生成犯罪记录；低星仅极轻微影响声望，高星推高监视。剧情司法程序不作为常驻资源；建设检查空间、人手、供应、治理与运营支持。generate-gameplay.mjs验证图片和任务链接，生成两份网页同源Markdown下载；既有完整讨论稿继续保留。
 
 
-ActionResourceLevels.vue在F1旧十类说明区之前展示两个模块：通缉单独展示，一项监视与四类声望在第二模块同时呈现。内容由content/core-action-levels.json维护，样式隔离为cal-前缀。core-action-levels.ts分别维护通缉、主角与政党共用的监视和四项固定声望，不再维护地区、群体或对象选择；各选择互不覆盖，结束追捕只将通缉归零，不建立案件状态。旧压力观察台使用相同1—5监视刻度，下载文档同步全部具体说明。
+ActionResourceLevels.vue在F1旧十类说明区之前呈现监视与声望两张主卡，通缉说明单独保留。内容由content/core-action-levels.json维护，样式隔离为cal-前缀。core-action-levels.ts维护通缉、主角与政党共用的一项监视和一个统一声望，不维护群体数值或地区／群体／对象选择；结束追捕只将通缉归零，不建立案件状态。两卡后设置全宽预设区，下载文档同步同级群体反应。
 
 ### 2026-12-09：用户最新通缉机制与独立组合控件
 
@@ -208,3 +208,11 @@ scenarios增加kind：四个原有情境为reading，七个新增剧情快照为
 M31标为“已确认节点”，验证surveillance=1且四类reputations均为5；这是本次用户确认的固定状态。其余阶段标“阶段方案”，description和lesson说明本轮新增、可调整，不能表述成旧定稿。下载文档同步kind、任务链接、标签和全部五项快照，M31边界保留轰炸物损、救援及机构非结盟／非豁免。
 
 UI使用绿色表示监视、蓝色表示声望，保留中性炭黑卡片和图标点亮而无选中外框。预设组件位于两张主卡之后，独立占满宽度，按阅读示例／剧情阶段分组；四类声望仍同时显示，不恢复任何范围或对象筛选。历史记录保留，本项覆盖最新布局、识别色和M31固定节点。
+
+### 2026-12-10：单值声望与reputationResponses
+
+用户最新纠正覆盖reputationAudiences、四项声望字典与四卡布局。删除reputationAudiences，systems.reputation保留唯一1—5等级；新增reputationResponses五行，每行以value读取community、allianceEducation、governmentBusiness、fbiPolice四类反应。它们均由同一个reputation值索引，不创建独立等级。monitoringResponses结构及内容保持。
+
+11个scenarios的kind、missionId、stageLabel保留，values统一为surveillance与reputation两个数字；M31固定{surveillance:1,reputation:5}，其他阶段先取原community快照值，仍标可调整方案。生成器和下载只输出两个值及同级反应，不保留旧reputations对象或四项各5文案。私人关系不进入声望状态。
+
+监视绿色、声望蓝色，各为一张主卡，下方全宽11预设保留。二者默认最低1级，无0级按钮；声望后果中的四方反应不产生筛选或额外控件。通缉复点归零、不改其他控件、无犯罪记录、图标无选中框及键盘焦点保持，旧记录作为历史由本项覆盖。
