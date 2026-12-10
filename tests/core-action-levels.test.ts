@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { RouterLinkStub } from "@vue/test-utils";
 import { mount } from "@vue/test-utils";
 import ActionResourceLevels from "../src/components/ActionResourceLevels.vue";
 import {
@@ -12,7 +13,9 @@ import {
 
 describe("one shared reputation with group reactions", () => {
   it("exposes both increase and decrease guides in the relevant cards by default", async () => {
-    const app = mount(ActionResourceLevels);
+    const app = mount(ActionResourceLevels, {
+      global: { stubs: { RouterLink: RouterLinkStub } },
+    });
     try {
       for (const metric of ["surveillance", "reputation"]) {
         const card = app.get(`[data-core-metric="${metric}"]`);
@@ -40,7 +43,9 @@ describe("one shared reputation with group reactions", () => {
     }
   });
   it("shows one reputation control beside monitoring and puts presets immediately below", async () => {
-    const app = mount(ActionResourceLevels);
+    const app = mount(ActionResourceLevels, {
+      global: { stubs: { RouterLink: RouterLinkStub } },
+    });
     try {
       expect(app.findAll('[data-core-metric="reputation"]')).toHaveLength(1);
       expect(app.findAll("[data-reputation-audience]")).toHaveLength(0);
@@ -64,7 +69,9 @@ describe("one shared reputation with group reactions", () => {
   });
 
   it("updates four read-only reactions from one reputation value without coupling monitoring", async () => {
-    const app = mount(ActionResourceLevels);
+    const app = mount(ActionResourceLevels, {
+      global: { stubs: { RouterLink: RouterLinkStub } },
+    });
     try {
       const reputation = app.get('[data-core-metric="reputation"]');
       const choice = reputation.findAll(".cal-step")[3]!;
@@ -105,7 +112,9 @@ describe("one shared reputation with group reactions", () => {
   });
 
   it("loads the confirmed post-bombing snapshot as monitoring one and reputation five", async () => {
-    const app = mount(ActionResourceLevels);
+    const app = mount(ActionResourceLevels, {
+      global: { stubs: { RouterLink: RouterLinkStub } },
+    });
     try {
       const wanted = app.get('[data-core-metric="wanted"]');
       await wanted.findAll(".cal-step")[2]!.trigger("click");
@@ -117,6 +126,90 @@ describe("one shared reputation with group reactions", () => {
       expect(
         app.get('[data-core-metric="reputation"]').attributes("data-level"),
       ).toBe("5");
+    } finally {
+      app.unmount();
+    }
+  });
+
+  it("only reads the selected combination and updates its consequences for all 25 pairs", async () => {
+    const app = mount(ActionResourceLevels, {
+      global: { stubs: { RouterLink: RouterLinkStub } },
+    });
+    try {
+      const result = app.get("#core-level-detail");
+      expect(app.findAll(".cal-level-index")).toHaveLength(0);
+      expect(
+        result.findAll("button, input, select, textarea, [role='button']"),
+      ).toHaveLength(0);
+      expect(result.findAll("[data-level-change-guide]")).toHaveLength(0);
+      const monitoring = app.get('[data-core-metric="surveillance"]');
+      const reputation = app.get('[data-core-metric="reputation"]');
+      for (let surveillance = 1; surveillance <= 5; surveillance++) {
+        await monitoring
+          .findAll(".cal-step")
+          [surveillance - 1]!.trigger("click");
+        for (let value = 1; value <= 5; value++) {
+          await reputation.findAll(".cal-step")[value - 1]!.trigger("click");
+          expect(result.attributes("data-combined-surveillance")).toBe(
+            String(surveillance),
+          );
+          expect(result.attributes("data-combined-reputation")).toBe(
+            String(value),
+          );
+          const watch = coreActionLevels.monitoringResponses.find(
+            (item) => item.value === surveillance,
+          )!;
+          const support = coreActionLevels.reputationResponses.find(
+            (item) => item.value === value,
+          )!;
+          for (const expected of [
+            watch.governmentBusiness,
+            watch.fbiPolice,
+            support.community,
+            support.allianceEducation,
+            support.governmentBusiness,
+            support.fbiPolice,
+          ])
+            expect(result.text()).toContain(expected);
+          expect(result.findAll(".cal-institution-response")).toHaveLength(2);
+          expect(
+            result
+              .get('[data-reputation-reaction="community"]')
+              .find(".cal-institution-response")
+              .exists(),
+          ).toBe(false);
+          expect(
+            result
+              .get('[data-reputation-reaction="alliance-education"]')
+              .find(".cal-institution-response")
+              .exists(),
+          ).toBe(false);
+          expect(result.get("[data-combined-situation]").text()).toContain(
+            value >= 3
+              ? surveillance >= 3
+                ? "人民支持，与政治压力并存。"
+                : "支持已经形成，已知压力仍较低。"
+              : surveillance >= 3
+                ? "社区根基尚弱，政治压力已到来。"
+                : "信任仍在积累，关注尚未退场。",
+          );
+          expect(monitoring.attributes("data-level")).toBe(
+            String(surveillance),
+          );
+          expect(reputation.attributes("data-level")).toBe(String(value));
+        }
+      }
+      expect(
+        app
+          .get(".cal-scenarios")
+          .findAll(".cal-state-summary, .cal-combination-reactions"),
+      ).toHaveLength(0);
+      await app.get('button[data-preset-mission="M31"]').trigger("click");
+      expect(result.attributes("data-combined-surveillance")).toBe("1");
+      expect(result.attributes("data-combined-reputation")).toBe("5");
+      expect(result.get('[data-summary-metric="reputation"]').text()).toContain(
+        "人民声望峰值",
+      );
     } finally {
       app.unmount();
     }

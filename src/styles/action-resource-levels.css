@@ -205,8 +205,11 @@
   color: var(--cal-signal);
   font-size: 17px;
 }
-.cal-detail-trigger[aria-pressed="true"] {
+.cal-detail-trigger:hover {
   color: var(--cal-signal);
+}
+.cal-detail-trigger {
+  text-decoration: none;
 }
 .cal-root :is(button, a):focus-visible {
   outline: 2px solid var(--accent);
@@ -228,81 +231,6 @@
 .cal-detail-header > p:last-child {
   color: var(--muted);
   font-size: 12px;
-}
-.cal-detail-grid {
-  display: grid;
-  grid-template-columns: minmax(200px, 0.75fr) minmax(0, 1.5fr);
-  gap: 28px;
-  margin-top: 30px;
-}
-.cal-level-index {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  min-width: 0;
-}
-.cal-level-index button {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  width: 100%;
-  padding: 13px 15px;
-  border: 1px solid var(--border-soft);
-  text-align: left;
-  color: var(--text);
-  background: var(--surface);
-  cursor: pointer;
-}
-.cal-level-index button[aria-pressed="true"] {
-  color: var(--accent);
-}
-.cal-level-number {
-  min-width: 22px;
-  color: var(--accent);
-  font-size: 21px;
-  font-weight: 700;
-}
-.cal-level-index strong {
-  display: block;
-  font-size: 12px;
-  line-height: 1.6;
-  font-weight: 600;
-}
-.cal-level-index small {
-  display: block;
-  color: var(--muted);
-  margin-top: 5px;
-  font-size: 8px;
-  line-height: 1.5;
-  letter-spacing: 0.04em;
-}
-.cal-current-level {
-  padding: 28px;
-  border: 1px solid var(--border);
-  background: var(--surface);
-  min-width: 0;
-}
-.cal-current-level h4 {
-  font-size: 25px;
-  line-height: 1.4;
-  margin: 0 0 24px;
-}
-.cal-current-level dl {
-  margin: 0;
-}
-.cal-current-level dt {
-  margin: 20px 0 6px;
-  color: var(--accent);
-  font-size: 10px;
-  font-weight: 700;
-}
-.cal-current-level dt:first-child {
-  margin-top: 0;
-}
-.cal-current-level dd {
-  margin: 0;
-  font-size: 12px;
-  line-height: 1.9;
 }
 .cal-cause-grid {
   display: grid;
@@ -496,10 +424,6 @@
   .cal-detail-trigger {
     grid-column: 1 / -1;
   }
-  .cal-detail-grid {
-    grid-template-columns: minmax(160px, 0.75fr) minmax(0, 1.5fr);
-    gap: 18px;
-  }
 }
 @container (max-width: 760px) {
   .cal-wanted-grid {
@@ -532,27 +456,8 @@
     padding-left: 20px;
     padding-right: 20px;
   }
-  .cal-detail-grid,
   .cal-cause-grid {
     grid-template-columns: 1fr;
-  }
-  .cal-level-index {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 7px;
-  }
-  .cal-level-index button {
-    padding: 10px;
-    gap: 9px;
-  }
-  .cal-level-index strong {
-    font-size: 11px;
-  }
-  .cal-level-index small {
-    font-size: 7px;
-  }
-  .cal-current-level {
-    padding: 22px;
   }
   .cal-state-summary {
     grid-template-columns: 1fr;
@@ -583,7 +488,6 @@
   }
   .cal-card,
   .cal-detail,
-  .cal-current-level,
   .cal-feedback {
     break-inside: avoid;
   }
@@ -592,13 +496,9 @@
   .cal-scenario-actions {
     display: none;
   }
-  .cal-detail-grid,
   .cal-cause-grid,
   .cal-wanted-grid {
     display: block;
-  }
-  .cal-level-index {
-    display: none;
   }
 }
 .cal-surveillance-card.cal-card {
@@ -899,29 +799,6 @@
   color: var(--muted);
   font-size: 12px;
 }
-.cal-detail {
-  --cal-detail-signal: var(--cal-reputation);
-}
-.cal-detail[data-detail-metric="surveillance"] {
-  --cal-detail-signal: var(--cal-surveillance);
-}
-.cal-detail
-  :is(
-    .cal-kicker,
-    .cal-detail-header h3,
-    .cal-current-level h4,
-    .cal-current-level dt,
-    .cal-level-number
-  ),
-.cal-detail .cal-level-index button[aria-pressed="true"] {
-  color: var(--cal-detail-signal);
-}
-.cal-detail .cal-system-boundary {
-  border-left-color: var(--cal-detail-signal);
-}
-.cal-detail .cal-current-level {
-  border-top: 2px solid var(--cal-detail-signal);
-}
 .cal-state-summary [data-summary-metric="surveillance"] > dt {
   color: var(--cal-surveillance);
 }
@@ -1146,5 +1023,74 @@
 @media print {
   .cal-change-guide {
     break-inside: avoid;
+  }
+}
+
+.cal-consequences .cal-detail-header h3 {
+  color: var(--text);
+}
+.cal-consequence-levels {
+  margin-top: 30px;
+}
+.cal-consequence-levels > div {
+  padding: 20px;
+  border-top: 2px solid var(--cal-reputation);
+  background: var(--surface);
+}
+.cal-consequence-levels > [data-summary-metric="surveillance"] {
+  padding-bottom: 20px;
+  border-top-color: var(--cal-surveillance);
+}
+.cal-consequence-scene {
+  margin: 16px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.9;
+}
+.cal-combined-situation {
+  margin-top: 24px;
+  padding: 20px 0;
+  border-top: 1px solid var(--border);
+}
+.cal-combined-situation h4 {
+  margin: 0 0 12px;
+  font-size: clamp(18px, 2vw, 24px);
+  line-height: 1.6;
+}
+.cal-combined-situation p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.9;
+}
+.cal-consequence-reactions > div {
+  padding: 20px;
+  background: var(--surface);
+}
+.cal-consequence-reactions > [data-reputation-reaction="community"] {
+  grid-column: auto;
+  padding-bottom: 20px;
+  border-bottom: 0;
+}
+.cal-evaluation-response {
+  margin: 0;
+}
+.cal-evaluation-response > span {
+  display: block;
+  color: var(--cal-reputation);
+  font-size: 10px;
+  margin-bottom: 5px;
+}
+.cal-consequence-note {
+  margin: 26px 0 0;
+  padding-top: 18px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.9;
+}
+@container (max-width: 600px) {
+  .cal-consequence-reactions {
+    grid-template-columns: 1fr;
   }
 }

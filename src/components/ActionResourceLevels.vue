@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { computed, ref } from "vue";
+import { RouterLink } from "vue-router";
 import LevelChangeGuide from "./LevelChangeGuide.vue";
 import {
   coreActionLevels as content,
@@ -11,9 +12,7 @@ import {
   type CoreMetricId,
 } from "../data/core-action-levels";
 
-type SocialFocusId = "surveillance" | "reputation";
 const state = ref(createActionDemoState());
-const focusedId = ref<SocialFocusId>("surveillance");
 const selectedScenario = ref("");
 const wantedFeedback = ref(
   "选择星级，查看即时追捕及影响说明。再次点击当前星级可结束追捕，不会修改下方监视或声望。",
@@ -63,18 +62,29 @@ const levelFor = (id: string) =>
 const wantedLevel = computed(() =>
   wantedSystem.levels.find((level) => level.value === valueFor("wanted"))!,
 );
-const focusedIsSurveillance = computed(
-  () => focusedId.value === "surveillance",
-);
-const focusedDefinition = computed(() => definitionFor(focusedId.value));
-const focusedGeneral = focusedDefinition;
-const focusedLevels = computed(() =>
-  focusedDefinition.value.levels.filter((level) => level.value >= 1),
-);
-const focusedValue = computed(() => valueFor(focusedId.value));
-const focusedLevel = computed(() =>
-  focusedLevels.value.find((level) => level.value === focusedValue.value)!,
-);
+const combinedSituation = computed(() => {
+  const supported = valueFor("reputation") >= 3;
+  const pressured = valueFor("surveillance") >= 3;
+  if (supported && pressured)
+    return {
+      title: "人民支持，与政治压力并存。",
+      text: "社区已有参与基础，但干扰与调查仍会挤压联络和公共服务。人民支持有助于互助延续，不能抵消机构施压，也不自动换来其他势力的合作。",
+    };
+  if (supported)
+    return {
+      title: "支持已经形成，已知压力仍较低。",
+      text: "居民更愿意参与日常公共事务，当前已知监视以观察或调查为主。群众影响仍可能引起警惕，但不会在这里自动提高监视，也不表示机构友好或建设已经完成。",
+    };
+  if (pressured)
+    return {
+      title: "社区根基尚弱，政治压力已到来。",
+      text: "参与基础仍不稳定，项目较依赖既有人员；与此同时，机构压力使协调与运作更困难。受到压制不等于失去人民支持，也不会在这里自动降低声望。",
+    };
+  return {
+    title: "信任仍在积累，关注尚未退场。",
+    text: "居民参与仍以少量接触或尝试为主，项目较依赖既有人员。当前监视以观察或调查为主，影响有限并不意味着无人关注；其他组织仍独立判断具体合作。",
+  };
+});
 const scenarioDescription = computed(() => selectedPreset.value?.description);
 const monitoringResponse = computed(() =>
   content.monitoringResponses.find(
@@ -123,15 +133,8 @@ function chooseLevel(id: string, value: number) {
     wantedFeedback.value = `已选择${value}星：${wantedLevel.value.title}。下方监视与声望保持原有选择。再次点击当前星级可归零。`;
     return;
   }
-  focusedId.value = id as SocialFocusId;
   selectedScenario.value = "";
   feedback.value = `已将${definitionFor(id).title}选为${value}级。另一项保持原值，各方反应已刷新。`;
-}
-function focusDetails(id: string) {
-  focusedId.value = id as SocialFocusId;
-}
-function chooseFocusedLevel(value: number) {
-  chooseLevel(focusedId.value, value);
 }
 function loadScenario(id: string) {
   const wanted = state.value.wanted;
@@ -146,7 +149,6 @@ function endPursuit() {
 }
 function resetSocialStates() {
   state.value = { ...createActionDemoState(), wanted: state.value.wanted };
-  focusedId.value = "surveillance";
   selectedScenario.value = "";
   feedback.value = "监视与声望均已恢复初始等级，保留上方手选的通缉星级。";
 }
@@ -319,15 +321,12 @@ function resetSocialStates() {
               <dd>{{ monitoringResponse.fbiPolice }}</dd>
             </div>
           </dl>
-          <button
-            type="button"
+          <RouterLink
             class="cal-detail-trigger"
-            :aria-pressed="focusedId === 'surveillance'"
-            aria-controls="core-level-detail"
-            @click="focusDetails('surveillance')"
+            to="/gameplay/resources#core-level-detail"
           >
-            详细了解监视等级 <span aria-hidden="true">↗</span>
-          </button>
+            查看声望与监视的综合后果 <span aria-hidden="true">↓</span>
+          </RouterLink>
         </article>
         <article
           class="cal-card cal-reputation-main"
@@ -395,15 +394,12 @@ function resetSocialStates() {
               <dd>{{ reaction.response }}</dd>
             </div>
           </dl>
-          <button
-            type="button"
+          <RouterLink
             class="cal-detail-trigger"
-            :aria-pressed="focusedId === 'reputation'"
-            aria-controls="core-level-detail"
-            @click="focusDetails('reputation')"
+            to="/gameplay/resources#core-level-detail"
           >
-            详细了解声望等级 <span aria-hidden="true">↗</span>
-          </button>
+            查看声望与监视的综合后果 <span aria-hidden="true">↓</span>
+          </RouterLink>
         </article>
       </div>
 
@@ -458,44 +454,6 @@ function resetSocialStates() {
           </div>
         </div>
         <div class="cal-feedback" aria-live="polite" aria-atomic="true">
-          <dl class="cal-state-summary">
-            <div
-              v-for="system in socialSystems"
-              :key="system.id"
-              :data-summary-metric="system.id"
-            >
-              <dt>{{ system.title }}</dt>
-              <dd>
-                <strong>{{ valueFor(system.id) }}</strong><span>
-                  / 5 · {{ levelFor(system.id).title }}</span
-                >
-                <p class="cal-combination-effect">
-                  {{ levelFor(system.id).effect }}
-                </p>
-              </dd>
-            </div>
-          </dl>
-          <div class="cal-combination-reactions">
-            <p class="cal-reactions-heading">人民支持与其他势力的评价</p>
-            <dl class="cal-reputation-responses">
-              <div
-                v-for="reaction in reputationReactions"
-                :key="reaction.id"
-                :data-reputation-reaction="reaction.id"
-              >
-                <dt>{{ reaction.title }}</dt>
-                <dd>
-                  {{ reaction.response }}
-                  <p
-                    v-if="reaction.monitoring"
-                    class="cal-institution-response"
-                  >
-                    <span>当前监视反应</span>{{ reaction.monitoring }}
-                  </p>
-                </dd>
-              </div>
-            </dl>
-          </div>
           <div
             v-if="selectedPreset"
             class="cal-selected-preset"
@@ -526,59 +484,72 @@ function resetSocialStates() {
 
       <article
         id="core-level-detail"
-        class="cal-detail"
-        :data-detail-metric="
-          focusedIsSurveillance ? 'surveillance' : 'reputation'
-        "
+        class="cal-detail cal-consequences"
+        :data-combined-surveillance="valueFor('surveillance')"
+        :data-combined-reputation="valueFor('reputation')"
+        aria-labelledby="core-consequences-title"
         aria-live="polite"
         aria-atomic="true"
       >
         <header class="cal-detail-header">
-          <p class="cal-kicker">
-            {{ focusedDefinition.english }} / LEVEL BY LEVEL
-          </p>
-          <h3>{{ focusedDefinition.title }}：逐级了解</h3>
+          <p class="cal-kicker">REPUTATION × SURVEILLANCE / CONSEQUENCES</p>
+          <h3 id="core-consequences-title">当前组合，会带来什么？</h3>
           <p>
-            {{ focusedDefinition.scope }}
+            根据上方的声望与监视选择，综合展示当前处境和各方反应。这里仅显示后果。
           </p>
         </header>
-        <div class="cal-detail-grid">
-          <nav
-            class="cal-level-index"
-            :aria-label="`${focusedDefinition.title}分级说明`"
+        <dl class="cal-state-summary cal-consequence-levels">
+          <div
+            v-for="system in socialSystems"
+            :key="system.id"
+            :data-summary-metric="system.id"
           >
-            <button
-              v-for="level in focusedLevels"
-              :key="level.value"
-              type="button"
-              :aria-pressed="focusedValue === level.value"
-              aria-controls="core-current-level"
-              @click="chooseFocusedLevel(level.value)"
-            >
-              <span class="cal-level-number">{{ level.value }}</span><span
-                ><strong>{{ level.title }}</strong
-                ><small>{{ level.english }}</small></span
+            <dt>{{ system.title }}</dt>
+            <dd>
+              <strong>{{ valueFor(system.id) }}</strong><span>
+                / 5 · {{ levelFor(system.id).title }}</span
               >
-            </button>
-          </nav>
-          <div id="core-current-level" class="cal-current-level">
-            <p class="cal-kicker">
-              LEVEL {{ focusedLevel.value }} / {{ focusedLevel.english }}
-            </p>
-            <h4>{{ focusedLevel.title }}</h4>
-            <dl>
-              <dt>在游戏中看见什么</dt>
-              <dd>{{ focusedLevel.scene }}</dd>
-              <dt>直接影响</dt>
-              <dd>{{ focusedLevel.effect }}</dd>
-              <dt>可以怎样应对</dt>
-              <dd>{{ focusedLevel.response }}</dd>
-              <dt>仍需注意的边界</dt>
-              <dd>{{ focusedLevel.limits }}</dd>
-            </dl>
+              <p class="cal-consequence-scene">
+                {{ levelFor(system.id).scene }}
+              </p>
+              <p class="cal-combination-effect">
+                {{ levelFor(system.id).effect }}
+              </p>
+            </dd>
           </div>
+        </dl>
+        <div class="cal-combined-situation" data-combined-situation>
+          <h4>{{ combinedSituation.title }}</h4>
+          <p>{{ combinedSituation.text }}</p>
         </div>
-        <p class="cal-system-boundary">{{ focusedGeneral.boundary }}</p>
+        <div class="cal-combination-reactions">
+          <h4 class="cal-reactions-heading">同一处境，不同反应</h4>
+          <dl class="cal-reputation-responses cal-consequence-reactions">
+            <div
+              v-for="reaction in reputationReactions"
+              :key="reaction.id"
+              :data-reputation-reaction="reaction.id"
+            >
+              <dt>{{ reaction.title }}</dt>
+              <dd>
+                <p class="cal-evaluation-response">
+                  <span>{{
+                    reaction.id === "community"
+                      ? "人民支持"
+                      : "对群众基础的评价"
+                  }}</span>
+                  {{ reaction.response }}
+                </p>
+                <p v-if="reaction.monitoring" class="cal-institution-response">
+                  <span>当前监视下的反应</span>{{ reaction.monitoring }}
+                </p>
+              </dd>
+            </div>
+          </dl>
+        </div>
+        <p class="cal-consequence-note">
+          两项共同决定阅读中展示的处境，互不抵扣或自动改级。其他势力的评价不等于合作、执法便利或司法豁免；具体行动与终章仍由剧情决定。
+        </p>
       </article>
     </section>
     <ul class="cal-comparison">
