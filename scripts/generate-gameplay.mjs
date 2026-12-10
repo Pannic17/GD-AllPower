@@ -37,7 +37,7 @@ export async function generateGameplay(root, archive, notice) {
     if (new Set(items.map((item) => item.id)).size !== items.length)
       throw new Error("Duplicate gameplay identifier");
   }
-  if (resources.wantedLevels.length !== 6 || resources.watchLevels.length !== 6)
+  if (resources.wantedLevels.length !== 6 || resources.watchLevels.length !== 5)
     throw new Error("Invalid pressure demonstration levels");
   for (const preset of resources.pressurePresets) {
     if (
@@ -45,7 +45,7 @@ export async function generateGameplay(root, archive, notice) {
       preset.wanted < 0 ||
       preset.wanted > 5 ||
       !Number.isInteger(preset.watch) ||
-      preset.watch < 0 ||
+      preset.watch < 1 ||
       preset.watch > 5
     )
       throw new Error("Invalid pressure preset");
@@ -55,7 +55,8 @@ export async function generateGameplay(root, archive, notice) {
       "wanted,surveillance,reputation" ||
     core.systems.some(
       (system) =>
-        system.levels.map((level) => level.value).join(",") !== "0,1,2,3,4,5",
+        system.levels.map((level) => level.value).join(",") !==
+        (system.id === "wanted" ? "0,1,2,3,4,5" : "1,2,3,4,5"),
     )
   )
     throw new Error("Invalid core action level ladders");
@@ -74,8 +75,11 @@ export async function generateGameplay(root, archive, notice) {
     throw new Error("Unknown core reputation district");
   for (const scenario of core.scenarios)
     if (
-      Object.values(scenario.values).some(
-        (value) => !Number.isInteger(value) || value < 0 || value > 5,
+      Object.entries(scenario.values).some(
+        ([key, value]) =>
+          !Number.isInteger(value) ||
+          value < (key === "wanted" ? 0 : 1) ||
+          value > 5,
       )
     )
       throw new Error("Invalid core action scenario");
@@ -97,6 +101,7 @@ export async function generateGameplay(root, archive, notice) {
     "\n\n";
   f1 += `## ${core.title}\n\n${core.intro}\n\n> ${core.boundary}\n\n`;
   for (const system of core.systems) {
+    f1 += `> ${system.interactionHelp}\n\n`;
     f1 += `### ${system.title} / ${system.english}\n\n${system.summary}\n\n${system.question}\n\n**记录范围：** ${system.scope}\n\n**上升原因：**\n\n${system.raise.map((text) => "- " + text).join("\n")}\n\n**回应与修复：**\n\n${system.lower.map((text) => "- " + text).join("\n")}\n\n${system.boundary}\n\n`;
     for (const item of system.levels) {
       f1 += `#### ${item.value}级 · ${item.title} / ${item.english}\n\n**可见表现：** ${item.scene}\n\n**直接影响：** ${item.effect}\n\n**怎样应对：** ${item.response}\n\n**规则边界：** ${item.limits}\n\n`;
@@ -133,7 +138,7 @@ export async function generateGameplay(root, archive, notice) {
     resources.watchLevels.join(" → ") +
     "。暂无迹象不保证没有调查，机构之间也不共享全知进度。\n\n";
   for (const preset of resources.pressurePresets)
-    f1 += `### ${preset.title}\n\n现场${preset.wanted}级；已知迹象为${resources.watchLevels[preset.watch]}。${preset.note}\n\n`;
+    f1 += `### ${preset.title}\n\n现场${preset.wanted}级；已知迹象为${resources.watchLevels[preset.watch - 1]}。${preset.note}\n\n`;
   f1 += "## 资源循环\n\n";
   for (const loop of resources.loops)
     f1 += `### ${loop.title}\n\n${loop.steps.join(" → ")}\n\n${loop.text}\n\n`;

@@ -208,7 +208,7 @@ function customState() {
               <option
                 v-for="(item, index) in data.watchLevels"
                 :key="item"
-                :value="index"
+                :value="index + 1"
               >
                 {{ item }}
               </option>

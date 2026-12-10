@@ -5,24 +5,26 @@ export interface PressureState {
   wanted: number;
   watch: number;
 }
-const level = (value: number, max: number) =>
-  Number.isFinite(value) ? Math.max(0, Math.min(max, Math.round(value))) : 0;
+const level = (value: number, max: number, min = 0) =>
+  Number.isFinite(value)
+    ? Math.max(min, Math.min(max, Math.round(value)))
+    : min;
 
 export function describePressure(state: PressureState) {
   const wanted = level(state.wanted, 5);
-  const watch = level(state.watch, 5);
+  const watch = level(state.watch, 5, 1);
   return {
     wanted,
     watch,
     response: resourceGameplay.wantedLevels[wanted]!,
-    political: resourceGameplay.watchLevels[watch]!,
+    political: resourceGameplay.watchLevels[watch - 1]!,
     pursuit:
       wanted === 0
         ? "当前没有主动追捕，也不保留本次行动的犯罪记录。已经增加的政治监视与声望变化继续存在。"
         : "通缉是现场行为的即时反馈。脱离追捕后星级清零，不生成长期犯罪记录。",
     investigation:
-      watch === 0
-        ? "没有已知迹象不等于确认无人调查；这里展示的是玩家能够掌握的信息。"
+      watch === 1
+        ? "1级是监视基础状态，不保证无人调查；这里展示的是玩家能够掌握的信息。"
         : "已知调查迹象独立于通缉变化，公共建设和守法行为也可能受到政治关注。",
     criminalRecord: "采用GTA式即时通缉：追捕结束后清零，不生成或保留犯罪记录。",
     surveillanceImpact:

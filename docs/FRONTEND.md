@@ -169,7 +169,7 @@ FactionHistory根据sections.length展示，生成器允许任意条数和空列
 /gameplay/resources与/gameplay/community分别为行动资源、社区建设，F栏启用两项并保留原分组导航行为。内容分别由content/resource-gameplay.json与content/community-gameplay.json维护；纯函数describePressure和computeCommunityPlan负责阅读示例，不读写玩家存档。通缉为即时追捕反馈，不生成犯罪记录；低星仅极轻微影响声望，高星推高监视。剧情司法程序不作为常驻资源；建设检查空间、人手、供应、治理与运营支持。generate-gameplay.mjs验证图片和任务链接，生成两份网页同源Markdown下载；既有完整讨论稿继续保留。
 
 
-ActionResourceLevels.vue在F1旧十类说明区之前展示两个模块：通缉单独展示，监视和声望可以在第二模块组合。内容由content/core-action-levels.json维护，样式隔离为cal-前缀。core-action-levels.ts分别维护通缉、监视和按地区/群体/对象索引的声望；三个选择器互不覆盖，选择通缉只更新后果说明，结束追捕只令通缉归零，不改监视与声望，也不建立案件状态。旧压力观察台同步使用相同0—5监视刻度，生成器校验双处名称一致并将所有详细说明写入下载文档。
+ActionResourceLevels.vue在F1旧十类说明区之前展示两个模块：通缉单独展示，监视和声望可以在第二模块组合。内容由content/core-action-levels.json维护，样式隔离为cal-前缀。core-action-levels.ts分别维护通缉、监视和按地区/群体/对象索引的声望；三个选择器互不覆盖，选择通缉只更新后果说明，结束追捕只令通缉归零，不改监视与声望，也不建立案件状态。旧压力观察台同步使用相同1—5监视刻度，生成器校验双处名称一致并将所有详细说明写入下载文档。
 
 ### 2026-12-09：用户最新通缉机制与独立组合控件
 
@@ -178,3 +178,11 @@ ActionResourceLevels.vue在F1旧十类说明区之前展示两个模块：通缉
 content/core-action-levels.json的每级通缉以effect说明游戏内行为影响，monitoringImpact说明对监视的影响，reputationImpact说明对声望的影响。三个选择器互不覆盖，第二模块的监视与当前地区／群体／评价对象声望可手动组合；结束追捕只将wanted归零，保留两个选定等级。切换档位是阅读，不累计惩罚或自动提交其他等级变化。下方情境仅载入监视与声望，不修改上方通缉；兼容数据中的旧wanted字段不参与该操作或下载情境说明。
 
 resource-gameplay.json的pressurePresets不再包含activeCase，aftermath改为追捕结束无犯罪记录而政治监视延续。cases稳定ID暂留以兼容现有资料生成，展示名改为剧情司法程序：它是任务维度，不进入常驻资源。法庭、M52线人确证、军事干预条件及固定结局沿用现有叙事；原始聊天记录不改写。
+
+### 2026-12-10：1—5级按钮与通缉再次点击归零
+
+本项覆盖旧0级按钮、监视／声望0级数据和选中边框方案。core-action-levels.json仅wanted保留value=0状态供自由行动说明读取；surveillance与reputation的levels只包含1—5，三项图标和下方分级列表都仅渲染1—5按钮。每项interactionHelp提供简洁操作文案。
+
+监视默认1级，声望默认和未建立的地区／群体／评价对象分组均为1级。监视与声望有效值钳制到1—5，点击当前值仍保持；通缉有效状态为0—5，点击当前1—5星切换到0，点击另一星级则切换到该值。通缉归零不改动监视、声望或其他分组。resource-gameplay.json的watchLevels按1—5顺序保存五个标题，pressurePresets.watch继续保存实际等级值，读取标题时须按等级减一映射，不把1级当作数组下标1。
+
+选中样式仅点亮图标，移除选中外框、阴影及底色；focus-visible保留键盘焦点提示。原有两个模块与监视／声望组合、剧情边界及固定结局保持，历史记录不改写。

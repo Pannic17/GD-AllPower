@@ -10,6 +10,44 @@ import {
 } from "../src/data/core-action-levels";
 
 describe("action resource feedback and local reputation", () => {
+  it("uses five level choices and toggles only the current wanted star back to zero", async () => {
+    const app = mount(ActionResourceLevels);
+    try {
+      expect(app.find(".cal-zero").exists()).toBe(false);
+      expect(app.findAll(".cal-level-index button")).toHaveLength(5);
+      const card = (id: string) => app.get(`[data-core-metric="${id}"]`);
+      for (const id of ["wanted", "surveillance", "reputation"]) {
+        expect(card(id).findAll(".cal-step")).toHaveLength(5);
+      }
+      expect(card("wanted").attributes("data-level")).toBe("0");
+      expect(card("surveillance").attributes("data-level")).toBe("1");
+      expect(card("reputation").attributes("data-level")).toBe("1");
+      const star = card("wanted").findAll(".cal-step")[3]!;
+      await star.trigger("click");
+      expect(card("wanted").attributes("data-level")).toBe("4");
+      await star.trigger("click");
+      expect(card("wanted").attributes("data-level")).toBe("0");
+      for (const id of ["surveillance", "reputation"]) {
+        const choice = card(id).findAll(".cal-step")[2]!;
+        await choice.trigger("click");
+        await choice.trigger("click");
+        expect(card(id).attributes("data-level")).toBe("3");
+      }
+    } finally {
+      app.unmount();
+    }
+  });
+  it("keeps monitoring and every reputation scope at a minimum of one", () => {
+    const initial = createActionDemoState();
+    expect(currentActionLevel(initial, "surveillance")).toBe(1);
+    expect(currentActionLevel(initial, "reputation")).toBe(1);
+    for (const id of ["surveillance", "reputation"] as const) {
+      expect(currentActionLevel(setActionLevel(initial, id, 0), id)).toBe(1);
+    }
+    expect(
+      currentActionLevel({ ...initial, group: "workers" }, "reputation"),
+    ).toBe(1);
+  });
   it("explains selected levels and retains each scope when using the interactive controls", async () => {
     const app = mount(ActionResourceLevels);
     const card = (id: string) => app.get(`[data-core-metric="${id}"]`);
@@ -19,7 +57,7 @@ describe("action resource feedback and local reputation", () => {
       expect(app.get("#core-current-level").text()).toContain("渗透风险");
       await card("reputation").findAll(".cal-step")[4]!.trigger("click");
       await app.get("#core-reputation-subject").setValue("plp");
-      expect(card("reputation").attributes("data-level")).toBe("2");
+      expect(card("reputation").attributes("data-level")).toBe("1");
       await card("reputation").findAll(".cal-step")[0]!.trigger("click");
       await app.get("#core-reputation-subject").setValue("simone");
       expect(card("reputation").attributes("data-level")).toBe("5");
@@ -27,7 +65,7 @@ describe("action resource feedback and local reputation", () => {
       expect(card("surveillance").attributes("data-level")).toBe("4");
       expect(card("reputation").attributes("data-level")).toBe("5");
       expect(app.get(".cal-wanted-detail").text()).toContain("极轻微");
-      await app.get(".cal-stop").trigger("click");
+      await card("wanted").findAll(".cal-step")[0]!.trigger("click");
       expect(card("wanted").attributes("data-level")).toBe("0");
       expect(card("surveillance").attributes("data-level")).toBe("4");
       expect(card("reputation").attributes("data-level")).toBe("5");
@@ -70,7 +108,7 @@ describe("action resource feedback and local reputation", () => {
       { subject: "plp" },
     ]) {
       const other = { ...simone, ...alternate };
-      expect(currentActionLevel(other, "reputation")).toBe(2);
+      expect(currentActionLevel(other, "reputation")).toBe(1);
       const updated = setActionLevel(other, "reputation", 1);
       expect(currentActionLevel(updated, "reputation")).toBe(1);
       expect(

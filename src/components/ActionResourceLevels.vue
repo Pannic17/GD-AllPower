@@ -53,6 +53,10 @@ const contextLabel = computed(() => {
 });
 
 function chooseLevel(id: string, value: number) {
+  if (id === "wanted" && valueFor(id) === value) {
+    endPursuit();
+    return;
+  }
   state.value = setActionLevel(state.value, id as CoreMetricId, value);
   if (id === "wanted") {
     wantedFeedback.value = `已选择${value}星：${currentTitle("wanted")}。下方监视与声望保持原有选择，影响说明随星级刷新。`;
@@ -139,15 +143,6 @@ function resetSocialStates() {
           </div>
           <div class="cal-meter" role="group" aria-label="调整通缉等级">
             <button
-              type="button"
-              class="cal-zero"
-              :aria-pressed="valueFor('wanted') === 0"
-              :aria-label="`通缉0星：${wantedSystem.levels[0]!.title}`"
-              @click="chooseLevel('wanted', 0)"
-            >
-              0<span>星</span>
-            </button>
-            <button
               v-for="step in 5"
               :key="step"
               type="button"
@@ -165,10 +160,8 @@ function resetSocialStates() {
               ><span class="cal-step-number">{{ step }}</span>
             </button>
           </div>
+          <p class="cal-meter-hint">{{ wantedSystem.interactionHelp }}</p>
           <p class="cal-scope">{{ wantedSystem.scope }}</p>
-          <button type="button" class="cal-stop" @click="endPursuit">
-            结束当前追捕 · 通缉归零
-          </button>
           <p class="cal-wanted-feedback" aria-live="polite" aria-atomic="true">
             {{ wantedFeedback }}
           </p>
@@ -248,15 +241,6 @@ function resetSocialStates() {
             :aria-label="`调整${system.title}`"
           >
             <button
-              type="button"
-              class="cal-zero"
-              :aria-pressed="valueFor(system.id) === 0"
-              :aria-label="`${system.title}0级：${system.levels[0]!.title}`"
-              @click="chooseLevel(system.id, 0)"
-            >
-              0<span>级</span>
-            </button>
-            <button
               v-for="step in 5"
               :key="step"
               type="button"
@@ -290,6 +274,7 @@ function resetSocialStates() {
               <span class="cal-step-number">{{ step }}</span>
             </button>
           </div>
+          <p class="cal-meter-hint">{{ system.interactionHelp }}</p>
           <p class="cal-scope">
             {{ system.id === "reputation" ? contextLabel : system.scope }}
           </p>
@@ -393,8 +378,9 @@ function resetSocialStates() {
             >
               <dt>{{ system.title }}</dt>
               <dd>
-                <strong>{{ valueFor(system.id) }}</strong
-                ><span> / 5 · {{ currentTitle(system.id) }}</span>
+                <strong>{{ valueFor(system.id) }}</strong><span>
+                  / 5 · {{ currentTitle(system.id) }}</span
+                >
                 <p class="cal-combination-effect">
                   {{ levelFor(system.id).effect }}
                 </p>
@@ -440,8 +426,7 @@ function resetSocialStates() {
               aria-controls="core-current-level"
               @click="chooseLevel(focusedId, level.value)"
             >
-              <span class="cal-level-number">{{ level.value }}</span
-              ><span
+              <span class="cal-level-number">{{ level.value }}</span><span
                 ><strong>{{ level.title }}</strong
                 ><small>{{ level.english }}</small></span
               >

@@ -50,15 +50,6 @@
 .cal-wanted-control .cal-card-heading > p:last-child {
   min-height: 0;
 }
-.cal-wanted-control .cal-stop {
-  padding: 12px;
-  color: var(--text);
-  background: var(--surface-deep);
-  border: 1px solid var(--cal-wanted);
-  font-size: 12px;
-  line-height: 1.8;
-  cursor: pointer;
-}
 .cal-wanted-control .cal-wanted-feedback {
   margin: 16px 0 0;
   color: var(--muted);
@@ -140,7 +131,7 @@
 }
 .cal-meter {
   display: grid;
-  grid-template-columns: 35px repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   align-items: stretch;
   gap: 4px;
   margin: 19px -5px 16px;
@@ -154,25 +145,20 @@
   min-width: 0;
   min-height: 52px;
   padding: 5px 1px;
-  border: 1px solid transparent;
+  border: 0;
   background: transparent;
   color: var(--muted);
   cursor: pointer;
   border-radius: 2px;
 }
 .cal-meter button:hover {
-  background: var(--surface-deep);
+  color: var(--cal-signal);
 }
-.cal-meter button[aria-pressed="true"] {
-  border-color: var(--cal-signal);
-  background: var(--surface-deep);
-}
-.cal-meter .cal-zero {
-  font-size: 18px;
-  line-height: 1;
-}
-.cal-meter .cal-zero span {
-  font-size: 9px;
+.cal-card .cal-meter-hint {
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.8;
+  margin: -4px 0 16px;
 }
 .cal-meter svg {
   width: 24px;
@@ -315,9 +301,7 @@
   cursor: pointer;
 }
 .cal-level-index button[aria-pressed="true"] {
-  border-color: var(--accent-fill);
-  background: var(--accent-tint);
-  box-shadow: inset 3px 0 var(--accent);
+  color: var(--accent);
 }
 .cal-level-number {
   min-width: 22px;
@@ -538,9 +522,9 @@
   }
   .cal-card-heading {
     grid-column: 1;
-    grid-row: 1 / span 3;
+    grid-row: 1 / span 4;
   }
-  .cal-card > :is(.cal-grade-heading, .cal-meter, .cal-scope) {
+  .cal-card > :is(.cal-grade-heading, .cal-meter, .cal-meter-hint, .cal-scope) {
     grid-column: 2;
   }
   .cal-card .cal-kicker {
@@ -584,7 +568,7 @@
     margin-bottom: 18px;
   }
   .cal-meter {
-    grid-template-columns: 36px repeat(5, minmax(0, 1fr));
+    grid-template-columns: repeat(5, minmax(0, 1fr));
     gap: 6px;
   }
   .cal-meter button {
@@ -657,8 +641,7 @@
   }
   .cal-detail-trigger,
   .cal-scenario-buttons,
-  .cal-scenario-actions,
-  .cal-stop {
+  .cal-scenario-actions {
     display: none;
   }
   .cal-detail-grid,

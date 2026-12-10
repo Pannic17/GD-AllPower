@@ -20,8 +20,8 @@ export interface ActionDemoState {
   group: string;
   subject: string;
 }
-const bounded = (value: number) =>
-  Number.isFinite(value) ? Math.max(0, Math.min(5, Math.round(value))) : 0;
+const bounded = (value: number, min = 0) =>
+  Number.isFinite(value) ? Math.max(min, Math.min(5, Math.round(value))) : min;
 export const reputationKey = (
   state: Pick<ActionDemoState, "district" | "group" | "subject">,
 ) => `${state.district}:${state.group}:${state.subject}`;
@@ -38,15 +38,15 @@ export function createActionDemoState(): ActionDemoState {
 }
 export function currentActionLevel(state: ActionDemoState, id: CoreMetricId) {
   return id === "reputation"
-    ? bounded(state.reputations[reputationKey(state)] ?? 2)
-    : bounded(state[id]);
+    ? bounded(state.reputations[reputationKey(state)] ?? 1, 1)
+    : bounded(state[id], id === "wanted" ? 0 : 1);
 }
 export function setActionLevel(
   state: ActionDemoState,
   id: CoreMetricId,
   value: number,
 ): ActionDemoState {
-  const next = bounded(value);
+  const next = bounded(value, id === "wanted" ? 0 : 1);
   if (id === "reputation")
     return {
       ...state,
