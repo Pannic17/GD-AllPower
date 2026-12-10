@@ -253,3 +253,8 @@ LevelChangeGuide改为普通section与标题／文字列表，不再使用detail
 core.scenarios现为8个story-stage与4个reading，总计12项；构建校验两类数量并保留M31固定1／5校验。ActionResourceLevels不再保存selectedPreset、scenarioDescription或额外feedback文本，移除cal-feedback／cal-selected-preset渲染，但保留selectedScenario高亮、独立手选及通缉反馈。
 
 预设网格不再使用auto-fit或420px单列规则，统一显式repeat(4,minmax(0,1fr))，在cal-root容器宽度900px及以下改repeat(2,minmax(0,1fr))。界面剧情阶段按数据中的用户顺序显示。description和lesson仍为资料及按钮提示提供内容，不再在按钮下重复输出。
+
+
+## 2026-12-10：升降说明置于综合后果之后
+
+ActionResourceLevels的主要节点顺序改为cal-indicator-panels → cal-scenarios → core-level-detail → core-level-changes。core-level-changes整块移动到core-level-detail闭合之后，保留LevelChangeGuide的数据、标题和可见文字。此项覆盖此前的节点顺序；12项预设、独立选择、只读综合后果和M31固定1／5均不变。

@@ -54,12 +54,12 @@ describe("one shared reputation with group reactions", () => {
       expect(app.findAll("[data-reputation-audience]")).toHaveLength(0);
       expect(app.findAll("select, fieldset, .cal-zero")).toHaveLength(0);
       const guides = app.get("#core-level-changes").element;
-      expect(guides.previousElementSibling).toBe(
+      const consequences = app.get("#core-level-detail").element;
+      expect(consequences.previousElementSibling).toBe(
         app.get(".cal-scenarios").element,
       );
-      expect(guides.nextElementSibling).toBe(
-        app.get("#core-level-detail").element,
-      );
+      expect(guides.previousElementSibling).toBe(consequences);
+      expect(consequences.nextElementSibling).toBe(guides);
       const panels = app.get(".cal-indicator-panels").element;
       expect(panels.nextElementSibling).toBe(app.get(".cal-scenarios").element);
       for (const id of ["wanted", "surveillance", "reputation"]) {

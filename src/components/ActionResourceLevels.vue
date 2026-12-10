@@ -367,30 +367,6 @@ function resetSocialStates() {
         </div>
       </section>
 
-      <section
-        id="core-level-changes"
-        class="cal-level-changes"
-        aria-labelledby="core-level-changes-title"
-      >
-        <header class="cal-module-heading">
-          <p class="cal-kicker">HOW LEVELS CHANGE</p>
-          <h3 id="core-level-changes-title">等级如何改变</h3>
-          <p>
-            提高与降低各有条件。以下说明变化来源与生效方式，不直接改写上方选择。
-          </p>
-        </header>
-        <div class="cal-change-guides">
-          <template v-for="system in socialSystems" :key="system.id">
-            <LevelChangeGuide
-              v-if="system.changeGuide"
-              :metric="system.id as 'surveillance' | 'reputation'"
-              :title="system.title"
-              :guide="system.changeGuide"
-            />
-          </template>
-        </div>
-      </section>
-
       <article
         id="core-level-detail"
         class="cal-detail cal-consequences"
@@ -464,6 +440,30 @@ function resetSocialStates() {
           两项共同决定阅读中展示的处境，互不抵扣或自动改级。其他势力的评价不等于合作、执法便利或司法豁免；具体行动与终章仍由剧情决定。
         </p>
       </article>
+
+      <section
+        id="core-level-changes"
+        class="cal-level-changes"
+        aria-labelledby="core-level-changes-title"
+      >
+        <header class="cal-module-heading">
+          <p class="cal-kicker">HOW LEVELS CHANGE</p>
+          <h3 id="core-level-changes-title">等级如何改变</h3>
+          <p>
+            提高与降低各有条件。以下说明变化来源与生效方式，不直接改写上方选择。
+          </p>
+        </header>
+        <div class="cal-change-guides">
+          <template v-for="system in socialSystems" :key="system.id">
+            <LevelChangeGuide
+              v-if="system.changeGuide"
+              :metric="system.id as 'surveillance' | 'reputation'"
+              :title="system.title"
+              :guide="system.changeGuide"
+            />
+          </template>
+        </div>
+      </section>
     </section>
     <ul class="cal-comparison">
       <li v-for="item in content.comparison" :key="item">{{ item }}</li>
