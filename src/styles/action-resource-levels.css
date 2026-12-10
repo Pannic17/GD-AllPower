@@ -908,38 +908,13 @@
 .cal-change-guide[data-level-change-guide="surveillance"] {
   --cal-guide-signal: var(--cal-surveillance);
 }
-.cal-change-summary {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  padding: 16px 0;
+.cal-change-title {
+  margin: 0 0 24px;
+  padding: 20px 0 0;
   color: var(--cal-guide-signal);
-  cursor: pointer;
-  list-style: none;
-  font-size: 13px;
+  font-size: 18px;
   font-weight: 600;
-  line-height: 1.8;
-}
-.cal-change-summary::-webkit-details-marker {
-  display: none;
-}
-.cal-change-summary:focus-visible {
-  outline: 2px solid var(--cal-guide-signal);
-  outline-offset: 4px;
-}
-.cal-change-summary svg {
-  width: 16px;
-  height: 16px;
-  flex: 0 0 16px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.5;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-.cal-change-guide[open] > .cal-change-summary svg {
-  transform: rotate(180deg);
+  line-height: 1.7;
 }
 .cal-change-content {
   padding-bottom: 18px;
@@ -952,7 +927,7 @@
 .cal-change-direction {
   min-width: 0;
 }
-.cal-change-direction > h4 {
+.cal-change-direction > h5 {
   margin: 0 0 14px;
   color: var(--cal-guide-signal);
   font-size: 12px;
@@ -972,7 +947,7 @@
   flex-wrap: wrap;
   gap: 5px 8px;
 }
-.cal-change-item-heading h5 {
+.cal-change-item-heading h6 {
   margin: 0;
   color: var(--text);
   font-size: 11px;
@@ -1091,6 +1066,51 @@
 }
 @container (max-width: 600px) {
   .cal-consequence-reactions {
+    grid-template-columns: 1fr;
+  }
+}
+
+.cal-indicator-panels > .cal-social-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  padding: 24px 22px;
+}
+.cal-social-card .cal-card-heading > .cal-kicker {
+  min-height: 29px;
+}
+.cal-social-card .cal-card-heading > p:last-child {
+  min-height: 3.8em;
+  margin-bottom: 10px;
+}
+.cal-social-card .cal-grade-heading {
+  border-top: 1px solid var(--border-soft);
+  padding-top: 15px;
+}
+.cal-social-card .cal-card-effect {
+  margin: 0;
+  min-height: 3.8em;
+}
+.cal-level-changes {
+  margin: 42px 0;
+}
+.cal-change-guides {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px;
+  margin-top: 24px;
+}
+.cal-change-guides > .cal-change-guide {
+  min-width: 0;
+  margin-bottom: 0;
+  border-bottom: 0;
+}
+.cal-consequences .cal-reputation-pressure {
+  margin: 0;
+  padding: 16px 20px;
+}
+@container (max-width: 900px) {
+  .cal-change-guides {
     grid-template-columns: 1fr;
   }
 }

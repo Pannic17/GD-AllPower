@@ -1,6 +1,5 @@
 <script setup lang="ts">
 import { computed, ref } from "vue";
-import { RouterLink } from "vue-router";
 import LevelChangeGuide from "./LevelChangeGuide.vue";
 import {
   coreActionLevels as content,
@@ -270,136 +269,54 @@ function resetSocialStates() {
       </header>
       <div class="cal-indicator-panels cal-social-cards">
         <article
-          class="cal-card cal-surveillance-card"
-          data-core-metric="surveillance"
-          :data-level="valueFor('surveillance')"
+          v-for="system in socialSystems"
+          :key="system.id"
+          class="cal-card cal-social-card"
+          :data-core-metric="system.id"
+          :data-level="valueFor(system.id)"
         >
           <div class="cal-card-heading">
-            <p class="cal-kicker">{{ surveillanceSystem.english }}</p>
-            <h3>{{ surveillanceSystem.title }}</h3>
-            <p>{{ surveillanceSystem.summary }}</p>
-          </div>
-          <div class="cal-surveillance-controls">
-            <div class="cal-grade-heading">
-              <strong>{{ valueFor("surveillance") }}<span> / 5</span></strong
-              ><span>{{ levelFor("surveillance").title }}</span>
-            </div>
-            <div class="cal-meter" role="group" aria-label="调整共用监视等级">
-              <button
-                v-for="step in 5"
-                :key="step"
-                type="button"
-                class="cal-step"
-                :class="{ 'is-filled': step <= valueFor('surveillance') }"
-                :aria-pressed="valueFor('surveillance') === step"
-                :aria-label="`监视${step}级：${surveillanceSystem.levels.find((level) => level.value === step)!.title}`"
-                @click="chooseLevel('surveillance', step)"
-              >
-                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                  <path d="M2 12s3.8-7 10-7 10 7 10 7-3.8 7-10 7S2 12 2 12Z" />
-                  <circle cx="12" cy="12" r="3.4" />
-                  <circle class="cal-pupil" cx="12" cy="12" r=".8" /></svg
-                ><span class="cal-step-number">{{ step }}</span>
-              </button>
-            </div>
-            <p class="cal-meter-hint">1—5级单独选择，重复点击保持当前等级。</p>
-          </div>
-          <p class="cal-card-effect">{{ levelFor("surveillance").effect }}</p>
-          <LevelChangeGuide
-            v-if="surveillanceSystem.changeGuide"
-            metric="surveillance"
-            :title="surveillanceSystem.title"
-            :guide="surveillanceSystem.changeGuide"
-          />
-          <dl class="cal-monitoring-responses">
-            <div>
-              <dt>政府和商业的当前反应</dt>
-              <dd>{{ monitoringResponse.governmentBusiness }}</dd>
-            </div>
-            <div>
-              <dt>FBI和警方的当前反应</dt>
-              <dd>{{ monitoringResponse.fbiPolice }}</dd>
-            </div>
-          </dl>
-          <RouterLink
-            class="cal-detail-trigger"
-            to="/gameplay/resources#core-level-detail"
-          >
-            查看声望与监视的综合后果 <span aria-hidden="true">↓</span>
-          </RouterLink>
-        </article>
-        <article
-          class="cal-card cal-reputation-main"
-          data-core-metric="reputation"
-          :data-level="valueFor('reputation')"
-        >
-          <div class="cal-card-heading">
-            <p class="cal-kicker">{{ reputationSystem.english }}</p>
-            <h3>{{ reputationSystem.title }}</h3>
-            <p>{{ reputationSystem.summary }}</p>
+            <p class="cal-kicker">{{ system.english }}</p>
+            <h3>{{ system.title }}</h3>
+            <p>{{ system.summary }}</p>
           </div>
           <div class="cal-grade-heading">
-            <strong>{{ valueFor("reputation") }}<span> / 5</span></strong
-            ><span>{{ levelFor("reputation").title }}</span>
+            <strong>{{ valueFor(system.id) }}<span> / 5</span></strong>
+            <span>{{ levelFor(system.id).title }}</span>
           </div>
-          <div class="cal-meter" role="group" aria-label="调整共用声望等级">
+          <div
+            class="cal-meter"
+            role="group"
+            :aria-label="`调整共用${system.title}`"
+          >
             <button
               v-for="step in 5"
               :key="step"
               type="button"
               class="cal-step"
-              :class="{ 'is-filled': step <= valueFor('reputation') }"
-              :aria-pressed="valueFor('reputation') === step"
-              :aria-label="`声望${step}级：${reputationSystem.levels.find((level) => level.value === step)!.title}`"
-              @click="chooseLevel('reputation', step)"
+              :class="{ 'is-filled': step <= valueFor(system.id) }"
+              :aria-pressed="valueFor(system.id) === step"
+              :aria-label="`${system.id === 'surveillance' ? '监视' : '声望'}${step}级：${system.levels.find((level) => level.value === step)!.title}`"
+              @click="chooseLevel(system.id, step)"
             >
               <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                <circle cx="9" cy="7" r="3" />
-                <path
-                  d="M3 19v-2.5A5.5 5.5 0 0 1 8.5 11h1A5.5 5.5 0 0 1 15 16.5V19M16 4.5a3 3 0 0 1 0 5.7M18 12a5 5 0 0 1 3 4.5V19"
-                /></svg
-              ><span class="cal-step-number">{{ step }}</span>
+                <template v-if="system.id === 'surveillance'">
+                  <path d="M2 12s3.8-7 10-7 10 7 10 7-3.8 7-10 7S2 12 2 12Z" />
+                  <circle cx="12" cy="12" r="3.4" />
+                  <circle class="cal-pupil" cx="12" cy="12" r=".8" />
+                </template>
+                <template v-else>
+                  <circle cx="9" cy="7" r="3" />
+                  <path
+                    d="M3 19v-2.5A5.5 5.5 0 0 1 8.5 11h1A5.5 5.5 0 0 1 15 16.5V19M16 4.5a3 3 0 0 1 0 5.7M18 12a5 5 0 0 1 3 4.5V19"
+                  />
+                </template>
+              </svg>
+              <span class="cal-step-number">{{ step }}</span>
             </button>
           </div>
-          <p class="cal-meter-hint">
-            只有一个共用声望等级，1—5级单独选择，重复点击保持当前等级。
-          </p>
-          <p class="cal-card-effect">{{ levelFor("reputation").effect }}</p>
-          <p
-            class="cal-reputation-pressure"
-            aria-live="polite"
-            aria-atomic="true"
-          >
-            <strong>人民支持与政治监视</strong>
-            {{ levelFor("reputation").monitoringImpact }}
-          </p>
-          <LevelChangeGuide
-            v-if="reputationSystem.changeGuide"
-            metric="reputation"
-            :title="reputationSystem.title"
-            :guide="reputationSystem.changeGuide"
-          />
-          <dl
-            class="cal-reputation-responses"
-            aria-label="社区人民的支持与其他势力的评价"
-            aria-live="polite"
-            aria-atomic="true"
-          >
-            <div
-              v-for="reaction in reputationReactions"
-              :key="reaction.id"
-              :data-reputation-reaction="reaction.id"
-            >
-              <dt>{{ reaction.title }}</dt>
-              <dd>{{ reaction.response }}</dd>
-            </div>
-          </dl>
-          <RouterLink
-            class="cal-detail-trigger"
-            to="/gameplay/resources#core-level-detail"
-          >
-            查看声望与监视的综合后果 <span aria-hidden="true">↓</span>
-          </RouterLink>
+          <p class="cal-meter-hint">1—5级单独选择，重复点击保持当前等级。</p>
+          <p class="cal-card-effect">{{ levelFor(system.id).effect }}</p>
         </article>
       </div>
 
@@ -482,6 +399,30 @@ function resetSocialStates() {
         </div>
       </section>
 
+      <section
+        id="core-level-changes"
+        class="cal-level-changes"
+        aria-labelledby="core-level-changes-title"
+      >
+        <header class="cal-module-heading">
+          <p class="cal-kicker">HOW LEVELS CHANGE</p>
+          <h3 id="core-level-changes-title">等级如何改变</h3>
+          <p>
+            提高与降低各有条件。以下说明变化来源与生效方式，不直接改写上方选择。
+          </p>
+        </header>
+        <div class="cal-change-guides">
+          <template v-for="system in socialSystems" :key="system.id">
+            <LevelChangeGuide
+              v-if="system.changeGuide"
+              :metric="system.id as 'surveillance' | 'reputation'"
+              :title="system.title"
+              :guide="system.changeGuide"
+            />
+          </template>
+        </div>
+      </section>
+
       <article
         id="core-level-detail"
         class="cal-detail cal-consequences"
@@ -522,6 +463,10 @@ function resetSocialStates() {
           <h4>{{ combinedSituation.title }}</h4>
           <p>{{ combinedSituation.text }}</p>
         </div>
+        <p class="cal-reputation-pressure">
+          <strong>人民支持与政治监视</strong>
+          {{ levelFor("reputation").monitoringImpact }}
+        </p>
         <div class="cal-combination-reactions">
           <h4 class="cal-reactions-heading">同一处境，不同反应</h4>
           <dl class="cal-reputation-responses cal-consequence-reactions">

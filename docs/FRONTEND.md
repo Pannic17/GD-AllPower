@@ -239,3 +239,10 @@ systems.surveillance和systems.reputation新增changeGuide，包含increase、de
 用户要求截图所指下方详情区不再改变等级，仅综合两项显示后果。本项覆盖此前逐级按钮与监视／声望详情切换。保留上方两张卡片的独立1—5级选择、默认展开的升降说明及全宽11预设；下方沿用core-level-detail锚点，只读展示当前两项、组合处境和四方反应，不另存或回写等级。
 
 社区内与联盟内和教育业展示同一声望下的支持或评价，政府商业与FBI警方同时展示声望评价和当前监视反应。高声望与高监视可以并存，不能相互抵扣。处境标题按现有“获得支持”和“干扰与施压”描述组织阅读，不构成新结算阈值、胜负判定或自动改级公式。升降指南不在此重复；M31固定监视1／声望5、通缉独立、私人关系及全部固定剧情保持。
+
+
+## 2026-12-10：一致的选择卡与独立说明章节
+
+ActionResourceLevels的两张社会等级卡通过socialSystems同一模板渲染，使用共同cal-social-card布局，仅图标与识别色不同。独立选择、默认最低1级、图标点亮与无框样式不改。预设仍为两卡的下一节点。
+
+LevelChangeGuide改为普通section与标题／文字列表，不再使用details或summary；它们统一位于core-level-changes，置于预设之后、core-level-detail之前。卡片内不再输出反应dl、升降说明或RouterLink。cal-reputation-pressure仅在core-level-detail中读取当前monitoringImpact；四方反应只在综合后果渲染一次。既有11预设、M31的1／5及25种组合只读展示不变。

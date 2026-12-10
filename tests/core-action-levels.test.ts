@@ -1,5 +1,4 @@
 import { describe, expect, it } from "vitest";
-import { RouterLinkStub } from "@vue/test-utils";
 import { mount } from "@vue/test-utils";
 import ActionResourceLevels from "../src/components/ActionResourceLevels.vue";
 import {
@@ -12,15 +11,22 @@ import {
 } from "../src/data/core-action-levels";
 
 describe("one shared reputation with group reactions", () => {
-  it("exposes both increase and decrease guides in the relevant cards by default", async () => {
-    const app = mount(ActionResourceLevels, {
-      global: { stubs: { RouterLink: RouterLinkStub } },
-    });
+  it("keeps both increase and decrease guides as visible text outside the matching compact cards", async () => {
+    const app = mount(ActionResourceLevels);
     try {
       for (const metric of ["surveillance", "reputation"]) {
         const card = app.get(`[data-core-metric="${metric}"]`);
-        const guide = card.get(`[data-level-change-guide="${metric}"]`);
-        expect(guide.element).toHaveProperty("open", true);
+        expect(
+          card.findAll(
+            "details, dl, a, [data-level-change-guide], .cal-reputation-pressure",
+          ),
+        ).toHaveLength(0);
+        const guide = app.get(
+          `#core-level-changes [data-level-change-guide="${metric}"]`,
+        );
+        expect(
+          guide.findAll("details, summary, button, input, select"),
+        ).toHaveLength(0);
         const source = coreActionLevels.systems.find(
           (system) => system.id === metric,
         )!.changeGuide!;
@@ -30,7 +36,6 @@ describe("one shared reputation with group reactions", () => {
           for (const entry of source[direction])
             expect(section.text()).toContain(entry.description);
         }
-        await guide.get("summary").trigger("click");
       }
       expect(
         app.get('[data-core-metric="surveillance"]').attributes("data-level"),
@@ -43,13 +48,18 @@ describe("one shared reputation with group reactions", () => {
     }
   });
   it("shows one reputation control beside monitoring and puts presets immediately below", async () => {
-    const app = mount(ActionResourceLevels, {
-      global: { stubs: { RouterLink: RouterLinkStub } },
-    });
+    const app = mount(ActionResourceLevels);
     try {
       expect(app.findAll('[data-core-metric="reputation"]')).toHaveLength(1);
       expect(app.findAll("[data-reputation-audience]")).toHaveLength(0);
       expect(app.findAll("select, fieldset, .cal-zero")).toHaveLength(0);
+      const guides = app.get("#core-level-changes").element;
+      expect(guides.previousElementSibling).toBe(
+        app.get(".cal-scenarios").element,
+      );
+      expect(guides.nextElementSibling).toBe(
+        app.get("#core-level-detail").element,
+      );
       const panels = app.get(".cal-indicator-panels").element;
       expect(panels.nextElementSibling).toBe(app.get(".cal-scenarios").element);
       for (const id of ["wanted", "surveillance", "reputation"]) {
@@ -69,9 +79,7 @@ describe("one shared reputation with group reactions", () => {
   });
 
   it("updates four read-only reactions from one reputation value without coupling monitoring", async () => {
-    const app = mount(ActionResourceLevels, {
-      global: { stubs: { RouterLink: RouterLinkStub } },
-    });
+    const app = mount(ActionResourceLevels);
     try {
       const reputation = app.get('[data-core-metric="reputation"]');
       const choice = reputation.findAll(".cal-step")[3]!;
@@ -81,13 +89,14 @@ describe("one shared reputation with group reactions", () => {
       const level = coreActionLevels.systems
         .find((system) => system.id === "reputation")!
         .levels.find((item) => item.value === 4)!;
-      expect(app.get(".cal-reputation-pressure").text()).toContain(
-        level.monitoringImpact,
-      );
+      expect(
+        app.get("#core-level-detail .cal-reputation-pressure").text(),
+      ).toContain(level.monitoringImpact);
       const expected = coreActionLevels.reputationResponses.find(
         (item) => item.value === 4,
       )!;
-      const reactions = app.get(".cal-reputation-responses");
+      expect(reputation.find(".cal-reputation-pressure").exists()).toBe(false);
+      const reactions = app.get("#core-level-detail .cal-reputation-responses");
       for (const text of [
         expected.community,
         expected.allianceEducation,
@@ -112,9 +121,7 @@ describe("one shared reputation with group reactions", () => {
   });
 
   it("loads the confirmed post-bombing snapshot as monitoring one and reputation five", async () => {
-    const app = mount(ActionResourceLevels, {
-      global: { stubs: { RouterLink: RouterLinkStub } },
-    });
+    const app = mount(ActionResourceLevels);
     try {
       const wanted = app.get('[data-core-metric="wanted"]');
       await wanted.findAll(".cal-step")[2]!.trigger("click");
@@ -132,9 +139,7 @@ describe("one shared reputation with group reactions", () => {
   });
 
   it("only reads the selected combination and updates its consequences for all 25 pairs", async () => {
-    const app = mount(ActionResourceLevels, {
-      global: { stubs: { RouterLink: RouterLinkStub } },
-    });
+    const app = mount(ActionResourceLevels);
     try {
       const result = app.get("#core-level-detail");
       expect(app.findAll(".cal-level-index")).toHaveLength(0);

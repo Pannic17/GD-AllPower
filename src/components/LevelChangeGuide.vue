@@ -14,13 +14,14 @@ const directions = [
 </script>
 
 <template>
-  <details class="cal-change-guide" :data-level-change-guide="metric" open>
-    <summary class="cal-change-summary">
-      <span>{{ title }}如何提高或降低</span>
-      <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
-        <path d="m4 6 4 4 4-4" />
-      </svg>
-    </summary>
+  <section
+    class="cal-change-guide"
+    :data-level-change-guide="metric"
+    :aria-labelledby="`${metric}-change-title`"
+  >
+    <h4 class="cal-change-title" :id="`${metric}-change-title`">
+      {{ title }}如何提高或降低
+    </h4>
     <div class="cal-change-content">
       <div class="cal-change-columns">
         <section
@@ -30,11 +31,11 @@ const directions = [
           :data-change-direction="direction.id"
           :aria-labelledby="`${metric}-${direction.id}-title`"
         >
-          <h4 :id="`${metric}-${direction.id}-title`">{{ direction.title }}</h4>
+          <h5 :id="`${metric}-${direction.id}-title`">{{ direction.title }}</h5>
           <ul class="cal-change-list">
             <li v-for="item in guide[direction.id]" :key="item.title">
               <div class="cal-change-item-heading">
-                <h5>{{ item.title }}</h5>
+                <h6>{{ item.title }}</h6>
                 <span class="cal-change-source">{{ item.source }}</span>
               </div>
               <p>{{ item.description }}</p>
@@ -47,5 +48,5 @@ const directions = [
       </p>
       <p class="cal-change-boundary">{{ guide.boundary }}</p>
     </div>
-  </details>
+  </section>
 </template>
