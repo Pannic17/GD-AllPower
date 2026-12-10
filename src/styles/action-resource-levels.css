@@ -1089,3 +1089,67 @@
     grid-template-columns: 1fr;
   }
 }
+
+.cal-wanted-notes {
+  margin-top: 28px;
+  padding-top: 28px;
+  border-top: 1px solid var(--border-soft);
+}
+.cal-wanted-notes > dl {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+  margin: 0;
+}
+.cal-wanted-notes dt {
+  margin: 0 0 12px;
+  color: var(--cal-wanted);
+  font-size: 18px;
+  line-height: 1.7;
+}
+.cal-wanted-notes dd {
+  margin: 0;
+  font-size: var(--cal-body-size);
+  line-height: var(--cal-body-leading);
+  color: var(--text);
+}
+.cal-epilogue {
+  position: relative;
+  margin-top: 42px;
+  padding: clamp(36px, 5vw, 68px) 0 12px;
+  border-top: 1px solid var(--border);
+  scroll-margin-top: 28px;
+}
+.cal-epilogue::before {
+  content: "";
+  position: absolute;
+  top: -2px;
+  left: 0;
+  width: 100px;
+  height: 3px;
+  background: linear-gradient(
+    90deg,
+    var(--cal-wanted),
+    var(--cal-surveillance),
+    var(--cal-reputation)
+  );
+}
+.cal-epilogue .cal-coda-title {
+  margin: 18px 0 0;
+  max-width: 1100px;
+  font-size: clamp(28px, 3.6vw, 52px);
+  line-height: 1.35;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+}
+.cal-coda-title > span {
+  display: block;
+}
+.cal-coda-title > span:last-child {
+  color: var(--accent);
+}
+@container (max-width: 900px) {
+  .cal-wanted-notes > dl {
+    grid-template-columns: 1fr;
+  }
+}

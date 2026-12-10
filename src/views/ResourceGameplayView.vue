@@ -3,10 +3,7 @@ import { computed, ref } from "vue";
 import { RouterLink } from "vue-router";
 import { assetUrl } from "../data/archive";
 import ActionResourceLevels from "../components/ActionResourceLevels.vue";
-import {
-  describePressure,
-  resourceGameplay as data,
-} from "../data/resource-gameplay";
+import { resourceGameplay as data } from "../data/resource-gameplay";
 
 const resourceId = ref(data.resources[0]!.id);
 const selectedResource = computed(() =>
@@ -16,25 +13,6 @@ const loopId = ref(data.loops[0]!.id);
 const selectedLoop = computed(() =>
   data.loops.find((item) => item.id === loopId.value)!,
 );
-const wanted = ref(0);
-const watch = ref(2);
-const presetNote = ref(data.pressurePresets[0]!.note);
-const pressure = computed(() =>
-  describePressure({
-    wanted: wanted.value,
-    watch: watch.value,
-  }),
-);
-function applyPreset(id: string) {
-  const preset = data.pressurePresets.find((item) => item.id === id)!;
-  wanted.value = preset.wanted;
-  watch.value = preset.watch;
-  presetNote.value = preset.note;
-}
-function customState() {
-  presetNote.value =
-    "自定义阅读状态：两项分别选择。通缉只展示行为限制及其对监视、声望的影响说明，不直接修改另两项等级。";
-}
 </script>
 
 <template>
@@ -164,77 +142,6 @@ function customState() {
             <p>{{ account.spending }}</p>
             <strong class="gp-boundary">{{ account.limit }}</strong>
           </article>
-        </div>
-      </section>
-
-      <section id="pressure" class="gp-section">
-        <p class="gp-kicker">IMMEDIATE HEAT / LASTING ATTENTION</p>
-        <h2>追捕结束，星级清零。<br />政治关注另有节奏。</h2>
-        <p class="gp-lead">
-          切换示例，再分别选择现场通缉和已知监视。通缉只说明对监视、声望与行为的影响，不改动其他等级；追捕结束不保留犯罪记录。
-        </p>
-        <div class="gp-preset-buttons" role="group" aria-label="压力情境示例">
-          <button
-            v-for="preset in data.pressurePresets"
-            :key="preset.id"
-            type="button"
-            @click="applyPreset(preset.id)"
-          >
-            {{ preset.title }}
-          </button>
-        </div>
-        <div class="gp-lab">
-          <fieldset class="gp-controls">
-            <legend>压力分层观察台</legend>
-            <p class="gp-lab-note">可交互设计示意 · 不计算路线或胜负</p>
-            <label for="wanted-level"
-              >现场通缉 <strong>{{ pressure.wanted }} / 5</strong></label
-            ><input
-              id="wanted-level"
-              v-model.number="wanted"
-              type="range"
-              min="0"
-              max="5"
-              step="1"
-              @input="customState"
-            />
-            <p>{{ pressure.response }}</p>
-            <label for="watch-level">已知政治监视迹象</label
-            ><select
-              id="watch-level"
-              v-model.number="watch"
-              @change="customState"
-            >
-              <option
-                v-for="(item, index) in data.watchLevels"
-                :key="item"
-                :value="index + 1"
-              >
-                {{ item }}
-              </option>
-            </select>
-            <p class="gp-lab-note">
-              监视等级是玩家已知信息；机构之间不共享一条全知进度条。
-            </p>
-          </fieldset>
-          <div class="gp-result" aria-live="polite" aria-atomic="true">
-            <p class="gp-kicker">此刻的处境</p>
-            <h3>{{ pressure.response }}</h3>
-            <p>{{ presetNote }}</p>
-            <dl>
-              <dt>现场</dt>
-              <dd>{{ pressure.pursuit }}</dd>
-              <dt>政治调查 · {{ pressure.political }}</dt>
-              <dd>{{ pressure.investigation }}</dd>
-              <dt>犯罪记录</dt>
-              <dd>{{ pressure.criminalRecord }}</dd>
-              <dt>对监视的影响</dt>
-              <dd>{{ pressure.surveillanceImpact }}</dd>
-              <dt>对声望的影响</dt>
-              <dd>{{ pressure.reputationImpact }}</dd>
-            </dl>
-            <p class="gp-boundary">{{ pressure.military }}</p>
-          </div>
         </div>
       </section>
 

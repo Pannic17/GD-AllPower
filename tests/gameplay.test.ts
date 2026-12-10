@@ -3,7 +3,7 @@ import { mount, flushPromises, type VueWrapper } from "@vue/test-utils";
 import { createMemoryHistory } from "vue-router";
 import App from "../src/App.vue";
 import { createArchiveRouter } from "../src/router";
-import { describePressure } from "../src/data/resource-gameplay";
+import { coreActionLevels } from "../src/data/core-action-levels";
 import {
   communityGameplay,
   computeCommunityPlan,
@@ -28,14 +28,20 @@ async function open(path: string) {
 }
 
 describe("gameplay systems and community readiness", () => {
-  it("clears criminal heat without records while political monitoring can remain", () => {
-    const current = describePressure({ wanted: 0, watch: 3 });
-    expect(current.response).toContain("没有当前追捕");
-    expect(current.political).toBe("干扰与施压");
-    expect(current.criminalRecord).toContain("不生成或保留犯罪记录");
-    expect(describePressure({ wanted: 5, watch: 1 }).military).toContain(
-      "独立的剧情及权限",
-    );
+  it("merges valid pressure notes into the single wanted system and preserves the closing title", async () => {
+    const { app } = await open("/gameplay/resources");
+    expect(app.findAll("#wanted-level, #watch-level, .gp-lab")).toHaveLength(0);
+    expect(app.findAll('[data-core-metric="wanted"]')).toHaveLength(1);
+    const wantedNotes = app.get(".cal-wanted-module .cal-wanted-notes");
+    for (const note of coreActionLevels.wantedNotes)
+      expect(wantedNotes.text()).toContain(note.text);
+    const coda = app.get("#core-action-levels #pressure");
+    expect(coda.element.tagName).toBe("FOOTER");
+    expect(
+      coda.findAll(".cal-coda-title > span").map((line) => line.text()),
+    ).toEqual(["追捕结束，星级清零。", "政治关注另有节奏。"]);
+    expect(coda.element.nextElementSibling).toBeNull();
+    expect(app.findAll("#pressure")).toHaveLength(1);
   });
 
   it("blocks a funded clinic without qualified staff or public governance and preserves crisis conditions", () => {
@@ -79,13 +85,19 @@ describe("gameplay systems and community readiness", () => {
         .find('.nav-item[data-navigation-item="F1"]')
         .attributes("aria-current"),
     ).toBe("page");
-    await app.findAll(".gp-preset-buttons button")[1]!.trigger("click");
-    await flushPromises();
-    expect(app.find("#wanted-level").element).toHaveProperty("value", "0");
-    expect(app.find(".gp-result").text()).toContain("不生成或保留犯罪记录");
-    await app.find("#wanted-level").setValue("5");
-    await flushPromises();
-    expect(app.find(".gp-result").text()).toContain("独立的剧情及权限");
+    const wanted = app.get('[data-core-metric="wanted"]');
+    const monitoring = app.get('[data-core-metric="surveillance"]');
+    await monitoring.findAll(".cal-step")[2]!.trigger("click");
+    const highest = wanted.findAll(".cal-step")[4]!;
+    await highest.trigger("click");
+    expect(wanted.attributes("data-level")).toBe("5");
+    expect(app.get(".cal-wanted-detail").text()).toContain(
+      "不自动出动军队或解锁终章",
+    );
+    await highest.trigger("click");
+    expect(wanted.attributes("data-level")).toBe("0");
+    expect(monitoring.attributes("data-level")).toBe("3");
+    expect(app.get(".cal-wanted-detail").text()).toContain("不留犯罪记录");
     await app.find('.nav-item[data-navigation-item="F2"]').trigger("click");
     await vi.waitFor(() =>
       expect(router.currentRoute.value.path).toBe("/gameplay/community"),

@@ -263,3 +263,8 @@ ActionResourceLevels的主要节点顺序改为cal-indicator-panels → cal-scen
 ## 2026-12-10：行动资源正文统一字号
 
 字号调整限定F1：gameplay.css以gp-resources-page变量和选择器设置正文16px/1.9、辅助12px及标签14px，不扩展到F2或全站。action-resource-levels.css以cal-body-size、cal-body-leading、cal-meta-size和cal-label-size统一显式字号，覆盖原先10—13px的正文声明；旧important声明同步使用对应变量。等级变化正文、生效和边界采用正文色与16px；标题和标签保留层级。只调整排版，不改数据、状态和交互。
+
+
+## 2026-12-10：合并旧压力观察台并保留收束句
+
+ResourceGameplayView移除describePressure、独立wanted/watch状态及旧#pressure交互节；resource-gameplay.ts仅导出资料。旧wantedLevels/watchLevels/pressurePresets数据和生成器输出／校验移除，压力资源循环仍保留。ActionResourceLevels读取core.wantedNotes并入通缉模块，读取levelCoda两行在等级部分尾部渲染footer#pressure，以兼容旧锚点。下载文档在通缉条目下输出合并说明，不再追加旧观察台副本。单一等级状态、12预设、章节顺序与固定剧情不变。

@@ -244,6 +244,14 @@ function resetSocialStates() {
         </section>
       </div>
       <p class="cal-system-boundary">{{ wantedSystem.boundary }}</p>
+      <aside class="cal-wanted-notes" aria-label="追捕与政治关注的边界">
+        <dl>
+          <div v-for="note in content.wantedNotes" :key="note.title">
+            <dt>{{ note.title }}</dt>
+            <dd>{{ note.text }}</dd>
+          </div>
+        </dl>
+      </aside>
     </section>
 
     <section
@@ -470,5 +478,17 @@ function resetSocialStates() {
     </ul>
     <p class="cal-closing">{{ content.closing }}</p>
     <p class="cal-boundary">{{ content.boundary }}</p>
+    <footer
+      id="pressure"
+      class="cal-epilogue"
+      aria-labelledby="core-level-coda-title"
+    >
+      <p class="cal-kicker">{{ content.levelCoda.english }}</p>
+      <p id="core-level-coda-title" class="cal-coda-title">
+        <span v-for="line in content.levelCoda.lines" :key="line">{{
+          line
+        }}</span>
+      </p>
+    </footer>
   </section>
 </template>
