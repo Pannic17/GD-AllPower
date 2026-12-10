@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { computed, ref } from "vue";
+import LevelChangeGuide from "./LevelChangeGuide.vue";
 import {
   coreActionLevels as content,
   createActionDemoState,
@@ -302,6 +303,12 @@ function resetSocialStates() {
             <p class="cal-meter-hint">1—5级单独选择，重复点击保持当前等级。</p>
           </div>
           <p class="cal-card-effect">{{ levelFor("surveillance").effect }}</p>
+          <LevelChangeGuide
+            v-if="surveillanceSystem.changeGuide"
+            metric="surveillance"
+            :title="surveillanceSystem.title"
+            :guide="surveillanceSystem.changeGuide"
+          />
           <dl class="cal-monitoring-responses">
             <div>
               <dt>政府和商业的当前反应</dt>
@@ -367,6 +374,12 @@ function resetSocialStates() {
             <strong>人民支持与政治监视</strong>
             {{ levelFor("reputation").monitoringImpact }}
           </p>
+          <LevelChangeGuide
+            v-if="reputationSystem.changeGuide"
+            metric="reputation"
+            :title="reputationSystem.title"
+            :guide="reputationSystem.changeGuide"
+          />
           <dl
             class="cal-reputation-responses"
             aria-label="社区人民的支持与其他势力的评价"
@@ -564,30 +577,6 @@ function resetSocialStates() {
               <dd>{{ focusedLevel.limits }}</dd>
             </dl>
           </div>
-        </div>
-        <div class="cal-cause-grid">
-          <section>
-            <h4>为什么会上升</h4>
-            <ul>
-              <li v-for="item in focusedGeneral.raise" :key="item">
-                {{ item }}
-              </li>
-            </ul>
-          </section>
-          <section>
-            <h4>
-              {{
-                focusedIsSurveillance
-                  ? "怎样降低或承受压力"
-                  : "哪些行为会损害评价"
-              }}
-            </h4>
-            <ul>
-              <li v-for="item in focusedGeneral.lower" :key="item">
-                {{ item }}
-              </li>
-            </ul>
-          </section>
         </div>
         <p class="cal-system-boundary">{{ focusedGeneral.boundary }}</p>
       </article>

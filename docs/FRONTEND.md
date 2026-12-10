@@ -224,3 +224,11 @@ systems.reputation及资源说明改为COMMUNITY REPUTATION，仍只保存一个
 reputationResponses.community保留社区具体后果，其他三个字段仅表示评价和印象，不再写声望自动带来学校、合同、供应、雇佣、会谈或执法便利；这些依赖具体关系、承诺与剧情。FBI警方对群众基础的重视不表示友好、协助或降低监视。monitoringResponses原样保持。
 
 11预设的values、ID、kind、missionId与stageLabel保持，仅调整不相容的description和lesson；M31仍固定{surveillance:1,reputation:5}，不能被一般高声望风险覆盖。生成器同步五级monitoringImpact与新后果文本，控件独立、默认最低1级、绿蓝两卡、全宽预设、无选中框与通缉复点归零保持。历史记录只追加覆盖说明，不改原始聊天或其他剧情。
+
+### 2026-12-10：changeGuide结构与升降说明
+
+systems.surveillance和systems.reputation新增changeGuide，包含increase、decrease两组条目数组，以及timing、boundary字符串。每个条目为{title,description,source}，source使用玩家行动、政治判断或剧情节点；每方向约3—4条。既有raise／lower同步为概括，监视lower必须写明导致实际下降的条件，而非仅提高组织韧性。
+
+生成器与下载同步完整指南。说明只解释因果，不执行加减分、计时或自动状态联动。声望以持续服务与长期修复为主，不因单纯受压扣分；监视下降需实际约束、投入收缩或明确节点，不能按按钮清国家调查，也不建议破坏服务或掩盖伤害。
+
+本轮11预设完整内容与两张反应表保持，M31仍固定{surveillance:1,reputation:5}。默认最低1级、无0级按钮、独立手选、绿蓝两卡、全宽预设及通缉复点归零／无犯罪记录不变。历史记录只追加说明，不改原始聊天。

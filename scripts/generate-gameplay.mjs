@@ -66,6 +66,31 @@ export async function generateGameplay(root, archive, notice) {
     .levels.map((level) => level.title);
   if (watchTitles.join("|") !== resources.watchLevels.join("|"))
     throw new Error("Surveillance scales must share the same names");
+  for (const system of core.systems.filter(
+    (system) => system.id !== "wanted",
+  )) {
+    const guide = system.changeGuide;
+    if (
+      !guide ||
+      typeof guide.timing !== "string" ||
+      !guide.timing.trim() ||
+      typeof guide.boundary !== "string" ||
+      !guide.boundary.trim()
+    )
+      throw new Error("Missing level-change timing or boundary");
+    for (const direction of ["increase", "decrease"]) {
+      if (
+        !Array.isArray(guide[direction]) ||
+        !guide[direction].length ||
+        guide[direction].some((item) =>
+          ["title", "description", "source"].some(
+            (key) => typeof item[key] !== "string" || !item[key].trim(),
+          ),
+        )
+      )
+        throw new Error("Incomplete level-change actions");
+    }
+  }
   if (
     core.systems
       .find((system) => system.id === "reputation")
@@ -144,7 +169,17 @@ export async function generateGameplay(root, archive, notice) {
   f1 += `## ${core.title}\n\n${core.intro}\n\n> ${core.boundary}\n\n`;
   for (const system of core.systems) {
     f1 += `> ${system.interactionHelp}\n\n`;
-    f1 += `### ${system.title} / ${system.english}\n\n${system.summary}\n\n${system.question}\n\n**记录范围：** ${system.scope}\n\n**上升原因：**\n\n${system.raise.map((text) => "- " + text).join("\n")}\n\n**回应与修复：**\n\n${system.lower.map((text) => "- " + text).join("\n")}\n\n${system.boundary}\n\n`;
+    f1 += `### ${system.title} / ${system.english}\n\n${system.summary}\n\n${system.question}\n\n**记录范围：** ${system.scope}\n\n`;
+    if (system.changeGuide) {
+      for (const [direction, label] of [
+        ["increase", "如何提高"],
+        ["decrease", "如何降低"],
+      ])
+        f1 += `#### ${label}${system.title}\n\n${system.changeGuide[direction].map((item) => `- **${item.title}（${item.source}）：** ${item.description}`).join("\n")}\n\n`;
+      f1 += `**何时变化：** ${system.changeGuide.timing}\n\n**机制说明：** ${system.changeGuide.boundary}\n\n`;
+    } else
+      f1 += `**上升原因：**\n\n${system.raise.map((text) => "- " + text).join("\n")}\n\n**回应与修复：**\n\n${system.lower.map((text) => "- " + text).join("\n")}\n\n`;
+    f1 += `${system.boundary}\n\n`;
     for (const item of system.levels) {
       f1 += `#### ${item.value}级 · ${item.title} / ${item.english}\n\n**可见表现：** ${item.scene}\n\n**直接影响：** ${item.effect}\n\n**怎样应对：** ${item.response}\n\n**规则边界：** ${item.limits}\n\n`;
       if (item.monitoringImpact)

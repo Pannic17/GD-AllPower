@@ -8,10 +8,23 @@ type ActionScenario = (typeof source.scenarios)[number] & {
   missionId?: string;
   stageLabel?: string;
 };
+export interface LevelChangeGuideData {
+  increase: { title: string; description: string; source: string }[];
+  decrease: { title: string; description: string; source: string }[];
+  timing: string;
+  boundary: string;
+}
+type ActionSystem = Omit<
+  (typeof source.systems)[number],
+  "levels" | "changeGuide"
+> & {
+  levels: ActionLevel[];
+  changeGuide?: LevelChangeGuideData;
+};
 export const coreActionLevels = {
   ...source,
   scenarios: source.scenarios.map((scenario): ActionScenario => scenario),
-  systems: source.systems.map((system) => ({
+  systems: source.systems.map((system): ActionSystem => ({
     ...system,
     levels: system.levels.map((level): ActionLevel => level),
   })),

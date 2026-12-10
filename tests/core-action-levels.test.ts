@@ -11,6 +11,34 @@ import {
 } from "../src/data/core-action-levels";
 
 describe("one shared reputation with group reactions", () => {
+  it("exposes both increase and decrease guides in the relevant cards by default", async () => {
+    const app = mount(ActionResourceLevels);
+    try {
+      for (const metric of ["surveillance", "reputation"]) {
+        const card = app.get(`[data-core-metric="${metric}"]`);
+        const guide = card.get(`[data-level-change-guide="${metric}"]`);
+        expect(guide.element).toHaveProperty("open", true);
+        const source = coreActionLevels.systems.find(
+          (system) => system.id === metric,
+        )!.changeGuide!;
+        for (const direction of ["increase", "decrease"] as const) {
+          const section = guide.get(`[data-change-direction="${direction}"]`);
+          expect(section.isVisible()).toBe(true);
+          for (const entry of source[direction])
+            expect(section.text()).toContain(entry.description);
+        }
+        await guide.get("summary").trigger("click");
+      }
+      expect(
+        app.get('[data-core-metric="surveillance"]').attributes("data-level"),
+      ).toBe("1");
+      expect(
+        app.get('[data-core-metric="reputation"]').attributes("data-level"),
+      ).toBe("1");
+    } finally {
+      app.unmount();
+    }
+  });
   it("shows one reputation control beside monitoring and puts presets immediately below", async () => {
     const app = mount(ActionResourceLevels);
     try {
