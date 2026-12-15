@@ -75,24 +75,16 @@ describe("gameplay systems and community readiness", () => {
     const { app, router } = await open("/gameplay/resources");
     expect(app.find("main h1").text()).toContain("行动资源");
     const coreSection = app.get("#core-action-levels").element;
-    const resourceSection = app.get("#resources").element;
+    const loopSection = app.get("#loops").element;
     const moneySection = app.get("#money").element;
     expect(coreSection.nextElementSibling).toBe(moneySection);
     expect(app.findAll("#money")).toHaveLength(1);
-    expect(app.findAll(".gp-resource-picker button")).toHaveLength(9);
-    expect(
-      app
-        .findAll(".gp-resource-picker button")
-        .some((button) => button.text().includes("金钱与资产")),
-    ).toBe(false);
-    expect(
-      moneySection.compareDocumentPosition(resourceSection) &
-        Node.DOCUMENT_POSITION_FOLLOWING,
-    ).toBeTruthy();
-    expect(
-      coreSection.compareDocumentPosition(resourceSection) &
-        Node.DOCUMENT_POSITION_FOLLOWING,
-    ).toBeTruthy();
+    expect(app.find("#resources").exists()).toBe(false);
+    expect(app.find(".gp-resource-picker").exists()).toBe(false);
+    expect(app.find('a[href="#/gameplay/resources#resources"]').exists()).toBe(
+      false,
+    );
+    expect(moneySection.nextElementSibling).toBe(loopSection);
     expect(
       app
         .find('.nav-item[data-navigation-item="F1"]')

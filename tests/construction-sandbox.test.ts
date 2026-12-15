@@ -22,7 +22,7 @@ describe("finite construction sandbox", () => {
     first.invested.clinic = 100;
     const next = createConstructionState();
     expect(next).toEqual({
-      personal: 6000,
+      personal: CONSTRUCTION_BUDGET,
       organization: 0,
       invested: { clinic: 0, kitchen: 0, housing: 0 },
       personalSpent: 0,
@@ -43,11 +43,13 @@ describe("finite construction sandbox", () => {
     const transferred = transferConstructionFunds(initial, 3000);
     expect(transferred.ok).toBe(true);
     expect(transferred.state).toMatchObject({
-      personal: 3000,
+      personal: CONSTRUCTION_BUDGET - 3000,
       organization: 3000,
     });
-    expect(initial.personal).toBe(6000);
-    expect(readConstructionTotals(transferred.state).total).toBe(6000);
+    expect(initial.personal).toBe(CONSTRUCTION_BUDGET);
+    expect(readConstructionTotals(transferred.state).total).toBe(
+      CONSTRUCTION_BUDGET,
+    );
   });
 
   it("deducts partial investment and changes the image stage only when its threshold is reached", () => {
@@ -85,7 +87,7 @@ describe("finite construction sandbox", () => {
       "gameplay/construction/clinic-2.webp",
     );
     expect(center.organization).toBe(800);
-    expect(readConstructionTotals(center).total).toBe(6000);
+    expect(readConstructionTotals(center).total).toBe(CONSTRUCTION_BUDGET);
   });
 
   it("does not charge a completed project or silently truncate excessive investments", () => {
@@ -121,7 +123,7 @@ describe("finite construction sandbox", () => {
     const result = investInProject(funded, "kitchen", 900);
     expect(result.ok).toBe(false);
     expect(result.state).toBe(funded);
-    expect(funded.personal).toBe(5900);
+    expect(funded.personal).toBe(CONSTRUCTION_BUDGET - 100);
   });
 
   it.each([0, -1, 0.5, NaN, Infinity, Number.MAX_SAFE_INTEGER + 1])(
@@ -158,7 +160,7 @@ describe("finite construction sandbox", () => {
   it("spends only personal money for personal needs and keeps the entire budget conserved across projects", () => {
     let state = spendPersonalFunds(frozen()).state;
     expect(state).toMatchObject({
-      personal: 5700,
+      personal: CONSTRUCTION_BUDGET - 300,
       organization: 0,
       personalSpent: 300,
     });
@@ -167,25 +169,27 @@ describe("finite construction sandbox", () => {
     state = investInProject(state, "kitchen", 900).state;
     state = investInProject(state, "housing", 1200).state;
     expect(state).toMatchObject({
-      personal: 700,
+      personal: CONSTRUCTION_BUDGET - 5300,
       organization: 1100,
       personalSpent: 300,
     });
     expect(readConstructionTotals(state)).toEqual({
-      available: 1800,
+      available: CONSTRUCTION_BUDGET - 4200,
       invested: 3900,
       personalSpent: 300,
-      total: 6000,
+      total: CONSTRUCTION_BUDGET,
     });
-    const rejected = spendPersonalFunds(state, 701);
+    const rejected = spendPersonalFunds(state, state.personal + 1);
     expect(rejected.ok).toBe(false);
     expect(rejected.state).toBe(state);
   });
 
   it("does not exceed the finite budget and rejects corrupted or unaccounted-for states", () => {
     const initial = frozen();
-    expect(transferConstructionFunds(initial, 6001).ok).toBe(false);
-    const corrupted = { ...initial, personal: 6001 };
+    expect(transferConstructionFunds(initial, CONSTRUCTION_BUDGET + 1).ok).toBe(
+      false,
+    );
+    const corrupted = { ...initial, personal: CONSTRUCTION_BUDGET + 1 };
     expect(investInProject(corrupted, "clinic", 100).ok).toBe(false);
     expect(() => readConstructionTotals(corrupted)).toThrow(RangeError);
   });

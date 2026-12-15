@@ -271,7 +271,7 @@ export async function generateGameplay(root, archive, notice) {
     f1 += `### ${account.title}\n\n${account.summary}\n\n**资金进入：** ${account.income}\n\n**用途：**\n\n${account.uses.map((use) => "- " + use).join("\n")}\n\n${account.boundary}\n\n`;
   f1 += `### 资金分配与建设沙盘\n\n${construction.intro}\n\n本轮网页示例预算为 $${construction.initialFunds.toLocaleString("en-US")}，全部先进入个人资金。玩家选择转入组织的金额，再用组织余额分批建设项目；个人生活与交通示例每次支出 $${construction.personalExpense}，只扣除个人资金。\n\n`;
   f1 +=
-    "项目累计投入与个人已消费是支出统计，不是额外账户。每次建设实际扣除组织资金，三个项目分别保留投入进度，达到下列累计金额时切换相应阶段图片。预算有限，不能一次完成所有项目；重新分配可重置这一轮网页沙盘。\n\n";
+    "项目累计投入与个人已消费是支出统计，不是额外账户。每次建设实际扣除组织资金，三个项目分别保留投入进度，达到下列累计金额时切换相应阶段图片。起始预算足够体验三个项目的完整建设，也可以保留个人资金，比较不同分配；重新分配可重置这一轮网页沙盘。\n\n";
   for (const project of construction.projects) {
     f1 += `#### ${project.title}\n\n${project.summary}\n\n| 建设阶段 | 累计投入（网页示例） | 场所条件 |\n| --- | ---: | --- |\n`;
     for (const stage of project.stages)
@@ -282,12 +282,6 @@ export async function generateGameplay(root, archive, notice) {
   f1 += `### ${money.storyFunding.title}\n\n${money.storyFunding.text}\n\n${money.storyFunding.boundary}\n\n`;
   for (const rule of money.rules) f1 += `**${rule.title}：** ${rule.text}\n\n`;
   f1 += `> ${money.closing}\n\n网页沙盘中的金额与阶段阈值只用于理解分配和建设，不代表正式任务价格或筹款门槛。\n\n`;
-  f1 += "## 其他行动资源与系统联系\n\n";
-  for (const item of resources.resources.filter(
-    (resource) => resource.id !== "money",
-  )) {
-    f1 += `## ${item.title} / ${item.english}\n\n${item.summary}\n\n**记录什么：** ${item.records}\n\n**玩家怎样参与：** ${item.choices}\n\n**边界：** ${item.boundary}\n\n**剧情示例：** ${item.example}\n\n${missionLinks([item.missionId])}\n\n`;
-  }
   f1 += "## 资源循环\n\n";
   for (const loop of resources.loops)
     f1 += `### ${loop.title}\n\n${loop.steps.join(" → ")}\n\n${loop.text}\n\n`;
