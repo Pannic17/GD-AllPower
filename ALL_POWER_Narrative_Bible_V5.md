@@ -16,7 +16,7 @@
 - [64个主线任务](#missions)
 - [M63的21个终章分支](#routes)
 - [8个尾声候选](#epilogues)
-- [43条历史事件完整索引](#history)
+- [历史事件完整索引](#history)
 - [人物关系与权力边界](#relations)
 - [反派收束与人物任务归属](#closures)
 - [规模汇总与待定事项](#scale)
@@ -596,8 +596,8 @@ Robert第二次接管是组织责任的回归，不是重新成为Trey式精神�
 
 | ID | 任务名称 | 任务简介 | 历史原型 / 创作性质 | 关联人物 | 历史索引 |
 |---|---|---|---|---|---|
-| M01 | **The Schoolhouse Door** 校门之前 | Simone陪妹妹Vivian前往大学，遭遇州长Whitmore组织的入学阻拦。Hargrove代表州武装力量首次出现。联邦政府最终介入，Vivian成功入学。 | 华莱士阻止黑人入学，1963 | Simone Carter、Vivian Carter、Jonathan F. Kessler、George Whitmore、Maj. Gen. Charles R. Hargrove | H06 |
-| M02 | **A Nation in Mourning** 举国哀悼 | 总统Kessler遇刺。Carter一家通过广播得知消息。Vivian担心民权改革的未来，副总统Jefferson继任。 | JFK遇刺，1963 | Simone Carter、Vivian Carter、Jonathan F. Kessler、Lawrence B. Jefferson | H07 |
+| M01 | **The Schoolhouse Door** 校门之前 | Simone陪妹妹Vivian前往大学，遭遇州长Whitmore组织的入学阻拦。Hargrove代表州武装力量首次出现。联邦政府最终介入，Vivian成功入学。 | 华莱士阻止黑人入学，1963 | Simone Carter、Vivian Carter、Jonathan F. Kessler、George Whitmore、Maj. Gen. Charles R. Hargrove | H06、H45 |
+| M02 | **A Nation in Mourning** 举国哀悼 | 总统Kessler遇刺。Carter一家通过广播得知消息。Vivian担心民权改革的未来，副总统Jefferson继任。 | JFK遇刺，1963 | Simone Carter、Vivian Carter、Jonathan F. Kessler、Lawrence B. Jefferson | H07、H44 |
 
 ### 第一幕 — The Streets / 街头岁月（1965—1966）
 
@@ -605,15 +605,15 @@ Simone 与 O'Connor 建立街头友谊，并与 Clarence 的独立黑人社区�
 
 | ID | 任务名称 | 任务简介 | 历史原型 / 创作性质 | 关联人物 | 历史索引 |
 |---|---|---|---|---|---|
-| M03 | **Street Kings** 街头之王 | Simone处理West End的帮派冲突，结识年轻的O'Connor，两人逐渐成为街头伙伴。 | 1960年代奥克兰街头帮派 | Simone Carter、William O'Connor | 纯虚构 / 主题背景 |
+| M03 | **Street Kings** 街头之王 | Simone处理West End的帮派冲突，结识年轻的O'Connor，两人逐渐成为街头伙伴。 | 奥克兰的街区生活与美国城市警民冲突。瓦茨事件发生在洛杉矶。 | Simone Carter、William O'Connor | H47、H66 |
 | M04 | **The Family Business** 家族生意 | Simone先接触Clarence的独立黑人社区服务网络，通过其与Bellandi家族的合作渠道处理商业与街头纠纷，逐渐认识选民服务、合法生意和地方政治之间的联系。她在服务处认识替夜班女工追讨欠薪的Evelyn Brooks。 | D'Alesandro家族、地方政治机器 | Simone Carter、Clarence 'Clay' Redmond、Evelyn Brooks | H04 |
-| M05 | **The Night Shift** 夜班名单 | Evelyn带Simone走访夜班女工，追讨被抹去的工钱。工友们选出谈判代表，也决定谁能看见自己的姓名。 | 架空社区劳动纠纷。 | Simone Carter、Evelyn Brooks、Clarence 'Clay' Redmond | — |
+| M05 | **The Night Shift** 夜班名单 | Evelyn带Simone走访夜班女工，追讨被抹去的工钱。工友们选出谈判代表，也决定谁能看见自己的姓名。 | 民权立法与就业歧视的时代背景。女工欠薪纠纷为虚构。 | Simone Carter、Evelyn Brooks、Clarence 'Clay' Redmond | H45、H62、H69 |
 | M06 | **Federal Business** 联邦事务 | 联邦探员Richard Hale与Raymond Mitchell开始调查当地犯罪集团。O'Connor因个人犯罪问题被捕，随后获释。 | FBI有组织犯罪调查；O'Neal被招募经历 | Simone Carter、William O'Connor、Richard Hale、Raymond Mitchell | H05、H24 |
 | M07 | **Sunday Dinner** 周日的晚餐 | Vivian在家庭聚餐中看到Isaiah的医疗登记卡。随后谈及Leon即将参军的决定。 | 塔斯基吉实验早期伏笔 | Simone Carter、Vivian Carter、Isaiah Walker、Leon Brooks | H03 |
 | M08 | **A Ticket to Saigon** 前往西贡的车票 | Leon正式参军。Jefferson政府扩大越南战争，Simone第一次感受到战争对街区家庭的影响。 | 1965年越战升级 | Simone Carter、Leon Brooks、Lawrence B. Jefferson | H09 |
-| M09 | **The Last Speech** 最后的演讲 | Simone接触Marcus K的思想。Marcus随后遇刺，Simone在善后过程中认识Trey和Robert。 | Malcolm X遇刺，1965 | Simone Carter、Marcus K、Trey Maxwell、Robert Shaw | H08 |
+| M09 | **The Last Speech** 最后的演讲 | Simone接触Marcus K的思想。Marcus随后遇刺，Simone在善后过程中认识Trey和Robert。 | Malcolm X遇刺，1965 | Simone Carter、Marcus K、Trey Maxwell、Robert Shaw | H08、H48 |
 | M10 | **The Queens' Night** 女王之夜 | Velvet咖啡馆遭警方驱赶。Simone和Evelyn陪常客找住处，面对曝光歧视和保护当事人隐私之间的冲突。 | 康普顿咖啡馆骚乱，1966 | Simone Carter、Thomas K. Brennan、Evelyn Brooks、William O'Connor | H10 |
-| M11 | **Our House** 我们的家 | Simone和O'Connor修起第一处互助住所。Evelyn与住户争取共同管账、轮值和选举代表的权利。Trey和Robert带来建党邀请。 | 性少数互助网络，部分借鉴后来的STAR House | Simone Carter、William O'Connor、Trey Maxwell、Robert Shaw、Evelyn Brooks | H31 |
+| M11 | **Our House** 我们的家 | Simone和O'Connor修起第一处互助住所。Evelyn与住户争取共同管账、轮值和选举代表的权利。Trey和Robert带来建党邀请。 | 性少数互助网络，部分借鉴后来的STAR House | Simone Carter、William O'Connor、Trey Maxwell、Robert Shaw、Evelyn Brooks | H31、H51 |
 
 ### 第二幕 — The Golden Age / 黄金时代（1966—1967）
 
@@ -621,15 +621,15 @@ Trey、Robert、Franklin、Ed 形成四方合作，Simone 在各部门之间推�
 
 | ID | 任务名称 | 任务简介 | 历史原型 / 创作性质 | 关联人物 | 历史索引 |
 |---|---|---|---|---|---|
-| M12 | **The Panthers** 黑豹 | Trey和Robert创立黑豹解放党。Evelyn带着女工和互助住所的委托加入，承担文化与政治联络工作。 | 黑豹党成立，1966 | Simone Carter、Trey Maxwell、Robert Shaw、Franklin Humphrey、Ed Crawford、Evelyn Brooks | H11 |
-| M13 | **Ten Points** 十点纲领 | 领导层起草十点纲领。Evelyn要求把女性与性少数的住房、劳动和发言权写进执行细则。 | 黑豹党《十大纲领》 | Simone Carter、Trey Maxwell、Robert Shaw、Franklin Humphrey、Ed Crawford、Evelyn Brooks | H12 |
-| M14 | **The People's Guard** 人民的卫队 | 党开始公开监督警察执法。O'Connor参与安全事务，逐渐获得Trey和Robert的认可。 | 黑豹党早期自卫活动 | Simone Carter、William O'Connor、Trey Maxwell、Robert Shaw、Thomas K. Brennan | H13、H24 |
+| M12 | **The Panthers** 黑豹 | Trey和Robert创立黑豹解放党。Evelyn带着女工和互助住所的委托加入，承担文化与政治联络工作。 | 黑豹党成立，1966 | Simone Carter、Trey Maxwell、Robert Shaw、Franklin Humphrey、Ed Crawford、Evelyn Brooks | H11、H48 |
+| M13 | **Ten Points** 十点纲领 | 领导层起草十点纲领。Evelyn要求把女性与性少数的住房、劳动和发言权写进执行细则。 | 黑豹党《十大纲领》 | Simone Carter、Trey Maxwell、Robert Shaw、Franklin Humphrey、Ed Crawford、Evelyn Brooks | H12、H48、H49 |
+| M14 | **The People's Guard** 人民的卫队 | 党开始公开监督警察执法。O'Connor参与安全事务，逐渐获得Trey和Robert的认可。 | 黑豹党早期自卫活动 | Simone Carter、William O'Connor、Trey Maxwell、Robert Shaw、Thomas K. Brennan | H13、H24、H47 |
 | M15 | **At the Capitol** 州议会 | 州政府提出限制黑豹党公开活动的新法案，Robert组织抗议。黑豹党首次成为全国性新闻。 | 萨克拉门托议会抗议、《马尔福德法案》，1967 | Simone Carter、Robert Shaw、Jame R. Rhode | H14 |
 | M16 | **Survival Pending Revolution** 革命之前的生存 | Franklin与Simone建立食品、医疗和住房互助体系，开始将街头收入转向社区建设。 | 黑豹党生存计划，主要发展于1969年以后 | Simone Carter、Franklin Humphrey、Ed Crawford、Robert Shaw | H21 |
-| M17 | **Breakfast for the People** 人民的早餐 | 第一所免费早餐中心开门。Evelyn把照料和备餐者写进名册，第一张集体照留下了当年的分工。 | 免费儿童早餐计划 | Simone Carter、Franklin Humphrey、Trey Maxwell、Robert Shaw、Ed Crawford、Evelyn Brooks | H21 |
-| M18 | **Medicine for the People** 人民的医疗 | Simone建立社区诊所。Vivian参与医疗志愿工作，Audrey连接大学师生与社区讨论，Caldwell以大学医学专家的身份登场。 | 黑豹党免费医疗诊所 | Simone Carter、Vivian Carter、Dr. John Caldwell、Dr. Helen Morris、Audrey Dawson | H03、H28 |
-| M19 | **Four Panthers** 四只黑豹 | Trey主持组织会议，协调Franklin与Ed关于财政和犯罪收入的争论。几位领导人仍然维持深厚的私人关系。 | 架空党内黄金时代 | Simone Carter、Trey Maxwell、Robert Shaw、Franklin Humphrey、Ed Crawford | 纯虚构 / 主题背景 |
-| M20 | **Free Trey** 释放特雷 | Trey在与警方有关的严重事件后遭到逮捕，Harrington负责相关司法事务。Free Trey运动开始。 | Huey Newton被捕及Free Huey运动，1967—1968 | Simone Carter、Trey Maxwell、Robert Shaw、Edward Harrington、Richard Hale | H05、H15 |
+| M17 | **Breakfast for the People** 人民的早餐 | 第一所免费早餐中心开门。Evelyn把照料和备餐者写进名册，第一张集体照留下了当年的分工。 | 免费儿童早餐计划 | Simone Carter、Franklin Humphrey、Trey Maxwell、Robert Shaw、Ed Crawford、Evelyn Brooks | H21、H60 |
+| M18 | **Medicine for the People** 人民的医疗 | Simone建立社区诊所。Vivian参与医疗志愿工作，Audrey连接大学师生与社区讨论，Caldwell以大学医学专家的身份登场。 | 黑豹党免费医疗诊所 | Simone Carter、Vivian Carter、Dr. John Caldwell、Dr. Helen Morris、Audrey Dawson | H03、H28、H61 |
+| M19 | **Four Panthers** 四只黑豹 | Trey主持组织会议，协调Franklin与Ed关于财政和犯罪收入的争论。几位领导人仍然维持深厚的私人关系。 | 架空党内黄金时代 | Simone Carter、Trey Maxwell、Robert Shaw、Franklin Humphrey、Ed Crawford | H59 |
+| M20 | **Free Trey** 释放特雷 | Trey在与警方有关的严重事件后遭到逮捕，Harrington负责相关司法事务。Free Trey运动开始。 | Huey Newton被捕及Free Huey运动，1967—1968 | Simone Carter、Trey Maxwell、Robert Shaw、Edward Harrington、Richard Hale | H05、H15、H49 |
 
 ### 第三幕 — The Empty Throne / 空缺的王座（1967—1969）
 
@@ -638,19 +638,19 @@ Trey入狱后，Robert接管党务，Franklin和Ed各有拥护者。Kingwood遇�
 | ID | 任务名称 | 任务简介 | 历史原型 / 创作性质 | 关联人物 | 历史索引 |
 |---|---|---|---|---|---|
 | M21 | **Three Men, One Party** 三个人，一个党 | Robert接管党务，Franklin与Ed开始争取更大的政治权力。O'Connor升任安全事务主管。 | 牛顿入狱后的组织权力变化 | Simone Carter、Robert Shaw、Franklin Humphrey、Ed Crawford、William O'Connor | H15、H24 |
-| M22 | **The Machine** 政治机器 | Anthony Bellandi Jr.就任市长，Clarence引介Simone参加正式社区改革会谈。她以PLP代表身份与家族核心建立直接往来，地方政府、黑豹党与独立黑人建制派在各自权限内展开有限合作。 | Thomas D'Alesandro III就任市长，1967 | Simone Carter、Anthony Bellandi Jr.、Anthony Bellandi Sr.、Elizabeth Bellandi、Clarence Clay Redmond | H04、H16 |
-| M23 | **War Profits** 战争利润 | Simone接触军工集团负责人Charles Whitaker，发现越战为地方资本带来的巨大经济利益。 | 越战时期的军工经济 | Simone Carter、Charles Whitaker、Lawrence B. Jefferson | H09 |
-| M24 | **The Missing Records** 消失的记录 | Vivian在大学研究中重新发现Isaiah的医疗项目，注意到患者长期缺乏有效治疗记录。 | 塔斯基吉梅毒实验 | Simone Carter、Vivian Carter、Isaiah Walker、Professor Samuel Bennett | H03 |
-| M25 | **In the Name of Science** 以科学之名 | Vivian向Caldwell询问研究伦理问题，却遭到回避与学术压力。她首次将发现的实验细节告诉Simone。 | 塔斯基吉实验内部伦理争议 | Simone Carter、Vivian Carter、Dr. John Caldwell | H03 |
-| M26 | **I Am a Man** 我也是一个人 | 市政工人因劳动条件与种族歧视举行罢工。Michael Kingwood来到New Carthage支持工人。 | 孟菲斯环卫工人罢工，1968 | Simone Carter、Michael Kingwood | H17 |
-| M27 | **The City Burns** 燃烧的城市 | Kingwood遇刺，城市陷入动荡。Simone与Evelyn协助家属寻找被拘留的工人，Ed提出采取行动。 | 1968年民权领袖遇刺与城市动荡。 | Simone Carter、Michael Kingwood、Robert Shaw、Franklin Humphrey、Ed Crawford、Capt. Patrick Donnelly、Nathaniel 'Nate' Ellis、Clarence 'Clay' Redmond、Evelyn Brooks | H18 |
-| M28 | **West End Precinct** 西区警察局 | Simone与Ed共同参与袭击西区警察局。事后她拒绝让Ed独自担责，陪Evelyn回访仍在等消息的家属。 | 袭击警察局为架空情节，借鉴Cleaver与奥克兰警方交火的时代背景。 | Simone Carter、Ed Crawford、Robert Shaw、Franklin Humphrey、Evelyn Brooks | — |
-| M29 | **Coming Home** 回家 | Leon从越南归来，面临就业困难与战争创伤。Simone帮助他重新融入社区。 | 越战老兵返乡 | Simone Carter、Leon Brooks | H09 |
+| M22 | **The Machine** 政治机器 | Anthony Bellandi Jr.就任市长，Clarence引介Simone参加正式社区改革会谈。她以PLP代表身份与家族核心建立直接往来，地方政府、黑豹党与独立黑人建制派在各自权限内展开有限合作。 | Thomas D'Alesandro III就任市长，1967 | Simone Carter、Anthony Bellandi Jr.、Anthony Bellandi Sr.、Elizabeth Bellandi、Clarence Clay Redmond | H04、H16、H46、H66 |
+| M23 | **War Profits** 战争利润 | Simone接触军工集团负责人Charles Whitaker，发现越战为地方资本带来的巨大经济利益。 | 越战时期的军工经济 | Simone Carter、Charles Whitaker、Lawrence B. Jefferson | H09、H69 |
+| M24 | **The Missing Records** 消失的记录 | Vivian在大学研究中重新发现Isaiah的医疗项目，注意到患者长期缺乏有效治疗记录。 | 塔斯基吉梅毒实验 | Simone Carter、Vivian Carter、Isaiah Walker、Professor Samuel Bennett | H03、H65 |
+| M25 | **In the Name of Science** 以科学之名 | Vivian向Caldwell询问研究伦理问题，却遭到回避与学术压力。她首次将发现的实验细节告诉Simone。 | 塔斯基吉实验内部伦理争议 | Simone Carter、Vivian Carter、Dr. John Caldwell | H03、H65 |
+| M26 | **I Am a Man** 我也是一个人 | 市政工人因劳动条件与种族歧视举行罢工。Michael Kingwood来到New Carthage支持工人。 | 孟菲斯环卫工人罢工，1968 | Simone Carter、Michael Kingwood | H17、H44、H45、H52 |
+| M27 | **The City Burns** 燃烧的城市 | Kingwood遇刺，城市陷入动荡。Simone与Evelyn协助家属寻找被拘留的工人，Ed提出采取行动。 | 1968年民权领袖遇刺与城市动荡。 | Simone Carter、Michael Kingwood、Robert Shaw、Franklin Humphrey、Ed Crawford、Capt. Patrick Donnelly、Nathaniel 'Nate' Ellis、Clarence 'Clay' Redmond、Evelyn Brooks | H18、H47、H50、H66、H67 |
+| M28 | **West End Precinct** 西区警察局 | Simone与Ed共同参与袭击西区警察局。事后她拒绝让Ed独自担责，陪Evelyn回访仍在等消息的家属。 | 1968年奥克兰交火是背景。袭击警察局及参与者均为虚构。 | Simone Carter、Ed Crawford、Robert Shaw、Franklin Humphrey、Evelyn Brooks | H50、H53 |
+| M29 | **Coming Home** 回家 | Leon从越南归来，面临就业困难与战争创伤。Simone帮助他重新融入社区。 | 越战老兵返乡 | Simone Carter、Leon Brooks | H09、H64、H69 |
 | M30 | **Another Kennedy** 另一个Kessler | 前司法部长Robert F. Kessler竞选总统，希望推动民权与反贫困政策，却在竞选期间遇刺。 | Robert F. Kennedy遇刺，1968 | Simone Carter、Robert F. Kessler | H19 |
-| M31 | **Law and Order** 法律与秩序 | Noland凭借“法律与秩序”的承诺胜选。选后会议上，Ed收到警局案的新传票。 | 1968年美国总统选举。 | Simone Carter、George Whitmore、Richard Noland、Maj. Gen. Charles R. Hargrove、Richard Hale、Ed Crawford、Robert Shaw、Franklin Humphrey | H20 |
-| M32 | **Exile in Cuba** 流亡古巴 | 警局案的司法调查和执法压力迫使Ed出逃古巴。Simone留在城里，联邦方面借追查Ed的国内关系把矛头指向Blackwood。 | 借鉴Cleaver流亡经历。追查牵连Blackwood为架空改编。 | Ed Crawford、Simone Carter、Robert Shaw、Franklin Humphrey | — |
-| M33 | **The Promised Land** 应许之地 | Blackwood迎来第一次繁荣。庆典上Evelyn让居民自己发言。Ed已在古巴，追查其国内联系的压力正逼近街区。 | 黑人社区经济建设、Black Wall Street意象 | Simone Carter、Franklin Humphrey、Robert Shaw、Evelyn Brooks、Vivian Carter | H01 |
-| M34 | **Blackwood Massacre** 黑木区大屠杀 | Ed出逃古巴后，Black Winter以追查其国内联络网为由推动联邦轰炸Blackwood。Simone与Evelyn救援，Franklin幸存。 | 借鉴1921年塔尔萨大屠杀与1985年MOVE轰炸。联邦轰炸、Ed出逃与袭击案之间的因果均属架空。 | Simone Carter、Richard Hale、Maj. Gen. Charles R. Hargrove、Richard Noland、Thomas K. Brennan、Supt. Russell V. Vance、Evelyn Brooks、Franklin Humphrey、Robert Shaw | H01、H42 |
+| M31 | **Law and Order** 法律与秩序 | Noland凭借“法律与秩序”的承诺胜选。选后会议上，Ed收到警局案的新传票。 | 1968年美国总统选举。 | Simone Carter、George Whitmore、Richard Noland、Maj. Gen. Charles R. Hargrove、Richard Hale、Ed Crawford、Robert Shaw、Franklin Humphrey | H20、H50、H53 |
+| M32 | **Exile in Cuba** 流亡古巴 | 警局案的司法调查和执法压力迫使Ed出逃古巴。Simone留在城里，联邦方面借追查Ed的国内关系把矛头指向Blackwood。 | 1968年克利弗流亡海外的经历。追查牵连Blackwood为架空改编。 | Ed Crawford、Simone Carter、Robert Shaw、Franklin Humphrey | H53 |
+| M33 | **The Promised Land** 应许之地 | Blackwood迎来第一次繁荣。庆典上Evelyn让居民自己发言。Ed已在古巴，追查其国内联系的压力正逼近街区。 | 黑人社区经济建设、Black Wall Street意象 | Simone Carter、Franklin Humphrey、Robert Shaw、Evelyn Brooks、Vivian Carter | H01、H60 |
+| M34 | **Blackwood Massacre** 黑木区大屠杀 | Ed出逃古巴后，Black Winter以追查其国内联络网为由推动联邦轰炸Blackwood。Simone与Evelyn救援，Franklin幸存。 | 借鉴1921年塔尔萨大屠杀与1985年MOVE轰炸。联邦轰炸、Ed出逃与袭击案之间的因果均属架空。 | Simone Carter、Richard Hale、Maj. Gen. Charles R. Hargrove、Richard Noland、Thomas K. Brennan、Supt. Russell V. Vance、Evelyn Brooks、Franklin Humphrey、Robert Shaw | H01、H42、H53 |
 
 ### 第四幕 — The Dark Age / 黑暗时代（1969—1970）
 
@@ -658,18 +658,18 @@ Blackwood轰炸后，Evelyn接替Ed，与Robert、Franklin组成新的领导三�
 
 | ID | 任务名称 | 任务简介 | 历史原型 / 创作性质 | 关联人物 | 历史索引 |
 |---|---|---|---|---|---|
-| M35 | **From the Ashes** 从灰烬中重生 | 安置点推选Evelyn Brooks进入中央。她接替Ed，与Robert、Franklin共同领导。居民必须在Bellandi的重建条件和漫长的等待之间作选择。 | 塔尔萨灾后重建 | Simone Carter、Franklin Humphrey、Anthony Bellandi Jr.、Evelyn Brooks、Robert Shaw | H01 |
-| M36 | **Who Pays the Bill?** 谁来付账 | Simone接手Ed留下的犯罪和地下势力，救援车得以重新上路。Evelyn追问谁为这笔钱负责，第一张收据留下了Simone的名字。 | 虚构的地下经济与救援冲突。 | Simone Carter、Evelyn Brooks、Franklin Humphrey | — |
+| M35 | **From the Ashes** 从灰烬中重生 | 安置点推选Evelyn Brooks进入中央。她接替Ed，与Robert、Franklin共同领导。居民必须在Bellandi的重建条件和漫长的等待之间作选择。 | 塔尔萨灾后重建 | Simone Carter、Franklin Humphrey、Anthony Bellandi Jr.、Evelyn Brooks、Robert Shaw | H01、H51、H62、H66 |
+| M36 | **Who Pays the Bill?** 谁来付账 | Simone接手Ed留下的犯罪和地下势力，救援车得以重新上路。Evelyn追问谁为这笔钱负责，第一张收据留下了Simone的名字。 | 虚构的地下经济与救援冲突。 | Simone Carter、Evelyn Brooks、Franklin Humphrey | H53 |
 | M37 | **Rainbow** 彩虹 | Franklin联合黑人帮派、拉丁裔社区及贫困白人工人，建立United People's Front。 | Fred Hampton与彩虹联盟，1969 | Simone Carter、Franklin Humphrey、José Mendoza、Walter Freeman | H22 |
-| M38 | **Judas** 犹大 | Franklin在政治影响力不断扩大的时期遭到谋杀。O'Connor在背后负有责任，但其真实身份尚未被公开。 | Fred Hampton遇害、William O'Neal背叛，1969 | Simone Carter、Franklin Humphrey、William O'Connor、Raymond Mitchell、Richard Hale、Edward Harrington | H05、H23、H24 |
-| M39 | **The Funeral of a Brother** 兄弟的葬礼 | Franklin的葬礼上，Robert、Evelyn、Simone和O'Connor各自追忆旧友。联盟代表追问，今后谁还能替他们作保。 | 黑豹党领导人遇害后的政治危机 | Simone Carter、Robert Shaw、William O'Connor、Evelyn Brooks | H23 |
+| M38 | **Judas** 犹大 | Franklin在政治影响力不断扩大的时期遭到谋杀。O'Connor在背后负有责任，但其真实身份尚未被公开。 | Fred Hampton遇害、William O'Neal背叛，1969 | Simone Carter、Franklin Humphrey、William O'Connor、Raymond Mitchell、Richard Hale、Edward Harrington | H05、H23、H24、H54 |
+| M39 | **The Funeral of a Brother** 兄弟的葬礼 | Franklin的葬礼上，Robert、Evelyn、Simone和O'Connor各自追忆旧友。联盟代表追问，今后谁还能替他们作保。 | 黑豹党领导人遇害后的政治危机 | Simone Carter、Robert Shaw、William O'Connor、Evelyn Brooks | H23、H54 |
 | M40 | **The Wrong Man** 错误的嫌疑人 | 党内出现严重的线人恐慌。一名无辜党员遭到错误指控并遇害，真正的线人O'Connor仍未暴露。 | Alex Rackley谋杀案，1969 | Simone Carter、William O'Connor、Robert Shaw、Edward Harrington | H25 |
-| M41 | **The Trial** 审判 | Harrington利用组织内部真实发生的犯罪及政治调查追诉Robert。Robert无法正常履行领导职责。Evelyn接下公开事务，越来越多的人转向Simone要钱。 | 纽黑文黑豹党审判、芝加哥审判 | Simone Carter、Robert Shaw、Edward Harrington、Audrey Dawson、Sheriff Calvin D. Kincaid、Evelyn Brooks | H26 |
-| M42 | **Two Ledgers** 两本账 | Evelyn主持党内公开事务。Simone用接手的地下生意填补财政缺口，西区商户却开始为这些钱付出代价。 | 黑豹党内部暴力与后期犯罪问题的架空融合 | Simone Carter、William O'Connor、Capt. Patrick Donnelly、Evelyn Brooks | 纯虚构 / 主题背景 |
-| M43 | **Blood Money** 血钱 | Simone接手的地下网络伤害了曾经得到党帮助的居民。Evelyn要求公开听证，商户转向Ellis和Redmond求助。 | 革命组织犯罪化，架空剧情 | Simone Carter、Franklin Humphrey、Nathaniel 'Nate' Ellis、Capt. Patrick Donnelly、Clarence 'Clay' Redmond、Evelyn Brooks | 纯虚构 / 主题背景 |
+| M41 | **The Trial** 审判 | Harrington利用组织内部真实发生的犯罪及政治调查追诉Robert。Robert无法正常履行领导职责。Evelyn接下公开事务，越来越多的人转向Simone要钱。 | 纽黑文黑豹党审判、芝加哥审判 | Simone Carter、Robert Shaw、Edward Harrington、Audrey Dawson、Sheriff Calvin D. Kincaid、Evelyn Brooks | H26、H55、H56、H62 |
+| M42 | **Two Ledgers** 两本账 | Evelyn主持党内公开事务。Simone用接手的地下生意填补财政缺口，西区商户却开始为这些钱付出代价。 | 黑豹党内部暴力与后期犯罪问题的架空融合 | Simone Carter、William O'Connor、Capt. Patrick Donnelly、Evelyn Brooks | H62 |
+| M43 | **Blood Money** 血钱 | Simone接手的地下网络伤害了曾经得到党帮助的居民。Evelyn要求公开听证，商户转向Ellis和Redmond求助。 | 革命组织犯罪化，架空剧情 | Simone Carter、Franklin Humphrey、Nathaniel 'Nate' Ellis、Capt. Patrick Donnelly、Clarence 'Clay' Redmond、Evelyn Brooks | H60、H66 |
 | M44 | **Stonewall** 石墙 | Velvet District再次发生针对性少数群体的警方冲突。Martha Jackson与Sofia Ramírez建立独立解放组织。Evelyn支持Martha与Sofia争取独立发言权。 | 石墙骚乱，1969 | Simone Carter、Martha Jackson、Sofia Ramírez、Thomas K. Brennan、Evelyn Brooks | H27、H31 |
-| M45 | **Four Dead in North Hill** 北山大学的四名死者 | Noland政府扩大越战范围后，大学爆发反战示威。Hargrove领导的州国民警卫队卷入校园枪击事件，Simone寻找Vivian。 | 肯特大学枪击事件，1970 | Simone Carter、Vivian Carter、Maj. Gen. Charles R. Hargrove、Richard Noland | H29 |
-| M46 | **Free Audrey** 释放奥德丽 | Audrey遭到司法追诉与逮捕。Vivian沿既有大学联系发起声援，Simone协调社区力量，Trey与Robert通过书信及法律联络支持她，Leon扩大老兵互助。 | Angela Davis案件，1970—1972 | Simone Carter、Audrey Dawson、Vivian Carter、Leon Brooks、Edward Harrington、Trey Maxwell、Robert Shaw | H30 |
+| M45 | **Four Dead in North Hill** 北山大学的四名死者 | Noland政府扩大越战范围后，大学爆发反战示威。Hargrove领导的州国民警卫队卷入校园枪击事件，Simone寻找Vivian。 | 肯特大学枪击事件，1970 | Simone Carter、Vivian Carter、Maj. Gen. Charles R. Hargrove、Richard Noland | H29、H57、H68 |
+| M46 | **Free Audrey** 释放奥德丽 | Audrey遭到司法追诉与逮捕。Vivian沿既有大学联系发起声援，Simone协调社区力量，Trey与Robert通过书信及法律联络支持她，Leon扩大老兵互助。 | Angela Davis案件，1970—1972 | Simone Carter、Audrey Dawson、Vivian Carter、Leon Brooks、Edward Harrington、Trey Maxwell、Robert Shaw | H30、H57 |
 
 ### 第五幕 — The Return / 领袖归来（1970—1971）
 
@@ -677,12 +677,12 @@ Trey 获释后访华，归来后与流亡古巴的Ed公开决裂，将他驱逐�
 
 | ID | 任务名称 | 任务简介 | 历史原型 / 创作性质 | 关联人物 | 历史索引 |
 |---|---|---|---|---|---|
-| M47 | **Free at Last** 重获自由 | Trey获释。Simone带他重访旧街区，Evelyn把公共开支和商户投诉交给他。 | Huey Newton出狱，1970 | Simone Carter、Trey Maxwell、Evelyn Brooks | H32 |
-| M48 | **The Road to Beijing** 北京之路 | Trey受邀访问中国，Simone随代表团访问工厂、学校、医疗设施和集体经济组织。 | Huey Newton访华，1971 | Simone Carter、Trey Maxwell | H35 |
-| M49 | **The Exile** 放逐 | 访华归来，Trey与流亡海外的Ed公开决裂，将他驱逐出党。Evelyn与Simone必须交代国内资金的去向。 | Newton与Cleaver决裂，架空调整顺序 | Simone Carter、Trey Maxwell、Ed Crawford、Evelyn Brooks | H34 |
-| M50 | **The Lonely Chairman** 孤独的主席 | Robert在Ed被驱逐后入狱，获释后发现组织已经重新围绕Trey建立领导体系。 | Bobby Seale司法经历的架空融合 | Simone Carter、Robert Shaw、Edward Harrington | H26 |
-| M51 | **Two Lines** 两条路线 | Robert提出选举及制度改革路线，与Trey的革命共同体主义展开党内辩论。Robert最终被否决。 | 黑豹党路线分歧及后来的选举政治 | Simone Carter、Robert Shaw、Trey Maxwell、Clarence 'Clay' Redmond、Evelyn Brooks | H39 |
-| M52 | **The Silent Founder** 沉默的创始人 | Robert退出党内核心决策，开始整理过去的革命经历并尝试写作，但仍留在New Carthage。 | Bobby Seale后期人生的架空改编 | Simone Carter、Robert Shaw | 纯虚构 / 主题背景 |
+| M47 | **Free at Last** 重获自由 | Trey获释。Simone带他重访旧街区，Evelyn把公共开支和商户投诉交给他。 | Huey Newton出狱，1970 | Simone Carter、Trey Maxwell、Evelyn Brooks | H32、H60 |
+| M48 | **The Road to Beijing** 北京之路 | Trey受邀访问中国，Simone随代表团访问工厂、学校、医疗设施和集体经济组织。 | Huey Newton访华，1971 | Simone Carter、Trey Maxwell | H35、H59 |
+| M49 | **The Exile** 放逐 | 访华归来，Trey与流亡海外的Ed公开决裂，将他驱逐出党。Evelyn与Simone必须交代国内资金的去向。 | Newton与Cleaver决裂，架空调整顺序 | Simone Carter、Trey Maxwell、Ed Crawford、Evelyn Brooks | H34、H53 |
+| M50 | **The Lonely Chairman** 孤独的主席 | Robert在Ed被驱逐后入狱，获释后发现组织已经重新围绕Trey建立领导体系。 | Bobby Seale司法经历的架空融合 | Simone Carter、Robert Shaw、Edward Harrington | H26、H56 |
+| M51 | **Two Lines** 两条路线 | Robert提出选举及制度改革路线，与Trey的革命共同体主义展开党内辩论。Robert最终被否决。 | 黑豹党路线分歧及后来的选举政治 | Simone Carter、Robert Shaw、Trey Maxwell、Clarence 'Clay' Redmond、Evelyn Brooks | H39、H46、H59 |
+| M52 | **The Silent Founder** 沉默的创始人 | Robert退出党内核心决策，开始整理过去的革命经历并尝试写作，但仍留在New Carthage。 | Bobby Seale后期人生的架空改编 | Simone Carter、Robert Shaw | H40、H49 |
 
 ### 第六幕 — The Second Commonwealth / 第二共同体（1971—1972）
 
@@ -690,12 +690,12 @@ Trey 获释后访华，归来后与流亡古巴的Ed公开决裂，将他驱逐�
 
 | ID | 任务名称 | 任务简介 | 历史原型 / 创作性质 | 关联人物 | 历史索引 |
 |---|---|---|---|---|---|
-| M53 | **The Second Commonwealth** 第二共同体 | Simone与Trey将合作经济、集体住房、公共医疗及居民议会推广至全城。 | 黑豹党生存计划与革命共同体主义 | Simone Carter、Trey Maxwell、Vivian Carter、Dr. Helen Morris | H28 |
-| M54 | **All Power to All People** 一切权力归于全体人民 | Trey公开支持妇女解放及同性恋解放运动，组织讨论性别平等、社区权力与民主制度。Evelyn将当年搁置的代表资格重新列入议程。 | 牛顿支持妇女及同性恋解放的公开信，1970 | Simone Carter、Trey Maxwell、Audrey Dawson、Martha Jackson、Sofia Ramírez、Evelyn Brooks | H33 |
-| M55 | **The Human Files** 人体档案 | Vivian与Peter Whitman、记者Jane Harlow共同完成医学调查。Caldwell参与的秘密梅毒实验被公开。 | 塔斯基吉梅毒实验曝光，1972 | Simone Carter、Vivian Carter、Dr. John Caldwell、Dr. Raymond Voss、Dr. William Bradford、Nurse Evelyn Reed、Peter Whitman、Jane Harlow、Isaiah Walker | H03、H38 |
-| M56 | **The Informant** 告密者 | Black Winter相关档案逐渐曝光，Simone终于发现O'Connor是FBI线人，并确认其与Franklin遇害存在关联。 | COINTELPRO曝光及O'Neal身份 | Simone Carter、William O'Connor、Raymond Mitchell、Richard Hale | H05、H24、H36 |
+| M53 | **The Second Commonwealth** 第二共同体 | Simone与Trey将合作经济、集体住房、公共医疗及居民议会推广至全城。 | 黑豹党生存计划与革命共同体主义 | Simone Carter、Trey Maxwell、Vivian Carter、Dr. Helen Morris | H28、H51、H59、H60、H61 |
+| M54 | **All Power to All People** 一切权力归于全体人民 | Trey公开支持妇女解放及同性恋解放运动，组织讨论性别平等、社区权力与民主制度。Evelyn将当年搁置的代表资格重新列入议程。 | 牛顿支持妇女及同性恋解放的公开信，1970 | Simone Carter、Trey Maxwell、Audrey Dawson、Martha Jackson、Sofia Ramírez、Evelyn Brooks | H33、H58、H62 |
+| M55 | **The Human Files** 人体档案 | Vivian与Peter Whitman、记者Jane Harlow共同完成医学调查。Caldwell参与的秘密梅毒实验被公开。 | 塔斯基吉梅毒实验曝光，1972 | Simone Carter、Vivian Carter、Dr. John Caldwell、Dr. Raymond Voss、Dr. William Bradford、Nurse Evelyn Reed、Peter Whitman、Jane Harlow、Isaiah Walker | H03、H38、H65 |
+| M56 | **The Informant** 告密者 | Black Winter相关档案逐渐曝光，Simone终于发现O'Connor是FBI线人，并确认其与Franklin遇害存在关联。 | COINTELPRO曝光及O'Neal身份 | Simone Carter、William O'Connor、Raymond Mitchell、Richard Hale | H05、H24、H36、H63 |
 | M57 | **The Price of Betrayal** 背叛的代价 | Simone与O'Connor发生最终对峙。O'Connor解释自己的过去，玩家决定如何处理两人的关系及相关证据。 | 架空人物剧情 | Simone Carter、William O'Connor、Raymond Mitchell | H05、H24 |
-| M58 | **Black Winter** 黑色寒冬 | Hale、Harrod、Harrington、医学机构与部分地方政治人物的秘密关系逐渐公开，New Carthage陷入政治危机。Evelyn查到联邦方面借Ed出逃升级行动的记录。 | COINTELPRO曝光，1971 | Simone Carter、Richard Hale、J. Edward Harrod、Edward Harrington、Vivian Carter、Audrey Dawson、Dr. John Caldwell、Thomas K. Brennan、Nathaniel 'Nate' Ellis、Capt. Patrick Donnelly、Sheriff Calvin D. Kincaid、Supt. Russell V. Vance、Clarence 'Clay' Redmond、Evelyn Brooks | H05、H36 |
+| M58 | **Black Winter** 黑色寒冬 | Hale、Harrod、Harrington、医学机构与部分地方政治人物的秘密关系逐渐公开，New Carthage陷入政治危机。Evelyn查到联邦方面借Ed出逃升级行动的记录。 | COINTELPRO曝光，1971 | Simone Carter、Richard Hale、J. Edward Harrod、Edward Harrington、Vivian Carter、Audrey Dawson、Dr. John Caldwell、Thomas K. Brennan、Nathaniel 'Nate' Ellis、Capt. Patrick Donnelly、Sheriff Calvin D. Kincaid、Supt. Russell V. Vance、Clarence 'Clay' Redmond、Evelyn Brooks | H05、H36、H63 |
 
 ### 第七幕 — All Power / 最后的革命（1972）
 
@@ -704,10 +704,10 @@ Trey 死于街头犯罪相关事件，Robert 在葬礼后第二次接掌领导�
 | ID | 任务名称 | 任务简介 | 历史原型 / 创作性质 | 关联人物 | 历史索引 |
 |---|---|---|---|---|---|
 | M59 | **Death of a Panther** 黑豹之死 | Trey在一起与街头犯罪势力有关的事件中被杀。他的死亡促成党内最后一次团结。 | Huey Newton于1989年被杀，架空提前 | Simone Carter、Trey Maxwell | H43 |
-| M60 | **The People's Funeral** 人民的葬礼 | 全城举行Trey的葬礼。Robert重返组织核心，Ed可能表达哀悼，幸存同志重新聚集。 | 革命领袖葬礼与群众运动 | Simone Carter、Robert Shaw、Ed Crawford、Evelyn Brooks | 纯虚构 / 主题背景 |
-| M61 | **The Last Chairman** 最后的主席 | Robert在Simone及其他干部邀请下重新接管党内领导权，主持最后一次政治整合。 | 架空剧情 | Simone Carter、Robert Shaw、Daniel Hollis、Audrey Dawson、Evelyn Brooks | 纯虚构 / 主题背景 |
-| M62 | **The Second Bonus March** 第二次补偿金进军 | Leon组织越战老兵建立营地并举行游行。营地遭到强制清除，引发全城政治危机。 | Bonus Army，1932；Dewey Canyon III，1971 | Simone Carter、Leon Brooks、Robert Shaw、Maj. Gen. Charles R. Hargrove | H02、H37 |
-| M63 | **All Power** 一切权力 | Robert与Simone主持最后的革命，根据此前社会建设成果进入不同规模的终章分支。 | 架空社会主义革命 | Simone Carter、Robert Shaw、Leon Brooks、Richard Noland、Gen. Douglas Mercer、Maj. Gen. Charles R. Hargrove、Richard Hale | 纯虚构 / 主题背景 |
+| M60 | **The People's Funeral** 人民的葬礼 | 全城举行Trey的葬礼。Robert重返组织核心，Ed可能表达哀悼，幸存同志重新聚集。 | 革命领袖葬礼与群众运动 | Simone Carter、Robert Shaw、Ed Crawford、Evelyn Brooks | H54 |
+| M61 | **The Last Chairman** 最后的主席 | Robert在Simone及其他干部邀请下重新接管党内领导权，主持最后一次政治整合。 | 架空剧情 | Simone Carter、Robert Shaw、Daniel Hollis、Audrey Dawson、Evelyn Brooks | H62 |
+| M62 | **The Second Bonus March** 第二次补偿金进军 | Leon组织越战老兵建立营地并举行游行。营地遭到强制清除，引发全城政治危机。 | Bonus Army，1932；Dewey Canyon III，1971 | Simone Carter、Leon Brooks、Robert Shaw、Maj. Gen. Charles R. Hargrove | H02、H37、H52、H64 |
+| M63 | **All Power** 一切权力 | Robert与Simone主持最后的革命，根据此前社会建设成果进入不同规模的终章分支。 | 架空社会主义革命 | Simone Carter、Robert Shaw、Leon Brooks、Richard Noland、Gen. Douglas Mercer、Maj. Gen. Charles R. Hargrove、Richard Hale | H58 |
 | M64 | **The Last Panther** 最后的黑豹 | 无论革命达到什么高度，黑豹解放党最终覆灭，Robert与Simone面对组织解体的现实。 | 黑豹党最终解体，架空压缩至1972年 | Simone Carter、Robert Shaw、Richard Hale | H41 |
 
 ### 重点连续性
@@ -833,53 +833,79 @@ R5是对抗程度最高的路线，也是国家级政治人物直接进入主线
 
 ## 9. 真实历史事件与任务完整索引
 
-实际年份与游戏年份必须分开。下表43条保留原对话索引；“映射性质”和边界说明为本次整理补充。有来源编号的条目提供本次核对依据，其余保留为开发参考，尚未逐条完成史学核验。
+档案按真实年代排列，H01至H43沿用旧编号。史实记录与游戏改编分列，历史背景只表明时代或主题关联。
 
-| ID | 真实事件或时期 | 实际年份 | 对应任务 | 映射性质 | 改编边界 | 本次核对来源 |
-|---|---|---|---|---|---|---|
-| H01 | 塔尔萨大屠杀 | 1921 | M33、M34、M35 | 跨年代融合 | Blackwood借用黑人商业区毁灭与重建的意象；并非1969年发生过同名联邦轰炸。 | S05 |
-| H02 | Bonus Army | 1932 | M62 | 跨年代融合 | 与1971年越战老兵运动合成为1972年的第二次补偿金进军。 | S07 |
-| H03 | 塔斯基吉梅毒实验 | 1932—1972 | M07、M18、M24、M25、M55 | 历史改编 | 未取得知情同意并隐瞒、延误或不给予适当治疗；不能写成主动感染实验。 | S01 |
-| H04 | 地方政治机器与D'Alesandro家族 | 1940—1970年代 | M04、M22、E06 | 原型借鉴 | Bellandi的腐败、地下交易与主角关系均为虚构。 | 开发参考，待核验 |
-| H05 | COINTELPRO | 1956—1971 | M06、M20、M38、M56、M57、M58 | 历史改编 | Black Winter是虚构项目，医学掩盖及1969年轰炸关联属于游戏创作。 | S03 |
-| H06 | 华莱士阻止黑人入学 | 1963 | M01 | 历史改编 | 将阿拉巴马大学事件移置到虚构哥伦比亚州；Hargrove为综合虚构人物。 | S02 |
-| H07 | JFK遇刺 | 1963 | M02 | 历史改编 | 虚构总统Kessler承接叙事；不将真实事件的责任归入Black Winter。 | 开发参考，待核验 |
-| H08 | Malcolm X遇刺 | 1965 | M09 | 历史改编 | Marcus K的经历被迁入New Carthage；游戏阴谋线不等同历史结论。 | 开发参考，待核验 |
-| H09 | 美国越战升级 | 1965 | M08、M23、M29 | 历史背景 | Leon及地方军工企业为虚构人物与机构。 | 开发参考，待核验 |
-| H10 | 康普顿咖啡馆骚乱 | 1966 | M10 | 历史改编 | 移置到Velvet District，不能与1969年石墙骚乱合并为同一事件。 | 开发参考，待核验 |
-| H11 | 黑豹党成立 | 1966 | M12 | 历史改编 | PLP为虚构组织，其名称、职务与城市布局不直接照搬真实黑豹党。 | 开发参考，待核验 |
-| H12 | 黑豹党《十大纲领》 | 1966 | M13 | 历史改编 | 游戏可借鉴纲领主题，原文引用另行核对。 | 开发参考，待核验 |
-| H13 | 黑豹党早期自卫活动 | 1966—1967 | M14 | 历史改编 | 改编为PLP的公开监督警察执法。 | 开发参考，待核验 |
-| H14 | 加州议会抗议及Mulford Act | 1967 | M15 | 历史改编 | 立法与抗议被移置至虚构州。 | 开发参考，待核验 |
-| H15 | Huey Newton入狱 | 1967—1970 | M20、M21 | 历史改编 | Trey司法经历与Robert继任程序为架空重组。 | 开发参考，待核验 |
-| H16 | Thomas D'Alesandro III就任 | 1967 | M22 | 原型借鉴 | 市长原型用于职务与政治世代关系，其他故事关系均虚构。 | 开发参考，待核验 |
-| H17 | 孟菲斯环卫工人罢工 | 1968 | M26 | 历史改编 | 工人罢工与Kingwood来访形成因果前置。 | 开发参考，待核验 |
-| H18 | Martin Luther King Jr.遇刺 | 1968 | M27 | 历史改编 | Kingwood死亡及城市反应改编；不能声称游戏阴谋是史实。 | 开发参考，待核验 |
-| H19 | Robert F. Kennedy遇刺 | 1968 | M30 | 历史改编 | 游戏人物名为Robert F. Kessler；任务英文原题Another Kennedy保留。 | 开发参考，待核验 |
-| H20 | 美国总统选举 | 1968 | M31 | 历史背景 | Noland胜选，1969年就任；Whitmore参选不等同与Hale的行政隶属。 | 开发参考，待核验 |
-| H21 | 黑豹党免费早餐计划 | 1969起 | M16、M17 | 提前移置 | 游戏黄金时代将项目提前至1966—1967年。 | S08 |
-| H22 | 彩虹联盟 | 1969 | M37 | 历史改编 | 跨族裔组织经验被重组成联合人民阵线UPF。 | 开发参考，待核验 |
-| H23 | Fred Hampton遇害 | 1969 | M38、M39 | 历史改编 | Franklin的职务与影响范围经重设；O'Connor线延后揭示。 | 开发参考，待核验 |
-| H24 | William O'Neal渗透与背叛 | 1968—1969等 | M06、M14、M21、M38、M56、M57 | 压缩重排 | 保留原对话的索引年代概括；不作为精确招募时间结论。游戏从1965—1966年铺垫。 | 开发参考，待核验 |
-| H25 | Alex Rackley谋杀案 | 1969 | M40 | 历史改编 | 体现党内真实犯罪及错误线人指控，不把一切责任转移给FBI。 | 开发参考，待核验 |
-| H26 | 纽黑文黑豹党审判 | 1969—1971 | M41、M50 | 压缩重排 | 并融合芝加哥审判意象；游戏两阶段司法危机不复刻真实程序。 | 开发参考，待核验 |
-| H27 | 石墙骚乱 | 1969 | M44 | 历史改编 | 角色借鉴运动组织者；不认定某位历史人物发起了第一击。 | 开发参考，待核验 |
-| H28 | 黑豹党免费医疗计划 | 1969—1970年代 | M18、M53 | 提前移置 | M18的社区诊所被提前；M53扩展为虚构共同体体系。 | S08 |
-| H29 | 肯特大学枪击事件 | 1970 | M45 | 历史改编 | 真实事件发生于5月4日，俄亥俄州国民警卫队致4人死亡；Hargrove及其思想为虚构。 | S04 |
-| H30 | Angela Davis案件 | 1970—1972 | M46 | 历史改编 | Audrey为独立盟友，不因原型关系自动成为中央委员。 | 开发参考，待核验 |
-| H31 | STAR互助住房 | 1970起 | M11、M44 | 提前移置 | M11借用后来互助住房的实践，不声称STAR在1966年已成立。 | 开发参考，待核验 |
-| H32 | Huey Newton获释 | 1970 | M47 | 历史改编 | Trey获释时，Evelyn正协调公开事务，Simone掌握Ed留下的地下势力。国内权力重组为虚构。 | 开发参考，待核验 |
-| H33 | 牛顿支持同性恋及妇女解放 | 1970 | M54 | 延后移置 | 公开信主题被移入1971—1972年的第二共同体。 | 开发参考，待核验 |
-| H34 | Newton与Cleaver分裂 | 1971 | M49 | 重排顺序 | 游戏固定为访华归来后驱逐Ed；不据此改写真实先后顺序。 | 开发参考，待核验 |
-| H35 | Huey Newton访华 | 1971 | M48 | 历史改编 | 代表团见闻与Simone随行均为游戏创作。 | 开发参考，待核验 |
-| H36 | COINTELPRO曝光 | 1971 | M56、M58 | 延长叙事 | 曝光过程在游戏延续到1972年，与医学调查交汇。 | S03 |
-| H37 | 越战老兵Dewey Canyon III | 1971 | M62 | 跨年代融合 | 与1932年Bonus Army结合；Leon不是历史运动的真实领导者。 | 开发参考，待核验 |
-| H38 | 塔斯基吉实验公开曝光 | 1972 | M55 | 历史改编 | Vivian、Whitman、Harlow是游戏叙事角色；不替代受害者与真实举报、报道过程。 | S01 |
-| H39 | 黑豹党参与奥克兰选举 | 1973 | M51、B11、B12、B13、B14、B15 | 提前移置 | 选举路线被提前，并扩写为虚构市政治理路线R4。 | 开发参考，待核验 |
-| H40 | Bobby Seale离开黑豹党 | 1974 | E01 | 虚构归宿 | 好莱坞编剧是Robert固定结局，不是Bobby Seale的真实职业结局。 | 开发参考，待核验 |
-| H41 | 黑豹党最终解体 | 1982 | M64 | 压缩年代 | 游戏将统一PLP解体压缩至1972年；真实组织的地方存续更复杂。 | 开发参考，待核验 |
-| H42 | 费城MOVE轰炸 | 1985 | M34 | 跨年代融合 | 真实事件为费城警方在市领导批准下投下炸药；不可写成真实联邦空军轰炸。 | S06 |
-| H43 | Huey Newton被杀 | 1989 | M59 | 提前移置 | 提前至1972年Trey之死，具体凶手待定；不强制设为Hale策划。 | 开发参考，待核验 |
+| ID | 真实事件或时期 | 实际年份 | 地点 | 史实记录 | 对应任务 | 映射性质 | 改编边界 | 参考来源 |
+|---|---|---|---|---|---|---|---|---|
+| H01 | 塔尔萨大屠杀 | 1921 | 俄克拉荷马州 · 塔尔萨 | 5月31日至6月1日，白人暴徒袭击了格林伍德黑人社区。住宅、商店、教堂和诊所被毁。幸存者回到街区后，面对的还有重建限制与财产损失。 | M33、M34、M35 | 跨年代融合 | Blackwood借用黑人商业区毁灭与重建的意象；并非1969年发生过同名联邦轰炸。 | S05、S95 |
+| H03 | 塔斯基吉梅毒实验 | 1932—1972 | 阿拉巴马州 · 梅肯县 | 美国公共卫生署招募了600名黑人男性，其中399人在入组时已患梅毒，201人未患病。研究者没有取得有效知情同意，青霉素成为标准疗法后，仍未向参与者提供适当治疗。 | M07、M18、M24、M25、M55 | 历史改编 | 未取得知情同意并隐瞒、延误或不给予适当治疗；不能写成主动感染实验。 | S01、S09 |
+| H02 | 补偿金大军进军华盛顿（Bonus Army） | 1932 | 华盛顿特区 | 大萧条中，一战老兵携家属来到首都，要求提前兑现服役补偿凭证。他们在阿纳科斯蒂亚河畔搭起营地。7月28日，军队驱散人群，营地被焚。 | M62 | 跨年代融合 | 与1971年越战老兵运动合成为1972年的第二次补偿金进军。 | S07 |
+| H04 | 地方政治机器与D'Alesandro家族 | 1947—1971 | 马里兰州 · 巴尔的摩 | 托马斯·达历山德罗二世于1947年出任市长，任至1959年。他的儿子后来也当选市长。两段相隔数年的任期，为观察街区服务、政党网络与家族政治提供了地方样本。 | M04、M22、E06 | 原型借鉴 | Bellandi的腐败、地下交易与主角关系均为虚构。 | S10、S11 |
+| H05 | 联邦反情报计划 COINTELPRO | 1956—1971 | 美国 · 联邦调查局 | FBI最初以美国共产党为对象实施反情报计划，后来扩大到其他政治团体。行动涉及秘密监视、散布假消息和挑拨内部关系。1971年，局方下令结束该计划。 | M06、M20、M38、M56、M57、M58 | 历史改编 | Black Winter是虚构项目，医学掩盖及1969年轰炸关联属于游戏创作。 | S03、S12 |
+| H06 | 华莱士阻止黑人入学 | 1963 | 阿拉巴马州 · 塔斯卡卢萨 | 州长乔治·华莱士站在阿拉巴马大学福斯特礼堂门口，阻拦黑人学生注册。联邦政府将州国民警卫队联邦化。当天，薇薇安·马隆和詹姆斯·胡德完成了入学登记。 | M01 | 历史改编 | 将阿拉巴马大学事件移置到虚构哥伦比亚州；Hargrove为综合虚构人物。 | S13、S02 |
+| H44 | 向华盛顿进军 | 1963 | 华盛顿特区 · 林肯纪念堂 | 游行者为工作与自由来到国家广场。当天的正式节目单既列着民权领袖，也列着工会代表、歌手与宗教人士。金牧师在纪念堂前发表了“我有一个梦想”演讲。 | M02、M26、B04 | 历史背景 | 游行的就业诉求把工人和民权组织联系在一起。游戏将这种联合动员移到新迦太基的街头。 | S63 |
+| H07 | 约翰·肯尼迪遇刺（JFK） | 1963 | 得克萨斯州 · 达拉斯 | 约翰·肯尼迪总统乘坐的敞篷车驶经迪利广场时遭枪击。总统在帕克兰医院被宣告死亡，当天下午，副总统林登·约翰逊在“空军一号”上宣誓就职。 | M02 | 历史改编 | 虚构总统Kessler承接叙事；不将真实事件的责任归入Black Winter。 | S14 |
+| H45 | 《民权法》签署 | 1964 | 华盛顿特区 · 白宫 | 约翰逊签署《民权法》。第二编涉及公共场所，第四编涉及公共教育，第七编禁止雇主基于种族、肤色、宗教、性别或原国籍实施就业歧视。 | M01、M05、M26 | 历史背景 | 大学入学冲突发生在立法之前。夜班工人的计件票、欠薪谈判和雇主都是虚构情节，不能把第七编当作工资裁决书。 | S64 |
+| H08 | 马尔科姆·X遇刺 | 1965 | 纽约 · 华盛顿高地 | 马尔科姆·X在奥杜邦舞厅准备向非裔美国人统一组织的听众讲话时遭枪击身亡。此前他已离开伊斯兰民族组织，并把美国黑人的处境带入国际人权讨论。 | M09 | 历史改编 | Marcus K的经历被迁入New Carthage；游戏阴谋线不等同历史结论。 | S15 |
+| H09 | 美国越战升级 | 1965 | 越南 · 岘港等地 | 美国在3月启动持续轰炸北越的“滚雷行动”。3月8日，约3500名美国海军陆战队员在岘港登陆。大规模投入地面作战部队改变了美国介入战争的方式。 | M08、M23、M29 | 历史背景 | Leon及地方军工企业为虚构人物与机构。 | S16、S17 |
+| H46 | 塞尔玛游行与《投票权法》 | 1965 | 塞尔玛至蒙哥马利 · 华盛顿特区 | 3月，塞尔玛的投票权游行者在埃德蒙·佩特斯桥遭到警察攻击。8月通过的《投票权法》为联邦干预歧视性选民登记和选举程序提供了法律工具。 | M22、M51、B11 | 历史背景 | 登记资格和实际投票之间仍有距离。游戏借用了选民登记工作的背景，选举联盟与结果均为虚构。 | S65、S66 |
+| H47 | 瓦茨事件 | 1965 | 洛杉矶 · 瓦茨区 | 一次交通拦查引发围观和冲突，动荡持续数日。事后的争论从警察执法延伸到就业、住房隔离和当地居民获得公共服务的困难。 | M03、M14、M27 | 历史背景 | 这是理解西区警民关系的城市背景。M27的直接导火索来自1968年的另一段历史。 | S67 |
+| H69 | 联邦承包商与平等就业行政令 | 1965 | 华盛顿特区 · 白宫 | 约翰逊签署第11246号行政令，要求联邦承包商在雇佣中落实平等机会，采取积极措施防止歧视。这使工厂招聘与政府采购合同之间有了明确的制度联系。 | M05、M23、M29、B13 | 历史背景 | 这项历史制度帮助理解军工订单与就业的关系。与Simone交涉的企业、合同和欠薪纠纷属于虚构。 | S94 |
+| H48 | 反恐惧进军与“黑人权力” | 1966 | 密西西比州 · 格林伍德 | 詹姆斯·梅雷迪思在反恐惧进军途中遭枪击受伤，其他组织接续行程。斯托克利·卡迈克尔在格林伍德集会上喊出“Black Power”，让有关自决与组织方式的辩论传遍全国。 | M09、M12、M13 | 历史背景 | 口号进入公共讨论有自己的时间线。Marcus K遇刺早于这次进军，游戏借用的是几代组织者之间的思想传递。 | S68、S69 |
+| H10 | 康普顿咖啡馆骚乱 | 1966 | 旧金山 · 田德隆区 | 在康普顿咖啡馆，长期遭受盘查和驱赶的跨性别者及其他常客反抗警方。事件的具体日子没有可靠记录。研究者后来借助口述史和社群出版物拼合了当晚的经历。 | M10 | 历史改编 | 移置到Velvet District，不能与1969年石墙骚乱合并为同一事件。 | S18 |
+| H11 | 黑豹党成立 | 1966 | 加利福尼亚州 · 奥克兰 | 休伊·牛顿与鲍比·西尔在奥克兰创立黑豹自卫党。两人将警察暴力、住房、就业与社区自决写进同一套政治主张，早期活动包括观察警察执法。 | M12 | 历史改编 | PLP为虚构组织，其名称、职务与城市布局不直接照搬真实黑豹党。 | S19、S20 |
+| H12 | 黑豹党《十大纲领》 | 1966 | 加利福尼亚州 · 奥克兰 | 这份政治纲领把“我们要什么”与“我们相信什么”逐项并列。从有工作可做、有房可住，一直谈到教育、征兵、警察暴力和陪审团的组成。后来刊印的版本有所修订。 | M13 | 历史改编 | M13把十点式纲领写成住户和党员共同讨论的过程。租客的证词与会议表决由游戏创作。 | S21 |
+| H13 | 黑豹党早期自卫活动 | 1966—1967 | 奥克兰及东湾 | 巡逻者带着法律条文和当时可依法公开携带的枪支，在街头观察警察拦车和逮捕。围绕谁能监督执法、谁有权携枪的冲突很快进入州议会。 | M14 | 历史改编 | 改编为PLP的公开监督警察执法。 | S20、S22 |
+| H49 | 《黑豹》党报创刊 | 1967 | 奥克兰与旧金山 | 《黑豹》党报把街头报道、政治纲领、活动通知与版画放在同一份报纸上。埃默里·道格拉斯的插图使读者在街头就能认出报纸，也让图像随着售报网络流通。 | M13、M20、M52、B02 | 历史背景 | 纲领传单、声援材料与停刊前的党报沿用了纸媒组织群众的方式。具体稿件与发行经历为游戏创作。 | S70、S71、S72 |
+| H14 | 州议会抗议与《马尔福德法案》 | 1967 | 加利福尼亚州 · 萨克拉门托 | 5月2日，黑豹党成员携枪前往州议会，抗议限制公开携带装弹枪支的立法。7月，州长罗纳德·里根签署《马尔福德法案》，改变了街头巡逻所依赖的法律条件。 | M15 | 历史改编 | 立法与抗议被移置至虚构州。 | S22 |
+| H15 | 休伊·牛顿被捕与“释放休伊”运动 | 1967—1970 | 加利福尼亚州 · 奥克兰 | 一次交通拦查演变为枪击，警员约翰·弗雷死亡，牛顿受伤并被起诉。1968年，陪审团裁定他犯自愿杀人罪。庭审期间，“释放休伊”成为跨城市的声援运动。 | M20、M21 | 历史改编 | Trey司法经历与Robert继任程序为架空重组。 | S23、S24 |
+| H16 | 达历山德罗三世出任市长 | 1967 | 马里兰州 · 巴尔的摩 | 托马斯·达历山德罗三世在担任市议会议长后当选市长，任期至1971年。上任数月后，马丁·路德·金遇刺引发的城市动荡便波及巴尔的摩。 | M22 | 原型借鉴 | 市长原型用于职务与政治世代关系，其他故事关系均虚构。 | S11 |
+| H24 | 威廉·奥尼尔与FBI线人网络 | 1968—1969 | 伊利诺伊州 · 芝加哥 | 威廉·奥尼尔作为FBI线人进入伊利诺伊州黑豹党，并担任安全职务。他向联络员罗伊·米切尔提供内部情报，其中包括汉普顿住所的布局。 | M06、M14、M21、M38、M56、M57 | 压缩重排 | Simone与O'Connor的相识提前到1965年。游戏在1972年安排的当面对质及个人结局均为虚构。 | S34、S35 |
+| H66 | 克纳委员会报告 | 1968 | 华盛顿特区 · 全国咨询委员会 | 调查1967年城市骚乱的委员会把警民关系、住房隔离、就业和新闻报道放在一起考察。报告警告美国正走向彼此分离且不平等的两个社会。 | M03、M22、M27、M35、M43、B08 | 历史背景 | 报告提供理解城市结构性矛盾的材料，不能为西区的具体犯罪、地下交易或轰炸提供证明。 | S91 |
+| H17 | 孟菲斯环卫工人罢工 | 1968 | 田纳西州 · 孟菲斯 | 两名环卫工人被垃圾车压死。2月12日，工人开始罢工，要求改善安全条件、提高工资并承认工会。游行者把“I AM A MAN”挂在胸前，金牧师前来声援。 | M26 | 历史改编 | 工人罢工与Kingwood来访形成因果前置。 | S25 |
+| H18 | 马丁·路德·金遇刺 | 1968 | 孟菲斯 · 洛林汽车旅馆 | 金牧师回到孟菲斯支持罢工，在发表“我已登上山巅”的演讲后一天，于旅馆二楼阳台遇刺。消息传出后，美国多座城市出现哀悼、抗议和动荡。 | M27 | 历史改编 | Kingwood死亡及城市反应改编；不能声称游戏阴谋是史实。 | S26 |
+| H67 | 首都动荡与第11403号行政令 | 1968 | 华盛顿特区 | 金牧师遇刺次日，约翰逊发布第11403号行政令，授权国防部长动用军事力量协助恢复首都地区的秩序。命令的文本划出了这次行动的地域和授权范围。 | M27、B05、B18、B19 | 历史背景 | 这是联邦介入城市危机的一例。虚构总统拒绝承认临时政权、下令干预新迦太基的情节没有照搬这份命令。 | S92 |
+| H50 | 奥克兰交火与鲍比·赫顿之死 | 1968 | 加利福尼亚州 · 奥克兰 | 金牧师遇刺两天后，黑豹党成员与奥克兰警方发生交火。17岁的鲍比·赫顿被警方枪杀，克利弗受伤并被捕。关于交火如何开始，参与者留下了不同说法。 | M27、M28、M31 | 原型借鉴 | 真实交火发生在奥克兰街区。Simone和Ed袭击西区警察局、事后追责与家属回访都是虚构，不能据此还原真实交火经过。 | S73、S49、S74 |
+| H51 | 《公平住房法》签署 | 1968 | 华盛顿特区 · 白宫 | 金牧师遇刺一周后，约翰逊签署《1968年民权法》。其中第八编即《公平住房法》，禁止在住房出租和出售等交易中基于种族等因素实施歧视。 | M11、M35、M53、B13 | 历史背景 | 互助住所早于该法。重建合约、房屋修缮和共有产权是游戏对住房问题的进一步演绎。 | S75 |
+| H52 | 贫民运动与“复活城” | 1968 | 华盛顿特区 · 国家广场 | 贫民运动的参加者在国家广场搭建“复活城”，把就业、收入和住房的诉求带到联邦政府门前。居民住进木板棚，在连日暴雨和泥泞中维持营地，直至6月被清场。 | M26、M62、B04、B05、B06 | 历史背景 | 营地中的跨群体动员与生活压力为终章提供参照。Leon领导的进军还借用了另两代老兵的行动。 | S76 |
+| H19 | 罗伯特·肯尼迪遇刺 | 1968 | 洛杉矶 · 大使酒店 | 罗伯特·肯尼迪赢得加州民主党总统初选。6月5日凌晨，他在酒店发表胜选讲话后，经过厨房通道时遭枪击，次日去世。 | M30 | 历史改编 | Robert F. Kessler借鉴了肯尼迪的竞选经历。列车上的请愿、家族关系和街区来信属于虚构。 | S27、S28 |
+| H53 | 克利弗出逃与海外流亡 | 1968—1975 | 美国、古巴、阿尔及利亚等地 | 在奥克兰交火后的司法压力下，埃尔德里奇·克利弗离开美国，在古巴、阿尔及利亚和法国等地流亡。他参与海外组织工作，1975年回到美国。 | M28、M31、M32、M34、M36、M49、E02 | 原型借鉴 | Ed流亡古巴借用了这一经历。追查国内关系导致Blackwood遭轰炸、Simone接管地下生意，均为游戏另写的因果。 | S49、S74 |
+| H20 | 美国总统选举 | 1968 | 美国 · 总统选举 | 理查德·尼克松以301张选举人票胜出。休伯特·汉弗莱获得191票，乔治·华莱士获得46票。投票、确认结果与次年1月的总统交接分属不同时间。 | M31 | 历史背景 | Noland胜选，1969年就任；Whitmore参选不等同与Hale的行政隶属。 | S29、S30 |
+| H28 | 黑豹党免费医疗计划 | 1969—1970年代 | 美国 · 各地分部 | 黑豹党在社区开办免费的医疗服务点。医务人员与受训志愿者合作，提供检查、转诊和健康教育，也介入镰状细胞病筛查等长期被忽视的需求。 | M18、M53 | 提前移置 | M18的社区诊所被提前；M53扩展为虚构共同体体系。 | S08、S40、S31 |
+| H21 | 黑豹党免费早餐计划 | 1969起 | 奥克兰 · 圣奥古斯丁教堂 | 第一批免费早餐在教堂厨房开伙。志愿者向商家募集食材，在上学前为孩子们准备热餐。各地分部随后把这套做法带到更多社区。 | M16、M17 | 提前移置 | 游戏黄金时代将项目提前至1966—1967年。 | S31、S08、S32 |
+| H54 | 卡特与哈金斯在洛杉矶遇害 | 1969 | 洛杉矶 · 加州大学洛杉矶分校 | 阿尔普伦蒂斯·“邦奇”·卡特与约翰·哈金斯在校园坎贝尔楼遭枪击身亡。当时，校内黑人研究项目的领导人选引发激烈争论。学校此后持续纪念两人。 | M38、M39、M60 | 历史背景 | 这场悼念的历史背景独立于芝加哥突袭。Franklin的直接原型仍是汉普顿，两案的责任不能混写。 | S77、S78 |
+| H22 | 彩虹联盟 | 1969 | 伊利诺伊州 · 芝加哥 | 伊利诺伊州黑豹党、以波多黎各裔青年为主的青年领主组织，以及由贫困白人组织的青年爱国者等结成联盟。住房、贫困和警察暴力让原本分隔的街区走到一起。 | M37 | 历史改编 | 跨族裔组织经验被重组成联合人民阵线UPF。 | S33、S96 |
+| H55 | 纽约“黑豹二十一人案” | 1969—1971 | 纽约 · 曼哈顿 | 纽约黑豹党成员遭到大规模起诉，被控共谋袭击多处目标。案件常以最初被起诉的人数命名。经过漫长庭审，1971年5月，受审的13名被告获判全部罪名不成立。 | M41、B01、B02、E05 | 历史背景 | 大规模起诉与庭审压力为司法路线提供背景。纽约案和纽黑文案的指控、被告及结果各不相同。 | S79 |
+| H25 | 亚历克斯·拉克利谋杀案 | 1969 | 康涅狄格州 · 纽黑文及米德尔菲尔德 | 亚历克斯·拉克利被怀疑为警方线人，遭部分党内成员拘禁、折磨并杀害。此案引发了多起刑事诉讼。不同被告的行为与判决必须分别考察。 | M40 | 历史改编 | 体现党内真实犯罪及错误线人指控，不把一切责任转移给FBI。 | S36、S37 |
+| H26 | 纽黑文黑豹党审判 | 1969—1971 | 康涅狄格州 · 纽黑文 | 拉克利案的被告分案受审。1970年五一前后，声援者聚集在纽黑文。1971年，西尔与埃丽卡·哈金斯案因陪审团未能达成一致而审判无效，法官随后撤销指控。 | M41、M50 | 压缩重排 | Robert的司法危机还借用了芝加哥审判的经历。两地案件的案由与被告并不相同。 | S38、S37 |
+| H27 | 石墙骚乱 | 1969 | 纽约 · 格林尼治村 | 6月28日凌晨，警方突袭克里斯托弗街的石墙酒吧。顾客和路人在街上聚集、反抗，示威延续多个夜晚。次年，多座城市举行纪念游行。 | M44 | 历史改编 | 角色借鉴运动组织者；不认定某位历史人物发起了第一击。 | S39 |
+| H56 | 芝加哥八人审判与西尔分案 | 1969—1970 | 伊利诺伊州 · 芝加哥 | 1968年民主党全国代表大会外的示威引出联邦审判。鲍比·西尔要求由自己的律师辩护，庭上曾被捆绑并堵住嘴。他的案件随后分离，其余被告被称为“芝加哥七人”。 | M41、M50、B01 | 历史背景 | Robert经历的两轮司法危机融合了芝加哥与纽黑文的材料。真实的两起案件并非同一审判的前后两阶段。 | S80 |
+| H23 | 弗雷德·汉普顿与马克·克拉克遇害 | 1969 | 芝加哥 · 西区 | 凌晨，隶属库克县州检察官办公室的警员突袭一处公寓。弗雷德·汉普顿与马克·克拉克被杀。线人提供的平面图以及突袭后的弹道证据，成为追究责任的重要线索。 | M38、M39 | 历史改编 | Franklin的职务与影响范围经重设；O'Connor线延后揭示。 | S34、S35 |
+| H31 | STAR互助住房 | 1970起 | 纽约 · 东村 | 西尔维娅·里维拉和玛莎·P.约翰逊共同组织STAR，为流落街头的青年寻找食宿。她们在东二街一栋公寓楼中维持集体住所，房租和日常照料都由同伴设法承担。 | M11、M44 | 提前移置 | M11借用后来互助住房的实践，不声称STAR在1966年已成立。 | S45、S46 |
+| H68 | 尼克松宣布柬埔寨军事行动 | 1970 | 华盛顿特区 · 电视讲话 | 尼克松在全国讲话中宣布美军进入柬埔寨境内的行动。他在镜头前借地图解释行动范围。美国多地校园爆发抗议，肯特州立大学是其中之一。 | M45、B18 | 历史背景 | M45沿用战争扩大引发校园抗议的背景。B18借用电视讲话的传播形式，讲话内容与对象完全不同。 | S93、S41 |
+| H29 | 肯特大学枪击事件 | 1970 | 俄亥俄州 · 肯特州立大学 | 学生抗议美军扩大在柬埔寨的军事行动。5月4日，俄亥俄州国民警卫队向校园内开枪，造成四人死亡、九人受伤。死伤者中也有经过现场的学生。 | M45 | 历史改编 | 真实事件发生于5月4日，俄亥俄州国民警卫队致4人死亡；Hargrove及其思想为虚构。 | S04、S41 |
+| H57 | 杰克逊州立学院枪击 | 1970 | 密西西比州 · 杰克逊州立学院 | 5月14日深夜至15日凌晨，执法人员向亚历山大宿舍楼一带开枪。大学生菲利普·吉布斯和中学生詹姆斯·格林遇害，另有多人受伤。宿舍楼上的弹痕成为现场记忆。 | M45、M46 | 历史背景 | 与肯特州立大学相隔十一天，开枪机构和死伤者不同。M45标题中的四名死者取自肯特，未合并两校人数。 | S81 |
+| H30 | 安吉拉·戴维斯案 | 1970—1972 | 加利福尼亚州 · 马林县及圣何塞 | 马林县法院发生武装劫持事件后，安吉拉·戴维斯受到追诉并被捕。声援活动跨越国界。1972年6月，圣何塞的陪审团裁定她所受各项指控均不成立。 | M46 | 历史改编 | Audrey为独立盟友，不因原型关系自动成为中央委员。 | S42、S43、S44 |
+| H32 | 牛顿原判被推翻与保释 | 1970 | 加利福尼亚州 · 奥克兰 | 加州上诉法院在5月以陪审团指示存在错误为由推翻原判。8月，牛顿获准保释，走出羁押场所。保释与案件最终结束之间仍有后续司法程序。 | M47 | 历史改编 | Trey获释时，Evelyn正协调公开事务，Simone掌握Ed留下的地下势力。国内权力重组为虚构。 | S23、S24 |
+| H33 | 牛顿支持同性恋及妇女解放 | 1970 | 美国 · 黑豹党公开信 | 牛顿在致党内成员的信中呼吁与妇女解放和同性恋解放运动联合，要求成员检视自身言语与偏见。公开表态也引起了其他运动参与者的回应。 | M54 | 延后移置 | 公开信主题被移入1971—1972年的第二共同体。 | S47 |
+| H58 | 革命人民制宪大会 | 1970 | 宾夕法尼亚州 · 费城 | 黑豹党召集革命人民制宪大会，来自不同运动的参加者分组讨论新宪法应当怎样处理政治代表权、教育、社区安全和社会权利。大会留下了提案和分歧。 | M54、M63、B07、B14、B16、B17、B20 | 历史背景 | 代表资格与制度讨论为终章提供参照。现实中的大会没有接管费城市政厅，也没有建立游戏中的临时政府。 | S82、S83 |
+| H59 | 牛顿谈革命共同体主义 | 1970 | 马萨诸塞州 · 波士顿学院 | 牛顿在波士顿学院演讲，用“共同体之间的关系”重新讨论国家、资本和革命。他把社区的自我组织与跨国团结联系起来。这套思路后来常以革命共同体主义概括。 | M19、M48、M51、M53、B07、B08、B09、B10 | 历史背景 | 游戏把政治理论转化为共同基金、社区交换和财政退出机制。各条路线的治理结果均为推演。 | S84 |
+| H60 | 从青少年学院到奥克兰社区学校 | 1971—1982 | 加利福尼亚州 · 奥克兰 | 从最初为党员子女提供教育和照料的学校，到向社区家庭开放的奥克兰社区学校，教师把早餐、集体讨论和日常照护放进同一张课表。埃丽卡·哈金斯后来担任校长。 | M17、M33、M43、M47、M53、B10、E08 | 历史背景 | Franklin留下的学校及其经费争议是虚构故事。真实学校提供的是教育实践和长期运营的参照。 | S60、S85、S61 |
+| H34 | 牛顿与克利弗公开决裂 | 1971 | 奥克兰与阿尔及尔 | 牛顿和埃尔德里奇·克利弗围绕党的领导权、武装斗争与社区工作的方向公开决裂。美国本土与海外组织的裂痕在这一年转为公开分裂，早于牛顿访华。 | M49 | 重排顺序 | 游戏固定为访华归来后驱逐Ed；不据此改写真实先后顺序。 | S48、S49 |
+| H36 | COINTELPRO曝光 | 1971 | 宾夕法尼亚州 · 米迪亚 | 公民团体从FBI地方办公室取走文件，并将副本寄给记者和议员。报道让秘密监控与干预活动进入公众视野。此后，更多文件通过调查与信息公开程序陆续曝光。 | M56、M58 | 延长叙事 | 曝光过程在游戏延续到1972年，与医学调查交汇。 | S52、S03 |
+| H37 | 越战老兵与“杜威峡谷三号”行动 | 1971 | 华盛顿特区 · 国会山 | 越战老兵反战组织发起持续数天的抗议。4月22日，约翰·克里在参议院外交关系委员会作证。次日，参加者把勋章和绶带等物掷向国会大厦前的围栏。 | M62 | 跨年代融合 | 与1932年Bonus Army结合；Leon不是历史运动的真实领导者。 | S53、S54 |
+| H61 | 伯克利人民免费诊所开门 | 1971 | 加利福尼亚州 · 伯克利 | 一张开诊海报把到场时间写得很清楚，星期六下午两点。以鲍比·西尔命名的人民免费诊所用这张通知邀请居民前来，也把获得医疗服务作为社区权利提出。 | M18、M53、B03、B13、B15 | 历史背景 | 海报记录一个具体诊所的开张。游戏把类似项目提前，Vivian的值班安排和市政交接均为创作。 | S86 |
+| H35 | 休伊·牛顿访华 | 1971 | 中国 · 北京等地 | 牛顿等人于1971年秋访问中国。《黑豹》党报在10月刊登访华报道。代表团寻求国际声援的目标，与当时正在变化的中美外交关系交织在一起。 | M48 | 历史改编 | 代表团见闻与Simone随行均为游戏创作。 | S50、S51 |
+| H38 | 塔斯基吉实验公开曝光 | 1972 | 华盛顿特区与阿拉巴马州 | 彼得·巴克斯顿曾致函卫生部门提出异议。1972年7月，美联社记者珍·赫勒报道了参与者长期未获适当治疗的经历。独立顾问小组审查后建议终止项目，研究于当年结束。 | M55 | 历史改编 | Vivian、Whitman、Harlow是游戏叙事角色；不替代受害者与真实举报、报道过程。 | S01、S09、S98 |
+| H39 | 黑豹党参与奥克兰选举 | 1973 | 加利福尼亚州 · 奥克兰 | 鲍比·西尔竞选市长，伊莱恩·布朗竞选市议员。西尔进入决选但未当选。组织者敲门动员选民的经验，未能转化为由黑豹党执掌的市政府。 | M51、B11、B12、B13、B14、B15 | 提前移置 | 选举路线被提前，并扩写为虚构市政治理路线R4。 | S55、S56、S57 |
+| H40 | 鲍比·西尔离开黑豹党 | 1974 | 加利福尼亚州 · 奥克兰 | 西尔在市长选举后离开自己参与创立的组织。此后他曾在费城天普大学教授非裔美国人研究，也通过写作和演讲回顾运动岁月。 | M52、E01 | 虚构归宿 | 好莱坞编剧是Robert固定结局，不是Bobby Seale的真实职业结局。 | S58、S55 |
+| H62 | 伊莱恩·布朗执掌黑豹党 | 1974—1977 | 加利福尼亚州 · 奥克兰 | 牛顿前往古巴后，伊莱恩·布朗接掌黑豹党，领导工作持续至1977年。她推动社区教育和地方政治，也在回忆中记录女性领导者面对的性别冲突。 | M05、M35、M41、M42、M54、M61 | 提前移置 | Evelyn Brooks的劳动经历、进入三人领导层和主持听证均为虚构。她与布朗的任期、职务不能直接画等号。 | S87、S57、S88 |
+| H65 | 《国家研究法》与《贝尔蒙报告》 | 1974—1979 | 美国 · 国会与生物医学伦理委员会 | 《国家研究法》设立保护人体研究参与者的国家委员会。1979年公布的《贝尔蒙报告》提出尊重个人、行善与公正三项原则，并讨论知情同意、风险评估和招募对象。 | M24、M25、M55、E08 | 历史背景 | 制度改革晚于Vivian的调查。游戏中的病人可以质疑研究，但当年尚无这份报告可供援引。 | S90 |
+| H63 | 丘奇委员会调查情报机构 | 1975—1976 | 华盛顿特区 · 参议院 | 美国参议院成立由弗兰克·丘奇主持的特别委员会，调查情报机构的活动。公开听证和1976年的报告揭示了包括COINTELPRO在内的权力滥用，并推动常设监督机制。 | M56、M58、B01 | 历史背景 | 先有文件曝光，后有国会调查。游戏把数年的追查压进1972年前后，Black Winter与医学线的交叉属于虚构。 | S12 |
+| H64 | 退伍军人社区咨询中心设立 | 1979 | 美国 · 退伍军人事务系统 | 美国国会设立退伍军人中心，回应部分越战老兵返乡后难以重新适应平民生活的处境。中心在社区中开展外展和咨询，很多工作人员本身也是退伍军人。 | M29、M62、E07 | 历史背景 | Leon在修理厂发起的老兵互助早于1979年。这里对照的是后来出现的公共服务，游戏中的修理厂不属于联邦机构。 | S89 |
+| H41 | 黑豹党的衰落与社区学校关闭 | 1982 | 加利福尼亚州 · 奥克兰 | 奥克兰社区学校关闭，常被用来标记黑豹党组织活动的终点。分部衰落、领导人离开和社区项目停办并非发生在同一天。参与者仍通过教育与口述史保存经验。 | M64、B21 | 压缩年代 | M64把统一组织的终结提前到1972年。B21中由居民接手的厨房，借鉴了社区服务有可能比中央组织延续更久的经历。 | S59、S60、S61 |
+| H42 | 费城MOVE轰炸 | 1985 | 费城 · 奥塞奇大道 | 警方与MOVE成员对峙时，从直升机向住宅投下爆炸物。随后蔓延的火灾造成11人死亡，其中包括5名儿童，整片街区的多栋住宅被毁。市调查委员会事后追查了决策经过。 | M34 | 跨年代融合 | 真实事件为费城警方在市领导批准下投下炸药；不可写成真实联邦空军轰炸。 | S06、S97 |
+| H43 | 休伊·牛顿遇害 | 1989 | 加利福尼亚州 · 西奥克兰 | 黑豹党联合创始人休伊·牛顿在西奥克兰街头遭枪击身亡，时年47岁。此时距离他和西尔创党已近23年，距社区学校停办也已有七年。 | M59 | 提前移置 | Trey遇害被提前到1972年。游戏没有认定Hale是幕后主使，也没有照搬现实中的凶手身份。 | S62、S59 |
 
 ### 医学线的事实边界
 
@@ -1039,21 +1065,111 @@ Simone与Bellandi家族的个人权力线，与PLP的组织权力线可能发生
 - 五路线触发阈值未设定。仅保留群众基础、经济自主、联盟凝聚、制度通路与干预烈度等叙事条件，不编造数值公式。
 - 新增B01—B21仅为网页与文档使用的稳定索引；英文分支任务名称与原顺序保留，中文分支译名为本次整理补充。
 - 人物任务区间是叙事覆盖范围，不能理解为每个角色都直接出现在该区间每个任务中。网页关联区分直接点名与整理补充的主题关联。
-- 原对话中部分原型职务及历史年份属开发参考。43条映射全部保留；有来源链接的条目注明本次核对依据，其余仍需逐条史学核验。
+- 事件年代以历史档案为准，人物合成、日期移置和架空分支见各卷改编说明。
 
 
 <a id="sources"></a>
 
 ## 13. 本次史实核对来源
 
-- **S01** [CDC：塔斯基吉实验时间线](https://www.cdc.gov/tuskegee/about/timeline.html)：1932—1972、知情同意缺失与未给予治疗。
-- **S02** [美国司法部档案：1963年肯尼迪致华莱士电报](https://www.justice.gov/d9/crt/legacy/2011/06/14/035-ua-birmingham-part1.pdf)：大学入学、法院命令与国民警卫队联邦化。
-- **S03** [FBI：1954—1971历史与COINTELPRO](https://www.fbi.gov/history/history-of-the-fbi/and-justice-for-all)：反情报项目及1971年档案外泄；官方自述需结合其他档案研读。
-- **S04** [肯特大学档案馆：May 4 Collection](https://www.library.kent.edu/special-collections-and-archives/kent-state-shootings-may-4-collection)：1970年5月4日，4人死亡、9人受伤。
-- **S05** [美国国会图书馆：塔尔萨大屠杀](https://guides.loc.gov/chronicling-america-tulsa-race-riots?loclr=ealn)：1921年Greenwood社区毁灭，与游戏轰炸不同。
-- **S06** [费城市政府：MOVE调查报告](https://www.phila.gov/media/20220609141446/move-investigation-report-20220609.pdf)：1985年费城警方投掷炸药及市级责任，不是联邦空军轰炸。
-- **S07** [美国国家公园管理局：1932 Bonus Army](https://www.nps.gov/articles/the-1932-bonus-army.htm)：一战老兵补偿运动的历史背景。
-- **S08** [黑豹党党报原件：Serving the People，1969](https://www.hcactraining.org/s/hcacdigitalarchive/item/7762)：1969年党报社区服务材料；提供早餐、医疗与衣物等项目的当时记录。
+- **S01** [CDC：塔斯基吉实验时间线](https://www.cdc.gov/tuskegee/about/timeline.html)　1932—1972、知情同意缺失与未给予治疗。
+- **S02** [美国司法部档案：1963年肯尼迪致华莱士电报](https://www.justice.gov/d9/crt/legacy/2011/06/14/035-ua-birmingham-part1.pdf)　大学入学、法院命令与国民警卫队联邦化。
+- **S03** [FBI：1954—1971历史与COINTELPRO](https://www.fbi.gov/history/history-of-the-fbi/and-justice-for-all)　反情报项目及1971年档案外泄；官方自述需结合其他档案研读。
+- **S04** [肯特大学档案馆：May 4 Collection](https://www.library.kent.edu/special-collections-and-archives/kent-state-shootings-may-4-collection)　1970年5月4日，4人死亡、9人受伤。
+- **S05** [美国国会图书馆：塔尔萨大屠杀](https://guides.loc.gov/chronicling-america-tulsa-race-riots?loclr=ealn)　1921年Greenwood社区毁灭，与游戏轰炸不同。
+- **S06** [费城市政府：MOVE调查报告](https://www.phila.gov/media/20220609141446/move-investigation-report-20220609.pdf)　1985年费城警方投掷炸药及市级责任，不是联邦空军轰炸。
+- **S07** [美国国家公园管理局：1932 Bonus Army](https://www.nps.gov/articles/the-1932-bonus-army.htm)　一战老兵补偿运动的历史背景。
+- **S08** [黑豹党党报原件：Serving the People，1969](https://www.hcactraining.org/s/hcacdigitalarchive/item/7762)　1969年党报社区服务材料；提供早餐、医疗与衣物等项目的当时记录。
+- **S09** [美国疾病控制与预防中心 · 塔斯基吉未治疗梅毒研究：时间、知情同意与感染事实](https://www.cdc.gov/tuskegee/about/index.html)
+- **S10** [巴尔的摩大学：D'Alesandro档案](https://archivesspace.ubalt.edu/repositories/2/resources/34)
+- **S11** [马里兰州档案馆：达历山德罗三世市长生涯](https://msa.maryland.gov/megafile/msa/speccol/sc3500/sc3520/012400/012491/html/dalesandro3.html)
+- **S12** [美国参议院 · Church Committee：情报机构调查与监督改革](https://www.senate.gov/about/powers-procedures/investigations/church-committee.htm)
+- **S13** [阿拉巴马大学：废除隔离历史](https://www.ua.edu/about/history/desegregation/)
+- **S14** [美国国家档案馆 · 沃伦委员会报告第一章](https://www.archives.gov/research/jfk/warren-commission-report/chapter-1)
+- **S15** [斯坦福大学King研究所：Malcolm X](https://kinginstitute.stanford.edu/malcolm-x)
+- **S16** [美国国家档案馆 · 越南战争回顾展第五至八章](https://www.archives.gov/exhibits/remembering-vietnam-online-exhibit-episodes-5-8)
+- **S17** [美国国务院 · 1965年3月16日越南政策备忘录](https://history.state.gov/historicaldocuments/frus1964-68v02/d200)
+- **S18** [GLBT历史学会：重建康普顿咖啡馆骚乱的档案](https://www.glbthistory.org/newsletter-blog-2020/08-feature)
+- **S19** [美国国家档案馆 · 黑豹党的成立与政治背景](https://www.archives.gov/research/african-americans/black-power/black-panthers)
+- **S20** [National Center for Civil and Human Rights · 黑豹自卫党：巡逻与社区项目](https://learn.civilandhumanrights.org/classroom-resources/biographies/black-panther-party-for-self-defense/)
+- **S21** [杰克逊州立大学馆藏 / HCAC数字档案 · 1966年《十大纲领》与1967年党报所载文本](https://hcactraining.org/s/hcacdigitalarchive/item/8030)
+- **S22** [加州司法部 · 加州赔偿报告第11章：枪支立法与州议会抗议](https://oag.ca.gov/system/files/media/ch11-ca-reparations.pdf)
+- **S23** [加州上诉法院 · 人民诉牛顿案判决书（Justia收录）](https://law.justia.com/cases/california/court-of-appeal/3d/8/359.html)
+- **S24** [PBS · 释放休伊运动时间线](https://www.pbs.org/hueypnewton/actions/actions_freehuey.html)
+- **S25** [斯坦福大学King研究所：孟菲斯环卫工人罢工](https://kinginstitute.stanford.edu/memphis-sanitation-workers-strike)
+- **S26** [斯坦福大学金研究所 · 金牧师遇刺](https://kinginstitute.stanford.edu/assassination-martin-luther-king-jr)
+- **S27** [美国司法部：历史司法部长传记](https://www.justice.gov/ag/bio/kennedy-robert-francis)
+- **S28** [美国国家档案馆 · 司法部1968年6月5日至6日值班记录](https://www.archives.gov/files/research/rfk/releases/2025/0507/56-la-156_sec_003_ser_06-1968-02-1969-part_3_of_9.pdf#page=31)
+- **S29** [美国国家档案馆 · 1968年选举人票统计](https://www.archives.gov/electoral-college/1968)
+- **S30** [尼克松总统图书馆：1968年总统竞选](https://www.nixonlibrary.gov/museum/exhibitions/richard-nixon-1968-presidential-campaign-50th-anniversary)
+- **S31** [史密森尼国家非裔美国人历史与文化博物馆 · 黑豹党的社会改革与生存计划](https://nmaahc.si.edu/explore/stories/black-panther-party-challenging-police-and-promoting-social-change)
+- **S32** [奥克兰公共图书馆 · 免费早餐项目口述与影像](https://oaklandlibrary.org/blogs/post/celebrating-the-black-panther-party-free-breakfast-for-school-children-program/)
+- **S33** [Newberry Library · 芝加哥第一代彩虹联盟的形成与档案](https://www.newberry.org/blog/forming-chicagos-first-rainbow-coalition)
+- **S34** [美国国家档案馆 · Fred Hampton与William O'Neal相关档案背景](https://www.archives.gov/research/african-americans/individuals/fred-hampton)
+- **S35** [伊利诺伊州历史保护档案：黑豹党、线人与突袭资料](https://dnrhistoric.illinois.gov/content/dam/soi/en/web/dnrhistoric/documents/Update_Illinois%20Chapter%20of%20the%20Black%20Panther%20Party%20MPD%20reduced.pdf)
+- **S36** [耶鲁大学：纽黑文审判时间线](https://aap68.yale.edu/sites/default/files/new_haven_black_panther_trials_and_may_day_at_yale.pdf)
+- **S37** [耶鲁法学院 · 纽黑文黑豹党审判庭审记录](https://documents.law.yale.edu/new-haven-black-panther-trial-transcripts)
+- **S38** [耶鲁大学图书馆 · 纽黑文案件的不同被告与审判结果](https://onlineexhibits.library.yale.edu/s/black-panther-may-day/page/10the-trials)
+- **S39** [美国国家公园管理局 · 石墙国家纪念地基础档案](https://www.nps.gov/ston/learn/historyculture/upload/STON_Foundation-Document.pdf#page=10)
+- **S40** [史密森尼图书馆 · Alondra Nelson：黑豹党与医疗歧视研究](https://www.si.edu/object/body-and-soul-black-panther-party-and-fight-against-medical-discrimination-alondra-nelson%3Asiris_sil_1060366)
+- **S41** [弗吉尼亚大学米勒中心 · 柬埔寨与肯特州立大学](https://millercenter.org/the-presidency/educational-resources/nixon-cambodia-and-kent-state)
+- **S42** [加州州立大学北岭分校 · 戴维斯获释后的演讲照片](https://digital-collections.csun.edu/digital/collection/Bradley/id/15045/)
+- **S43** [加州大学圣克鲁兹分校：戴维斯生平与审判背景](https://campusdirectory.ucsc.edu/cd_detail?uid=aydavis)
+- **S44** [美国国家档案馆 · 安吉拉·戴维斯档案](https://www.archives.gov/research/african-americans/individuals/angela-davis)
+- **S45** [纽约LGBTQ历史地标项目 · STAR之家与后续互助住房](https://www.nyclgbtsites.org/site/transy-house/)
+- **S46** [纽约州公共历史：Johnson与Rivera](https://empirestateplaza.ny.gov/node/3961)
+- **S47** [加州大学伯克利分校 / The Berkeley Revolution · 1970年Newton公开信、转载与同性恋解放运动的回应](https://revolution.berkeley.edu/solidarity-black-panther-party/)
+- **S48** [Stanford / Clayborne与David Malcolm Carson · 黑豹党的路线分裂、后期转型与衰落概述](https://web.stanford.edu/~ccarson/articles/am_left.htm)
+- **S49** [美国国家档案馆：Cleaver](https://www.archives.gov/research/african-americans/individuals/eldridge-cleaver)
+- **S50** [内布拉斯加大学林肯分校馆藏 · 1971年10月16日《黑豹》党报：访问中国](https://rozsixties.unl.edu/items/show/636.html)
+- **S51** [Barnard College / The Scholar & Feminist Online · 基于档案的1971年黑豹党访华研究](https://sfonline.barnard.edu/between-men-vying-masculinities-in-1970s-u-s-china-relations/2/)
+- **S52** [PBS · 纪录片《1971》及米迪亚档案事件](https://www.pbs.org/independentlens/documentaries/1971/)
+- **S53** [史密森尼学会 · 杜威峡谷三号行动馆藏](https://www.si.edu/object/nmah_540862)
+- **S54** [美国国会记录：1971年作证文本](https://www.govinfo.gov/content/pkg/GPO-CRECB-1971-pt10/pdf/GPO-CRECB-1971-pt10-5-3.pdf)
+- **S55** [美国国家档案馆：Bobby Seale生平与1973年选举](https://www.archives.gov/research/african-americans/individuals/bobby-seale)
+- **S56** [加州大学伯克利分校口述史馆藏 · Lionel Wilson口述史中的1973年Seale竞选](https://digicoll.lib.berkeley.edu/record/217816/files/wilsoaklandmayor00lionrich.pdf)
+- **S57** [旧金山州立大学 / Bay Area Television Archive · 1974年Elaine Brown原始新闻片与竞选、领导任期说明](https://diva.sfsu.edu/bundles/191563)
+- **S58** [PBS · 民权运动人物与西尔离党经历](https://www.pbs.org/wgbh/americanexperience/features/eyesontheprize-people-civil-rights-movement-part-2/)
+- **S59** [加州大学尔湾分校 · 奥克兰社区学校的记忆与1982年关闭](https://humanities.uci.edu/news/humanities-center-partner-honored)
+- **S60** [加州大学伯克利分校 / The Berkeley Revolution · 黑豹党的教育革命与社区学校](https://revolution.berkeley.edu/projects/black-panthers-education-revolution/)
+- **S61** [美国国会图书馆 / Civil Rights History Project · Ericka Huggins口述史与学校领导经历](https://www.loc.gov/item/2016655435/)
+- **S62** [美国国家档案馆：Newton](https://www.archives.gov/research/african-americans/individuals/huey-newton)
+- **S63** [美国国家档案馆 · 向华盛顿进军当天的节目单](https://www.archives.gov/milestone-documents/official-program-for-the-march-on-washington)
+- **S64** [美国国家档案馆 · 1964年民权法原件](https://www.archives.gov/milestone-documents/civil-rights-act)
+- **S65** [美国国家档案馆 · 1965年投票权法](https://www.archives.gov/milestone-documents/voting-rights-act)
+- **S66** [美国国家档案馆 · 国会与投票权法](https://www.archives.gov/legislative/features/voting-rights-1965)
+- **S67** [斯坦福大学金研究所 · 洛杉矶瓦茨事件](https://kinginstitute.stanford.edu/watts-rebellion-los-angeles)
+- **S68** [美国国家档案馆 · 梅雷迪思与反恐惧进军](https://www.archives.gov/research/african-americans/black-power/sncc/march-against-fear)
+- **S69** [斯坦福大学King研究所：Carmichael](https://kinginstitute.stanford.edu/carmichael-stokely)
+- **S70** [美国国会图书馆 · 《黑豹》报刊馆藏目录](https://www.loc.gov/item/74008013/)
+- **S71** [美国国家美术馆 · Emory Douglas与黑豹党的视觉语言](https://www.nga.gov/artists/35198-emory-douglas)
+- **S72** [纽约现代艺术博物馆 · Emory Douglas与《黑豹》党报馆藏页面](https://www.moma.org/artists/70943-emory-douglas)
+- **S73** [PBS：Bobby Hutton生平与1968年事件](https://www.pbs.org/hueypnewton/people/people_hutton.html)
+- **S74** [PBS · 埃尔德里奇·克利弗生平年表](https://www.pbs.org/hueypnewton/people/people_cleaver.html)
+- **S75** [史密森尼美国历史博物馆 · 回望公平住房法](https://americanhistory.si.edu/explore/stories/fair-housing-act-fifty-years-later)
+- **S76** [斯坦福大学金研究所 · 贫民运动](https://kinginstitute.stanford.edu/poor-peoples-campaign)
+- **S77** [加州大学洛杉矶分校：Carter与Huggins纪念及事件背景](https://www.aap.ucla.edu/events/carter-huggins-day-annual-commemoration/)
+- **S78** [加州大学洛杉矶分校 · 1960年代校园纪事](https://newsletter.alumni.ucla.edu/connect/2019/oct/ucla-in-the-1960s/default.htm)
+- **S79** [美国国会图书馆 · 纽约黑豹党案法庭速写](https://www.loc.gov/exhibitions/drawing-justice-courtroom-illustrations/about-this-exhibition/political-activists-on-trial/black-panthers-on-trial/)
+- **S80** [美国联邦司法中心 · 芝加哥审判与西尔分案](https://www.fjc.gov/sites/default/files/trials/chicago7.pdf#page=16)
+- **S81** [杰克逊州立大学 · 吉布斯与格林枪击事件](https://www.jsums.edu/universitycommunications/gibbs-green-shooting-may-15-1970/)
+- **S82** [宾夕法尼亚大学藏本 · 制宪运动与费城大会](https://amc.sas.upenn.edu/sites/default/files/uploads/The%20Constitutional%20Bind.pdf#page=72)
+- **S83** [天普大学 · 费城大会现场照片](https://digital.library.temple.edu/digital/collection/p15037coll3/id/7525/)
+- **S84** [The Harvard Crimson / 1970年当时报道 · Newton在波士顿学院的讲话](https://www.thecrimson.com/article/1970/11/19/huey-newton-speaks-at-boston-college/)
+- **S85** [加州大学伯克利分校口述史馆藏 · Ericka Huggins口述史节选：学校与儿童教育](https://revolution.berkeley.edu/assets/Oral-History-of-Ericka-Huggins-excerpt-81-103.pdf)
+- **S86** [美国国家医学图书馆 · 1971年伯克利诊所开幕海报](https://www.nlm.nih.gov/exhibition/forallthepeople/popup7.html)
+- **S87** [美国国家档案馆 · Elaine Brown：公共项目、领导与性别冲突](https://www.archives.gov/research/african-americans/individuals/elaine-brown)
+- **S88** [美国国家档案馆：Brown](https://rediscovering-black-history.blogs.archives.gov/2016/09/27/elaine-brown-leader-and-activist/)
+- **S89** [美国退伍军人事务部 · 社区咨询中心沿革](https://www.vetcenter.va.gov/About_US.asp)
+- **S90** [美国卫生与公众服务部 · 贝尔蒙报告原文](https://www.hhs.gov/ohrp/sites/default/files/the-belmont-report-508c_FINAL.pdf)
+- **S91** [加州大学伯克利分校藏本 · 克纳委员会报告摘要](https://belonging.berkeley.edu/sites/default/files/ARCHIVE/kerner_commission_summary_introduction.pdf#page=8)
+- **S92** [美国总统文献项目 · 1968年第11403号行政令](https://www.presidency.ucsb.edu/documents/executive-order-11403-providing-for-the-restoration-law-and-order-the-washington)
+- **S93** [弗吉尼亚大学米勒中心 · 尼克松1970年4月30日讲话](https://millercenter.org/the-presidency/presidential-speeches/april-30-1970-address-nation-situation-southeast-asia)
+- **S94** [美国国家档案馆 · 第11246号行政令历史文本](https://www.archives.gov/federal-register/codification/executive-order/11246.html)
+- **S95** [美国国会图书馆 · 历史上的5月31日](https://www.loc.gov/item/today-in-history/may-31/)
+- **S96** [纽伯里图书馆 · 彩虹联盟传单、徽章与新闻照片](https://archives.newberry.org/repositories/2/resources/1408)
+- **S97** [费城审计长办公室 · 1985年行动回顾](https://controller.phila.gov/wp-content/uploads/2021/01/Civil-Unrest-Report-Final.pdf#page=77)
+- **S98** [斯坦福大学课程资料 · 1972年美联社报道节选](https://web.stanford.edu/class/cs384/slides/384-lec2.irb.pdf#page=6)
 
 原对话中的不可移植引用标记已移除，改为上述可访问链接；链接仅支持各自注明的史实，不为虚构剧情背书。
 
