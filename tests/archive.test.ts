@@ -361,7 +361,10 @@ describe("archive navigation and content", () => {
     expect(archive.histories.length).toBeGreaterThanOrEqual(69);
     for (const h of archive.histories) {
       const paragraphs = h.facts.split("\n\n");
-      expect(paragraphs).toHaveLength(2);
+      expect(paragraphs).toHaveLength(4);
+      const body = paragraphs.join("");
+      expect(body.match(/\p{Script=Han}/gu)?.length).toBeGreaterThanOrEqual(300);
+      expect(body.length).toBeLessThanOrEqual(500);
       for (const paragraph of paragraphs) {
         expect(paragraph.trim().length).toBeGreaterThan(40);
       }
@@ -373,7 +376,7 @@ describe("archive navigation and content", () => {
       ).toBe(true);
     }
   });
-  it("finds the second paragraph and shows both paragraphs before references", async () => {
+  it("finds text in a later paragraph and renders the full historical account", async () => {
     const { app } = await open("/history?q=交保走出监狱");
     const folio = app.get(".folio");
     const paragraphs = folio.findAll("section:first-of-type > p");
@@ -396,7 +399,7 @@ describe("archive navigation and content", () => {
     const { app } = await open("/history?history=H01");
     expect(app.find("dialog").text()).toContain("1921");
     expect(app.find("dialog").text()).toContain("并非1969年");
-    expect(app.findAll("dialog .folio section:first-of-type > p")).toHaveLength(2);
+    expect(app.findAll("dialog .folio section:first-of-type > p")).toHaveLength(4);
     expect(app.find("dialog").text()).toContain("M34");
   });
   it("keeps the proprietary notice on routed pages", async () => {
