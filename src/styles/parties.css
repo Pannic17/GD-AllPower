@@ -129,6 +129,7 @@
 .party-offices .office-branches {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
   column-gap: 24px;
   position: relative;
   padding-top: 44px;
@@ -156,6 +157,10 @@
 .office-member {
   position: relative;
 }
+.office-branch {
+  display: grid;
+  grid-template-rows: auto 1fr;
+}
 .office-branch::before {
   left: 50%;
   top: -22px;
@@ -172,6 +177,9 @@
   background: var(--accent-tint);
 }
 .office-branch > ul {
+  display: grid;
+  grid-auto-rows: 1fr;
+  row-gap: 12px;
   margin-left: 10px;
   padding: 14px 0 0 15px;
   background: linear-gradient(var(--stem), var(--stem)) left top / 1px
@@ -181,9 +189,6 @@
   padding: 15px;
   background: var(--surface);
   border: 1px solid var(--border-soft);
-}
-.office-member + .office-member {
-  margin-top: 12px;
 }
 .office-member::before {
   left: -16px;
@@ -273,18 +278,19 @@
     width: 19px;
   }
   .office-branch > ul {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 255px), 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 10px;
     background: none;
     padding: 10px 0 0;
     margin: 0;
   }
-  .office-member + .office-member {
-    margin: 0;
-  }
   .office-member::before {
     display: none;
+  }
+}
+@container (max-width: 546px) {
+  .office-branch > ul {
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 @media print {
