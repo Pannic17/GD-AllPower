@@ -22,6 +22,7 @@ const leaderInitials: Record<string, string> = {
   C02: "RS",
   C03: "FH",
   C04: "EC",
+  C10: "EB",
 };
 const { available, enabled, toggle } = useScrollScenes(root);
 
@@ -52,10 +53,10 @@ async function navigate(event: KeyboardEvent, index: number) {
   >
     <header class="party-section-heading party-currents-heading">
       <div>
-        <p class="place-kicker">FOUR CURRENTS, ONE PARTY</p>
-        <h2>四种力量，<br />同一个党。</h2>
+        <p class="place-kicker">FIVE CURRENTS, ONE PARTY</p>
+        <h2>五种力量，<br />同一个党。</h2>
         <p>
-          这些是党内人物的路线与权力重心，不是四个独立政党，也不能把每位普通成员固定为某位领袖的私人追随者。
+          五位领导人先后提出各自的政治主张。切换人物，查看他们依赖的支持、彼此的分歧与各自承担的后果。
         </p>
       </div>
       <button

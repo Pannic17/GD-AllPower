@@ -1,6 +1,6 @@
 export type PowerPhase = "before" | "after";
 export type PowerAxisId = "administration" | "community" | "operations";
-export type PowerActorId = "C01" | "C02" | "C03" | "C04";
+export type PowerActorId = "C01" | "C02" | "C03" | "C04" | "C10" | "C05";
 export type PowerActor = {
   characterId: PowerActorId;
   status: string;
@@ -41,7 +41,7 @@ const golden: PowerSnapshot = {
   explanation:
     "最高主席的号召、中央行政、社区财政与行动力量共同支撑组织。四种权力来源能够合作，也为后来的分歧留下基础。",
   hub: "同一个党，不同的权力来源",
-  hubNote: "连接表示彼此依存与协商，不是四人之间的行政命令链。",
+  hubNote: "连接表示彼此依存与协商，不代表职务高低。",
   actors: [
     {
       characterId: "C01",
@@ -106,7 +106,7 @@ const golden: PowerSnapshot = {
 
 const vacancy: PowerSnapshot = {
   title: "Trey入狱后：三种实际权力并存",
-  missionLabel: "M19—M30 / 1967—1969",
+  missionLabel: "M19—M28 / 1967—1968",
   leader: "Robert第一次接管；Franklin与Ed仍有各自的权力基础。",
   explanation:
     "最高精神领袖缺席，使此前被合作关系掩盖的问题进入台前。行政上的接管，并不自动消除财政自主与行动网络之间的分歧。",
@@ -130,7 +130,7 @@ const vacancy: PowerSnapshot = {
         status: "第一次接管",
         explanation:
           "Robert承担中央行政和整合责任，需要同Franklin的财政网络及Ed的行动力量协调；他的职位不等于对所有社会资源的完整控制。",
-        missionIds: ["M20", "M30"],
+        missionIds: ["M20", "M26"],
       };
     if (actor.characterId === "C03")
       return {
@@ -138,7 +138,7 @@ const vacancy: PowerSnapshot = {
         status: "群众与财政自主",
         explanation:
           "Franklin以社区建设、公共服务与财政能力积累群众权威。这既支撑中央工作，也使地方网络能够提出自己的要求。",
-        missionIds: ["M20", "M30"],
+        missionIds: ["M20", "M26"],
       };
     return {
       ...actor,
@@ -165,17 +165,30 @@ const vacancy: PowerSnapshot = {
       text: "Ed能否配合影响执行，但行动强不等于群众支持更多。",
     },
   ],
-  missionIds: ["M19", "M20", "M30"],
+  missionIds: ["M19", "M20", "M26"],
+};
+
+const exile: PowerActor = {
+  characterId: "C04",
+  status: "流亡古巴，仍有党籍",
+  presence: "limited",
+  source: "海外声明与旧日声望",
+  explanation:
+    "Ed与Simone参与袭击警察局，因司法压力出逃古巴。联邦方面借追查他的国内联系轰炸Blackwood。Ed失去国内控制，直至M45才被正式驱逐。",
+  missionIds: ["M26", "M29", "M31", "M45"],
+  influence: { administration: 0, community: 1, operations: 0 },
 };
 
 const blackwoodAfter: PowerSnapshot = {
   title: "Blackwood灾难：失去的是一套社会基础",
   missionLabel: "M31—M33 / 1969",
-  leader: "Robert仍在第一次接管阶段；Franklin此时仍存活。",
+  leader:
+    "Robert仍在第一次接管阶段；Franklin此时仍存活。M32，Evelyn接替Ed，与两人组成领导三角。",
   explanation:
     "M31破坏Blackwood的设施、供给与合作经济。原本依靠这些项目形成的权力平衡被改写；医护、居民联系、技能与重建意愿并不因此全部归零。",
   hub: "Blackwood Massacre / 社区建设遭到重创",
-  hubNote: "灾难改变资源依赖与谈判位置，不会在M31自动完成最高领导人的交接。",
+  hubNote:
+    "Robert、Franklin和Evelyn共同领导。Simone接手Ed的地下网络，未进入三角。",
   actors: vacancy.actors.map((actor): PowerActor => {
     if (actor.characterId === "C02")
       return {
@@ -196,16 +209,7 @@ const blackwoodAfter: PowerSnapshot = {
         missionIds: ["M31", "M32", "M33", "M34"],
         influence: { administration: 1, community: 2, operations: 1 },
       };
-    if (actor.characterId === "C04")
-      return {
-        ...actor,
-        status: "相对议价能力抬升",
-        source: "行动与地下网络的可调动资源",
-        explanation:
-          "合法经济受损后，其他部门可能更依赖Ed能够调动的人手和网络。这表示相对依赖改变，并不证明其犯罪收入绝对增加，也不表示他在M31已经接任。",
-        missionIds: ["M31", "M38", "M39"],
-        influence: { administration: 1, community: 1, operations: 3 },
-      };
+    if (actor.characterId === "C04") return exile;
     return actor;
   }),
   impacts: [
@@ -222,7 +226,7 @@ const blackwoodAfter: PowerSnapshot = {
     {
       axis: "operations",
       title: "地下网络的相对位置改变",
-      text: "对Ed资源的依赖可能加深，不代表犯罪收入必然绝对增加。",
+      text: "Simone接手Ed的犯罪和地下势力。重建对街头资源的依赖加深。",
     },
   ],
   missionIds: ["M31", "M32", "M33", "M34"],
@@ -230,23 +234,27 @@ const blackwoodAfter: PowerSnapshot = {
 
 const blackwoodBefore: PowerSnapshot = {
   ...vacancy,
+  leader: "Robert主持党务，Franklin协调社区财政，Ed已流亡古巴。",
+  actors: vacancy.actors.map((actor) =>
+    actor.characterId === "C04" ? exile : actor,
+  ),
   title: "灾难之前：建设中的Blackwood",
   missionLabel: "M30 / 1969",
   explanation:
-    "社区项目与合作经济为Franklin提供群众和财政支点；Robert组织协调，Ed掌握行动网络。观察灾难前后，可以分清设施损失、领导责任与相对资源依赖。",
+    "Ed出逃后，联邦方面以追查国内联系为由把目标转向Blackwood。庆典上，Evelyn将话筒交给一名托儿所女工。",
   hub: "Blackwood / 社区与合作经济形成支点",
   hubNote: "选择“灾难之后”，查看M31改变了哪些关系。",
-  missionIds: ["M30", "M31"],
+  missionIds: ["M26", "M29", "M30", "M31"],
 };
 
 const dark: PowerSnapshot = {
   title: "Franklin遇害之后：失去关键组织者",
   missionLabel: "M34—M42 / 1969—1970",
-  leader: "M34是Franklin遇害；Ed在M38开始实际掌权。",
+  leader: "Franklin遇害，Robert受追诉。M38由Evelyn协调公开事务。",
   explanation:
-    "群众联盟失去关键联络者，组织同时面临司法压力与内部暴力。Ed的犯罪化发展进一步侵蚀公共服务和信任，不能用可动用现金增加代替组织整体发展。",
-  hub: "M34的失去 → 司法危机 → M38的实际掌权",
-  hubNote: "这是一段发展过程，不是把Franklin之死与Ed接管挤成同一时刻。",
+    "群众联盟失去关键联络者，组织同时面临司法压力与内部暴力。Simone接手的地下生意进一步侵蚀公共服务和信任，不能用可动用现金增加代替组织整体发展。",
+  hub: "两本账，一张救济单",
+  hubNote: "Evelyn批准开支，Simone提供资金。两人都要向居民交代。",
   actors: blackwoodAfter.actors.map((actor): PowerActor => {
     if (actor.characterId === "C02")
       return {
@@ -269,16 +277,6 @@ const dark: PowerSnapshot = {
         missionIds: ["M34", "M35"],
         influence: { administration: 0, community: 1, operations: 0 },
       };
-    if (actor.characterId === "C04")
-      return {
-        ...actor,
-        status: "M38起实际领导",
-        source: "行动控制与地下经济依赖",
-        explanation:
-          "Ed在M38接管实际领导并扩大地下经济。其控制力与组织获得居民信任的能力需要分开看：资源可以暂时增加，伤害、案件和疏离也会累积。",
-        missionIds: ["M38", "M39"],
-        influence: { administration: 3, community: 1, operations: 3 },
-      };
     return actor;
   }),
   impacts: [
@@ -295,7 +293,7 @@ const dark: PowerSnapshot = {
     {
       axis: "operations",
       title: "行动控制不能替代合法性",
-      text: "Ed的实际掌权伴随犯罪依赖和具体伤害。",
+      text: "Simone补上了财政缺口，商户却成了她手下的受害者。",
     },
   ],
   missionIds: ["M34", "M35", "M37", "M38", "M39"],
@@ -508,14 +506,196 @@ const dissolved: PowerSnapshot = {
   missionIds: ["M60", "E01", "E08"],
 };
 
+// Preserve the four founders' history and track the two distinct forms of power
+// across the same stages, including the state immediately before the bombing.
+function withOrganizers(
+  snapshot: PowerSnapshot,
+  evelyn: Omit<PowerActor, "characterId">,
+  simone: Omit<PowerActor, "characterId">,
+): PowerSnapshot {
+  return {
+    ...snapshot,
+    actors: [
+      ...snapshot.actors,
+      { characterId: "C10", ...evelyn },
+      { characterId: "C05", ...simone },
+    ],
+  };
+}
+
 export const powerStages = [
-  { id: "golden", label: "四方合作", snapshot: golden },
-  { id: "vacancy", label: "Trey入狱", snapshot: vacancy },
-  { id: "blackwood", label: "Blackwood灾难", snapshot: blackwoodAfter },
-  { id: "dark", label: "Franklin之后", snapshot: dark },
-  { id: "return", label: "Trey归来", snapshot: returned },
-  { id: "last", label: "Trey死后", snapshot: lastChairman },
-  { id: "dissolved", label: "组织覆灭", snapshot: dissolved },
+  {
+    id: "golden",
+    label: "四方合作",
+    snapshot: withOrganizers(
+      golden,
+      {
+        status: "文化与平权",
+        source: "女工和互助住所",
+        explanation:
+          "Evelyn推动女性与性少数权益，从夜班女工的工作时间谈到住户能否自行推选代表。",
+        missionIds: ["M04", "M09", "M10", "M12"],
+        influence: { administration: 1, community: 2, operations: 0 },
+        presence: "active",
+      },
+      {
+        status: "行动事务部长",
+        source: "街头经验与社区建设",
+        explanation:
+          "Simone参与互助住所和早餐中心的建设，连接社区需求与行动部门。",
+        missionIds: ["M10", "M15", "M16"],
+        influence: { administration: 1, community: 2, operations: 2 },
+        presence: "active",
+      },
+    ),
+  },
+  {
+    id: "vacancy",
+    label: "Trey入狱",
+    snapshot: withOrganizers(
+      vacancy,
+      {
+        status: "文化与平权",
+        source: "女工和互助住所",
+        explanation:
+          "Evelyn推动女性与性少数权益，从夜班女工的工作时间谈到住户能否自行推选代表。",
+        missionIds: ["M04", "M09", "M10", "M12"],
+        influence: { administration: 1, community: 2, operations: 0 },
+        presence: "active",
+      },
+      {
+        status: "参与警察局事件",
+        source: "街头伙伴与行动部门",
+        explanation:
+          "她与Ed共同参与袭击警察局，在Robert追问授权时承认了自己的决定。",
+        missionIds: ["M20", "M26"],
+        influence: { administration: 1, community: 1, operations: 2 },
+        presence: "active",
+      },
+    ),
+  },
+  {
+    id: "blackwood",
+    label: "Blackwood灾难",
+    snapshot: withOrganizers(
+      blackwoodAfter,
+      {
+        status: "进入领导三角",
+        source: "安置点与住户的委托",
+        explanation:
+          "M32，Evelyn接替Ed的党内席位，与Robert、Franklin共同领导，协调公共政治与居民代表工作。",
+        missionIds: ["M31", "M32", "M33"],
+        influence: { administration: 2, community: 3, operations: 0 },
+        presence: "active",
+      },
+      {
+        status: "接手地下势力",
+        source: "街头信用与私人关系",
+        explanation:
+          "Simone接手Ed原先掌握的犯罪和地下势力。她仍任行动事务部长，地下权力并不附带中央席位。",
+        missionIds: ["M29", "M32"],
+        influence: { administration: 1, community: 1, operations: 3 },
+        presence: "active",
+      },
+    ),
+  },
+  {
+    id: "dark",
+    label: "Franklin之后",
+    snapshot: withOrganizers(
+      dark,
+      {
+        status: "协调公开党务",
+        source: "政治联络与居民授权",
+        explanation:
+          "Robert无法正常履职。Evelyn主持会议，在救济单上签字，也被商户要求说明资金来源。",
+        missionIds: ["M35", "M37", "M38", "M39"],
+        influence: { administration: 3, community: 2, operations: 0 },
+        presence: "active",
+      },
+      {
+        status: "地下资金扩张",
+        source: "地下收入与街头伙伴",
+        explanation:
+          "她的现金使服务恢复，手下却向商户勒索。被资助的合作社要求她交账。",
+        missionIds: ["M38", "M39"],
+        influence: { administration: 1, community: 1, operations: 3 },
+        presence: "active",
+      },
+    ),
+  },
+  {
+    id: "return",
+    label: "Trey归来",
+    snapshot: withOrganizers(
+      returned,
+      {
+        status: "重提代表资格",
+        source: "女工与性少数团体",
+        explanation:
+          "Evelyn公开自己签署的凭单，又在大会上提出搁置多年的代表资格问题。",
+        missionIds: ["M43", "M45", "M47", "M50"],
+        influence: { administration: 2, community: 2, operations: 0 },
+        presence: "active",
+      },
+      {
+        status: "面对商户追责",
+        source: "行动部门与地下资源",
+        explanation:
+          "Simone承认自己作出的决定，要求将驱逐Ed和调查国内资金分别表决。",
+        missionIds: ["M43", "M45"],
+        influence: { administration: 1, community: 1, operations: 2 },
+        presence: "active",
+      },
+    ),
+  },
+  {
+    id: "last",
+    label: "Trey死后",
+    snapshot: withOrganizers(
+      lastChairman,
+      {
+        status: "联络幸存团体",
+        source: "合作社与安置点",
+        explanation: "她请Robert主持最后的会议，保留由居民各自表决的议题。",
+        missionIds: ["M56", "M57"],
+        influence: { administration: 1, community: 2, operations: 0 },
+        presence: "active",
+      },
+      {
+        status: "共同主持最后行动",
+        source: "行动与社区组织",
+        explanation: "Simone邀请Robert重返领导层，负责协调最后行动和建设。",
+        missionIds: ["M57", "M59"],
+        influence: { administration: 2, community: 2, operations: 3 },
+        presence: "active",
+      },
+    ),
+  },
+  {
+    id: "dissolved",
+    label: "组织覆灭",
+    snapshot: withOrganizers(
+      dissolved,
+      {
+        status: "个人去向未定",
+        source: "自治与平权经验",
+        explanation:
+          "统一党覆灭。Evelyn此后的去向未定，早期的住户自治实践仍能由居民延续。",
+        missionIds: ["M60", "E08"],
+        influence: { administration: 0, community: 1, operations: 0 },
+        presence: "limited",
+      },
+      {
+        status: "存活，去向分支",
+        source: "私人关系与社区记忆",
+        explanation: "Simone必然存活。她与地下势力和政府的关系随个人结局而异。",
+        missionIds: ["M60", "E06", "E08"],
+        influence: { administration: 0, community: 1, operations: 0 },
+        presence: "limited",
+      },
+    ),
+  },
 ] as const;
 
 export function getPowerSnapshot(
@@ -523,6 +703,27 @@ export function getPowerSnapshot(
   phase: PowerPhase = "after",
 ): PowerSnapshot {
   if (stageId === "blackwood")
-    return phase === "before" ? blackwoodBefore : blackwoodAfter;
+    return phase === "before"
+      ? withOrganizers(
+          blackwoodBefore,
+          {
+            status: "社区联络",
+            source: "女工与住户代表",
+            explanation: "庆典上，Evelyn邀请夜班女工亲自讲述托儿所的重建经历。",
+            missionIds: ["M09", "M30"],
+            influence: { administration: 1, community: 2, operations: 0 },
+            presence: "active",
+          },
+          {
+            status: "留在城中",
+            source: "Ed留下的旧部",
+            explanation:
+              "Ed出逃后，经理找上Simone讨要工资。她还没有正式接手地下网络。",
+            missionIds: ["M26", "M29"],
+            influence: { administration: 1, community: 1, operations: 2 },
+            presence: "active",
+          },
+        )
+      : powerStages[2].snapshot;
   return powerStages.find((stage) => stage.id === stageId)?.snapshot ?? golden;
 }

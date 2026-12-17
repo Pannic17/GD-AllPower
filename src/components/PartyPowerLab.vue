@@ -23,7 +23,8 @@ const selected = computed(() =>
     (actor) => actor.characterId === selectedId.value,
   )!,
 );
-const linkPath = (index: number) => `M${125 + index * 250} 0 V18 H500 V55`;
+const linkPath = (index: number) =>
+  `M${((index + 0.5) * 1000) / snapshot.value.actors.length} 0 V18 H500 V55`;
 </script>
 
 <template>

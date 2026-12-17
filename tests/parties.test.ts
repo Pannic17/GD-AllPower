@@ -290,20 +290,22 @@ describe("party introduction and family classification", () => {
       ).toEqual(entry.handoff.missionIds);
     }
   });
-  it("distinguishes the judicial vacuum behind Ed's rule from Trey's later release and restoration", async () => {
+  it("distinguishes the judicial vacuum behind Evelyn's interim role from Trey's later release and restoration", async () => {
     const { app } = await open("/parties#leadership");
-    const ed = partyTimeline.find((entry) => entry.phaseId === "dark")!;
-    expect(ed.handoff.from).toContain("Robert Shaw");
-    expect(ed.handoff.to).toContain("Ed Crawford");
-    expect(ed.handoff.missionIds).toEqual(["M34", "M36", "M37", "M38"]);
-    expect(ed.leadership.missions).toBe("M38—M45");
-    const edCard = app.find('[data-phase-id="dark"] .party-history-handoff');
-    expect(edCard.text()).toContain("M37");
-    expect(edCard.text()).toContain("Robert");
-    expect(edCard.text()).toMatch(/履职/);
+    const interim = partyTimeline.find((entry) => entry.phaseId === "dark")!;
+    expect(interim.handoff.from).toContain("Robert Shaw");
+    expect(interim.handoff.to).toContain("Evelyn Brooks");
+    expect(interim.handoff.missionIds).toEqual(["M34", "M36", "M37", "M38"]);
+    expect(interim.leadership.missions).toBe("M38—M45");
+    const interimCard = app.find(
+      '[data-phase-id="dark"] .party-history-handoff',
+    );
+    expect(interimCard.text()).toContain("M37");
+    expect(interimCard.text()).toContain("Robert");
+    expect(interimCard.text()).toMatch(/履职/);
 
     const restored = partyTimeline.find((entry) => entry.phaseId === "return")!;
-    expect(restored.handoff.from).toContain("Ed Crawford");
+    expect(restored.handoff.from).toContain("Evelyn Brooks");
     expect(restored.handoff.to).toContain("Trey Maxwell");
     expect(restored.handoff.missionIds.slice(0, 3)).toEqual([
       "M43",
@@ -317,7 +319,7 @@ describe("party introduction and family classification", () => {
     expect(app.findAll("[data-era-screen]")).toHaveLength(7);
     expect(app.findAll("[data-phase-id]")).toHaveLength(6);
   });
-  it("gives the bombing its own era between Robert's first term and Ed's rule without inventing another leadership period", async () => {
+  it("gives the bombing its own era between Robert's first term and Evelyn's interim role without inventing another leadership period", async () => {
     const { app } = await open("/parties#leadership");
     const history = app.find("#leadership");
     const screens = history.findAll("[data-era-screen]");
@@ -343,7 +345,7 @@ describe("party introduction and family classification", () => {
       .map((link) => link.text().split(" · ")[0]);
     expect(missions).toContain("M31");
     expect(missions).toContain("M32");
-    for (const name of ["Robert", "Franklin", "Ed"])
+    for (const name of ["Robert", "Franklin", "Evelyn", "Ed", "Simone"])
       expect(bombing.text()).toContain(name);
     const impacts = bombing.findAll(".party-era-impacts > div");
     expect(impacts).toHaveLength(3);
@@ -361,7 +363,7 @@ describe("party introduction and family classification", () => {
     );
     expect(
       history.find('[data-phase-id="dark"] .party-history-leader').text(),
-    ).toContain("Ed Crawford");
+    ).toContain("Evelyn Brooks");
   });
   it("provides seven named era destinations and previous, next, and motion controls without auto-scrolling", async () => {
     vi.stubGlobal(
@@ -480,6 +482,7 @@ describe("party introduction and family classification", () => {
       "C02",
       "C03",
       "C04",
+      "C10",
       "C06",
       "C13",
     ]);

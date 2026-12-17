@@ -81,17 +81,20 @@ Simone为非裔美国跨性别女性，所有路线存活，不直接继承Trey�
 
 参考用户提供的V1.0叙事方式，以及已读取的V4.0、V5.0内容；新增连续场景与对白为扩写草案，并非旧版全文的逐字恢复。旧版Elijah、Marcus X、1971年终章及Simone可能死亡等内容不覆盖最新V5.0。
 
-## GitHub Pages
+## 同步发布到 Cloudflare 和 GitHub Pages
 
-源码：[Pannic17/GD-AllPower](https://github.com/Pannic17/GD-AllPower)。网站：[在线阅读](https://pannic17.github.io/GD-AllPower/)。
+[源码仓库](https://github.com/Pannic17/GD-AllPower)暂时保持公开。[Cloudflare](https://gd-allpower.pannic1984.workers.dev/)从 `main` 构建并使用根路径 `/`，[GitHub Pages](https://pannic17.github.io/GD-AllPower/)从 `gh-pages` 根目录发布并使用 `/GD-AllPower/`。两站都使用 Hash 路由。
 
-Pages从`gh-pages`分支根目录发布，`main`保存源码。默认部署前缀为`/GD-AllPower/`，采用Hash路由以支持静态托管下的刷新与直达。
+先将准备发布的改动提交到本地 `main`。在仓库根目录运行第一条命令可预检，第二条命令正式发布。
 
 ```powershell
+.\publish-pages.ps1 -Check
 .\publish-pages.ps1 -Message 'Update All Power website'
 ```
 
-脚本先构建，再在临时目录检出并更新`gh-pages`；不强制推送、不覆盖源码分支。源码变更另行提交到`main`。GitHub自有Actions任务此前因账号账单问题无法启动，分支发布已验证可用；保留的手动工作流执行依赖安装、构建和测试。
+脚本在隔离目录构建当前提交，排除未提交的修改，验证入口路径、地图及许可文件，并写入 `revision.txt`。它使用 `git push --atomic` 一次更新两个分支。只推送 `main` 会使 GitHub Pages 落后。手动 GitHub Actions 工作流仅用于校验。
+
+两平台各自完成上线。核对 Cloudflare 的生产部署对应本次 `main` 提交，并将 [GitHub Pages 版本](https://pannic17.github.io/GD-AllPower/revision.txt)与 `git rev-parse HEAD` 比较。两站都应检查首页、地图和文档下载。若推送失败，先核对远端分支并解决冲突，再执行发布脚本。若只有平台构建失败，在该平台重试对应构建。
 
 ## 城市、地区与地图
 

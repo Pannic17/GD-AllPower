@@ -28,9 +28,14 @@ describe("party power narrative snapshots", () => {
     expect(franklin.status).toContain("仍存活");
     expect(franklin.explanation).toContain("之后的M34");
     const ed = after.actors.find((actor) => actor.characterId === "C04")!;
-    expect(ed.status).toContain("相对");
-    expect(ed.explanation).toContain("不证明其犯罪收入绝对增加");
-    expect(ed.explanation).toContain("不表示他在M31已经接任");
+    expect(ed.status).toContain("流亡古巴");
+    expect(ed.influence.operations).toBe(0);
+    expect(after.actors.find((a) => a.characterId === "C10")!.status).toContain(
+      "领导三角",
+    );
+    expect(after.actors.find((a) => a.characterId === "C05")!.status).toContain(
+      "接手地下势力",
+    );
     expect(getPowerSnapshot("dark").leader).toContain("M38");
     expect(
       getPowerSnapshot("return").actors.find(
@@ -61,6 +66,8 @@ describe("party power narrative snapshots", () => {
         "C02",
         "C03",
         "C04",
+        "C10",
+        "C05",
       ]);
       for (const actor of snapshot.actors) {
         expect(characterById(actor.characterId)?.role).toBeTruthy();

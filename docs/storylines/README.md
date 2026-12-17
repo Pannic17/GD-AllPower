@@ -2,7 +2,7 @@
 
 人物与主题线可以交叉；五条终章路线互斥。全文复用V5.0任务扩写，固定设定与历史边界保持不变。
 
-- [Simone与四位领导人：黑豹党的崛起与覆灭](revolution.md)
+- [Simone与五位领导人：黑豹党的崛起与覆灭](revolution.md)
 - [Vivian与Caldwell：科学、医学伦理与公共权力](medicine.md)
 - [Franklin与O'Connor：群众理想、信任与背叛](betrayal.md)
 - [Robert与Harrington：革命路线、司法与组织责任](justice.md)

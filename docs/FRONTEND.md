@@ -52,7 +52,7 @@ GitHub Pages没有应用路由回退规则，因此采用Hash路由：
 
 默认资源前缀为`/GD-AllPower/`。如部署到其他路径，在构建时设置`VITE_BASE_PATH`，例如根域部署为`/`。资源链接统一经过Vite基础路径处理。
 
-`publish-pages.ps1`执行`npm run build`，再在独立临时检出中更新`gh-pages`分支。`main`保存源码与锁定文件；`dist`不纳入源码版本管理。现有GitHub Pages继续从`gh-pages`根目录发布。手动GitHub校验工作流已改为`npm ci`、构建及测试。
+先提交到本地 `main`，再运行 `publish-pages.ps1`。脚本从同一个提交生成 GitHub Pages 产物，一次推送 `main` 和 `gh-pages`。Cloudflare Workers 从 `main` 以 `VITE_BASE_PATH=/` 构建，直接发布 `dist`。GitHub Pages 使用 `/GD-AllPower/`。两平台的构建和访问结果须分别确认，具体命令见 [README](../README.md)。
 
 自动测试覆盖：动态地址、旧链接兼容、无效地址、网址筛选恢复、详情直达、分支选择、全文／走向切换、交汇导航、历史边界与专有许可展示。
 

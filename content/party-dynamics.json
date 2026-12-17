@@ -89,9 +89,13 @@
       "years": "1968—1969",
       "label": "Blackwood建设",
       "title": "社区建设形成真正的社会基础",
-      "leadership": "Robert主持行政，三方竞争持续",
-      "summary": "住房、公共服务及合作关系构成可被居民使用的生活网络。增长也带来更大的政治关注和资源分配争议。",
-      "missionIds": ["M30"],
+      "leadership": "Robert主持行政，Ed出逃古巴",
+      "summary": "Simone与Ed参与警察局袭击。Ed因司法压力流亡古巴，联邦方面把追查目标转向刚刚繁荣起来的Blackwood。",
+      "missionIds": [
+        "M26",
+        "M29",
+        "M30"
+      ],
       "values": {
         "community": 93,
         "organization": 72,
@@ -104,8 +108,8 @@
       "years": "1969",
       "label": "Blackwood灾难",
       "title": "被摧毁的是设施，不是全部社会联系",
-      "leadership": "Robert仍承担行政；Franklin幸存",
-      "summary": "M31造成物质设施与正常供给的严重损失。此前认识的人、保存的技能和共同记忆仍可能支持救援与重建；Ed的地下网络相对更重要，不等于犯罪收入必然增加。",
+      "leadership": "Robert、Franklin、Evelyn共同领导",
+      "summary": "Ed出逃成为联邦轰炸的直接诱因。M31，诊所与厨房遭毁。M32，Evelyn接替Ed进入领导三角，Simone接手他的犯罪和地下势力。",
       "missionIds": ["M31", "M32"],
       "values": {
         "community": 23,
@@ -132,10 +136,10 @@
     {
       "id": "dark",
       "years": "1969—1971",
-      "label": "Ed实际领导",
+      "label": "两本账",
       "title": "行动能力不能代替公共责任",
-      "leadership": "Ed从M38起实际掌权",
-      "summary": "地下资源能够应付眼前缺口，也侵蚀公共服务、纪律与信任。组织仍有行动力量，不能据此认定社区支持已经恢复。",
+      "leadership": "Evelyn协调党务，Simone掌握地下资源",
+      "summary": "Franklin遇害后，Robert遭追诉。Evelyn签批救济，Simone提供资金，商户拿着收据找上了门。",
       "missionIds": ["M38", "M39"],
       "values": {
         "community": 18,
@@ -150,7 +154,7 @@
       "label": "Trey归来",
       "title": "回归、驱逐与整顿是连续的过程",
       "leadership": "M43获释；M45后第二次领导",
-      "summary": "Trey获释不等于Ed当场离开。社区与公共供给仍处低谷，犯罪经济依赖在Ed时期积累至高位；访华、驱逐与整顿之后，第二次建设才逐步展开。党仍有行动和协调力量，不能把它等同于群众支持。",
+      "summary": "M43获释后，Trey面对两套账目。访华归来，他在M45将流亡中的Ed驱逐出党。地下生意仍在运转，整顿与重建才刚开始。",
       "missionIds": ["M43", "M44", "M45"],
       "values": {
         "community": 17,

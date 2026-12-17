@@ -43,7 +43,7 @@ export async function generateParties(root, archive, rightsNotice) {
       party.platform.publication?.[key],
       "platform.publication." + key,
     );
-  const currentIds = ["C01", "C02", "C03", "C04"];
+  const currentIds = ["C01", "C02", "C03", "C04", "C10"];
   if (
     !Array.isArray(party.currents) ||
     party.currents.length !== currentIds.length ||
@@ -53,7 +53,7 @@ export async function generateParties(root, archive, rightsNotice) {
           .length !== 1,
     )
   )
-    throw new Error("Expected the four established party currents");
+    throw new Error("Expected the five established party currents");
   for (const current of party.currents) {
     const presentation = current.presentation;
     for (const key of ["kicker", "headline", "tension"])
@@ -248,7 +248,7 @@ export async function generateParties(root, archive, rightsNotice) {
   for (const p of party.programs)
     doc += `### ${p.title}\n\n${p.text}\n\n主要人物：${p.characterIds.map((id) => person(id).name).join("、")}\n\n关联任务：${missionNames(p.missionIds)}\n\n`;
   doc +=
-    "## 四种党内路线\n\n以下主张为依据既有游戏设定整理的路线概括与编辑性扩写，不是历史人物原话，也不代表四种路线同时成为全党正式纲领。\n\n";
+    "## 五种党内路线\n\n以下主张为依据既有游戏设定整理的路线概括与编辑性扩写，不是历史人物原话，也不代表五种路线同时成为全党正式纲领。\n\n";
   for (const c of party.currents) {
     const presentation = c.presentation;
     doc += `### ${person(c.characterId).name} · ${c.title}\n\n${c.text}\n\n${presentation.kicker}\n\n**${presentation.headline}**\n\n`;

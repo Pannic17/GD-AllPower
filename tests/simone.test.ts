@@ -144,6 +144,7 @@ describe("protagonist presentation and institution ordering", () => {
       "C03",
       "C04",
       "C06",
+      "C10",
       "C13",
       "C14",
       "C15",
@@ -155,6 +156,7 @@ describe("protagonist presentation and institution ordering", () => {
       "Franklin Humphrey",
       "Trey Maxwell",
       "Ed Crawford",
+      "Evelyn Brooks",
       "Audrey Dawson",
     ])
       expect(relations.text()).toContain(name);
@@ -197,7 +199,7 @@ describe("protagonist presentation and institution ordering", () => {
     expect(ids()).toEqual(["C16", "C15"]);
     await router.push("/protagonist?relationType=political#relationships");
     await flushPromises();
-    expect(ids()).toEqual(["C01", "C02", "C03", "C04", "C13"]);
+    expect(ids()).toEqual(["C01", "C02", "C03", "C04", "C10", "C13"]);
     await router.push("/protagonist?relationType=command#relationships");
     await flushPromises();
     expect(ids()).toEqual([]);
@@ -209,6 +211,7 @@ describe("protagonist presentation and institution ordering", () => {
       "C03",
       "C04",
       "C06",
+      "C10",
       "C13",
       "C14",
       "C15",

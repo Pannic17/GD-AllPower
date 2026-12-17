@@ -1,13 +1,13 @@
 {
   "version": "5.0",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-17",
   "title": "ALL POWER",
   "subtitle": "The People's Streets",
   "fixedRules": [
     "故事发生于1963—1972年的虚构美国工业港口城市New Carthage（新迦太基），所在州正式定名为State of Columbia（哥伦比亚州），为架空州。",
     "Simone Carter是非裔美国跨性别女性；1963年21岁，已经完成社会性别转换。她是行动与建设的推动者，不是取代Trey的最高精神领袖，所有结局必然存活。",
     "Robert Shaw在Two Lines之后淡出核心但留在New Carthage；Trey死后第二次接管领导权，主持最后革命，组织覆灭后才去好莱坞发展编剧事业。",
-    "后期顺序固定：Trey获释→访华→归来驱逐Ed→Robert被捕及获释→Two Lines→Robert淡出核心→Trey死亡→Robert第二次接管→最终革命→组织覆灭→Fade Out。",
+    "Trey入狱后，Ed与Simone共同参与袭击警察局。Ed出逃古巴引发Blackwood轰炸。灾后Robert、Franklin、Evelyn组成领导三角，Simone另接手Ed的地下势力。Trey获释→访华→归来驱逐海外的Ed→Robert被捕及获释→Two Lines→Robert淡出核心→Trey死亡→Robert第二次接管→最终革命→组织覆灭→Fade Out。",
     "Franklin与Trey均死亡；Ed被驱逐；统一的PLP在所有路线最终覆灭。革命高点、覆灭方式、制度遗产与Simone的法律及社会身份可变。",
     "Audrey是独立政治盟友；Vivian是医学调查线的真正主角，医疗与调查自主性不从属于Simone或PLP。",
     "O'Connor从M03建立长期信任，Franklin遇害后仍留在党内，M52才被揭穿；不能用其背叛解释所有党内矛盾。",
@@ -22,7 +22,8 @@
     "五路线触发阈值未设定。仅保留群众基础、经济自主、联盟凝聚、制度通路与干预烈度等叙事条件，不编造数值公式。",
     "新增B01—B21仅为网页与文档使用的稳定索引；英文分支任务名称与原顺序保留，中文分支译名为本次整理补充。",
     "人物任务区间是叙事覆盖范围，不能理解为每个角色都直接出现在该区间每个任务中。网页关联区分直接点名与整理补充的主题关联。",
-    "原对话中部分原型职务及历史年份属开发参考。43条映射全部保留；有来源链接的条目注明本次核对依据，其余仍需逐条史学核验。"
+    "原对话中部分原型职务及历史年份属开发参考。43条映射全部保留；有来源链接的条目注明本次核对依据，其余仍需逐条史学核验。",
+    "Evelyn Brooks在统一组织解体后的个人去向未定。Ed在古巴期间仍能发表政治主张，党籍止于M45。"
   ],
   "acts": [
     {
@@ -43,7 +44,7 @@
       "years": "1965—1966",
       "start": 3,
       "end": 10,
-      "synopsis": "Simone 与 O'Connor 建立街头友谊，并与 Clarence 的独立黑人社区服务网络展开合作，逐步认识它与 Bellandi 家族的政治及商业联系。Marcus K 的思想与死亡促成政治启蒙；她在 Velvet District 建立互助住所，开始把个人财富转化为共同生存的保障。"
+      "synopsis": "Simone 与 O'Connor 建立街头友谊，并与 Clarence 的独立黑人社区服务网络展开合作，逐步认识它与 Bellandi 家族的政治及商业联系。女工代表Evelyn Brooks为夜班工人追回欠薪，也让Simone认识了Velvet的互助网络。Marcus K 的思想与死亡促成政治启蒙；她在 Velvet District 建立互助住所，开始把个人财富转化为共同生存的保障。"
     },
     {
       "id": "II",
@@ -53,7 +54,7 @@
       "years": "1966—1967",
       "start": 11,
       "end": 19,
-      "synopsis": "Trey、Robert、Franklin、Ed 形成四方合作，Simone 在各部门之间推动行动与社区建设。早餐、医疗和住房让革命拥有具体生活内容；Trey 入狱打破平衡，Robert 第一次接管最高领导权。"
+      "synopsis": "Trey、Robert、Franklin、Ed 形成四方合作，Simone 在各部门之间推动行动与社区建设。Evelyn把互助住所的住户会议带进纲领讨论。早餐、医疗和住房让革命拥有具体生活内容；Trey 入狱打破平衡，Robert 第一次接管最高领导权。"
     },
     {
       "id": "III",
@@ -63,7 +64,7 @@
       "years": "1967—1969",
       "start": 20,
       "end": 31,
-      "synopsis": "Robert 维护中央秩序，Franklin 掌握公共财政与群众支持，Ed 控制地下经济与行动力量。Vivian 开始调查医学项目，Leon 带着战争创伤归来。Blackwood 的繁荣最终被架空的军事轰炸摧毁。"
+      "synopsis": "Trey入狱后，Robert接管党务，Franklin和Ed各有拥护者。Kingwood遇刺后的动荡中，Simone与Ed共同参与袭击警察局。司法调查迫使Ed出逃古巴，Black Winter借追查他的国内联系推动联邦轰炸。Vivian追查医学项目，Leon回到家乡。Blackwood在第一次繁荣后沦为废墟。"
     },
     {
       "id": "IV",
@@ -73,7 +74,7 @@
       "years": "1969—1970",
       "start": 32,
       "end": 42,
-      "synopsis": "Franklin 从灾后救援中重建跨族裔联盟，却因渗透与背叛遭到谋杀。错误的线人指控导致真实的党内犯罪，Robert 陷入司法危机。Ed 接管后，玩家亲历地下经济扩张与居民信任流失；性少数、学生和老兵运动继续发展。"
+      "synopsis": "Blackwood轰炸后，Evelyn接替Ed，与Robert、Franklin组成新的领导三角。Simone接手Ed的地下势力。Franklin组织跨社区联盟后遇害，错误指控酿成党内命案，Robert遭到追诉。Evelyn主持公开事务，Simone手里的钱能让厨房开门，也让街坊不敢进门。"
     },
     {
       "id": "V",
@@ -83,7 +84,7 @@
       "years": "1970—1971",
       "start": 43,
       "end": 48,
-      "synopsis": "Trey 获释后访华，归来驱逐 Ed。Robert 此后再度被捕并获释，其选举与改革路线在 Two Lines 中被否决。他淡出核心、整理党史并开始写作，但仍留在 New Carthage，为终章的第二次接管保留人物基础。"
+      "synopsis": "Trey 获释后访华，归来后与流亡古巴的Ed公开决裂，将他驱逐出党。Simone必须向居民交代自己接手的生意。Robert 此后再度被捕并获释，其选举与改革路线在 Two Lines 中被否决。他淡出核心、整理党史并开始写作，但仍留在 New Carthage，为终章的第二次接管保留人物基础。"
     },
     {
       "id": "VI",
@@ -93,7 +94,7 @@
       "years": "1971—1972",
       "start": 49,
       "end": 54,
-      "synopsis": "Simone 推动合作经济、公共医疗与居民自治。Vivian 独立完成医学调查；O'Connor 的背叛和 Black Winter 的关系网曝光。共同体的扩张也带来中央权威与社区自治之间的张力。"
+      "synopsis": "第二共同体把合作经济、住房与医疗带到全城。Evelyn让早年互助住所的争论重新回到大会，争取女性与性少数的实际表决权。Vivian揭露医学丑闻，Simone查明O'Connor的身份。Black Winter档案让警察局遇袭案与Blackwood轰炸的因果关系浮出水面。"
     },
     {
       "id": "VII",
@@ -139,7 +140,7 @@
       "name": "Robert Shaw",
       "prototype": "Bobby Seale",
       "role": "Executive Chairman，执行主席",
-      "description": "联合创始人、执行主席。两次接管：Trey入狱后的第一次领导；Trey死后的最后领导。Two Lines后淡出核心但留在城中。组织覆灭后赴好莱坞做电影编剧，此为固定虚构归宿。",
+      "description": "联合创始人、执行主席。两次接管：Trey入狱后的第一次领导；Trey死后的最后领导。Two Lines后淡出核心但留在城中。组织覆灭后赴好莱坞做电影编剧，此为固定虚构归宿。第一次接管期间与Franklin、Evelyn共同主持灾后重建。",
       "faction": "黑豹解放党及盟友",
       "fiction": "fictional_character",
       "missionIds": [
@@ -155,7 +156,10 @@
         "M19",
         "M20",
         "M26",
+        "M29",
         "M30",
+        "M31",
+        "M32",
         "M35",
         "M36",
         "M37",
@@ -197,7 +201,7 @@
       "name": "Franklin Humphrey",
       "prototype": "Fred Hampton",
       "role": "Minister of Community Affairs and Finance，社区事务与财政部长",
-      "description": "负责公共财政、社区建设与群众联盟。其声望也形成对Robert的权力压力；Blackwood灾后建设及UPF是政治高点，M34遇害。",
+      "description": "负责公共财政、社区建设与群众联盟。其声望也形成对Robert的权力压力；与Robert、Evelyn共同领导的Blackwood灾后建设及UPF是政治高点，M34遇害。",
       "faction": "黑豹解放党及盟友",
       "fiction": "fictional_character",
       "missionIds": [
@@ -208,7 +212,9 @@
         "M18",
         "M20",
         "M26",
+        "M29",
         "M30",
+        "M31",
         "M32",
         "M33",
         "M34",
@@ -220,7 +226,7 @@
       "name": "Ed Crawford",
       "prototype": "Eldridge Cleaver",
       "role": "Minister of Defense，国防部长",
-      "description": "掌握地下经济、帮派及行动力量。犯罪化时期必须作为可体验的完整任务阶段。M45被驱逐，终章可能哀悼Trey，但不自动复职。",
+      "description": "国防部长，掌握街头与地下势力。与Simone参与袭击警察局后受司法调查，M29出逃古巴，成为Blackwood轰炸的直接诱因。失去国内权力后仍有党籍，M45被驱逐。",
       "faction": "黑豹解放党及盟友",
       "fiction": "fictional_character",
       "missionIds": [
@@ -231,11 +237,7 @@
         "M18",
         "M20",
         "M26",
-        "M30",
-        "M35",
-        "M38",
-        "M39",
-        "M43",
+        "M29",
         "M45",
         "M56"
       ]
@@ -245,7 +247,7 @@
       "name": "Simone Carter",
       "prototype": "原创",
       "role": "Minister of Field Operations，行动事务部长",
-      "description": "非裔美国跨性别女性，1963年21岁，已完成社会性别转换。由街头帮派成员成长为行动事务部长；不是最高领袖，所有路线必然存活。Vivian的姐姐，Leon的童年好友。",
+      "description": "非裔美国跨性别女性，1963年21岁，已完成社会性别转换。由街头帮派成员成长为行动事务部长；与Ed参与警察局袭击，灾后接手其犯罪和地下势力，未进入正式领导三角，所有路线必然存活。Vivian的姐姐，Leon的童年好友。",
       "faction": "黑豹解放党及盟友",
       "fiction": "fictional_character",
       "missionIds": [
@@ -351,6 +353,7 @@
       "missionIds": [
         "M03",
         "M05",
+        "M09",
         "M10",
         "M13",
         "M20",
@@ -396,13 +399,36 @@
     },
     {
       "id": "C10",
-      "name": "Eleanor Brooks",
+      "name": "Evelyn Brooks",
       "prototype": "Elaine Brown",
-      "role": "Cultural Affairs Director，文化事务主任",
-      "description": "文化建设、政治教育",
+      "role": "文化事务主任、中央领导成员",
+      "description": "从女工讨薪和性少数互助住所走进政治。Blackwood轰炸后接替Ed，与Robert、Franklin共同领导，负责权益、文化与政治联络。",
       "faction": "黑豹解放党及盟友",
       "fiction": "fictional_character",
-      "missionIds": []
+      "missionIds": [
+        "M04",
+        "M09",
+        "M10",
+        "M11",
+        "M12",
+        "M16",
+        "M26",
+        "M30",
+        "M31",
+        "M32",
+        "M35",
+        "M37",
+        "M38",
+        "M39",
+        "M40",
+        "M43",
+        "M45",
+        "M47",
+        "M50",
+        "M54",
+        "M56",
+        "M57"
+      ]
     },
     {
       "id": "C11",
@@ -456,6 +482,7 @@
         "M17",
         "M23",
         "M24",
+        "M30",
         "M41",
         "M42",
         "M49",
@@ -1064,10 +1091,10 @@
       "missionIds": [
         "M03",
         "M13",
+        "M26",
         "M36",
         "M39",
-        "M54",
-        "M26"
+        "M54"
       ]
     },
     {
@@ -1143,12 +1170,12 @@
         "M54",
         "M58",
         "M59",
+        "M60",
         "B11",
         "B12",
         "B13",
         "B14",
         "B15",
-        "M60",
         "E08"
       ]
     }
@@ -1218,14 +1245,15 @@
       "id": "M04",
       "titleEn": "The Family Business",
       "title": "家族生意",
-      "summary": "Simone先接触Clarence的独立黑人社区服务网络，通过其与Bellandi家族的合作渠道处理商业与街头纠纷，逐渐认识选民服务、合法生意和地方政治之间的联系。",
+      "summary": "Simone先接触Clarence的独立黑人社区服务网络，通过其与Bellandi家族的合作渠道处理商业与街头纠纷，逐渐认识选民服务、合法生意和地方政治之间的联系。她在服务处认识替夜班女工追讨欠薪的Evelyn Brooks。",
       "historicalNote": "D'Alesandro家族、地方政治机器",
       "type": "main",
       "actId": "I",
       "years": "1965—1966",
       "characterIds": [
         "C05",
-        "C59"
+        "C59",
+        "C10"
       ],
       "historyIds": [
         "H04"
@@ -1316,14 +1344,16 @@
       "id": "M09",
       "titleEn": "The Queens' Night",
       "title": "女王之夜",
-      "summary": "Velvet District的咖啡馆因长期警方骚扰爆发冲突，Simone的朋友们受到影响。",
+      "summary": "Velvet咖啡馆遭警方驱赶。Simone和Evelyn陪常客找住处，面对曝光歧视和保护当事人隐私之间的冲突。",
       "historicalNote": "康普顿咖啡馆骚乱，1966",
       "type": "main",
       "actId": "I",
       "years": "1965—1966",
       "characterIds": [
         "C05",
-        "C36"
+        "C36",
+        "C10",
+        "C06"
       ],
       "historyIds": [
         "H10"
@@ -1334,7 +1364,7 @@
       "id": "M10",
       "titleEn": "Our House",
       "title": "我们的家",
-      "summary": "Simone建立第一个互助住所。O'Connor参与其中。Trey与Robert邀请两人加入即将成立的组织。",
+      "summary": "Simone和O'Connor修起第一处互助住所。Evelyn与住户争取共同管账、轮值和选举代表的权利。Trey和Robert带来建党邀请。",
       "historicalNote": "性少数互助网络，部分借鉴后来的STAR House",
       "type": "main",
       "actId": "I",
@@ -1343,7 +1373,8 @@
         "C05",
         "C06",
         "C01",
-        "C02"
+        "C02",
+        "C10"
       ],
       "historyIds": [
         "H31"
@@ -1354,7 +1385,7 @@
       "id": "M11",
       "titleEn": "The Panthers",
       "title": "黑豹",
-      "summary": "Trey与Robert成立黑豹解放党，Franklin、Ed、Simone等人进入核心组织。",
+      "summary": "Trey和Robert创立黑豹解放党。Evelyn带着女工和互助住所的委托加入，承担文化与政治联络工作。",
       "historicalNote": "黑豹党成立，1966",
       "type": "main",
       "actId": "II",
@@ -1364,7 +1395,8 @@
         "C01",
         "C02",
         "C03",
-        "C04"
+        "C04",
+        "C10"
       ],
       "historyIds": [
         "H11"
@@ -1375,7 +1407,7 @@
       "id": "M12",
       "titleEn": "Ten Points",
       "title": "十点纲领",
-      "summary": "领导层共同制定政治纲领，讨论住房、就业、教育、医疗及政治自主权。",
+      "summary": "领导层起草十点纲领。Evelyn要求把女性与性少数的住房、劳动和发言权写进执行细则。",
       "historicalNote": "黑豹党《十大纲领》",
       "type": "main",
       "actId": "II",
@@ -1385,7 +1417,8 @@
         "C01",
         "C02",
         "C03",
-        "C04"
+        "C04",
+        "C10"
       ],
       "historyIds": [
         "H12"
@@ -1460,7 +1493,7 @@
       "id": "M16",
       "titleEn": "Breakfast for the People",
       "title": "人民的早餐",
-      "summary": "第一所免费早餐中心正式运营。四位领导人共同庆祝组织取得的成果。",
+      "summary": "第一所免费早餐中心开门。Evelyn把照料和备餐者写进名册，第一张集体照留下了当年的分工。",
       "historicalNote": "免费儿童早餐计划",
       "type": "main",
       "actId": "II",
@@ -1470,7 +1503,8 @@
         "C03",
         "C01",
         "C02",
-        "C04"
+        "C04",
+        "C10"
       ],
       "historyIds": [
         "H21"
@@ -1665,8 +1699,8 @@
       "id": "M26",
       "titleEn": "The City Burns",
       "title": "燃烧的城市",
-      "summary": "Kingwood遇刺，引发全城骚乱。Robert、Franklin与Ed对党的应对方向产生严重分歧。",
-      "historicalNote": "MLK遇刺与1968年城市骚乱",
+      "summary": "Kingwood遇刺，全城陷入动荡。Ed与Simone参与袭击西区警察局。Robert追问谁授权行动，两人各自面对调查。",
+      "historicalNote": "1968年民权领袖遇刺及城市动荡。袭击警察局为架空情节，另参考Cleaver与奥克兰警方交火。",
       "type": "main",
       "actId": "III",
       "years": "1967—1969",
@@ -1678,7 +1712,8 @@
         "C04",
         "C56",
         "C55",
-        "C59"
+        "C59",
+        "C10"
       ],
       "historyIds": [
         "H18"
@@ -1725,8 +1760,8 @@
       "id": "M29",
       "titleEn": "Law and Order",
       "title": "法律与秩序",
-      "summary": "Whitmore参与总统竞选，Noland最终赢得选举。Hargrove和Hale在新的政治环境下获得更大影响力。",
-      "historicalNote": "1968年美国总统选举",
+      "summary": "Noland胜选。因警察局遇袭案面临司法调查与执法压力，Ed出逃古巴。Simone留城，Black Winter把追查范围转向Blackwood。",
+      "historicalNote": "1968年美国大选与Cleaver流亡经历。追查牵连Blackwood是虚构改编。",
       "type": "main",
       "actId": "III",
       "years": "1967—1969",
@@ -1735,7 +1770,10 @@
         "C33",
         "C27",
         "C35",
-        "C30"
+        "C30",
+        "C04",
+        "C02",
+        "C03"
       ],
       "historyIds": [
         "H20"
@@ -1746,7 +1784,7 @@
       "id": "M30",
       "titleEn": "The Promised Land",
       "title": "应许之地",
-      "summary": "Blackwood达到第一次繁荣高点。Franklin的群众支持不断上升，Robert与Ed均感受到领导权压力。",
+      "summary": "Blackwood迎来第一次繁荣。庆典上Evelyn让居民自己发言。Ed已在古巴，追查其国内联系的压力正逼近街区。",
       "historicalNote": "黑人社区经济建设、Black Wall Street意象",
       "type": "main",
       "actId": "III",
@@ -1755,7 +1793,8 @@
         "C05",
         "C03",
         "C02",
-        "C04"
+        "C10",
+        "C14"
       ],
       "historyIds": [
         "H01"
@@ -1766,8 +1805,8 @@
       "id": "M31",
       "titleEn": "Blackwood Massacre",
       "title": "黑木区大屠杀",
-      "summary": "Black Winter推动联邦军事行动，Blackwood遭到轰炸。Simone投入救援，社区建设遭到严重破坏。",
-      "historicalNote": "塔尔萨大屠杀，1921；MOVE轰炸，1985",
+      "summary": "Ed出逃古巴后，Black Winter以追查其国内联络网为由推动联邦轰炸Blackwood。Simone与Evelyn救援，Franklin幸存。",
+      "historicalNote": "借鉴1921年塔尔萨大屠杀与1985年MOVE轰炸。联邦轰炸、Ed出逃与袭击案之间的因果均属架空。",
       "type": "main",
       "actId": "III",
       "years": "1967—1969",
@@ -1777,7 +1816,10 @@
         "C35",
         "C27",
         "C36",
-        "C58"
+        "C58",
+        "C10",
+        "C03",
+        "C02"
       ],
       "historyIds": [
         "H01",
@@ -1789,7 +1831,7 @@
       "id": "M32",
       "titleEn": "From the Ashes",
       "title": "从灰烬中重生",
-      "summary": "Franklin组织灾后救援，与Bellandi家族讨论重建方案。Simone尝试恢复公共设施。",
+      "summary": "Robert、Franklin和Evelyn在安置点重组领导层。Evelyn接替Ed的政治席位，Simone接手他留下的犯罪和地下势力。Bellandi提出重建条件。",
       "historicalNote": "塔尔萨灾后重建",
       "type": "main",
       "actId": "IV",
@@ -1797,7 +1839,9 @@
       "characterIds": [
         "C05",
         "C03",
-        "C49"
+        "C49",
+        "C10",
+        "C02"
       ],
       "historyIds": [
         "H01"
@@ -1854,7 +1898,7 @@
       "id": "M35",
       "titleEn": "The Funeral of a Brother",
       "title": "兄弟的葬礼",
-      "summary": "Simone、Robert、Ed与O'Connor共同参加Franklin的葬礼。党内围绕未来路线出现激烈争论。",
+      "summary": "Franklin的葬礼上，Robert、Evelyn、Simone和O'Connor各自追忆旧友。联盟代表追问，今后谁还能替他们作保。",
       "historicalNote": "黑豹党领导人遇害后的政治危机",
       "type": "main",
       "actId": "IV",
@@ -1862,8 +1906,8 @@
       "characterIds": [
         "C05",
         "C02",
-        "C04",
-        "C06"
+        "C06",
+        "C10"
       ],
       "historyIds": [
         "H23"
@@ -1895,7 +1939,7 @@
       "id": "M37",
       "titleEn": "The Trial",
       "title": "审判",
-      "summary": "Harrington利用组织内部真实发生的犯罪及政治调查追诉Robert。Robert无法正常履行领导职责。",
+      "summary": "Harrington利用组织内部真实发生的犯罪及政治调查追诉Robert。Robert无法正常履行领导职责。Evelyn接下公开事务，越来越多的人转向Simone要钱。",
       "historicalNote": "纽黑文黑豹党审判、芝加哥审判",
       "type": "main",
       "actId": "IV",
@@ -1905,7 +1949,8 @@
         "C02",
         "C37",
         "C13",
-        "C57"
+        "C57",
+        "C10"
       ],
       "historyIds": [
         "H26"
@@ -1914,18 +1959,18 @@
     },
     {
       "id": "M38",
-      "titleEn": "King of the Panthers",
-      "title": "黑豹之王",
-      "summary": "Ed接管实际领导权，大幅扩大地下经济。Simone重新处理毒品、博彩、夜总会及帮派事务。",
+      "titleEn": "Two Ledgers",
+      "title": "两本账",
+      "summary": "Evelyn主持党内公开事务。Simone用接手的地下生意填补财政缺口，西区商户却开始为这些钱付出代价。",
       "historicalNote": "黑豹党内部暴力与后期犯罪问题的架空融合",
       "type": "main",
       "actId": "IV",
       "years": "1969—1970",
       "characterIds": [
         "C05",
-        "C04",
         "C06",
-        "C56"
+        "C56",
+        "C10"
       ],
       "historyIds": [],
       "fiction": "fictional"
@@ -1934,18 +1979,18 @@
       "id": "M39",
       "titleEn": "Blood Money",
       "title": "血钱",
-      "summary": "Ed时期的犯罪活动开始伤害曾经受到黑豹党帮助的居民。合作社、商户与工会逐渐疏远组织。",
+      "summary": "Simone接手的地下网络伤害了曾经得到党帮助的居民。Evelyn要求公开听证，商户转向Ellis和Redmond求助。",
       "historicalNote": "革命组织犯罪化，架空剧情",
       "type": "main",
       "actId": "IV",
       "years": "1969—1970",
       "characterIds": [
         "C05",
-        "C04",
         "C03",
         "C55",
         "C56",
-        "C59"
+        "C59",
+        "C10"
       ],
       "historyIds": [],
       "fiction": "fictional"
@@ -1954,7 +1999,7 @@
       "id": "M40",
       "titleEn": "Stonewall",
       "title": "石墙",
-      "summary": "Velvet District再次发生针对性少数群体的警方冲突。Martha Jackson与Sofia Ramírez建立独立解放组织。",
+      "summary": "Velvet District再次发生针对性少数群体的警方冲突。Martha Jackson与Sofia Ramírez建立独立解放组织。Evelyn支持Martha与Sofia争取独立发言权。",
       "historicalNote": "石墙骚乱，1969",
       "type": "main",
       "actId": "IV",
@@ -1963,7 +2008,8 @@
         "C05",
         "C21",
         "C22",
-        "C36"
+        "C36",
+        "C10"
       ],
       "historyIds": [
         "H27",
@@ -2019,7 +2065,7 @@
       "id": "M43",
       "titleEn": "Free at Last",
       "title": "重获自由",
-      "summary": "Trey获释。Simone带领他重新走访New Carthage，展示Ed时期组织发生的变化。",
+      "summary": "Trey获释。Simone带他重访旧街区，Evelyn把公共开支和商户投诉交给他。",
       "historicalNote": "Huey Newton出狱，1970",
       "type": "main",
       "actId": "V",
@@ -2027,7 +2073,7 @@
       "characterIds": [
         "C05",
         "C01",
-        "C04"
+        "C10"
       ],
       "historyIds": [
         "H32"
@@ -2056,7 +2102,7 @@
       "id": "M45",
       "titleEn": "The Exile",
       "title": "放逐",
-      "summary": "Trey回国后要求结束犯罪化发展，与Ed发生公开路线与权力冲突，最终将其驱逐出党。",
+      "summary": "访华归来，Trey与流亡海外的Ed公开决裂，将他驱逐出党。Evelyn与Simone必须交代国内资金的去向。",
       "historicalNote": "Newton与Cleaver决裂，架空调整顺序",
       "type": "main",
       "actId": "V",
@@ -2064,7 +2110,8 @@
       "characterIds": [
         "C05",
         "C01",
-        "C04"
+        "C04",
+        "C10"
       ],
       "historyIds": [
         "H34"
@@ -2104,7 +2151,8 @@
         "C05",
         "C02",
         "C01",
-        "C59"
+        "C59",
+        "C10"
       ],
       "historyIds": [
         "H39"
@@ -2152,7 +2200,7 @@
       "id": "M50",
       "titleEn": "All Power to All People",
       "title": "一切权力归于全体人民",
-      "summary": "Trey公开支持妇女解放及同性恋解放运动，组织讨论性别平等、社区权力与民主制度。",
+      "summary": "Trey公开支持妇女解放及同性恋解放运动，组织讨论性别平等、社区权力与民主制度。Evelyn将当年搁置的代表资格重新列入议程。",
       "historicalNote": "牛顿支持妇女及同性恋解放的公开信，1970",
       "type": "main",
       "actId": "VI",
@@ -2162,7 +2210,8 @@
         "C01",
         "C13",
         "C21",
-        "C22"
+        "C22",
+        "C10"
       ],
       "historyIds": [
         "H33"
@@ -2242,7 +2291,7 @@
       "id": "M54",
       "titleEn": "Black Winter",
       "title": "黑色寒冬",
-      "summary": "Hale、Harrod、Harrington、医学机构与部分地方政治人物的秘密关系逐渐公开，New Carthage陷入政治危机。",
+      "summary": "Hale、Harrod、Harrington、医学机构与部分地方政治人物的秘密关系逐渐公开，New Carthage陷入政治危机。Evelyn查到联邦方面借Ed出逃升级行动的记录。",
       "historicalNote": "COINTELPRO曝光，1971",
       "type": "main",
       "actId": "VI",
@@ -2260,7 +2309,8 @@
         "C56",
         "C57",
         "C58",
-        "C59"
+        "C59",
+        "C10"
       ],
       "historyIds": [
         "H05",
@@ -2298,7 +2348,8 @@
       "characterIds": [
         "C05",
         "C02",
-        "C04"
+        "C04",
+        "C10"
       ],
       "historyIds": [],
       "fiction": "fictional"
@@ -2316,7 +2367,8 @@
         "C05",
         "C02",
         "C07",
-        "C13"
+        "C13",
+        "C10"
       ],
       "historyIds": [],
       "fiction": "fictional"
@@ -3455,7 +3507,7 @@
         "M43"
       ],
       "adaptation": "历史改编",
-      "note": "Trey出狱后见到的是经过虚构重组的Ed时期。",
+      "note": "Trey获释时，Evelyn正协调公开事务，Simone掌握Ed留下的地下势力。国内权力重组为虚构。",
       "sourceIds": []
     },
     {
@@ -3655,7 +3707,7 @@
       "to": "C04",
       "label": "行政权与行动力量",
       "type": "conflict",
-      "note": "Robert司法危机使Ed获得实际领导权。"
+      "note": "警察局事件后Robert追问授权。Ed出逃后，原有党内席位与地下资源分别转交。"
     },
     {
       "id": "L09",
@@ -3844,10 +3896,10 @@
     {
       "id": "L32",
       "from": "C55",
-      "to": "C04",
+      "to": "C05",
       "label": "居民报案与组织犯罪的冲突",
       "type": "conflict",
-      "note": "Ed时期受害者包括被其追随者侵害的商户，Ellis坚持调查具体犯罪。"
+      "note": "Ellis坚持调查Simone接手的地下网络侵害商户一案。"
     },
     {
       "id": "L33",
@@ -3876,7 +3928,7 @@
     {
       "id": "L36",
       "from": "C56",
-      "to": "C04",
+      "to": "C05",
       "label": "地下经济与选择性执法交易",
       "type": "political",
       "note": "M38形成容忍关系，M39呈现其对居民的伤害；交易为虚构角色行为。"
@@ -4016,6 +4068,46 @@
       "label": "选区投诉与警方责任",
       "type": "political",
       "note": "Ellis面对居民投诉、就业青年与巡逻记录；Redmond可以推动市政层面的问询，仍需保护证据与证人的独立性，无法直接指挥基层执法。"
+    },
+    {
+      "id": "L54",
+      "from": "C05",
+      "to": "C10",
+      "type": "political",
+      "label": "从互助住所到两本账",
+      "note": "相识于女工讨薪，在Velvet争取住户自治。灾后她们共同签下救济支出，又要为钱的来路接受问责。"
+    },
+    {
+      "id": "L55",
+      "from": "C05",
+      "to": "C04",
+      "type": "political",
+      "label": "共同涉案与地下交接",
+      "note": "两人一起参与警察局袭击。Ed出逃古巴，Simone留城，灾后接手他的犯罪和地下势力。"
+    },
+    {
+      "id": "L56",
+      "from": "C10",
+      "to": "C02",
+      "type": "political",
+      "label": "居民代表与中央党务",
+      "note": "早在纲领会议上两人就为居民席位交涉，灾后共同主持重建。"
+    },
+    {
+      "id": "L57",
+      "from": "C10",
+      "to": "C03",
+      "type": "political",
+      "label": "救援与社区代表",
+      "note": "Franklin协调重建经费，Evelyn让安置点选出的代表参与分配。"
+    },
+    {
+      "id": "L58",
+      "from": "C10",
+      "to": "C04",
+      "type": "political",
+      "label": "党内席位更替",
+      "note": "Ed流亡后，Evelyn凭借权益工作和救援网络进入灾后领导三角。"
     }
   ],
   "leadership": [
@@ -4029,13 +4121,13 @@
       "leader": "Robert Shaw",
       "years": "1967—1969",
       "missions": "M20—M37",
-      "note": "第一次接管：三方争权、Blackwood轰炸、Franklin遇害及司法危机。"
+      "note": "Trey入狱，Robert第一次接管。Ed流亡后，Blackwood遭轰炸。M32起Robert、Franklin与Evelyn共同领导，直至Franklin遇害，Robert遭追诉。"
     },
     {
-      "leader": "Ed Crawford",
+      "leader": "Evelyn Brooks",
       "years": "1969—1971",
       "missions": "M38—M45",
-      "note": "实际领导与犯罪化；Trey出狱、访华归来后将其驱逐。"
+      "note": "Evelyn协调公开党务，Simone掌握地下势力。Trey获释、访华归来后将流亡中的Ed驱逐出党。"
     },
     {
       "leader": "Trey Maxwell",
@@ -4201,8 +4293,13 @@
     ],
     [
       "Ed Crawford",
-      "M11—M45",
-      "King of the Panthers、The Exile"
+      "M11—M29、M45、M56",
+      "警察局事件、出逃古巴、海外决裂"
+    ],
+    [
+      "Evelyn Brooks",
+      "M04—M57",
+      "女工与性少数权益、灾后领导、两本账"
     ],
     [
       "William O'Connor",

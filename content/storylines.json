@@ -5,26 +5,28 @@
     {
       "id": "SL01",
       "slug": "revolution",
-      "title": "Simone与四位领导人",
+      "title": "Simone与五位领导人",
       "subtitle": "黑豹党的崛起与覆灭",
       "characterIds": [
         "C05",
         "C01",
         "C02",
         "C03",
-        "C04"
+        "C04",
+        "C10"
       ],
-      "opening": "从Simone的私人生活进入组织史：她最初相信金钱、武力和个人忠诚，后来与四位领导人共同建设公共生活。沿这条线阅读，关注每一次领导权变化怎样改变她的工作、责任与对权力的理解。",
+      "opening": "从夜班女工的计件票，到救济款背后的两本账，Simone与五位领导人共同经历建党、流亡与重建。谁能替社区作决定，谁又得为后果负责？",
       "ending": "Franklin和Trey死亡，Ed被驱逐，Robert两次接管并在组织覆灭后赴好莱坞。统一PLP终结，Simone在所有路线存活；她可能拥有不同法律处境与社会身份，留下的公共制度也不完全相同。",
       "stages": [
         {
           "id": "stage-sl01-1",
           "title": "私人保护走向共同生活",
           "years": "1963—1966",
-          "summary": "校门事件揭示私人关系的边界，Marcus的死亡把Simone带到Trey与Robert身边。性少数朋友的生存需求又使政治不再只是演讲：互助住所让她第一次接受，拿出资金不等于独占大家的决定权。",
+          "summary": "Simone在服务处遇见替女工讨薪的Evelyn。Marcus之死让她靠近Trey和Robert。Velvet的住户决定自己投票，出资人第一次让出决定权。",
           "missionIds": [
             "M01",
             "M03",
+            "M04",
             "M08",
             "M09",
             "M10"
@@ -35,7 +37,7 @@
           "id": "stage-sl01-2",
           "title": "四方合作把理想变成日常",
           "years": "1966—1967",
-          "summary": "Trey提供方向，Robert建立制度，Franklin联结居民，Ed带来街头力量。厨房、诊所与合作社让Simone看到另一种城市生活，也让财政、行动与公共责任的分歧逐渐显现。",
+          "summary": "Trey提供方向，Robert建立制度，Franklin联结居民，Ed带来街头力量。厨房、诊所与合作社让Simone看到另一种城市生活，也让财政、行动与公共责任的分歧逐渐显现。Evelyn把女工照护和性少数住户的代表资格带进纲领会议。",
           "missionIds": [
             "M11",
             "M12",
@@ -51,7 +53,7 @@
           "id": "stage-sl01-3",
           "title": "缺席的领袖与被毁的繁荣",
           "years": "1967—1969",
-          "summary": "Trey入狱后，Robert、Franklin和Ed分别掌握不同资源。劳工罢工、民权领袖遇刺、总统竞选与政治风向变化不断施压；Blackwood越接近繁荣，三方权力压力越明显，轰炸又使争论骤然面对共同损失。",
+          "summary": "Trey入狱，Robert接管。Kingwood遇刺后，Simone与Ed参与袭击警察局。Ed因司法压力出逃古巴，联邦方面借追查他的国内关系轰炸Blackwood。",
           "missionIds": [
             "M20",
             "M21",
@@ -68,7 +70,7 @@
           "id": "stage-sl01-4",
           "title": "失去伙伴，也失去群众信任",
           "years": "1969—1970",
-          "summary": "灾后联盟扩大了革命的社会基础，Franklin之死却夺走最重要的组织者。真实党内犯罪与司法危机削弱Robert，Ed接管后带来的现金与短期效率，又让Simone亲眼看到群众信任被消耗。",
+          "summary": "Evelyn接替Ed，与Robert、Franklin组成灾后领导三角。Simone接手Ed的犯罪和地下势力。Franklin遇害、Robert遭追诉之后，两人在救济单上签下的名字，成了商户追究责任的依据。",
           "missionIds": [
             "M32",
             "M33",
@@ -86,7 +88,7 @@
           "id": "stage-sl01-5",
           "title": "重归统一，仍要回答谁能决定",
           "years": "1970—1972",
-          "summary": "Trey归来、访华并驱逐Ed，Robert的制度路线随后被否决。Simone继续建设第二共同体，既支持统一，也要求居民、医疗机构与性少数组织拥有真实自主。Robert淡出核心但始终留城。",
+          "summary": "Trey归来、访华并驱逐Ed，Robert的制度路线随后被否决。Simone继续建设第二共同体，既支持统一，也要求居民、医疗机构与性少数组织拥有真实自主。Robert淡出核心但始终留城。Evelyn重提代表资格，Black Winter文件揭开轰炸前的决策过程。",
           "missionIds": [
             "M43",
             "M44",
@@ -95,7 +97,8 @@
             "M47",
             "M48",
             "M49",
-            "M50"
+            "M50",
+            "M54"
           ],
           "kind": "story"
         },
@@ -286,7 +289,7 @@
           "id": "stage-sl03-4",
           "title": "恐惧伤害了真正需要保护的人",
           "years": "1969—1970",
-          "summary": "线人恐慌导致错误指控和真实党内犯罪，真正的线人却仍在安全体系中。Ed时代，O'Connor继续与Simone共事；读者需要看到信任如何持续，而不是把所有成员都写成早已察觉。",
+          "summary": "线人恐慌导致错误指控和真实党内犯罪，真正的线人却仍在安全体系中。地下经济扩张期间，O'Connor继续与Simone共事；读者需要看到信任如何持续，而不是把所有成员都写成早已察觉。",
           "missionIds": [
             "M36",
             "M38"
@@ -550,7 +553,7 @@
           "id": "stage-sl06-3",
           "title": "群众离开，也可能重新依赖私人关系",
           "years": "1969—1972",
-          "summary": "Ed时代的伤害使公共信任下降，第二共同体又试图恢复自主。Black Winter公开时，家族不同成员对证据、改革与自身利益采取不同立场，Simone必须分别判断。",
+          "summary": "地下经济扩张期间的伤害使公共信任下降，第二共同体又试图恢复自主。Black Winter公开时，家族不同成员对证据、改革与自身利益采取不同立场，Simone必须分别判断。",
           "missionIds": [
             "M39",
             "M49",

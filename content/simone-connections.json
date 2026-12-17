@@ -78,12 +78,23 @@
     {
       "characterId": "C04",
       "type": "political",
-      "label": "行动力量 · 路线与责任",
-      "headline": "曾经管用的办法，后来伤到了居民。",
-      "text": "Ed带来的动员与街头经验曾是四方合作的一部分。Simone也经历他实际掌权后的犯罪化时期：地下收入与组织控制逐渐侵害原本要保护的人，使合作必须面对真实伤害与责任。",
+      "label": "共同涉案与流亡",
+      "headline": "他走了，找他的人却每天都来。",
+      "text": "她和Ed共同参与袭击警察局。司法压力迫使Ed出逃古巴，联邦方面借机轰炸Blackwood。灾后她接手他的犯罪和地下势力，也接下欠薪、旧债和街头伙伴的忠诚。",
       "sources": [
         "content/people.json:C04.background",
         "content/simone.json:dossier.background"
+      ]
+    },
+    {
+      "characterId": "C10",
+      "type": "political",
+      "label": "平权运动与党内合作",
+      "headline": "第一张选票，投进了厨房的饼干盒。",
+      "text": "她们为夜班女工讨薪，和性少数住户一起办起互助住所。灾后Evelyn进入领导三角，Simone掌握地下资源。救济单上有两个人的签字，受害商户要求她们一起解释。",
+      "sources": [
+        "content/people.json:C10.background",
+        "content/people.json:C05.background"
       ]
     },
     {

@@ -3,7 +3,7 @@
   "note": "选择立场或调整条件，观察支持如何转化为政治结果。票份额为叙事示意，不是历史统计。",
   "party": {
     "title": "Two Lines · 党内路线投票",
-    "intro": "M47，Simone面对的不是一张能推翻全部经历的决定票。选择自己的立场，观察代表大会结果与政治关系之间的区别。",
+    "intro": "M47，Simone面对的不是一张能推翻全部经历的决定票。Evelyn要求由互助住所自行推选代表。Simone的立场会影响政治关系，大会仍将否决Robert的路线。",
     "defaultChoice": "robert",
     "options": [
       {

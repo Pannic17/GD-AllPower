@@ -103,6 +103,10 @@ export const routes: RouteRecordRaw[] = [
     meta: { title: "主角介绍 · Simone Carter" },
   },
   {
+    path: "/characters/eleanor-brooks",
+    redirect: "/characters/evelyn-brooks",
+  },
+  {
     path: "/characters/simone-carter",
     redirect: (to) => ({
       path: "/protagonist",

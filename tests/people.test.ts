@@ -72,6 +72,7 @@ describe("character dossiers and historical people", () => {
     expect(archive.missions.find((m) => m.id === "M04")!.characterIds).toEqual([
       "C05",
       "C59",
+      "C10",
     ]);
     expect(archive.missions.find((m) => m.id === "M21")!.characterIds).toEqual(
       expect.arrayContaining(["C48", "C49", "C59"]),
@@ -228,7 +229,7 @@ describe("character dossiers and historical people", () => {
     await flushPromises();
     expect(router.currentRoute.value.path).toBe(characterPath("C05"));
     expect(router.currentRoute.value.query.relationType).toBeUndefined();
-    expect(app.findAll(".simone-personal-card")).toHaveLength(9);
+    expect(app.findAll(".simone-personal-card")).toHaveLength(10);
     expect(app.find(".simone-connections h2").exists()).toBe(true);
   });
   it("clears all relationship filters together and keeps records local to the profile", async () => {
@@ -281,7 +282,7 @@ describe("character dossiers and historical people", () => {
       expect(app.find(".person-relations").text()).toContain("Audrey Dawson");
       expect(app.find(".person-background").text()).toContain("Audrey");
     }
-    expect(archive.relationships).toHaveLength(53);
+    expect(archive.relationships).toHaveLength(58);
     expect(
       archive.missions.find((m) => m.id === "M17")!.characterIds,
     ).toContain("C13");
@@ -303,14 +304,36 @@ describe("character dossiers and historical people", () => {
     expect(app.find("dialog .historical-context").text()).toContain("1989");
     expect(app.find("dialog .historical-context").text()).toContain("1972");
   });
-  it("provides event archives when a task has no named historical-person prototype", async () => {
+  it("keeps the original Brooks link and ties her early organizing to the succession", async () => {
+    const { app, router } = await open("/characters/eleanor-brooks");
+    expect(router.currentRoute.value.path).toBe("/characters/evelyn-brooks");
+    expect(app.find("h1").text()).toBe("Evelyn Brooks");
+    const background = app.find(".person-background").text();
+    for (const term of ["女工", "性少数", "领导三角"])
+      expect(background).toContain(term);
+    const mission = (id: string) => archive.missions.find((m) => m.id === id)!;
+    for (const id of ["M04", "M09", "M12", "M32", "M40", "M50"]) {
+      expect(mission(id).characterIds).toContain("C10");
+    }
+    expect(mission("M26").characterIds).toEqual(
+      expect.arrayContaining(["C04", "C05"]),
+    );
+    expect(mission("M29").summary).toContain("出逃古巴");
+    expect(mission("M31").summary).toContain("联邦轰炸");
+    expect(mission("M32").summary).toContain("Simone接手");
+    expect(mission("M38").characterIds).not.toContain("C04");
+    expect(mission("M45").summary).toContain("驱逐");
+  });
+  it("retains event sources alongside the new Velvet character references", async () => {
     const { app } = await open("/missions?mission=M09");
     const context = app.find("dialog .historical-context");
-    expect(context.text()).toContain("历史背景资料");
-    expect(context.findAll(".historical-person-card")).toHaveLength(0);
-    expect(context.find("a.historical-source").attributes("href")).toContain(
-      "glbthistory.org",
-    );
+    expect(context.text()).toContain("Evelyn Brooks");
+    expect(context.text()).toContain("Elaine Brown");
+    expect(
+      context
+        .find(".historical-event-sources a.historical-source")
+        .attributes("href"),
+    ).toContain("glbthistory.org");
   });
   it("keeps the historical index searchable without assigning fictional deeds to real people", async () => {
     const { app } = await open("/history?q=Buxtun");
