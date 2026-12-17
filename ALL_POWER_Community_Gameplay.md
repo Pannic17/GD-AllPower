@@ -126,35 +126,35 @@
 
 有限市政合作能加快供餐和维修，也会带来用途、审计和合作义务。接受外部资源不自动失去自主，拒绝所有合作也不自动解决供给。
 
-[M21](https://pannic17.github.io/GD-AllPower/#/missions?mission=M21)、[M49](https://pannic17.github.io/GD-AllPower/#/missions?mission=M49)
+[M22](https://pannic17.github.io/GD-AllPower/#/missions?mission=M22)、[M53](https://pannic17.github.io/GD-AllPower/#/missions?mission=M53)
 
 ### 居民需要今天的住房，产权影响明天的生活。
 
 快速重建能真实改善安置，但合同与未来租金需要公开讨论。自主重建保留的权利，也必须与家庭能够承受的等待相互衡量。
 
-[M31](https://pannic17.github.io/GD-AllPower/#/missions?mission=M31)、[M32](https://pannic17.github.io/GD-AllPower/#/missions?mission=M32)、[M33](https://pannic17.github.io/GD-AllPower/#/missions?mission=M33)
+[M34](https://pannic17.github.io/GD-AllPower/#/missions?mission=M34)、[M35](https://pannic17.github.io/GD-AllPower/#/missions?mission=M35)、[M37](https://pannic17.github.io/GD-AllPower/#/missions?mission=M37)
 
 ### 有人感谢服务，也可以拒绝政治动员。
 
 居民使用诊所、领取餐食或住进互助住所，不表示加入PLP或授权所有政治行动。信任从可靠服务中生长，参与仍需具体目标与自主决定。
 
-[M15](https://pannic17.github.io/GD-AllPower/#/missions?mission=M15)、[M17](https://pannic17.github.io/GD-AllPower/#/missions?mission=M17)、[M50](https://pannic17.github.io/GD-AllPower/#/missions?mission=M50)
+[M16](https://pannic17.github.io/GD-AllPower/#/missions?mission=M16)、[M18](https://pannic17.github.io/GD-AllPower/#/missions?mission=M18)、[M54](https://pannic17.github.io/GD-AllPower/#/missions?mission=M54)
 
 ## 社区与故事时代
 
-### 先有一处可以去的地方（M10—M30）
+### 先有一处可以去的地方（M11—M33）
 
 从互助住所、供餐和医疗逐步形成Blackwood的生活网络。投入的价值包括空间、技能、工人、医护和彼此认识的居民。
 
-### Blackwood：设施受毁，社会联系仍有价值（M31—M33）
+### Blackwood：设施受毁，社会联系仍有价值（M34—M37）
 
-M31毁坏是固定主线，建设规划器不能取消它。已有医护、居民代表、工人和合作供应帮助救援与恢复；具体可救对象及损失清单仍由关卡确定。
+M34毁坏是固定主线，建设规划器不能取消它。已有医护、居民代表、工人和合作供应帮助救援与恢复；具体可救对象及损失清单仍由关卡确定。
 
-### 第二共同体：重新分配日常权力（M49—M54）
+### 第二共同体：重新分配日常权力（M53—M58）
 
 重建不仅增加房屋与设备，也重新讨论合作经济、居民议会和专业自主。降低犯罪依赖仍可能伴随更高政治关注，不能把守法建设等同于免受压制。
 
-### 组织结束以后，逐个项目看留下什么（M60 / E08）
+### 组织结束以后，逐个项目看留下什么（M64 / E08）
 
 所有路线汇入统一PLP覆灭。合作社、诊所或居民网络按自身人员、权属和处境分别存续、停办或改变；公共资产不是Simone个人的通关奖励。
 
@@ -178,7 +178,7 @@ M31毁坏是固定主线，建设规划器不能取消它。已有医护、居�
 
 **主要风险：** 一次满桌的食物不能代表长期供给；扩大承诺却不补足轮班和运输，会让停餐损害信任。
 
-[M15](https://pannic17.github.io/GD-AllPower/#/missions?mission=M15)、[M16](https://pannic17.github.io/GD-AllPower/#/missions?mission=M16)、[M49](https://pannic17.github.io/GD-AllPower/#/missions?mission=M49)
+[M16](https://pannic17.github.io/GD-AllPower/#/missions?mission=M16)、[M17](https://pannic17.github.io/GD-AllPower/#/missions?mission=M17)、[M53](https://pannic17.github.io/GD-AllPower/#/missions?mission=M53)
 
 ### 社区诊所 / COMMUNITY HEALTH
 
@@ -198,7 +198,7 @@ M31毁坏是固定主线，建设规划器不能取消它。已有医护、居�
 
 **主要风险：** 空诊室和充足现金无法代替专业人员；扩大宣传也不能弥补侵犯患者选择权的行为。
 
-[M17](https://pannic17.github.io/GD-AllPower/#/missions?mission=M17)、[M49](https://pannic17.github.io/GD-AllPower/#/missions?mission=M49)、[M51](https://pannic17.github.io/GD-AllPower/#/missions?mission=M51)
+[M18](https://pannic17.github.io/GD-AllPower/#/missions?mission=M18)、[M53](https://pannic17.github.io/GD-AllPower/#/missions?mission=M53)、[M55](https://pannic17.github.io/GD-AllPower/#/missions?mission=M55)
 
 ### 互助住房 / MUTUAL-AID HOUSING
 
@@ -218,7 +218,7 @@ M31毁坏是固定主线，建设规划器不能取消它。已有医护、居�
 
 **主要风险：** 快速安置与长期产权可能发生矛盾；不能让等待自主重建的家庭无限期承担无家可归的代价。
 
-[M10](https://pannic17.github.io/GD-AllPower/#/missions?mission=M10)、[M32](https://pannic17.github.io/GD-AllPower/#/missions?mission=M32)、[M40](https://pannic17.github.io/GD-AllPower/#/missions?mission=M40)、[M49](https://pannic17.github.io/GD-AllPower/#/missions?mission=M49)
+[M11](https://pannic17.github.io/GD-AllPower/#/missions?mission=M11)、[M35](https://pannic17.github.io/GD-AllPower/#/missions?mission=M35)、[M44](https://pannic17.github.io/GD-AllPower/#/missions?mission=M44)、[M53](https://pannic17.github.io/GD-AllPower/#/missions?mission=M53)
 
 ### 教育与文化项目 / EDUCATION & CULTURE
 
@@ -238,7 +238,7 @@ M31毁坏是固定主线，建设规划器不能取消它。已有医护、居�
 
 **主要风险：** 一场活动的到场人数不能替代持续学习；宣传成绩不应压过参与者的真实需求。
 
-[M12](https://pannic17.github.io/GD-AllPower/#/missions?mission=M12)、[M49](https://pannic17.github.io/GD-AllPower/#/missions?mission=M49)、[M50](https://pannic17.github.io/GD-AllPower/#/missions?mission=M50)
+[M13](https://pannic17.github.io/GD-AllPower/#/missions?mission=M13)、[M53](https://pannic17.github.io/GD-AllPower/#/missions?mission=M53)、[M54](https://pannic17.github.io/GD-AllPower/#/missions?mission=M54)
 
 ### 合作商店与生产 / COOPERATIVE WORK
 
@@ -258,15 +258,15 @@ M31毁坏是固定主线，建设规划器不能取消它。已有医护、居�
 
 **主要风险：** 设备并不会自动印钞；需求不足、经营亏损和单一供货依赖仍需逐项回应。
 
-[M30](https://pannic17.github.io/GD-AllPower/#/missions?mission=M30)、[M32](https://pannic17.github.io/GD-AllPower/#/missions?mission=M32)、[M49](https://pannic17.github.io/GD-AllPower/#/missions?mission=M49)
+[M33](https://pannic17.github.io/GD-AllPower/#/missions?mission=M33)、[M35](https://pannic17.github.io/GD-AllPower/#/missions?mission=M35)、[M53](https://pannic17.github.io/GD-AllPower/#/missions?mission=M53)
 
 ## 试着筹备一个社区项目
 
 选择项目，逐项检查条件。这里展示瓶颈与回应思路，不计算价格、产量、声望或终章分数。
 
-项目规划分别检查空间、人手、供应、治理问责和运营支持。缺少任何一项时列出缺口；条件齐全只代表可准备试运行。危机情境下，只能准备条件允许的救援恢复，不以交互按钮取消M31或M60。
+项目规划分别检查空间、人手、供应、治理问责和运营支持。缺少任何一项时列出缺口；条件齐全只代表可准备试运行。危机情境下，只能准备条件允许的救援恢复，不以交互按钮取消M34或M64。
 
-危机开关只切换阅读示例；关闭它不代表可以取消M31、Franklin与Trey的固定悲剧或M60的组织结局。
+危机开关只切换阅读示例；关闭它不代表可以取消M34、Franklin与Trey的固定悲剧或M64的组织结局。
 
 ## 尚待原型验证
 
