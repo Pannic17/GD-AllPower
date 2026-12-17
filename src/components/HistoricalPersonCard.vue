@@ -22,5 +22,6 @@ defineProps<{ person: HistoricalPerson; anchored?: boolean }>();
       class="historical-source"
       >{{ source.title }} ↗</a
     >
+    <slot />
   </article>
 </template>

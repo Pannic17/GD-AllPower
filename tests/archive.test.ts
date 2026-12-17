@@ -346,6 +346,39 @@ describe("archive navigation and content", () => {
     expect(router.currentRoute.value.path).toMatch(/^\/storylines\//);
     expect(router.currentRoute.value.hash).toMatch(/^#[ME]\d{2}$/);
   });
+  it("reads sourced records by date and links fictional tasks in both directions", async () => {
+    const { app, router } = await open("/history?q=M28");
+    expect(app.find(".folio").text()).toContain("鲍比·赫顿");
+    expect(app.find(".folio").text()).toContain("1968.04.06");
+    await app.find(".paging button:last-child").trigger("click");
+    await flushPromises();
+    expect(router.currentRoute.value.query.file).toBe("H53");
+    expect(app.find(".folio").text()).toContain("海外流亡");
+    await app.find(".task-links button").trigger("click");
+    await flushPromises();
+    expect(router.currentRoute.value.query.mission).toBe("M28");
+    expect(app.find("dialog").text()).toContain("克利弗出逃");
+    expect(archive.histories.length).toBeGreaterThanOrEqual(69);
+    for (const h of archive.histories) {
+      expect(h.facts.length).toBeGreaterThan(30);
+      expect(h.sourceIds.length).toBeGreaterThan(0);
+      expect(
+        h.missionIds.every((id) =>
+          archive.missions.find((m) => m.id === id)?.historyIds.includes(h.id),
+        ),
+      ).toBe(true);
+    }
+  });
+  it("preserves people anchors, archive filters and fictional epilogues", async () => {
+    const { app, router } = await open("/history?era=1973&topic=医疗与教育");
+    expect(app.find(".folio").text()).toContain("贝尔蒙报告");
+    await router.push("/history?q=E04");
+    await flushPromises();
+    expect(app.find(".empty").text()).toContain("虚构推演");
+    await router.push("/history#real-HP04");
+    await flushPromises();
+    expect(app.find("#real-HP04").text()).toContain("Eldridge Cleaver");
+  });
   it("separates actual historical years from fictional mission years", async () => {
     const { app } = await open("/history?history=H01");
     expect(app.find("dialog").text()).toContain("1921");

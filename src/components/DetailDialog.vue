@@ -12,6 +12,7 @@ import {
 import { useDetail } from "../composables/useDetail";
 import CharacterPortrait from "./CharacterPortrait.vue";
 import { characterPath, characterRelationsPath } from "../data/people";
+import HistoryRecord from "./HistoryRecord.vue";
 import MissionArticle from "./MissionArticle.vue";
 import EntityLinks from "./EntityLinks.vue";
 const { selected, close, open } = useDetail();
@@ -40,7 +41,10 @@ watch(
   selected,
   async (value) => {
     await nextTick();
-    if (value && dialog.value && !dialog.value.open) dialog.value.showModal();
+    if (value && dialog.value) {
+      if (!dialog.value.open) dialog.value.showModal();
+      dialog.value.scrollTop = 0;
+    }
     if (!value && dialog.value?.open) dialog.value.close();
   },
   { immediate: true, flush: "post" },
@@ -105,37 +109,7 @@ function backdrop(event: MouseEvent) {
       <h3>关联任务</h3>
       <EntityLinks :ids="person.missionIds" kind="mission" />
     </template>
-    <template v-else-if="event"
-      ><div class="eyebrow">{{ event.id }} / 历史映射</div>
-      <h2 id="detail-title">{{ event.title }}</h2>
-      <dl class="facts">
-        <dt>实际年份</dt>
-        <dd>{{ event.actualYears }}</dd>
-        <dt>改编方式</dt>
-        <dd>{{ event.adaptation }}</dd>
-      </dl>
-      <p>{{ event.note }}</p>
-      <h3>对应游戏任务</h3>
-      <EntityLinks :ids="event.missionIds" kind="mission" />
-      <h3>参考来源</h3>
-      <template
-        v-for="source in archive.sources.filter((s) =>
-          event?.sourceIds.includes(s.id),
-        )"
-        :key="source.id"
-        ><a
-          class="source-link"
-          :href="source.url"
-          target="_blank"
-          rel="noopener noreferrer"
-          >{{ source.title }}</a
-        >
-        <p>{{ source.note }}</p></template
-      >
-      <p v-if="!event.sourceIds.length">
-        本条保留为开发参考，仍需进一步史学核验。
-      </p></template
-    >
+    <HistoryRecord v-else-if="event" :event="event" modal />
     <template v-else
       ><h2 id="detail-title">未找到该档案</h2>
       <p>链接中的编号无效，请关闭后选择其他条目。</p></template

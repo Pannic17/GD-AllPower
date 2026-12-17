@@ -1,0 +1,438 @@
+.history-room {
+  --edge: #574e44;
+  --stock: #ded0b9;
+  --seal: #de9080;
+  --typed: "Courier New", monospace;
+  color: var(--ink);
+}
+.room-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #201b16;
+  border: 1px solid var(--edge);
+  display: flex;
+  align-items: center;
+  min-height: clamp(230px, 21vw, 320px);
+}
+.room-hero img,
+.room-hero:after {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 60% 50%;
+}
+.room-hero:after {
+  content: "";
+  z-index: -1;
+  background: linear-gradient(
+    90deg,
+    #151210ef,
+    #171410cb 25%,
+    #1b18144a 51%,
+    transparent 78%
+  );
+}
+.room-intro {
+  padding: 32px clamp(22px, 3vw, 52px);
+  color: #f5ead8;
+}
+.room-code {
+  font: 700 12px/1.4 var(--typed);
+  letter-spacing: 2.2px;
+  color: #e4ae9c;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.room-code:before {
+  content: "";
+  height: 3px;
+  width: 25px;
+  background: #c56453;
+}
+.room-hero h1 {
+  font: 700 clamp(38px, 4vw, 62px)/1.2 var(--serif);
+  letter-spacing: 0.09em;
+  color: inherit;
+  margin: 14px 0 8px;
+}
+.years {
+  font: 17px/1.5 var(--typed);
+  letter-spacing: 3px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+.years i {
+  height: 1px;
+  width: 85px;
+  background: #ae9276;
+}
+.room-hero p {
+  color: #ded2bf;
+  font-size: 14px;
+  line-height: 1.85;
+  margin: 14px 0 0;
+}
+.room-hero small {
+  position: absolute;
+  bottom: 7px;
+  right: 9px;
+  font-size: 10px;
+  color: #e6d6c1;
+  background: #201b16c4;
+  padding: 2px 7px;
+}
+.shelves,
+.eras,
+.paging,
+.register {
+  display: flex;
+  align-items: center;
+}
+.shelves {
+  margin: 24px 0 0;
+  border-bottom: 1px solid #776854;
+  gap: 6px;
+}
+.shelves button {
+  padding: 11px 24px 9px;
+  background: #3b3833;
+  color: #dfd6c9;
+  border: 1px solid var(--edge);
+  border-bottom: 0;
+  border-radius: 3px 13px 0 0;
+  font-size: 15px;
+}
+.shelves button[aria-pressed="true"] {
+  background: var(--stock);
+  color: #312921;
+  font-weight: bold;
+}
+.shelves b {
+  font: 700 14px var(--typed);
+  margin-left: 7px;
+  color: var(--seal);
+}
+.shelves [aria-pressed="true"] b {
+  color: #853f35;
+}
+.shelves span {
+  margin-left: auto;
+  color: var(--muted);
+  font: 12px var(--typed);
+  letter-spacing: 1px;
+}
+.room-tools {
+  margin: 18px 0 13px;
+  gap: 9px;
+}
+.room-tools .search,
+.room-tools select,
+.pocket-list {
+  border: 1px solid var(--edge);
+  background: #242423;
+  color: #eee5d7;
+}
+.room-tools .search:focus-within {
+  border-color: var(--seal);
+}
+.room-tools input,
+.room-tools select {
+  color: #eee5d7;
+}
+.room-tools input::placeholder {
+  color: #b3aea5;
+}
+.reset-room,
+.related-files button {
+  color: var(--seal);
+  font-size: 13px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.eras {
+  gap: 7px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+.eras button {
+  padding: 6px 12px;
+  border: 1px solid transparent;
+  font: 14px var(--typed);
+  color: #ccc2b4;
+}
+.eras button:first-child {
+  font: 13px var(--sans);
+}
+.eras button[aria-pressed="true"] {
+  border-color: #98564c;
+  background: #512e2a;
+  color: #ffddd3;
+}
+.eras button:hover,
+.paging button:enabled:hover,
+.shelves button[aria-pressed="false"]:hover {
+  color: #fff2df;
+  background: #483d34;
+}
+.reading-desk {
+  display: grid;
+  grid-template-columns: minmax(215px, 30%) minmax(0, 1fr);
+  gap: clamp(16px, 2vw, 32px);
+  align-items: start;
+}
+.reader,
+.catalogue {
+  min-width: 0;
+}
+.catalogue {
+  position: sticky;
+  top: 16px;
+  border: 1px solid var(--edge);
+  background: #262624;
+}
+.register,
+.paging {
+  height: 45px;
+  justify-content: space-between;
+  font-size: 13px;
+  color: var(--stock);
+}
+.register {
+  padding: 0 16px;
+  background: #3b3731;
+  border-bottom: 1px solid var(--edge);
+}
+.register span,
+.paging span {
+  font: 13px var(--typed);
+  color: #cdbfae;
+}
+.catalogue-list {
+  overflow-y: auto;
+  max-height: min(76vh, 825px);
+  scrollbar-width: thin;
+  scrollbar-color: #877364 #2e2a25;
+  overscroll-behavior: contain;
+}
+.catalogue-list button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 13px 15px 14px;
+  color: #eae1d4;
+  border-bottom: 1px solid #464039;
+  border-left: 3px solid transparent;
+}
+.catalogue-list button:hover {
+  background: #39342e;
+}
+.catalogue-list button[aria-current="true"] {
+  background: #4e302c;
+  border-left-color: #d38070;
+  color: #fff1de;
+}
+.catalogue-list button span {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font: 13px var(--typed);
+  color: #c7b69d;
+  letter-spacing: 0.6px;
+}
+.catalogue-list [aria-current="true"] span {
+  color: #efb3a6;
+}
+.catalogue-list b {
+  font-weight: 400;
+  font-size: 12px;
+}
+.catalogue-list strong {
+  display: block;
+  font: 600 16px/1.45 var(--serif);
+  margin-top: 6px;
+}
+.paging button {
+  color: var(--stock);
+  padding: 7px 5px;
+}
+.paging button:disabled {
+  color: #938a7f;
+  cursor: default;
+}
+.related-files {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  margin-top: 24px;
+  gap: 6px 12px;
+  font-size: 13px;
+}
+.related-files button {
+  padding: 4px 0;
+  text-align: left;
+}
+.pocket-list {
+  display: none;
+}
+@media (max-width: 1020px) {
+  .reading-desk {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .catalogue {
+    position: static;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: none;
+    border: 0;
+  }
+  .register {
+    flex-shrink: 0;
+    background: none;
+    padding: 0;
+    border: 0;
+    gap: 8px;
+  }
+  .pocket-list {
+    display: block;
+    min-width: 0;
+    flex: 1;
+    width: 100%;
+    font-size: 14px;
+    padding: 10px;
+  }
+  .shelves span,
+  .catalogue-list {
+    display: none;
+  }
+  .eras {
+    margin-bottom: 8px;
+  }
+  .eras button {
+    font-size: 13px;
+  }
+}
+@media (max-width: 650px) {
+  .room-hero {
+    min-height: 215px;
+  }
+  .room-intro {
+    padding: 20px 14px;
+  }
+  .room-hero h1 {
+    font-size: 34px;
+  }
+  .room-hero p {
+    font-size: 12px;
+  }
+  .room-code {
+    font-size: 10px;
+    letter-spacing: 1px;
+  }
+  .room-hero:after {
+    background: linear-gradient(90deg, #100e0cf2, #16120dd1 40%, #18100d30);
+  }
+  .room-hero img {
+    object-position: 68% 50%;
+  }
+  .room-hero small {
+    font-size: 9px;
+  }
+  .shelves button {
+    flex: 1;
+    padding: 10px 5px;
+    font-size: 14px;
+  }
+  .shelves {
+    margin-top: 16px;
+  }
+  .room-tools {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .room-tools .search {
+    grid-column: 1/-1;
+  }
+  .room-tools select {
+    width: 100%;
+    min-width: 0;
+    font-size: 13px;
+    padding: 10px 6px;
+  }
+  .eras {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 3px;
+  }
+  .eras button,
+  .eras button:first-child {
+    font-size: 12px;
+    letter-spacing: -0.5px;
+    padding: 8px 0;
+  }
+  .register strong {
+    display: none;
+  }
+  .register span {
+    font-size: 11px;
+  }
+  .related-files {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+@media print {
+  .room-hero,
+  .shelves,
+  .eras,
+  .room-tools,
+  .catalogue,
+  .paging,
+  .related-files {
+    display: none;
+  }
+  .reading-desk {
+    display: block;
+  }
+}
+
+.history-room :deep(.historical-person-card) {
+  margin: 0;
+  border-top: 3px solid #987e63;
+  background: linear-gradient(120deg, #393531, #302f2e);
+  padding: 24px;
+}
+.history-room :deep(.historical-person-card .eyebrow) {
+  font: 12px var(--typed);
+  color: var(--seal);
+}
+.history-room :deep(.historical-person-card .historical-boundary) {
+  font-size: 13px;
+}
+.person-files {
+  margin-top: 18px;
+  border-top: 1px dashed #756859;
+  padding-top: 10px;
+  color: var(--stock);
+  font-size: 13px;
+}
+.person-files summary {
+  cursor: pointer;
+}
+.person-files button {
+  display: block;
+  padding: 7px 0;
+  font-size: 13px;
+  text-align: left;
+  color: var(--seal);
+}
+.person-files button:hover {
+  text-decoration: underline;
+}

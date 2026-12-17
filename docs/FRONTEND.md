@@ -16,7 +16,7 @@ npm run preview
 
 ## 数据与页面
 
-- `story-data.json`：V5.0固定设定、64主线、21互斥分支、8候选尾声、人物、关系与43条历史映射。
+- `story-data.json`：V5.0固定设定、64主线、21互斥分支、8候选尾声、人物、关系与历史事件卷宗（含史实、出处与任务映射）。
 - `content/narrative-expansion.json`：93个候选任务的完整剧情、对白和收束。
 - `content/storylines.json`：七条人物／主题线的阅读顺序、阶段与交汇关系。
 - `scripts/generate-content.mjs`：校验数量和关联，生成完整剧情文档、分幕与分线文档、前端JSON及下载资源。

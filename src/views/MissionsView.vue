@@ -30,7 +30,7 @@ const searchIndex = new Map(
           .map((c) => c.name),
         ...archive.histories
           .filter((h) => m.historyIds.includes(h.id))
-          .map((h) => h.title),
+          .map((h) => [h.title, h.alias].join(" ")),
       ].join(" "),
     ),
   ]),
@@ -104,7 +104,9 @@ function clear() {
     </button>
   </div>
   <div class="result-line">
-    <span role="status">显示 {{ results.length }} / {{ archive.missions.length }} 个候选任务</span
+    <span role="status"
+      >显示 {{ results.length }} /
+      {{ archive.missions.length }} 个候选任务</span
     ><button class="reset" @click="clear">清除筛选</button>
   </div>
   <section v-for="group in groups" :key="group.id">

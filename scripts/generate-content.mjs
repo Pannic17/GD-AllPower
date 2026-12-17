@@ -1,3 +1,4 @@
+import { renderHistoryIndex } from './history-docs.mjs';
 import sharp from 'sharp';
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
@@ -60,7 +61,7 @@ if (expansion) for (const m of data.missions) Object.assign(m, expansion.mission
 const fullNarrative = m => `### ${m.id} — ${m.titleEn} / ${m.title}\n\n![${m.illustration.alt}](public/${m.illustration.src})\n\n${m.story.join('\n\n')}\n\n${m.dialogue.map(q => `> **${q.speaker}：** ${q.text}`).join('\n>\n')}\n\n**收束：** ${m.aftermath}\n\n`;
 const forDocs = text => text.trimEnd().replaceAll('](public/', '](../../public/');
 let markdown = await readFile(path.join(root, 'ALL_POWER_Narrative_Bible_V5.md'), 'utf8');
-markdown = await includeFoundations(markdown, root);
+markdown = renderHistoryIndex(await includeFoundations(markdown, root), data);
 const narrativeStart = '<!-- NARRATIVE_EXPANSION_START -->';
 const narrativeEnd = '<!-- NARRATIVE_EXPANSION_END -->';
 if (expansion) {
@@ -123,7 +124,7 @@ for (const [index, mission] of main.entries()) {
 const counts = ['main', 'branch', 'epilogue'].map(type => data.missions.filter(m => m.type === type).length);
 if (counts.join(',') !== '64,21,8') throw new Error(`Unexpected mission counts: ${counts}`);
 if (data.routes.map(r => r.missionIds.length).join(',') !== '3,3,4,5,6') throw new Error('Unexpected branch counts');
-if (data.histories.length !== 43 || data.characters.length !== 59) throw new Error('Unexpected index counts');
+if (data.histories.length < 43 || data.characters.length !== 59) throw new Error('Unexpected index counts');
 await mkdir(path.join(root, 'docs', 'storylines'), { recursive: true });
 let storylineIndex = '# 不同故事线\n\n人物与主题线可以交叉；五条终章路线互斥。全文复用V5.0任务扩写，固定设定与历史边界保持不变。\n\n';
 for (const line of data.storylines) {

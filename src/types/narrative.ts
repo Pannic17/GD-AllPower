@@ -44,6 +44,11 @@ export interface Character {
 export interface HistoricalEvent {
   id: string;
   title: string;
+  date: string;
+  place: string;
+  topic: string;
+  facts: string;
+  alias?: string;
   actualYears: string;
   missionIds: string[];
   adaptation: string;
