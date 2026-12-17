@@ -1,1 +1,0 @@
-import{nt as e,pt as t,rt as n}from"./index-CKAwGbfp.js";function r(r,i=``){let a=e(),o=n();return t({get:()=>String(a.query[r]||i),set:e=>{o.replace({path:a.path,hash:a.hash,query:{...a.query,[r]:e||void 0}})}})}export{r as t};
