@@ -72,7 +72,7 @@ describe("storyline concept art", () => {
       expect(router.currentRoute.value.hash).toBe("#" + art.stageId),
     );
     expect(router.currentRoute.value.query.mode).toBe("outline");
-    expect(app.find("#" + art.stageId).text()).toContain("M23");
+    expect(app.find("#" + art.stageId).text()).toContain("M24");
     expect(app.findAll(".chapter-prose")).toHaveLength(0);
     expect(app.findAll(".storyline-concepts img")).toHaveLength(3);
   });

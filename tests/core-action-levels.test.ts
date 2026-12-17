@@ -182,7 +182,7 @@ describe("one shared reputation with group reactions", () => {
     try {
       const wanted = app.get('[data-core-metric="wanted"]');
       await wanted.findAll(".cal-step")[2]!.trigger("click");
-      await app.get('button[data-preset-mission="M31"]').trigger("click");
+      await app.get('button[data-preset-mission="M34"]').trigger("click");
       expect(wanted.attributes("data-level")).toBe("3");
       expect(
         app.get('[data-core-metric="surveillance"]').attributes("data-level"),
@@ -266,7 +266,7 @@ describe("one shared reputation with group reactions", () => {
           .get(".cal-scenarios")
           .findAll(".cal-state-summary, .cal-combination-reactions"),
       ).toHaveLength(0);
-      await app.get('button[data-preset-mission="M31"]').trigger("click");
+      await app.get('button[data-preset-mission="M34"]').trigger("click");
       expect(result.attributes("data-combined-surveillance")).toBe("1");
       expect(result.attributes("data-combined-reputation")).toBe("5");
       expect(result.get('[data-summary-metric="reputation"]').text()).toContain(

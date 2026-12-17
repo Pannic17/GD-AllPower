@@ -2,7 +2,7 @@
 import { computed } from "vue";
 import { marked } from "marked";
 import DOMPurify from "dompurify";
-import { assetUrl } from "../data/archive";
+import { archive, assetUrl } from "../data/archive";
 import documentMarkdown from "../../ALL_POWER_Narrative_Bible_V5.md?raw";
 import SectionHeading from "../components/SectionHeading.vue";
 const documentHtml = computed(() =>
@@ -20,7 +20,7 @@ function print() {
     title="剧情文档"
     english="Narrative Bible V5.0"
     number="E2"
-    intro="完整人物设定、89个候选任务、逐任务剧情扩写与历史索引。"
+    :intro="`完整人物设定、${archive.missions.length}个候选任务、逐任务剧情扩写与历史索引。`"
   />
   <div class="filter-row">
     <a

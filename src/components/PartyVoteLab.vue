@@ -55,7 +55,7 @@ function applyPreset(preset: CityInputs) {
         aria-controls="party-vote-panel"
         @click="mode = 'party'"
       >
-        党内路线投票 <small>M47</small>
+        党内路线投票 <small>M51</small>
       </button>
       <button
         type="button"
@@ -138,7 +138,7 @@ function applyPreset(preset: CityInputs) {
             <p>{{ partyResult.consequence }}</p>
           </div>
           <p class="party-vote-fixed-note">{{ partyVotes.party.boundary }}</p>
-          <EntityLinks :ids="['M47']" kind="mission" />
+          <EntityLinks :ids="['M51']" kind="mission" />
         </div>
       </div>
       <div v-else class="party-vote-city">
@@ -288,7 +288,7 @@ function applyPreset(preset: CityInputs) {
           <RouterLink to="/routes/r4" class="place-text-link"
             >阅读Route IV的完整危机 →</RouterLink
           >
-          <div><EntityLinks :ids="['B11', 'B12', 'M60']" kind="mission" /></div>
+          <div><EntityLinks :ids="['B11', 'B12', 'M64']" kind="mission" /></div>
         </aside>
       </div>
     </div>

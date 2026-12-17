@@ -57,10 +57,10 @@ if (expansion) {
     const missions = data.missions.filter(m => m.actId === a.id && m.type !== 'branch');
     let chapter = `# ${a.label} — ${a.titleEn} / ${a.title}\n\n${a.years}\n\n> V5.0剧情扩写草案，固定人物设定与历史边界保持不变。\n\n`;
     if (a.id === 'VII') {
-      chapter += '## 分支结构\n\nM55 → M56 → M57 → M58 → M59 → 五条互斥路线之一 → M60 → E01及相应个人尾声 → E08。\n\n';
-      chapter += missions.filter(m => m.id !== 'M60').map(narrative).join('');
+      chapter += '## 分支结构\n\nM59 → M60 → M61 → M62 → M63 → 五条互斥路线之一 → M64 → E01及相应个人尾声 → E08。\n\n';
+      chapter += missions.filter(m => m.id !== 'M64').map(narrative).join('');
       for (const r of data.routes) chapter += `## ${r.id} — ${r.titleEn} / ${r.title}\n\n${r.summary}\n\n` + r.missionIds.map(id => narrative(data.missions.find(m => m.id === id))).join('');
-      chapter += narrative(data.missions.find(m => m.id === 'M60'));
+      chapter += narrative(data.missions.find(m => m.id === 'M64'));
     } else chapter += missions.map(narrative).join('');
     const file = a.id === 'P' ? 'prologue.md' : a.id === 'E' ? 'epilogue.md' : `act-${['I','II','III','IV','V','VI','VII'].indexOf(a.id)+1}.md`;
     await writeFile(path.join(root, 'docs', 'chapters', file), rightsNotice + chapter.trimEnd() + '\n');
@@ -96,8 +96,15 @@ for (const h of data.histories) for (const id of h.missionIds) {
 for (const r of data.relationships) {
   if (![r.from, r.to].every(id => data.characters.some(c => c.id === id))) throw new Error(`Unknown relationship endpoint: ${r.id}`);
 }
+const main = data.missions.filter(m => m.type === 'main');
+for (const [index, mission] of main.entries()) {
+  const number = index + 1;
+  const act = data.acts.find(a => a.start <= number && number <= a.end);
+  if (mission.id !== 'M' + String(number).padStart(2, '0') || mission.actId !== act?.id)
+    throw new Error(`Unexpected mission order or chapter: ${mission.id}`);
+}
 const counts = ['main', 'branch', 'epilogue'].map(type => data.missions.filter(m => m.type === type).length);
-if (counts.join(',') !== '60,21,8') throw new Error(`Unexpected mission counts: ${counts}`);
+if (counts.join(',') !== '64,21,8') throw new Error(`Unexpected mission counts: ${counts}`);
 if (data.routes.map(r => r.missionIds.length).join(',') !== '3,3,4,5,6') throw new Error('Unexpected branch counts');
 if (data.histories.length !== 43 || data.characters.length !== 59) throw new Error('Unexpected index counts');
 await mkdir(path.join(root, 'docs', 'storylines'), { recursive: true });
@@ -115,8 +122,8 @@ for (const line of data.storylines) {
 }
 storylineIndex += '\n## 五条终章路线\n\n';
 for (const r of data.routes) {
-  const missionIds = ['M55', 'M56', 'M57', 'M58', 'M59', ...r.missionIds, 'M60'];
-  let text = `# ${r.id} — ${r.titleEn} / ${r.title}\n\n革命高点：${r.peak}\n\n${r.summary}\n\n> 本页只串联本条路线。其他四条互斥，不是后续章节。所有路线汇入M60，E01固定，其余个人结局按条件组合。\n\n`;
+  const missionIds = ['M59', 'M60', 'M61', 'M62', 'M63', ...r.missionIds, 'M64'];
+  let text = `# ${r.id} — ${r.titleEn} / ${r.title}\n\n革命高点：${r.peak}\n\n${r.summary}\n\n> 本页只串联本条路线。其他四条互斥，不是后续章节。所有路线汇入M64，E01固定，其余个人结局按条件组合。\n\n`;
   text += missionIds.map(id => fullNarrative(data.missions.find(m => m.id === id))).join('');
   text += '## 尾声候选\n\n' + data.missions.filter(m => m.type === 'epilogue').map(fullNarrative).join('');
   await writeFile(path.join(root, 'docs', 'storylines', `route-${r.id.toLowerCase()}.md`), rightsNotice + text.trimEnd() + '\n');

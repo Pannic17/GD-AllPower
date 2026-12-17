@@ -1,10 +1,13 @@
 <script setup lang="ts">
-import { computed, ref } from "vue";
+import { computed, ref, watch } from "vue";
+import { useRoute, useRouter } from "vue-router";
 import { archive, missionById } from "../data/archive";
 import MissionArticle from "./MissionArticle.vue";
 import ChapterConcepts from "./ChapterConcepts.vue";
 import type { Mission } from "../types/narrative";
-const selected = ref("M55");
+const route = useRoute();
+const router = useRouter();
+const selected = ref("M59");
 const activeRoute = ref("");
 const zoom = ref(1);
 const reader = ref<HTMLElement>();
@@ -16,7 +19,7 @@ interface Node {
   route?: string;
 }
 const nodes = computed<Node[]>(() => [
-  ...["M55", "M56", "M57", "M58", "M59"].map((id, i) => ({
+  ...["M59", "M60", "M61", "M62", "M63"].map((id, i) => ({
     mission: missionById(id)!,
     x: 30 + i * 290,
     y: 30,
@@ -29,10 +32,20 @@ const nodes = computed<Node[]>(() => [
       route: route.id,
     })),
   ),
-  { mission: missionById("M60")!, x: 610, y: 1000 },
+  { mission: missionById("M64")!, x: 610, y: 1000 },
   { mission: missionById("E01")!, x: 320, y: 1130 },
   { mission: missionById("E08")!, x: 900, y: 1130 },
 ]);
+watch(
+  () => route.hash,
+  (hash) => {
+    const node = nodes.value.find((item) => item.mission.id === hash.slice(1));
+    if (!node) return;
+    selected.value = node.mission.id;
+    if (node.route) activeRoute.value = node.route;
+  },
+  { immediate: true },
+);
 const edges = computed(() => {
   const paths: { d: string; route?: string }[] = Array.from(
     { length: 4 },
@@ -59,19 +72,23 @@ const edges = computed(() => {
 });
 function select(id: string) {
   selected.value = id;
-  reader.value?.scrollIntoView({ block: "start", behavior: "smooth" });
+  const hash = "#" + id;
+  if (route.hash === hash)
+    reader.value?.scrollIntoView({ block: "start", behavior: "smooth" });
+  else void router.replace({ query: route.query, hash });
 }
 function selectRoute(id: string) {
+  if (route.hash) void router.replace({ query: route.query, hash: "" });
   activeRoute.value = id;
   selected.value = id
     ? archive.routes.find((r) => r.id === id)!.missionIds[0]
-    : "M55";
+    : "M59";
 }
 </script>
 <template>
   <div class="note">
-    <strong>M59 分流：</strong
-    >五条路线互斥，共21个候选分支，最后汇入M60。E01固定；E02—E07按法律处境与社会身份选择或组合，E08开启革命之后。
+    <strong>M63 分流：</strong
+    >五条路线互斥，共21个候选分支，最后汇入M64。E01固定；E02—E07按法律处境与社会身份选择或组合，E08开启革命之后。
   </div>
   <div class="graph-controls">
     <div class="filter-row">
@@ -115,7 +132,7 @@ function selectRoute(id: string) {
       viewBox="0 0 1450 1230"
       :style="{ width: `${1450 * zoom}px`, minWidth: '0' }"
       role="group"
-      aria-label="第七幕：从M55到五条路线及共同尾声的剧情分支图"
+      aria-label="第七幕：从M59到五条路线及共同尾声的剧情分支图"
     >
       <g class="graph-edges">
         <path

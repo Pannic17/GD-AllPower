@@ -16,8 +16,8 @@ npm run preview
 
 ## 数据与页面
 
-- `story-data.json`：V5.0固定设定、60主线、21互斥分支、8候选尾声、人物、关系与43条历史映射。
-- `content/narrative-expansion.json`：89个候选任务的完整剧情、对白和收束。
+- `story-data.json`：V5.0固定设定、64主线、21互斥分支、8候选尾声、人物、关系与43条历史映射。
+- `content/narrative-expansion.json`：93个候选任务的完整剧情、对白和收束。
 - `content/storylines.json`：七条人物／主题线的阅读顺序、阶段与交汇关系。
 - `scripts/generate-content.mjs`：校验数量和关联，生成完整剧情文档、分幕与分线文档、前端JSON及下载资源。
 - `src/types/narrative.ts`：叙事数据类型。
@@ -44,9 +44,9 @@ GitHub Pages没有应用路由回退规则，因此采用Hash路由：
 
 任务筛选使用查询参数，例如 `/#/missions?act=VI&q=O%E2%80%99Connor`。`mission`、`character`、`history`参数打开对应详情，可分享、刷新、前进及后退。人物筛选使用`person`参数，历史筛选使用`event`参数，避免与详情参数冲突。
 
-故事线内任务使用路由片段，例如 `/#/storylines/betrayal#M34`。`mode=outline`切换剧情走向视图。不存在的章节、故事线与路线显示404页面，不悄悄替换为其他内容。
+故事线内任务使用路由片段，例如 `/#/storylines/betrayal#M38`。`mode=outline`切换剧情走向视图。不存在的章节、故事线与路线显示404页面，不悄悄替换为其他内容。
 
-构建会为旧的`act-7.html`、`storyline-*.html`、`route-*.html`等生成跳转页；旧`index.html#mission/M53`等书签在启动时转为新路由。旧单文件入口现在跳转到应用，Vite版通过开发或预览服务运行，不再以双击HTML作为离线运行方式。
+构建会为旧的`act-7.html`、`storyline-*.html`、`route-*.html`等生成跳转页；旧`index.html#mission/M57`等书签在启动时转为新路由。旧单文件入口现在跳转到应用，Vite版通过开发或预览服务运行，不再以双击HTML作为离线运行方式。
 
 ## 发布
 
@@ -96,7 +96,7 @@ SimoneSpotlight.vue在目录首屏和C05档案复用专属肖像，SimoneGallery
 
 /factions为F栏唯一页面，content/factions.json保存十一类势力的完整介绍、内部职责、资源、目标、权力边界、剧情阶段、人物及势力联系。q与kind查询参数保存搜索／分类，#faction-bellandi等片段在页内定位；跨势力链接清除筛选后跳至对应章节，不创建独立详情路由。人物链接和任务详情复用既有入口。
 
-generate-factions.mjs验证人物、任务、终章路线、势力互链与十六张专属WebP场景图，生成docs/Factions_Atlas.md与下载副本。专属场景图存于public/factions/，每类两张，统一加入现有键盘画廊；提示词见docs/assets/Faction_Art_Prompts.md。图片不复用城市图，建筑为环境草案，机构内部职责补充为草案；当前58人、45条人物关系，60/21/8任务结构不变。
+generate-factions.mjs验证人物、任务、终章路线、势力互链与十六张专属WebP场景图，生成docs/Factions_Atlas.md与下载副本。专属场景图存于public/factions/，每类两张，统一加入现有键盘画廊；提示词见docs/assets/Faction_Art_Prompts.md。图片不复用城市图，建筑为环境草案，机构内部职责补充为草案；当前58人、45条人物关系，64/21/8任务结构不变。
 
 ## 历史人物说明
 
@@ -177,7 +177,7 @@ ActionResourceLevels.vue在F1旧十类说明区之前呈现监视与人民声望
 
 content/core-action-levels.json的每级通缉以effect说明游戏内行为影响，monitoringImpact说明对监视的影响，reputationImpact说明对声望的影响。三个选择器互不覆盖，第二模块的监视与当前地区／群体／评价对象声望可手动组合；结束追捕只将wanted归零，保留两个选定等级。切换档位是阅读，不累计惩罚或自动提交其他等级变化。下方情境仅载入监视与声望，不修改上方通缉；兼容数据中的旧wanted字段不参与该操作或下载情境说明。
 
-resource-gameplay.json的pressurePresets不再包含activeCase，aftermath改为追捕结束无犯罪记录而政治监视延续。cases稳定ID暂留以兼容现有资料生成，展示名改为剧情司法程序：它是任务维度，不进入常驻资源。法庭、M52线人确证、军事干预条件及固定结局沿用现有叙事；原始聊天记录不改写。
+resource-gameplay.json的pressurePresets不再包含activeCase，aftermath改为追捕结束无犯罪记录而政治监视延续。cases稳定ID暂留以兼容现有资料生成，展示名改为剧情司法程序：它是任务维度，不进入常驻资源。法庭、M56线人确证、军事干预条件及固定结局沿用现有叙事；原始聊天记录不改写。
 
 ### 2026-12-10：1—5级按钮与通缉再次点击归零
 
@@ -203,17 +203,17 @@ resource-gameplay.json的pressurePresets不再包含activeCase，aftermath改为
 
 ### 2026-12-10：预设分类、剧情节点元数据与绿蓝配色
 
-scenarios增加kind：四个原有情境为reading，七个新增剧情快照为story-stage。阶段项另带missionId与stageLabel，节点为M11、M19、M31、M34、M43、M55、M60；values继续仅包含surveillance和四ID的reputations，不包含wanted。预设手动载入，不联动通缉或执行正式涨跌结算。
+scenarios增加kind：四个原有情境为reading，七个新增剧情快照为story-stage。阶段项另带missionId与stageLabel，节点为M12、M20、M34、M38、M47、M59、M64；values继续仅包含surveillance和四ID的reputations，不包含wanted。预设手动载入，不联动通缉或执行正式涨跌结算。
 
-M31标为“已确认节点”，验证surveillance=1且四类reputations均为5；这是本次用户确认的固定状态。其余阶段标“阶段方案”，description和lesson说明本轮新增、可调整，不能表述成旧定稿。下载文档同步kind、任务链接、标签和全部五项快照，M31边界保留轰炸物损、救援及机构非结盟／非豁免。
+M34标为“已确认节点”，验证surveillance=1且四类reputations均为5；这是本次用户确认的固定状态。其余阶段标“阶段方案”，description和lesson说明本轮新增、可调整，不能表述成旧定稿。下载文档同步kind、任务链接、标签和全部五项快照，M34边界保留轰炸物损、救援及机构非结盟／非豁免。
 
-UI使用绿色表示监视、蓝色表示声望，保留中性炭黑卡片和图标点亮而无选中外框。预设组件位于两张主卡之后，独立占满宽度，按阅读示例／剧情阶段分组；四类声望仍同时显示，不恢复任何范围或对象筛选。历史记录保留，本项覆盖最新布局、识别色和M31固定节点。
+UI使用绿色表示监视、蓝色表示声望，保留中性炭黑卡片和图标点亮而无选中外框。预设组件位于两张主卡之后，独立占满宽度，按阅读示例／剧情阶段分组；四类声望仍同时显示，不恢复任何范围或对象筛选。历史记录保留，本项覆盖最新布局、识别色和M34固定节点。
 
 ### 2026-12-10：单值声望与reputationResponses
 
 用户最新纠正覆盖reputationAudiences、四项声望字典与四卡布局。删除reputationAudiences，systems.reputation保留唯一1—5等级；新增reputationResponses五行，每行以value读取community、allianceEducation、governmentBusiness、fbiPolice四类反应。它们均由同一个reputation值索引，不创建独立等级。monitoringResponses结构及内容保持。
 
-11个scenarios的kind、missionId、stageLabel保留，values统一为surveillance与reputation两个数字；M31固定{surveillance:1,reputation:5}，其他阶段先取原community快照值，仍标可调整方案。生成器和下载只输出两个值及同级反应，不保留旧reputations对象或四项各5文案。私人关系不进入声望状态。
+11个scenarios的kind、missionId、stageLabel保留，values统一为surveillance与reputation两个数字；M34固定{surveillance:1,reputation:5}，其他阶段先取原community快照值，仍标可调整方案。生成器和下载只输出两个值及同级反应，不保留旧reputations对象或四项各5文案。私人关系不进入声望状态。
 
 监视绿色、声望蓝色，各为一张主卡，下方全宽11预设保留。二者默认最低1级，无0级按钮；声望后果中的四方反应不产生筛选或额外控件。通缉复点归零、不改其他控件、无犯罪记录、图标无选中框及键盘焦点保持，旧记录作为历史由本项覆盖。
 
@@ -223,7 +223,7 @@ systems.reputation及资源说明改为COMMUNITY REPUTATION，仍只保存一个
 
 reputationResponses.community保留社区具体后果，其他三个字段仅表示评价和印象，不再写声望自动带来学校、合同、供应、雇佣、会谈或执法便利；这些依赖具体关系、承诺与剧情。FBI警方对群众基础的重视不表示友好、协助或降低监视。monitoringResponses原样保持。
 
-11预设的values、ID、kind、missionId与stageLabel保持，仅调整不相容的description和lesson；M31仍固定{surveillance:1,reputation:5}，不能被一般高声望风险覆盖。生成器同步五级monitoringImpact与新后果文本，控件独立、默认最低1级、绿蓝两卡、全宽预设、无选中框与通缉复点归零保持。历史记录只追加覆盖说明，不改原始聊天或其他剧情。
+11预设的values、ID、kind、missionId与stageLabel保持，仅调整不相容的description和lesson；M34仍固定{surveillance:1,reputation:5}，不能被一般高声望风险覆盖。生成器同步五级monitoringImpact与新后果文本，控件独立、默认最低1级、绿蓝两卡、全宽预设、无选中框与通缉复点归零保持。历史记录只追加覆盖说明，不改原始聊天或其他剧情。
 
 ### 2026-12-10：changeGuide结构与升降说明
 
@@ -231,33 +231,33 @@ systems.surveillance和systems.reputation新增changeGuide，包含increase、de
 
 生成器与下载同步完整指南。说明只解释因果，不执行加减分、计时或自动状态联动。声望以持续服务与长期修复为主，不因单纯受压扣分；监视下降需实际约束、投入收缩或明确节点，不能按按钮清国家调查，也不建议破坏服务或掩盖伤害。
 
-本轮11预设完整内容与两张反应表保持，M31仍固定{surveillance:1,reputation:5}。默认最低1级、无0级按钮、独立手选、绿蓝两卡、全宽预设及通缉复点归零／无犯罪记录不变。历史记录只追加说明，不改原始聊天。
+本轮11预设完整内容与两张反应表保持，M34仍固定{surveillance:1,reputation:5}。默认最低1级、无0级按钮、独立手选、绿蓝两卡、全宽预设及通缉复点归零／无犯罪记录不变。历史记录只追加说明，不改原始聊天。
 
 
 ## 2026-12-10：下方详情只显示声望与监视的综合后果
 
 用户要求截图所指下方详情区不再改变等级，仅综合两项显示后果。本项覆盖此前逐级按钮与监视／声望详情切换。保留上方两张卡片的独立1—5级选择、默认展开的升降说明及全宽11预设；下方沿用core-level-detail锚点，只读展示当前两项、组合处境和四方反应，不另存或回写等级。
 
-社区内与联盟内和教育业展示同一声望下的支持或评价，政府商业与FBI警方同时展示声望评价和当前监视反应。高声望与高监视可以并存，不能相互抵扣。处境标题按现有“获得支持”和“干扰与施压”描述组织阅读，不构成新结算阈值、胜负判定或自动改级公式。升降指南不在此重复；M31固定监视1／声望5、通缉独立、私人关系及全部固定剧情保持。
+社区内与联盟内和教育业展示同一声望下的支持或评价，政府商业与FBI警方同时展示声望评价和当前监视反应。高声望与高监视可以并存，不能相互抵扣。处境标题按现有“获得支持”和“干扰与施压”描述组织阅读，不构成新结算阈值、胜负判定或自动改级公式。升降指南不在此重复；M34固定监视1／声望5、通缉独立、私人关系及全部固定剧情保持。
 
 
 ## 2026-12-10：一致的选择卡与独立说明章节
 
 ActionResourceLevels的两张社会等级卡通过socialSystems同一模板渲染，使用共同cal-social-card布局，仅图标与识别色不同。独立选择、默认最低1级、图标点亮与无框样式不改。预设仍为两卡的下一节点。
 
-LevelChangeGuide改为普通section与标题／文字列表，不再使用details或summary；它们统一位于core-level-changes，置于预设之后、core-level-detail之前。卡片内不再输出反应dl、升降说明或RouterLink。cal-reputation-pressure仅在core-level-detail中读取当前monitoringImpact；四方反应只在综合后果渲染一次。既有11预设、M31的1／5及25种组合只读展示不变。
+LevelChangeGuide改为普通section与标题／文字列表，不再使用details或summary；它们统一位于core-level-changes，置于预设之后、core-level-detail之前。卡片内不再输出反应dl、升降说明或RouterLink。cal-reputation-pressure仅在core-level-detail中读取当前monitoringImpact；四方反应只在综合后果渲染一次。既有11预设、M34的1／5及25种组合只读展示不变。
 
 
 ## 2026-12-10：八个剧情阶段与固定四列／两列预设
 
-core.scenarios现为8个story-stage与4个reading，总计12项；构建校验两类数量并保留M31固定1／5校验。ActionResourceLevels不再保存selectedPreset、scenarioDescription或额外feedback文本，移除cal-feedback／cal-selected-preset渲染，但保留selectedScenario高亮、独立手选及通缉反馈。
+core.scenarios现为8个story-stage与4个reading，总计12项；构建校验两类数量并保留M34固定1／5校验。ActionResourceLevels不再保存selectedPreset、scenarioDescription或额外feedback文本，移除cal-feedback／cal-selected-preset渲染，但保留selectedScenario高亮、独立手选及通缉反馈。
 
 预设网格不再使用auto-fit或420px单列规则，统一显式repeat(4,minmax(0,1fr))，在cal-root容器宽度900px及以下改repeat(2,minmax(0,1fr))。界面剧情阶段按数据中的用户顺序显示。description和lesson仍为资料及按钮提示提供内容，不再在按钮下重复输出。
 
 
 ## 2026-12-10：升降说明置于综合后果之后
 
-ActionResourceLevels的主要节点顺序改为cal-indicator-panels → cal-scenarios → core-level-detail → core-level-changes。core-level-changes整块移动到core-level-detail闭合之后，保留LevelChangeGuide的数据、标题和可见文字。此项覆盖此前的节点顺序；12项预设、独立选择、只读综合后果和M31固定1／5均不变。
+ActionResourceLevels的主要节点顺序改为cal-indicator-panels → cal-scenarios → core-level-detail → core-level-changes。core-level-changes整块移动到core-level-detail闭合之后，保留LevelChangeGuide的数据、标题和可见文字。此项覆盖此前的节点顺序；12项预设、独立选择、只读综合后果和M34固定1／5均不变。
 
 
 ## 2026-12-10：行动资源正文统一字号

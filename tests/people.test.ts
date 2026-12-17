@@ -74,7 +74,7 @@ describe("character dossiers and historical people", () => {
       "C59",
       "C10",
     ]);
-    expect(archive.missions.find((m) => m.id === "M21")!.characterIds).toEqual(
+    expect(archive.missions.find((m) => m.id === "M22")!.characterIds).toEqual(
       expect.arrayContaining(["C48", "C49", "C59"]),
     );
     expect(peopleData.characters.find((p) => p.id === "C59")!.factionId).toBe(
@@ -107,7 +107,7 @@ describe("character dossiers and historical people", () => {
       app.find("#faction-black-establishment").findAll(".faction-history-topic")
         .length,
     ).toBeGreaterThan(0);
-    await router.push("/missions?mission=M47");
+    await router.push("/missions?mission=M51");
     await flushPromises();
     expect(app.find("dialog").text()).toContain("Redmond");
     expect(app.find("dialog").text()).toContain("不进入党内投票");
@@ -284,7 +284,7 @@ describe("character dossiers and historical people", () => {
     }
     expect(archive.relationships).toHaveLength(58);
     expect(
-      archive.missions.find((m) => m.id === "M17")!.characterIds,
+      archive.missions.find((m) => m.id === "M18")!.characterIds,
     ).toContain("C13");
   });
   it("keeps actual people and sourced context separate inside fictional mission details", async () => {
@@ -299,7 +299,7 @@ describe("character dossiers and historical people", () => {
         .findAll("a.historical-source")
         .every((a) => a.attributes("href")?.startsWith("https://")),
     ).toBe(true);
-    await router.push("/missions?mission=M55");
+    await router.push("/missions?mission=M59");
     await flushPromises();
     expect(app.find("dialog .historical-context").text()).toContain("1989");
     expect(app.find("dialog .historical-context").text()).toContain("1972");
@@ -312,20 +312,20 @@ describe("character dossiers and historical people", () => {
     for (const term of ["女工", "性少数", "领导三角"])
       expect(background).toContain(term);
     const mission = (id: string) => archive.missions.find((m) => m.id === id)!;
-    for (const id of ["M04", "M09", "M12", "M32", "M40", "M50"]) {
+    for (const id of ["M04", "M05", "M10", "M13", "M35", "M44", "M54"]) {
       expect(mission(id).characterIds).toContain("C10");
     }
-    expect(mission("M26").characterIds).toEqual(
+    expect(mission("M28").characterIds).toEqual(
       expect.arrayContaining(["C04", "C05"]),
     );
-    expect(mission("M29").summary).toContain("出逃古巴");
-    expect(mission("M31").summary).toContain("联邦轰炸");
-    expect(mission("M32").summary).toContain("Simone接手");
-    expect(mission("M38").characterIds).not.toContain("C04");
-    expect(mission("M45").summary).toContain("驱逐");
+    expect(mission("M32").summary).toContain("出逃古巴");
+    expect(mission("M34").summary).toContain("联邦轰炸");
+    expect(mission("M36").summary).toContain("Simone接手");
+    expect(mission("M42").characterIds).not.toContain("C04");
+    expect(mission("M49").summary).toContain("驱逐");
   });
   it("retains event sources alongside the new Velvet character references", async () => {
-    const { app } = await open("/missions?mission=M09");
+    const { app } = await open("/missions?mission=M10");
     const context = app.find("dialog .historical-context");
     expect(context.text()).toContain("Evelyn Brooks");
     expect(context.text()).toContain("Elaine Brown");

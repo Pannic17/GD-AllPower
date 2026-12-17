@@ -13,8 +13,8 @@
 - [完整人物与职务体系](#characters)
 - [反派群像与O'Connor背叛线](#antagonists)
 - [领导权更迭](#leadership)
-- [60个主线任务](#missions)
-- [M59的21个终章分支](#routes)
+- [64个主线任务](#missions)
+- [M63的21个终章分支](#routes)
 - [8个尾声候选](#epilogues)
 - [43条历史事件完整索引](#history)
 - [人物关系与权力边界](#relations)
@@ -43,15 +43,15 @@
 
 6. Audrey是独立政治盟友；Vivian是医学调查线的真正主角，医疗与调查自主性不从属于Simone或PLP。
 
-7. O'Connor从M03建立长期信任，Franklin遇害后仍留在党内，M52才被揭穿；不能用其背叛解释所有党内矛盾。
+7. O'Connor从M03建立长期信任，Franklin遇害后仍留在党内，M56才被揭穿；不能用其背叛解释所有党内矛盾。
 
-8. 主线共60个，M59进入五条互斥的革命高点路线（共21个候选分支），再汇入M60。E01固定，E02—E07按人物处境组合或择一，E08回到革命之后的城市。
+8. 主线共64个，M63进入五条互斥的革命高点路线（共21个候选分支），再汇入M64。E01固定，E02—E07按人物处境组合或择一，E08回到革命之后的城市。
 
 9. 所有游戏人物均为虚构人物或综合改编人物；真实原型、真实职务及真实事件另行展示。历史关联不证明游戏中的阴谋、犯罪或责任是史实。
 
 10. 整个故事以黑豹党的历史、少数族裔遭受的压迫与反抗斗争，以及20世纪60—70年代美国历史事件为改编基础。人物思想、组织行动、政治制度、社会关系、科技与日常生活须符合当时的历史背景。允许为戏剧性压缩年代、合成人物及夸张演绎，但冲突规模、权力运作、社会动员和行动后果应保持现实依据与可信因果，不能过度脱离时代条件；超出史实的情节须明确标注为虚构或架空改编。
 
-**统计口径：89个候选任务记录＝60主线＋21分支＋8尾声。单次游玩不会经历全部89个。五条终章路线互斥，个人法律处境与社会身份尾声不完全互斥。**
+**统计口径：93个候选任务记录＝64主线＋21分支＋8尾声。单次游玩不会经历全部93个。五条终章路线互斥，个人法律处境与社会身份尾声不完全互斥。**
 
 游戏人物的历史原型仅用于内部开发参考。PLP的党内职务、三任总统与Black Winter的具体关系、医学项目掩盖、Bellandi家族秘密交易等均须按虚构设定阅读。New Carthage融合奥克兰、芝加哥、巴尔的摩与旧金山的特征，不能反向当作某一座真实城市的完整历史。
 
@@ -96,7 +96,7 @@ Trey 获释后访华，归来后与流亡古巴的Ed公开决裂，将他驱逐�
 
 ### 第七幕 — All Power / 最后的革命（1972）
 
-Trey 死于街头犯罪相关事件，Robert 在葬礼后第二次接掌领导权。Leon 的老兵营地遭清除，引爆全城危机。M59 分流至五种革命高点，随后汇入 M60：统一的黑豹解放党最终覆灭。
+Trey 死于街头犯罪相关事件，Robert 在葬礼后第二次接掌领导权。Leon 的老兵营地遭清除，引爆全城危机。M63 分流至五种革命高点，随后汇入 M64：统一的黑豹解放党最终覆灭。
 
 ### 尾声 — The Last Survivor / 最后的幸存者
 
@@ -209,23 +209,23 @@ Robert完成最后责任后离城写作。Simone在所有路线存活，法律�
 
 #### Trey Maxwell
 
-创始人、最高主席与精神象征。入狱打破四方平衡，重返领导层后驱逐Ed并重建共同体。M55死于街头犯罪相关事件；不能将其死亡默认归因于Hale。
+创始人、最高主席与精神象征。入狱打破四方平衡，重返领导层后驱逐Ed并重建共同体。M59死于街头犯罪相关事件；不能将其死亡默认归因于Hale。
 
 #### Franklin Humphrey
 
-负责公共财政、社区建设与群众联盟。其声望也形成对Robert的权力压力；Blackwood灾后建设及UPF是政治高点，M34遇害。
+负责公共财政、社区建设与群众联盟。其声望也形成对Robert的权力压力；Blackwood灾后建设及UPF是政治高点，M38遇害。
 
 #### Ed Crawford
 
-国防部长，掌握街头与地下势力。与Simone参与袭击警察局后受司法调查，M29出逃古巴，成为Blackwood轰炸的直接诱因。失去国内权力后仍有党籍，M45被驱逐。
+国防部长，掌握街头与地下势力。与Simone参与袭击警察局后受司法调查，M32出逃古巴，成为Blackwood轰炸的直接诱因。失去国内权力后仍有党籍，M49被驱逐。
 
 #### Evelyn Brooks
 
-从女工讨薪和性少数互助住所走进政治。Blackwood轰炸后接替Ed，与Robert、Franklin共同领导，负责权益、文化与政治联络。她早在M04就为女工追讨欠薪，M09与Simone一起支持Velvet的性少数住户。M50时，她拿出建党之初被搁置的代表资格提案。
+从女工讨薪和性少数互助住所走进政治。Blackwood轰炸后接替Ed，与Robert、Franklin共同领导，负责权益、文化与政治联络。她早在M04就为女工追讨欠薪，M10与Simone一起支持Velvet的性少数住户。M54时，她拿出建党之初被搁置的代表资格提案。
 
 #### William O'Connor
 
-公开身份为安全事务主管，秘密身份为FBI有偿线人，直接联系人为Raymond Mitchell。从M03建立信任，Franklin遇害后仍留在党内，直到M52才被揭穿。
+公开身份为安全事务主管，秘密身份为FBI有偿线人，直接联系人为Raymond Mitchell。从M03建立信任，Franklin遇害后仍留在党内，直到M56才被揭穿。
 
 #### Audrey Dawson
 
@@ -243,7 +243,7 @@ Simone的妹妹，大学生→公共卫生研究助理→独立研究者。医�
 
 #### Leon Brooks
 
-Simone童年好友。参军、返乡、组织老兵互助，最终在M58带领老兵运动，与群众联盟汇合。
+Simone童年好友。参军、返乡、组织老兵互助，最终在M62带领老兵运动，与群众联盟汇合。
 
 #### Richard Hale
 
@@ -316,11 +316,11 @@ Ellis于1932年出生，1963年31岁，在西区长大。父亲是港口工人�
 
 M03中，他处理娱乐场所附近的伤人报案，要求Simone让受害者自己决定是否报案。两人熟悉彼此，却始终争论私人保护和公共权利的区别。他早期对夜总会与性少数互助住所也有偏见，长期接触才让他逐渐把具体的人与分局里的标签分开。
 
-M13的公开监督让他感到被羞辱，回到分局又遭白人同事嘲笑。他逐渐理解PLP的批评不只针对个人，但仍参与一次缺乏充分依据的拘留，并签下迎合上级的报告。Donnelly给予的照顾，以保持沉默为条件。
+M14的公开监督让他感到被羞辱，回到分局又遭白人同事嘲笑。他逐渐理解PLP的批评不只针对个人，但仍参与一次缺乏充分依据的拘留，并签下迎合上级的报告。Donnelly给予的照顾，以保持沉默为条件。
 
-Franklin愿意与他讨论早餐点、儿童安全与居民投诉，两人因此建立有限尊重，但并未消除对警察进入社区项目的分歧。M36后，Ellis帮助遇害党员的家属报案；M39中，他继续调查Simone手下侵害居民的案件，拒绝让革命语言取消受害者求助的资格。
+Franklin愿意与他讨论早餐点、儿童安全与居民投诉，两人因此建立有限尊重，但并未消除对警察进入社区项目的分歧。M40后，Ellis帮助遇害党员的家属报案；M43中，他继续调查Simone手下侵害居民的案件，拒绝让革命语言取消受害者求助的资格。
 
-M54中，他提供亲历的执法记录，也承认早年的虚假报告。基层证词只能证明具体事件和命令，不能由他揭开整个Black Winter；O'Connor仍在M52才被实证揭穿。作证可能使Ellis被停职、排斥或失去职业，而不自动免除他的责任。
+M58中，他提供亲历的执法记录，也承认早年的虚假报告。基层证词只能证明具体事件和命令，不能由他揭开整个Black Winter；O'Connor仍在M56才被实证揭穿。作证可能使Ellis被停职、排斥或失去职业，而不自动免除他的责任。
 
 终局可留任参与有限改革，或在作证后离开警队。即使进入人民政府路线，他也不会因为帮助Simone就直接成为新局长。他最终需要面对的，是自己愿意在真实记录上留下怎样的名字。
 
@@ -334,11 +334,11 @@ Donnelly于1918年出生，1963年45岁，出身西区爱尔兰裔工人家庭�
 
 他接受娱乐场所经营者的利益输送，允许部分犯罪在不闹出大事的条件下继续。没有关系、交不起钱或不愿服从的人，却可能突然受到严格执法。Brennan需要他维持稳定，也担心这些地方关系成为全局丑闻。
 
-M03中，他与Simone确认各自能够约束哪些街头关系；M13中，PLP公开记录警察行为，居民集体投诉，使后室协议失效。他要求Simone以过去得到的空间换取合作，而她已不能替所有居民撤回要求。
+M03中，他与Simone确认各自能够约束哪些街头关系；M14中，PLP公开记录警察行为，居民集体投诉，使后室协议失效。他要求Simone以过去得到的空间换取合作，而她已不能替所有居民撤回要求。
 
-M26城市动荡期间，他扩大搜查与拘留，把损坏商铺、抗议和普通围观混在一起处理，并要求下属统一报告。M38中，他又与Simone接管的团伙形成新的容忍关系，对部分地下活动选择性放任。
+M27城市动荡期间，他扩大搜查与拘留，把损坏商铺、抗议和普通围观混在一起处理，并要求下属统一报告。M42中，他又与Simone接管的团伙形成新的容忍关系，对部分地下活动选择性放任。
 
-M39中，一名受害商户既不敢得罪Simone的手下，也不相信分局。M54把投诉、账目和旧报告并列后，Donnelly无法再把每件事解释为孤立误会。Ellis作证使两人的上下级关系彻底破裂。
+M43中，一名受害商户既不敢得罪Simone的手下，也不相信分局。M58把投诉、账目和旧报告并列后，Donnelly无法再把每件事解释为孤立误会。Ellis作证使两人的上下级关系彻底破裂。
 
 结局可被撤职调查、以退休换取政治止损，或在问责失败的路线中继续保有地方影响。他不被固定为必须通过战斗消灭的敌人；居民摆脱私人警务关系的过程比一场胜负更长。
 
@@ -354,9 +354,9 @@ Kincaid于1911年出生，1963年52岁，来自城外小镇，家族经营过农
 
 M03往返县辖地区的经历，使Simone发现市内的熟人关系到了县界便不再可靠。Kincaid把她视为地下生意向外扩张的代表，县域道路和基层勤务从此进入街头故事的视野。
 
-M37及M46的司法线增加县拘留设施、家属等待与投诉场景，具体收押安排仍随案件程序深化。他不能决定法庭判决，却能够影响被羁押者和家属每日承受的待遇；不能将这些场景写成已经定案的完整司法程序。
+M41及M50的司法线增加县拘留设施、家属等待与投诉场景，具体收押安排仍随案件程序深化。他不能决定法庭判决，却能够影响被羁押者和家属每日承受的待遇；不能将这些场景写成已经定案的完整司法程序。
 
-M54中，县警保存的押送、接触与协作记录进入调查。他声称只是依照手续办事，下属却发现他准备让执行者承担全部责任。M58又有本县老兵参与营地运动，他难以把所有人都称为外来煽动者，仍支持清场并把责任归给城市激进组织。
+M58中，县警保存的押送、接触与协作记录进入调查。他声称只是依照手续办事，下属却发现他准备让执行者承担全部责任。M62又有本县老兵参与营地运动，他难以把所有人都称为外来煽动者，仍支持清场并把责任归给城市激进组织。
 
 结局可连任、败选，或在拘留设施与滥权调查中受到追责。其政治命运与县域社会变化联系，不因新迦太基市政权力更替就自动结束。
 
@@ -368,13 +368,13 @@ Vance于1916年出生，1963年47岁，来自哥伦比亚州内的铁路城镇�
 
 他重视训练与书面手续，也相信国家能够以强制手段结束社会动荡。他较少公开发表种族主义言论，更常谈道路通行、公共安全和恢复秩序；对特定群体的偏见却进入风险分类、增援决定和情报报告。
 
-M14中，他承担州级警务增援和现场秩序，将政治诉求逐步压缩为可管理的风险。M31和M41中，他负责州警部署、道路控制及机构联络；国民警卫队军事指挥仍属于Hargrove。
+M15中，他承担州级警务增援和现场秩序，将政治诉求逐步压缩为可管理的风险。M34和M45中，他负责州警部署、道路控制及机构联络；国民警卫队军事指挥仍属于Hargrove。
 
 事后争议集中于州警何时得知现场恶化、怎样处理伤者通行、哪些警告未进入公开报告。他不能指挥所有机构，却必须回答自己掌握的信息和决定。Hargrove认为他迟疑，他则认为军队缺少处理平民现场的经验。
 
 他与Rhode合作，却担忧州长为了政治宣传提出无法执行的要求；与Brennan争夺危机指挥和责任归属；同Hale交换部分情报，又保护州警自己的记录与机构地位。合作不形成由FBI统领的统一命令链。
 
-M54公开材料使所谓纯技术措施显露政治判断，他保存的文件既能证明别人责任，也会指向自己。M58中，他参与营地清除及州级增援；R4中执行州政府与市政改革冲突下的警务措施，R5中与Hargrove、Mercer分别承担警务、州武装和联邦军事职责。
+M58公开材料使所谓纯技术措施显露政治判断，他保存的文件既能证明别人责任，也会指向自己。M62中，他参与营地清除及州级增援；R4中执行州政府与市政改革冲突下的警务措施，R5中与Hargrove、Mercer分别承担警务、州武装和联邦军事职责。
 
 结局可受到听证和停职调查、成为州政府的政治替罪者，或在机构调整后继续任职。某次拒绝更严重命令不能自动抵消此前行为，全部行动仍须按证据分清。
 
@@ -388,11 +388,11 @@ Brennan于1910年出生，1963年53岁，来自城市下层中产家庭，从巡
 
 他愿意让黑人警员出现在招募宣传中，也会处理损害声誉的个别丑闻，却拒绝让社区组织真正参与警务监督。公开承认系统性问题，在他看来会摧毁警员士气；维护机构逐步成为掩盖问题的理由。
 
-M09冲突后，他把行动解释为处理治安投诉。M13中，他将PLP监督执法称为政治干预，并要求统一记录相关事件；Hale由此建立制度化联络。双方交换资源，也争夺主导权，Brennan不接受FBI任意支配NCPD。
+M10冲突后，他把行动解释为处理治安投诉。M14中，他将PLP监督执法称为政治干预，并要求统一记录相关事件；Hale由此建立制度化联络。双方交换资源，也争夺主导权，Brennan不接受FBI任意支配NCPD。
 
-M31—M34中，他批准部分地方情报共享与警务配合，严重后果出现后维护官方说法并限制材料流转。批准、配合和掩盖责任分别核对，不凭其局长身份推定他知道所有秘密计划。
+M34—M38中，他批准部分地方情报共享与警务配合，严重后果出现后维护官方说法并限制材料流转。批准、配合和掩盖责任分别核对，不凭其局长身份推定他知道所有秘密计划。
 
-M40使其纪律整顿承诺再次遭质疑。Martha与Sofia要求公开投诉记录，他只愿宣布内部审查。M54曝光后，他尝试把责任集中于下属；R4中，Robert提出居民投诉审查、公开纪律记录和限制政治情报共享，直接触及他的权力基础。
+M44使其纪律整顿承诺再次遭质疑。Martha与Sofia要求公开投诉记录，他只愿宣布内部审查。M58曝光后，他尝试把责任集中于下属；R4中，Robert提出居民投诉审查、公开纪律记录和限制政治情报共享，直接触及他的权力基础。
 
 结局可被解除职务调查、辞职后继续支持强硬警务，或在其他路线留任。机构问题不因他辞职自动消失，具体命运仍由路线与证据决定。
 
@@ -559,11 +559,11 @@ O'Connor只是让这些本来存在的矛盾变得更加严重。
 
 | 阶段 | 任务 | 叙事要求 |
 |---|---|---|
-| 建立信任 | M03、M05、M10 | 街头伙伴、被捕获释、互助住所；M05不直接告知玩家线人身份。 |
-| 获得权力 | M13、M20 | 参与安全事务并升任安全主管。 |
-| 双重生活 | M34、M35、M38 | 与Franklin遇害有关，参加葬礼，仍与Simone处理组织事务。 |
-| 迟来的真相 | M52 | 档案揭穿身份及Franklin案件关联。 |
-| 最终对峙 | M53 | 作证、受审、离城或决裂；不得简化为唯一Boss战。 |
+| 建立信任 | M03、M06、M11 | 街头伙伴、被捕获释、互助住所；M06不直接告知玩家线人身份。 |
+| 获得权力 | M14、M21 | 参与安全事务并升任安全主管。 |
+| 双重生活 | M38、M39、M42 | 与Franklin遇害有关，参加葬礼，仍与Simone处理组织事务。 |
+| 迟来的真相 | M56 | 档案揭穿身份及Franklin案件关联。 |
+| 最终对峙 | M57 | 作证、受审、离城或决裂；不得简化为唯一Boss战。 |
 
 O'Connor可解释自己受到的压力，但不能抹去行为责任。Franklin不会因玩家选项复活。灾后地下经济的扩张、Robert与Franklin的权力竞争以及Trey后期权力集中，都有独立于线人的原因。
 
@@ -574,11 +574,11 @@ O'Connor可解释自己受到的压力，但不能抹去行为责任。Franklin�
 
 | 阶段 | 领导者 | 任务 | 核心变化 |
 |---|---|---|---|
-| 1 | Trey Maxwell | M11—M19 | 黄金时代，Trey、Robert、Franklin、Ed四方合作。 |
-| 2 | Robert Shaw | M20—M37 | Trey入狱，Robert第一次接管。Ed流亡后，Blackwood遭轰炸。M32起Robert、Franklin与Evelyn共同领导，直至Franklin遇害，Robert遭追诉。 |
-| 3 | Evelyn Brooks | M38—M45 | Evelyn协调公开党务，Simone掌握地下势力。Trey获释、访华归来后将流亡中的Ed驱逐出党。 |
-| 4 | Trey Maxwell | M45—M55 | 第二次领导，整顿、Two Lines与第二共同体；M55死亡。 |
-| 5 | Robert Shaw | M57—M60 | 第二次接管，主持最后革命与统一组织的终结。 |
+| 1 | Trey Maxwell | M12—M20 | 黄金时代，Trey、Robert、Franklin、Ed四方合作。 |
+| 2 | Robert Shaw | M21—M41 | Trey入狱，Robert第一次接管。Ed流亡后，Blackwood遭轰炸。M35起Robert、Franklin与Evelyn共同领导，直至Franklin遇害，Robert遭追诉。 |
+| 3 | Evelyn Brooks | M42—M49 | Evelyn协调公开党务，Simone掌握地下势力。Trey获释、访华归来后将流亡中的Ed驱逐出党。 |
+| 4 | Trey Maxwell | M49—M59 | 第二次领导，整顿、Two Lines与第二共同体；M59死亡。 |
+| 5 | Robert Shaw | M61—M64 | 第二次接管，主持最后革命与统一组织的终结。 |
 | 6 | 统一组织覆灭 | E01—E08 | Robert赴好莱坞；Simone存活；旧党员形成合作社、政治团体或帮派。 |
 
 Robert第二次接管是组织责任的回归，不是重新成为Trey式精神领袖，也不自动推翻Two Lines。他尊重此前政治决议，尽力保护居民、限制不必要的暴力并保留谈判空间。Route IV可以让其选举思想短暂获得实践，但不改变统一组织最终覆灭及E01离城的固定结局。
@@ -586,7 +586,7 @@ Robert第二次接管是组织责任的回归，不是重新成为Trey式精神�
 
 <a id="missions"></a>
 
-## 6. 完整主线任务：M01—M60
+## 6. 完整主线任务：M01—M64
 
 每条任务保留V5.0名称、简介与历史原型。关联人物为本次整理的导航索引，包含直接点名与主题关联，不代表全部角色在同一场景到场。任务顺序是剧情顺序，不等于所借鉴的史实逐日先后顺序。
 
@@ -607,12 +607,13 @@ Simone 与 O'Connor 建立街头友谊，并与 Clarence 的独立黑人社区�
 |---|---|---|---|---|---|
 | M03 | **Street Kings** 街头之王 | Simone处理West End的帮派冲突，结识年轻的O'Connor，两人逐渐成为街头伙伴。 | 1960年代奥克兰街头帮派 | Simone Carter、William O'Connor | 纯虚构 / 主题背景 |
 | M04 | **The Family Business** 家族生意 | Simone先接触Clarence的独立黑人社区服务网络，通过其与Bellandi家族的合作渠道处理商业与街头纠纷，逐渐认识选民服务、合法生意和地方政治之间的联系。她在服务处认识替夜班女工追讨欠薪的Evelyn Brooks。 | D'Alesandro家族、地方政治机器 | Simone Carter、Clarence 'Clay' Redmond、Evelyn Brooks | H04 |
-| M05 | **Federal Business** 联邦事务 | 联邦探员Richard Hale与Raymond Mitchell开始调查当地犯罪集团。O'Connor因个人犯罪问题被捕，随后获释。 | FBI有组织犯罪调查；O'Neal被招募经历 | Simone Carter、William O'Connor、Richard Hale、Raymond Mitchell | H05、H24 |
-| M06 | **Sunday Dinner** 周日的晚餐 | Vivian在家庭聚餐中看到Isaiah的医疗登记卡。随后谈及Leon即将参军的决定。 | 塔斯基吉实验早期伏笔 | Simone Carter、Vivian Carter、Isaiah Walker、Leon Brooks | H03 |
-| M07 | **A Ticket to Saigon** 前往西贡的车票 | Leon正式参军。Jefferson政府扩大越南战争，Simone第一次感受到战争对街区家庭的影响。 | 1965年越战升级 | Simone Carter、Leon Brooks、Lawrence B. Jefferson | H09 |
-| M08 | **The Last Speech** 最后的演讲 | Simone接触Marcus K的思想。Marcus随后遇刺，Simone在善后过程中认识Trey和Robert。 | Malcolm X遇刺，1965 | Simone Carter、Marcus K、Trey Maxwell、Robert Shaw | H08 |
-| M09 | **The Queens' Night** 女王之夜 | Velvet咖啡馆遭警方驱赶。Simone和Evelyn陪常客找住处，面对曝光歧视和保护当事人隐私之间的冲突。 | 康普顿咖啡馆骚乱，1966 | Simone Carter、Thomas K. Brennan、Evelyn Brooks、William O'Connor | H10 |
-| M10 | **Our House** 我们的家 | Simone和O'Connor修起第一处互助住所。Evelyn与住户争取共同管账、轮值和选举代表的权利。Trey和Robert带来建党邀请。 | 性少数互助网络，部分借鉴后来的STAR House | Simone Carter、William O'Connor、Trey Maxwell、Robert Shaw、Evelyn Brooks | H31 |
+| M05 | **The Night Shift** 夜班名单 | Evelyn带Simone走访夜班女工，追讨被抹去的工钱。工友们选出谈判代表，也决定谁能看见自己的姓名。 | 架空社区劳动纠纷。 | Simone Carter、Evelyn Brooks、Clarence 'Clay' Redmond | — |
+| M06 | **Federal Business** 联邦事务 | 联邦探员Richard Hale与Raymond Mitchell开始调查当地犯罪集团。O'Connor因个人犯罪问题被捕，随后获释。 | FBI有组织犯罪调查；O'Neal被招募经历 | Simone Carter、William O'Connor、Richard Hale、Raymond Mitchell | H05、H24 |
+| M07 | **Sunday Dinner** 周日的晚餐 | Vivian在家庭聚餐中看到Isaiah的医疗登记卡。随后谈及Leon即将参军的决定。 | 塔斯基吉实验早期伏笔 | Simone Carter、Vivian Carter、Isaiah Walker、Leon Brooks | H03 |
+| M08 | **A Ticket to Saigon** 前往西贡的车票 | Leon正式参军。Jefferson政府扩大越南战争，Simone第一次感受到战争对街区家庭的影响。 | 1965年越战升级 | Simone Carter、Leon Brooks、Lawrence B. Jefferson | H09 |
+| M09 | **The Last Speech** 最后的演讲 | Simone接触Marcus K的思想。Marcus随后遇刺，Simone在善后过程中认识Trey和Robert。 | Malcolm X遇刺，1965 | Simone Carter、Marcus K、Trey Maxwell、Robert Shaw | H08 |
+| M10 | **The Queens' Night** 女王之夜 | Velvet咖啡馆遭警方驱赶。Simone和Evelyn陪常客找住处，面对曝光歧视和保护当事人隐私之间的冲突。 | 康普顿咖啡馆骚乱，1966 | Simone Carter、Thomas K. Brennan、Evelyn Brooks、William O'Connor | H10 |
+| M11 | **Our House** 我们的家 | Simone和O'Connor修起第一处互助住所。Evelyn与住户争取共同管账、轮值和选举代表的权利。Trey和Robert带来建党邀请。 | 性少数互助网络，部分借鉴后来的STAR House | Simone Carter、William O'Connor、Trey Maxwell、Robert Shaw、Evelyn Brooks | H31 |
 
 ### 第二幕 — The Golden Age / 黄金时代（1966—1967）
 
@@ -620,15 +621,15 @@ Trey、Robert、Franklin、Ed 形成四方合作，Simone 在各部门之间推�
 
 | ID | 任务名称 | 任务简介 | 历史原型 / 创作性质 | 关联人物 | 历史索引 |
 |---|---|---|---|---|---|
-| M11 | **The Panthers** 黑豹 | Trey和Robert创立黑豹解放党。Evelyn带着女工和互助住所的委托加入，承担文化与政治联络工作。 | 黑豹党成立，1966 | Simone Carter、Trey Maxwell、Robert Shaw、Franklin Humphrey、Ed Crawford、Evelyn Brooks | H11 |
-| M12 | **Ten Points** 十点纲领 | 领导层起草十点纲领。Evelyn要求把女性与性少数的住房、劳动和发言权写进执行细则。 | 黑豹党《十大纲领》 | Simone Carter、Trey Maxwell、Robert Shaw、Franklin Humphrey、Ed Crawford、Evelyn Brooks | H12 |
-| M13 | **The People's Guard** 人民的卫队 | 党开始公开监督警察执法。O'Connor参与安全事务，逐渐获得Trey和Robert的认可。 | 黑豹党早期自卫活动 | Simone Carter、William O'Connor、Trey Maxwell、Robert Shaw、Thomas K. Brennan | H13、H24 |
-| M14 | **At the Capitol** 州议会 | 州政府提出限制黑豹党公开活动的新法案，Robert组织抗议。黑豹党首次成为全国性新闻。 | 萨克拉门托议会抗议、《马尔福德法案》，1967 | Simone Carter、Robert Shaw、Jame R. Rhode | H14 |
-| M15 | **Survival Pending Revolution** 革命之前的生存 | Franklin与Simone建立食品、医疗和住房互助体系，开始将街头收入转向社区建设。 | 黑豹党生存计划，主要发展于1969年以后 | Simone Carter、Franklin Humphrey、Ed Crawford、Robert Shaw | H21 |
-| M16 | **Breakfast for the People** 人民的早餐 | 第一所免费早餐中心开门。Evelyn把照料和备餐者写进名册，第一张集体照留下了当年的分工。 | 免费儿童早餐计划 | Simone Carter、Franklin Humphrey、Trey Maxwell、Robert Shaw、Ed Crawford、Evelyn Brooks | H21 |
-| M17 | **Medicine for the People** 人民的医疗 | Simone建立社区诊所。Vivian参与医疗志愿工作，Audrey连接大学师生与社区讨论，Caldwell以大学医学专家的身份登场。 | 黑豹党免费医疗诊所 | Simone Carter、Vivian Carter、Dr. John Caldwell、Dr. Helen Morris、Audrey Dawson | H03、H28 |
-| M18 | **Four Panthers** 四只黑豹 | Trey主持组织会议，协调Franklin与Ed关于财政和犯罪收入的争论。几位领导人仍然维持深厚的私人关系。 | 架空党内黄金时代 | Simone Carter、Trey Maxwell、Robert Shaw、Franklin Humphrey、Ed Crawford | 纯虚构 / 主题背景 |
-| M19 | **Free Trey** 释放特雷 | Trey在与警方有关的严重事件后遭到逮捕，Harrington负责相关司法事务。Free Trey运动开始。 | Huey Newton被捕及Free Huey运动，1967—1968 | Simone Carter、Trey Maxwell、Robert Shaw、Edward Harrington、Richard Hale | H05、H15 |
+| M12 | **The Panthers** 黑豹 | Trey和Robert创立黑豹解放党。Evelyn带着女工和互助住所的委托加入，承担文化与政治联络工作。 | 黑豹党成立，1966 | Simone Carter、Trey Maxwell、Robert Shaw、Franklin Humphrey、Ed Crawford、Evelyn Brooks | H11 |
+| M13 | **Ten Points** 十点纲领 | 领导层起草十点纲领。Evelyn要求把女性与性少数的住房、劳动和发言权写进执行细则。 | 黑豹党《十大纲领》 | Simone Carter、Trey Maxwell、Robert Shaw、Franklin Humphrey、Ed Crawford、Evelyn Brooks | H12 |
+| M14 | **The People's Guard** 人民的卫队 | 党开始公开监督警察执法。O'Connor参与安全事务，逐渐获得Trey和Robert的认可。 | 黑豹党早期自卫活动 | Simone Carter、William O'Connor、Trey Maxwell、Robert Shaw、Thomas K. Brennan | H13、H24 |
+| M15 | **At the Capitol** 州议会 | 州政府提出限制黑豹党公开活动的新法案，Robert组织抗议。黑豹党首次成为全国性新闻。 | 萨克拉门托议会抗议、《马尔福德法案》，1967 | Simone Carter、Robert Shaw、Jame R. Rhode | H14 |
+| M16 | **Survival Pending Revolution** 革命之前的生存 | Franklin与Simone建立食品、医疗和住房互助体系，开始将街头收入转向社区建设。 | 黑豹党生存计划，主要发展于1969年以后 | Simone Carter、Franklin Humphrey、Ed Crawford、Robert Shaw | H21 |
+| M17 | **Breakfast for the People** 人民的早餐 | 第一所免费早餐中心开门。Evelyn把照料和备餐者写进名册，第一张集体照留下了当年的分工。 | 免费儿童早餐计划 | Simone Carter、Franklin Humphrey、Trey Maxwell、Robert Shaw、Ed Crawford、Evelyn Brooks | H21 |
+| M18 | **Medicine for the People** 人民的医疗 | Simone建立社区诊所。Vivian参与医疗志愿工作，Audrey连接大学师生与社区讨论，Caldwell以大学医学专家的身份登场。 | 黑豹党免费医疗诊所 | Simone Carter、Vivian Carter、Dr. John Caldwell、Dr. Helen Morris、Audrey Dawson | H03、H28 |
+| M19 | **Four Panthers** 四只黑豹 | Trey主持组织会议，协调Franklin与Ed关于财政和犯罪收入的争论。几位领导人仍然维持深厚的私人关系。 | 架空党内黄金时代 | Simone Carter、Trey Maxwell、Robert Shaw、Franklin Humphrey、Ed Crawford | 纯虚构 / 主题背景 |
+| M20 | **Free Trey** 释放特雷 | Trey在与警方有关的严重事件后遭到逮捕，Harrington负责相关司法事务。Free Trey运动开始。 | Huey Newton被捕及Free Huey运动，1967—1968 | Simone Carter、Trey Maxwell、Robert Shaw、Edward Harrington、Richard Hale | H05、H15 |
 
 ### 第三幕 — The Empty Throne / 空缺的王座（1967—1969）
 
@@ -636,18 +637,20 @@ Trey入狱后，Robert接管党务，Franklin和Ed各有拥护者。Kingwood遇�
 
 | ID | 任务名称 | 任务简介 | 历史原型 / 创作性质 | 关联人物 | 历史索引 |
 |---|---|---|---|---|---|
-| M20 | **Three Men, One Party** 三个人，一个党 | Robert接管党务，Franklin与Ed开始争取更大的政治权力。O'Connor升任安全事务主管。 | 牛顿入狱后的组织权力变化 | Simone Carter、Robert Shaw、Franklin Humphrey、Ed Crawford、William O'Connor | H15、H24 |
-| M21 | **The Machine** 政治机器 | Anthony Bellandi Jr.就任市长，Clarence引介Simone参加正式社区改革会谈。她以PLP代表身份与家族核心建立直接往来，地方政府、黑豹党与独立黑人建制派在各自权限内展开有限合作。 | Thomas D'Alesandro III就任市长，1967 | Simone Carter、Anthony Bellandi Jr.、Anthony Bellandi Sr.、Elizabeth Bellandi、Clarence Clay Redmond | H04、H16 |
-| M22 | **War Profits** 战争利润 | Simone接触军工集团负责人Charles Whitaker，发现越战为地方资本带来的巨大经济利益。 | 越战时期的军工经济 | Simone Carter、Charles Whitaker、Lawrence B. Jefferson | H09 |
-| M23 | **The Missing Records** 消失的记录 | Vivian在大学研究中重新发现Isaiah的医疗项目，注意到患者长期缺乏有效治疗记录。 | 塔斯基吉梅毒实验 | Simone Carter、Vivian Carter、Isaiah Walker、Professor Samuel Bennett | H03 |
-| M24 | **In the Name of Science** 以科学之名 | Vivian向Caldwell询问研究伦理问题，却遭到回避与学术压力。她首次将发现的实验细节告诉Simone。 | 塔斯基吉实验内部伦理争议 | Simone Carter、Vivian Carter、Dr. John Caldwell | H03 |
-| M25 | **I Am a Man** 我也是一个人 | 市政工人因劳动条件与种族歧视举行罢工。Michael Kingwood来到New Carthage支持工人。 | 孟菲斯环卫工人罢工，1968 | Simone Carter、Michael Kingwood | H17 |
-| M26 | **The City Burns** 燃烧的城市 | Kingwood遇刺，全城陷入动荡。Ed与Simone参与袭击西区警察局。Robert追问谁授权行动，两人各自面对调查。 | 1968年民权领袖遇刺及城市动荡。袭击警察局为架空情节，另参考Cleaver与奥克兰警方交火。 | Simone Carter、Michael Kingwood、Robert Shaw、Franklin Humphrey、Ed Crawford、Capt. Patrick Donnelly、Nathaniel 'Nate' Ellis、Clarence 'Clay' Redmond、Evelyn Brooks | H18 |
-| M27 | **Coming Home** 回家 | Leon从越南归来，面临就业困难与战争创伤。Simone帮助他重新融入社区。 | 越战老兵返乡 | Simone Carter、Leon Brooks | H09 |
-| M28 | **Another Kennedy** 另一个Kessler | 前司法部长Robert F. Kessler竞选总统，希望推动民权与反贫困政策，却在竞选期间遇刺。 | Robert F. Kennedy遇刺，1968 | Simone Carter、Robert F. Kessler | H19 |
-| M29 | **Law and Order** 法律与秩序 | Noland胜选。因警察局遇袭案面临司法调查与执法压力，Ed出逃古巴。Simone留城，Black Winter把追查范围转向Blackwood。 | 1968年美国大选与Cleaver流亡经历。追查牵连Blackwood是虚构改编。 | Simone Carter、George Whitmore、Richard Noland、Maj. Gen. Charles R. Hargrove、Richard Hale、Ed Crawford、Robert Shaw、Franklin Humphrey | H20 |
-| M30 | **The Promised Land** 应许之地 | Blackwood迎来第一次繁荣。庆典上Evelyn让居民自己发言。Ed已在古巴，追查其国内联系的压力正逼近街区。 | 黑人社区经济建设、Black Wall Street意象 | Simone Carter、Franklin Humphrey、Robert Shaw、Evelyn Brooks、Vivian Carter | H01 |
-| M31 | **Blackwood Massacre** 黑木区大屠杀 | Ed出逃古巴后，Black Winter以追查其国内联络网为由推动联邦轰炸Blackwood。Simone与Evelyn救援，Franklin幸存。 | 借鉴1921年塔尔萨大屠杀与1985年MOVE轰炸。联邦轰炸、Ed出逃与袭击案之间的因果均属架空。 | Simone Carter、Richard Hale、Maj. Gen. Charles R. Hargrove、Richard Noland、Thomas K. Brennan、Supt. Russell V. Vance、Evelyn Brooks、Franklin Humphrey、Robert Shaw | H01、H42 |
+| M21 | **Three Men, One Party** 三个人，一个党 | Robert接管党务，Franklin与Ed开始争取更大的政治权力。O'Connor升任安全事务主管。 | 牛顿入狱后的组织权力变化 | Simone Carter、Robert Shaw、Franklin Humphrey、Ed Crawford、William O'Connor | H15、H24 |
+| M22 | **The Machine** 政治机器 | Anthony Bellandi Jr.就任市长，Clarence引介Simone参加正式社区改革会谈。她以PLP代表身份与家族核心建立直接往来，地方政府、黑豹党与独立黑人建制派在各自权限内展开有限合作。 | Thomas D'Alesandro III就任市长，1967 | Simone Carter、Anthony Bellandi Jr.、Anthony Bellandi Sr.、Elizabeth Bellandi、Clarence Clay Redmond | H04、H16 |
+| M23 | **War Profits** 战争利润 | Simone接触军工集团负责人Charles Whitaker，发现越战为地方资本带来的巨大经济利益。 | 越战时期的军工经济 | Simone Carter、Charles Whitaker、Lawrence B. Jefferson | H09 |
+| M24 | **The Missing Records** 消失的记录 | Vivian在大学研究中重新发现Isaiah的医疗项目，注意到患者长期缺乏有效治疗记录。 | 塔斯基吉梅毒实验 | Simone Carter、Vivian Carter、Isaiah Walker、Professor Samuel Bennett | H03 |
+| M25 | **In the Name of Science** 以科学之名 | Vivian向Caldwell询问研究伦理问题，却遭到回避与学术压力。她首次将发现的实验细节告诉Simone。 | 塔斯基吉实验内部伦理争议 | Simone Carter、Vivian Carter、Dr. John Caldwell | H03 |
+| M26 | **I Am a Man** 我也是一个人 | 市政工人因劳动条件与种族歧视举行罢工。Michael Kingwood来到New Carthage支持工人。 | 孟菲斯环卫工人罢工，1968 | Simone Carter、Michael Kingwood | H17 |
+| M27 | **The City Burns** 燃烧的城市 | Kingwood遇刺，城市陷入动荡。Simone与Evelyn协助家属寻找被拘留的工人，Ed提出采取行动。 | 1968年民权领袖遇刺与城市动荡。 | Simone Carter、Michael Kingwood、Robert Shaw、Franklin Humphrey、Ed Crawford、Capt. Patrick Donnelly、Nathaniel 'Nate' Ellis、Clarence 'Clay' Redmond、Evelyn Brooks | H18 |
+| M28 | **West End Precinct** 西区警察局 | Simone与Ed共同参与袭击西区警察局。事后她拒绝让Ed独自担责，陪Evelyn回访仍在等消息的家属。 | 袭击警察局为架空情节，借鉴Cleaver与奥克兰警方交火的时代背景。 | Simone Carter、Ed Crawford、Robert Shaw、Franklin Humphrey、Evelyn Brooks | — |
+| M29 | **Coming Home** 回家 | Leon从越南归来，面临就业困难与战争创伤。Simone帮助他重新融入社区。 | 越战老兵返乡 | Simone Carter、Leon Brooks | H09 |
+| M30 | **Another Kennedy** 另一个Kessler | 前司法部长Robert F. Kessler竞选总统，希望推动民权与反贫困政策，却在竞选期间遇刺。 | Robert F. Kennedy遇刺，1968 | Simone Carter、Robert F. Kessler | H19 |
+| M31 | **Law and Order** 法律与秩序 | Noland凭借“法律与秩序”的承诺胜选。选后会议上，Ed收到警局案的新传票。 | 1968年美国总统选举。 | Simone Carter、George Whitmore、Richard Noland、Maj. Gen. Charles R. Hargrove、Richard Hale、Ed Crawford、Robert Shaw、Franklin Humphrey | H20 |
+| M32 | **Exile in Cuba** 流亡古巴 | 警局案的司法调查和执法压力迫使Ed出逃古巴。Simone留在城里，联邦方面借追查Ed的国内关系把矛头指向Blackwood。 | 借鉴Cleaver流亡经历。追查牵连Blackwood为架空改编。 | Ed Crawford、Simone Carter、Robert Shaw、Franklin Humphrey | — |
+| M33 | **The Promised Land** 应许之地 | Blackwood迎来第一次繁荣。庆典上Evelyn让居民自己发言。Ed已在古巴，追查其国内联系的压力正逼近街区。 | 黑人社区经济建设、Black Wall Street意象 | Simone Carter、Franklin Humphrey、Robert Shaw、Evelyn Brooks、Vivian Carter | H01 |
+| M34 | **Blackwood Massacre** 黑木区大屠杀 | Ed出逃古巴后，Black Winter以追查其国内联络网为由推动联邦轰炸Blackwood。Simone与Evelyn救援，Franklin幸存。 | 借鉴1921年塔尔萨大屠杀与1985年MOVE轰炸。联邦轰炸、Ed出逃与袭击案之间的因果均属架空。 | Simone Carter、Richard Hale、Maj. Gen. Charles R. Hargrove、Richard Noland、Thomas K. Brennan、Supt. Russell V. Vance、Evelyn Brooks、Franklin Humphrey、Robert Shaw | H01、H42 |
 
 ### 第四幕 — The Dark Age / 黑暗时代（1969—1970）
 
@@ -655,17 +658,18 @@ Blackwood轰炸后，Evelyn接替Ed，与Robert、Franklin组成新的领导三�
 
 | ID | 任务名称 | 任务简介 | 历史原型 / 创作性质 | 关联人物 | 历史索引 |
 |---|---|---|---|---|---|
-| M32 | **From the Ashes** 从灰烬中重生 | Robert、Franklin和Evelyn在安置点重组领导层。Evelyn接替Ed的政治席位，Simone接手他留下的犯罪和地下势力。Bellandi提出重建条件。 | 塔尔萨灾后重建 | Simone Carter、Franklin Humphrey、Anthony Bellandi Jr.、Evelyn Brooks、Robert Shaw | H01 |
-| M33 | **Rainbow** 彩虹 | Franklin联合黑人帮派、拉丁裔社区及贫困白人工人，建立United People's Front。 | Fred Hampton与彩虹联盟，1969 | Simone Carter、Franklin Humphrey、José Mendoza、Walter Freeman | H22 |
-| M34 | **Judas** 犹大 | Franklin在政治影响力不断扩大的时期遭到谋杀。O'Connor在背后负有责任，但其真实身份尚未被公开。 | Fred Hampton遇害、William O'Neal背叛，1969 | Simone Carter、Franklin Humphrey、William O'Connor、Raymond Mitchell、Richard Hale、Edward Harrington | H05、H23、H24 |
-| M35 | **The Funeral of a Brother** 兄弟的葬礼 | Franklin的葬礼上，Robert、Evelyn、Simone和O'Connor各自追忆旧友。联盟代表追问，今后谁还能替他们作保。 | 黑豹党领导人遇害后的政治危机 | Simone Carter、Robert Shaw、William O'Connor、Evelyn Brooks | H23 |
-| M36 | **The Wrong Man** 错误的嫌疑人 | 党内出现严重的线人恐慌。一名无辜党员遭到错误指控并遇害，真正的线人O'Connor仍未暴露。 | Alex Rackley谋杀案，1969 | Simone Carter、William O'Connor、Robert Shaw、Edward Harrington | H25 |
-| M37 | **The Trial** 审判 | Harrington利用组织内部真实发生的犯罪及政治调查追诉Robert。Robert无法正常履行领导职责。Evelyn接下公开事务，越来越多的人转向Simone要钱。 | 纽黑文黑豹党审判、芝加哥审判 | Simone Carter、Robert Shaw、Edward Harrington、Audrey Dawson、Sheriff Calvin D. Kincaid、Evelyn Brooks | H26 |
-| M38 | **Two Ledgers** 两本账 | Evelyn主持党内公开事务。Simone用接手的地下生意填补财政缺口，西区商户却开始为这些钱付出代价。 | 黑豹党内部暴力与后期犯罪问题的架空融合 | Simone Carter、William O'Connor、Capt. Patrick Donnelly、Evelyn Brooks | 纯虚构 / 主题背景 |
-| M39 | **Blood Money** 血钱 | Simone接手的地下网络伤害了曾经得到党帮助的居民。Evelyn要求公开听证，商户转向Ellis和Redmond求助。 | 革命组织犯罪化，架空剧情 | Simone Carter、Franklin Humphrey、Nathaniel 'Nate' Ellis、Capt. Patrick Donnelly、Clarence 'Clay' Redmond、Evelyn Brooks | 纯虚构 / 主题背景 |
-| M40 | **Stonewall** 石墙 | Velvet District再次发生针对性少数群体的警方冲突。Martha Jackson与Sofia Ramírez建立独立解放组织。Evelyn支持Martha与Sofia争取独立发言权。 | 石墙骚乱，1969 | Simone Carter、Martha Jackson、Sofia Ramírez、Thomas K. Brennan、Evelyn Brooks | H27、H31 |
-| M41 | **Four Dead in North Hill** 北山大学的四名死者 | Noland政府扩大越战范围后，大学爆发反战示威。Hargrove领导的州国民警卫队卷入校园枪击事件，Simone寻找Vivian。 | 肯特大学枪击事件，1970 | Simone Carter、Vivian Carter、Maj. Gen. Charles R. Hargrove、Richard Noland | H29 |
-| M42 | **Free Audrey** 释放奥德丽 | Audrey遭到司法追诉与逮捕。Vivian沿既有大学联系发起声援，Simone协调社区力量，Trey与Robert通过书信及法律联络支持她，Leon扩大老兵互助。 | Angela Davis案件，1970—1972 | Simone Carter、Audrey Dawson、Vivian Carter、Leon Brooks、Edward Harrington、Trey Maxwell、Robert Shaw | H30 |
+| M35 | **From the Ashes** 从灰烬中重生 | 安置点推选Evelyn Brooks进入中央。她接替Ed，与Robert、Franklin共同领导。居民必须在Bellandi的重建条件和漫长的等待之间作选择。 | 塔尔萨灾后重建 | Simone Carter、Franklin Humphrey、Anthony Bellandi Jr.、Evelyn Brooks、Robert Shaw | H01 |
+| M36 | **Who Pays the Bill?** 谁来付账 | Simone接手Ed留下的犯罪和地下势力，救援车得以重新上路。Evelyn追问谁为这笔钱负责，第一张收据留下了Simone的名字。 | 虚构的地下经济与救援冲突。 | Simone Carter、Evelyn Brooks、Franklin Humphrey | — |
+| M37 | **Rainbow** 彩虹 | Franklin联合黑人帮派、拉丁裔社区及贫困白人工人，建立United People's Front。 | Fred Hampton与彩虹联盟，1969 | Simone Carter、Franklin Humphrey、José Mendoza、Walter Freeman | H22 |
+| M38 | **Judas** 犹大 | Franklin在政治影响力不断扩大的时期遭到谋杀。O'Connor在背后负有责任，但其真实身份尚未被公开。 | Fred Hampton遇害、William O'Neal背叛，1969 | Simone Carter、Franklin Humphrey、William O'Connor、Raymond Mitchell、Richard Hale、Edward Harrington | H05、H23、H24 |
+| M39 | **The Funeral of a Brother** 兄弟的葬礼 | Franklin的葬礼上，Robert、Evelyn、Simone和O'Connor各自追忆旧友。联盟代表追问，今后谁还能替他们作保。 | 黑豹党领导人遇害后的政治危机 | Simone Carter、Robert Shaw、William O'Connor、Evelyn Brooks | H23 |
+| M40 | **The Wrong Man** 错误的嫌疑人 | 党内出现严重的线人恐慌。一名无辜党员遭到错误指控并遇害，真正的线人O'Connor仍未暴露。 | Alex Rackley谋杀案，1969 | Simone Carter、William O'Connor、Robert Shaw、Edward Harrington | H25 |
+| M41 | **The Trial** 审判 | Harrington利用组织内部真实发生的犯罪及政治调查追诉Robert。Robert无法正常履行领导职责。Evelyn接下公开事务，越来越多的人转向Simone要钱。 | 纽黑文黑豹党审判、芝加哥审判 | Simone Carter、Robert Shaw、Edward Harrington、Audrey Dawson、Sheriff Calvin D. Kincaid、Evelyn Brooks | H26 |
+| M42 | **Two Ledgers** 两本账 | Evelyn主持党内公开事务。Simone用接手的地下生意填补财政缺口，西区商户却开始为这些钱付出代价。 | 黑豹党内部暴力与后期犯罪问题的架空融合 | Simone Carter、William O'Connor、Capt. Patrick Donnelly、Evelyn Brooks | 纯虚构 / 主题背景 |
+| M43 | **Blood Money** 血钱 | Simone接手的地下网络伤害了曾经得到党帮助的居民。Evelyn要求公开听证，商户转向Ellis和Redmond求助。 | 革命组织犯罪化，架空剧情 | Simone Carter、Franklin Humphrey、Nathaniel 'Nate' Ellis、Capt. Patrick Donnelly、Clarence 'Clay' Redmond、Evelyn Brooks | 纯虚构 / 主题背景 |
+| M44 | **Stonewall** 石墙 | Velvet District再次发生针对性少数群体的警方冲突。Martha Jackson与Sofia Ramírez建立独立解放组织。Evelyn支持Martha与Sofia争取独立发言权。 | 石墙骚乱，1969 | Simone Carter、Martha Jackson、Sofia Ramírez、Thomas K. Brennan、Evelyn Brooks | H27、H31 |
+| M45 | **Four Dead in North Hill** 北山大学的四名死者 | Noland政府扩大越战范围后，大学爆发反战示威。Hargrove领导的州国民警卫队卷入校园枪击事件，Simone寻找Vivian。 | 肯特大学枪击事件，1970 | Simone Carter、Vivian Carter、Maj. Gen. Charles R. Hargrove、Richard Noland | H29 |
+| M46 | **Free Audrey** 释放奥德丽 | Audrey遭到司法追诉与逮捕。Vivian沿既有大学联系发起声援，Simone协调社区力量，Trey与Robert通过书信及法律联络支持她，Leon扩大老兵互助。 | Angela Davis案件，1970—1972 | Simone Carter、Audrey Dawson、Vivian Carter、Leon Brooks、Edward Harrington、Trey Maxwell、Robert Shaw | H30 |
 
 ### 第五幕 — The Return / 领袖归来（1970—1971）
 
@@ -673,12 +677,12 @@ Trey 获释后访华，归来后与流亡古巴的Ed公开决裂，将他驱逐�
 
 | ID | 任务名称 | 任务简介 | 历史原型 / 创作性质 | 关联人物 | 历史索引 |
 |---|---|---|---|---|---|
-| M43 | **Free at Last** 重获自由 | Trey获释。Simone带他重访旧街区，Evelyn把公共开支和商户投诉交给他。 | Huey Newton出狱，1970 | Simone Carter、Trey Maxwell、Evelyn Brooks | H32 |
-| M44 | **The Road to Beijing** 北京之路 | Trey受邀访问中国，Simone随代表团访问工厂、学校、医疗设施和集体经济组织。 | Huey Newton访华，1971 | Simone Carter、Trey Maxwell | H35 |
-| M45 | **The Exile** 放逐 | 访华归来，Trey与流亡海外的Ed公开决裂，将他驱逐出党。Evelyn与Simone必须交代国内资金的去向。 | Newton与Cleaver决裂，架空调整顺序 | Simone Carter、Trey Maxwell、Ed Crawford、Evelyn Brooks | H34 |
-| M46 | **The Lonely Chairman** 孤独的主席 | Robert在Ed被驱逐后入狱，获释后发现组织已经重新围绕Trey建立领导体系。 | Bobby Seale司法经历的架空融合 | Simone Carter、Robert Shaw、Edward Harrington | H26 |
-| M47 | **Two Lines** 两条路线 | Robert提出选举及制度改革路线，与Trey的革命共同体主义展开党内辩论。Robert最终被否决。 | 黑豹党路线分歧及后来的选举政治 | Simone Carter、Robert Shaw、Trey Maxwell、Clarence 'Clay' Redmond、Evelyn Brooks | H39 |
-| M48 | **The Silent Founder** 沉默的创始人 | Robert退出党内核心决策，开始整理过去的革命经历并尝试写作，但仍留在New Carthage。 | Bobby Seale后期人生的架空改编 | Simone Carter、Robert Shaw | 纯虚构 / 主题背景 |
+| M47 | **Free at Last** 重获自由 | Trey获释。Simone带他重访旧街区，Evelyn把公共开支和商户投诉交给他。 | Huey Newton出狱，1970 | Simone Carter、Trey Maxwell、Evelyn Brooks | H32 |
+| M48 | **The Road to Beijing** 北京之路 | Trey受邀访问中国，Simone随代表团访问工厂、学校、医疗设施和集体经济组织。 | Huey Newton访华，1971 | Simone Carter、Trey Maxwell | H35 |
+| M49 | **The Exile** 放逐 | 访华归来，Trey与流亡海外的Ed公开决裂，将他驱逐出党。Evelyn与Simone必须交代国内资金的去向。 | Newton与Cleaver决裂，架空调整顺序 | Simone Carter、Trey Maxwell、Ed Crawford、Evelyn Brooks | H34 |
+| M50 | **The Lonely Chairman** 孤独的主席 | Robert在Ed被驱逐后入狱，获释后发现组织已经重新围绕Trey建立领导体系。 | Bobby Seale司法经历的架空融合 | Simone Carter、Robert Shaw、Edward Harrington | H26 |
+| M51 | **Two Lines** 两条路线 | Robert提出选举及制度改革路线，与Trey的革命共同体主义展开党内辩论。Robert最终被否决。 | 黑豹党路线分歧及后来的选举政治 | Simone Carter、Robert Shaw、Trey Maxwell、Clarence 'Clay' Redmond、Evelyn Brooks | H39 |
+| M52 | **The Silent Founder** 沉默的创始人 | Robert退出党内核心决策，开始整理过去的革命经历并尝试写作，但仍留在New Carthage。 | Bobby Seale后期人生的架空改编 | Simone Carter、Robert Shaw | 纯虚构 / 主题背景 |
 
 ### 第六幕 — The Second Commonwealth / 第二共同体（1971—1972）
 
@@ -686,43 +690,43 @@ Trey 获释后访华，归来后与流亡古巴的Ed公开决裂，将他驱逐�
 
 | ID | 任务名称 | 任务简介 | 历史原型 / 创作性质 | 关联人物 | 历史索引 |
 |---|---|---|---|---|---|
-| M49 | **The Second Commonwealth** 第二共同体 | Simone与Trey将合作经济、集体住房、公共医疗及居民议会推广至全城。 | 黑豹党生存计划与革命共同体主义 | Simone Carter、Trey Maxwell、Vivian Carter、Dr. Helen Morris | H28 |
-| M50 | **All Power to All People** 一切权力归于全体人民 | Trey公开支持妇女解放及同性恋解放运动，组织讨论性别平等、社区权力与民主制度。Evelyn将当年搁置的代表资格重新列入议程。 | 牛顿支持妇女及同性恋解放的公开信，1970 | Simone Carter、Trey Maxwell、Audrey Dawson、Martha Jackson、Sofia Ramírez、Evelyn Brooks | H33 |
-| M51 | **The Human Files** 人体档案 | Vivian与Peter Whitman、记者Jane Harlow共同完成医学调查。Caldwell参与的秘密梅毒实验被公开。 | 塔斯基吉梅毒实验曝光，1972 | Simone Carter、Vivian Carter、Dr. John Caldwell、Dr. Raymond Voss、Dr. William Bradford、Nurse Evelyn Reed、Peter Whitman、Jane Harlow、Isaiah Walker | H03、H38 |
-| M52 | **The Informant** 告密者 | Black Winter相关档案逐渐曝光，Simone终于发现O'Connor是FBI线人，并确认其与Franklin遇害存在关联。 | COINTELPRO曝光及O'Neal身份 | Simone Carter、William O'Connor、Raymond Mitchell、Richard Hale | H05、H24、H36 |
-| M53 | **The Price of Betrayal** 背叛的代价 | Simone与O'Connor发生最终对峙。O'Connor解释自己的过去，玩家决定如何处理两人的关系及相关证据。 | 架空人物剧情 | Simone Carter、William O'Connor、Raymond Mitchell | H05、H24 |
-| M54 | **Black Winter** 黑色寒冬 | Hale、Harrod、Harrington、医学机构与部分地方政治人物的秘密关系逐渐公开，New Carthage陷入政治危机。Evelyn查到联邦方面借Ed出逃升级行动的记录。 | COINTELPRO曝光，1971 | Simone Carter、Richard Hale、J. Edward Harrod、Edward Harrington、Vivian Carter、Audrey Dawson、Dr. John Caldwell、Thomas K. Brennan、Nathaniel 'Nate' Ellis、Capt. Patrick Donnelly、Sheriff Calvin D. Kincaid、Supt. Russell V. Vance、Clarence 'Clay' Redmond、Evelyn Brooks | H05、H36 |
+| M53 | **The Second Commonwealth** 第二共同体 | Simone与Trey将合作经济、集体住房、公共医疗及居民议会推广至全城。 | 黑豹党生存计划与革命共同体主义 | Simone Carter、Trey Maxwell、Vivian Carter、Dr. Helen Morris | H28 |
+| M54 | **All Power to All People** 一切权力归于全体人民 | Trey公开支持妇女解放及同性恋解放运动，组织讨论性别平等、社区权力与民主制度。Evelyn将当年搁置的代表资格重新列入议程。 | 牛顿支持妇女及同性恋解放的公开信，1970 | Simone Carter、Trey Maxwell、Audrey Dawson、Martha Jackson、Sofia Ramírez、Evelyn Brooks | H33 |
+| M55 | **The Human Files** 人体档案 | Vivian与Peter Whitman、记者Jane Harlow共同完成医学调查。Caldwell参与的秘密梅毒实验被公开。 | 塔斯基吉梅毒实验曝光，1972 | Simone Carter、Vivian Carter、Dr. John Caldwell、Dr. Raymond Voss、Dr. William Bradford、Nurse Evelyn Reed、Peter Whitman、Jane Harlow、Isaiah Walker | H03、H38 |
+| M56 | **The Informant** 告密者 | Black Winter相关档案逐渐曝光，Simone终于发现O'Connor是FBI线人，并确认其与Franklin遇害存在关联。 | COINTELPRO曝光及O'Neal身份 | Simone Carter、William O'Connor、Raymond Mitchell、Richard Hale | H05、H24、H36 |
+| M57 | **The Price of Betrayal** 背叛的代价 | Simone与O'Connor发生最终对峙。O'Connor解释自己的过去，玩家决定如何处理两人的关系及相关证据。 | 架空人物剧情 | Simone Carter、William O'Connor、Raymond Mitchell | H05、H24 |
+| M58 | **Black Winter** 黑色寒冬 | Hale、Harrod、Harrington、医学机构与部分地方政治人物的秘密关系逐渐公开，New Carthage陷入政治危机。Evelyn查到联邦方面借Ed出逃升级行动的记录。 | COINTELPRO曝光，1971 | Simone Carter、Richard Hale、J. Edward Harrod、Edward Harrington、Vivian Carter、Audrey Dawson、Dr. John Caldwell、Thomas K. Brennan、Nathaniel 'Nate' Ellis、Capt. Patrick Donnelly、Sheriff Calvin D. Kincaid、Supt. Russell V. Vance、Clarence 'Clay' Redmond、Evelyn Brooks | H05、H36 |
 
 ### 第七幕 — All Power / 最后的革命（1972）
 
-Trey 死于街头犯罪相关事件，Robert 在葬礼后第二次接掌领导权。Leon 的老兵营地遭清除，引爆全城危机。M59 分流至五种革命高点，随后汇入 M60：统一的黑豹解放党最终覆灭。
+Trey 死于街头犯罪相关事件，Robert 在葬礼后第二次接掌领导权。Leon 的老兵营地遭清除，引爆全城危机。M63 分流至五种革命高点，随后汇入 M64：统一的黑豹解放党最终覆灭。
 
 | ID | 任务名称 | 任务简介 | 历史原型 / 创作性质 | 关联人物 | 历史索引 |
 |---|---|---|---|---|---|
-| M55 | **Death of a Panther** 黑豹之死 | Trey在一起与街头犯罪势力有关的事件中被杀。他的死亡促成党内最后一次团结。 | Huey Newton于1989年被杀，架空提前 | Simone Carter、Trey Maxwell | H43 |
-| M56 | **The People's Funeral** 人民的葬礼 | 全城举行Trey的葬礼。Robert重返组织核心，Ed可能表达哀悼，幸存同志重新聚集。 | 革命领袖葬礼与群众运动 | Simone Carter、Robert Shaw、Ed Crawford、Evelyn Brooks | 纯虚构 / 主题背景 |
-| M57 | **The Last Chairman** 最后的主席 | Robert在Simone及其他干部邀请下重新接管党内领导权，主持最后一次政治整合。 | 架空剧情 | Simone Carter、Robert Shaw、Daniel Hollis、Audrey Dawson、Evelyn Brooks | 纯虚构 / 主题背景 |
-| M58 | **The Second Bonus March** 第二次补偿金进军 | Leon组织越战老兵建立营地并举行游行。营地遭到强制清除，引发全城政治危机。 | Bonus Army，1932；Dewey Canyon III，1971 | Simone Carter、Leon Brooks、Robert Shaw、Maj. Gen. Charles R. Hargrove | H02、H37 |
-| M59 | **All Power** 一切权力 | Robert与Simone主持最后的革命，根据此前社会建设成果进入不同规模的终章分支。 | 架空社会主义革命 | Simone Carter、Robert Shaw、Leon Brooks、Richard Noland、Gen. Douglas Mercer、Maj. Gen. Charles R. Hargrove、Richard Hale | 纯虚构 / 主题背景 |
-| M60 | **The Last Panther** 最后的黑豹 | 无论革命达到什么高度，黑豹解放党最终覆灭，Robert与Simone面对组织解体的现实。 | 黑豹党最终解体，架空压缩至1972年 | Simone Carter、Robert Shaw、Richard Hale | H41 |
+| M59 | **Death of a Panther** 黑豹之死 | Trey在一起与街头犯罪势力有关的事件中被杀。他的死亡促成党内最后一次团结。 | Huey Newton于1989年被杀，架空提前 | Simone Carter、Trey Maxwell | H43 |
+| M60 | **The People's Funeral** 人民的葬礼 | 全城举行Trey的葬礼。Robert重返组织核心，Ed可能表达哀悼，幸存同志重新聚集。 | 革命领袖葬礼与群众运动 | Simone Carter、Robert Shaw、Ed Crawford、Evelyn Brooks | 纯虚构 / 主题背景 |
+| M61 | **The Last Chairman** 最后的主席 | Robert在Simone及其他干部邀请下重新接管党内领导权，主持最后一次政治整合。 | 架空剧情 | Simone Carter、Robert Shaw、Daniel Hollis、Audrey Dawson、Evelyn Brooks | 纯虚构 / 主题背景 |
+| M62 | **The Second Bonus March** 第二次补偿金进军 | Leon组织越战老兵建立营地并举行游行。营地遭到强制清除，引发全城政治危机。 | Bonus Army，1932；Dewey Canyon III，1971 | Simone Carter、Leon Brooks、Robert Shaw、Maj. Gen. Charles R. Hargrove | H02、H37 |
+| M63 | **All Power** 一切权力 | Robert与Simone主持最后的革命，根据此前社会建设成果进入不同规模的终章分支。 | 架空社会主义革命 | Simone Carter、Robert Shaw、Leon Brooks、Richard Noland、Gen. Douglas Mercer、Maj. Gen. Charles R. Hargrove、Richard Hale | 纯虚构 / 主题背景 |
+| M64 | **The Last Panther** 最后的黑豹 | 无论革命达到什么高度，黑豹解放党最终覆灭，Robert与Simone面对组织解体的现实。 | 黑豹党最终解体，架空压缩至1972年 | Simone Carter、Robert Shaw、Richard Hale | H41 |
 
 ### 重点连续性
 
-- M25的劳工运动是M26人物死亡与城市危机的前置。
-- M31明确是跨年代融合的虚构灾难，继而进入M32救援与M33联盟。
-- M36的错误指控与真实党内犯罪是M37司法危机的直接原因。
-- M43—M48保留获释、访华、驱逐Ed、Robert司法经历、路线失败、留城写作的顺序。
-- M51由Vivian、举报人、记者与受害者共同完成医学揭露；Simone支持但不代替他们决定。
-- M52—M54完成背叛与阴谋揭露；曝光过程延续到1972年。
-- M55不必由Hale策划。Trey死于他试图改造却未能彻底解决的街头犯罪社会。
-- M57是Robert第二次接管，M59是终章入口，M60是五路线共同的组织终结。
+- M26的罢工引出M27的哀悼与动荡。M28由Simone与Ed自行决定参与袭击，M31传唤升级，M32出逃触发联邦追查。
+- M34明确是跨年代融合的虚构灾难，继而进入M35重建、M36地下网络交接与M37联盟。
+- M40的错误指控与真实党内犯罪是M41司法危机的直接原因。
+- M47—M52保留获释、访华、驱逐Ed、Robert司法经历、路线失败、留城写作的顺序。
+- M55由Vivian、举报人、记者与受害者共同完成医学揭露；Simone支持但不代替他们决定。
+- M56—M58完成背叛与阴谋揭露；曝光过程延续到1972年。
+- M59不必由Hale策划。Trey死于他试图改造却未能彻底解决的街头犯罪社会。
+- M61是Robert第二次接管，M63是终章入口，M64是五路线共同的组织终结。
 
 
 <a id="routes"></a>
 
-## 7. M59终章：五条路线与21个分支任务
+## 7. M63终章：五条路线与21个分支任务
 
-**结构：M58 → M59 → 一条对应路线的分支任务 → M60 → 尾声。**
+**结构：M62 → M63 → 一条对应路线的分支任务 → M64 → 尾声。**
 
 路线由此前社会建设成果与政治关系决定；当前未设定具体数值门槛。分支ID B01—B21为本次新增稳定索引，不增加主线数量。
 
@@ -809,7 +813,7 @@ R5是对抗程度最高的路线，也是国家级政治人物直接进入主线
 
 ## 8. 尾声任务：E01—E08
 
-所有路线完成M60后进入人物结局。E01是Robert固定归宿；E02—E05描述法律处境，E06—E07描述社会身份，E08呈现革命之后的世界。法律结局可以形成先后变化，例如服刑后获释或特赦；The Broker可与特赦、无罪释放等组合，不能把8个候选尾声误写成8条完全互斥路线。
+所有路线完成M64后进入人物结局。E01是Robert固定归宿；E02—E05描述法律处境，E06—E07描述社会身份，E08呈现革命之后的世界。法律结局可以形成先后变化，例如服刑后获释或特赦；The Broker可与特赦、无罪释放等组合，不能把8个候选尾声误写成8条完全互斥路线。
 
 | ID | 任务 | 类型 | 剧情简介 |
 |---|---|---|---|
@@ -833,49 +837,49 @@ R5是对抗程度最高的路线，也是国家级政治人物直接进入主线
 
 | ID | 真实事件或时期 | 实际年份 | 对应任务 | 映射性质 | 改编边界 | 本次核对来源 |
 |---|---|---|---|---|---|---|
-| H01 | 塔尔萨大屠杀 | 1921 | M30、M31、M32 | 跨年代融合 | Blackwood借用黑人商业区毁灭与重建的意象；并非1969年发生过同名联邦轰炸。 | S05 |
-| H02 | Bonus Army | 1932 | M58 | 跨年代融合 | 与1971年越战老兵运动合成为1972年的第二次补偿金进军。 | S07 |
-| H03 | 塔斯基吉梅毒实验 | 1932—1972 | M06、M17、M23、M24、M51 | 历史改编 | 未取得知情同意并隐瞒、延误或不给予适当治疗；不能写成主动感染实验。 | S01 |
-| H04 | 地方政治机器与D'Alesandro家族 | 1940—1970年代 | M04、M21、E06 | 原型借鉴 | Bellandi的腐败、地下交易与主角关系均为虚构。 | 开发参考，待核验 |
-| H05 | COINTELPRO | 1956—1971 | M05、M19、M34、M52、M53、M54 | 历史改编 | Black Winter是虚构项目，医学掩盖及1969年轰炸关联属于游戏创作。 | S03 |
+| H01 | 塔尔萨大屠杀 | 1921 | M33、M34、M35 | 跨年代融合 | Blackwood借用黑人商业区毁灭与重建的意象；并非1969年发生过同名联邦轰炸。 | S05 |
+| H02 | Bonus Army | 1932 | M62 | 跨年代融合 | 与1971年越战老兵运动合成为1972年的第二次补偿金进军。 | S07 |
+| H03 | 塔斯基吉梅毒实验 | 1932—1972 | M07、M18、M24、M25、M55 | 历史改编 | 未取得知情同意并隐瞒、延误或不给予适当治疗；不能写成主动感染实验。 | S01 |
+| H04 | 地方政治机器与D'Alesandro家族 | 1940—1970年代 | M04、M22、E06 | 原型借鉴 | Bellandi的腐败、地下交易与主角关系均为虚构。 | 开发参考，待核验 |
+| H05 | COINTELPRO | 1956—1971 | M06、M20、M38、M56、M57、M58 | 历史改编 | Black Winter是虚构项目，医学掩盖及1969年轰炸关联属于游戏创作。 | S03 |
 | H06 | 华莱士阻止黑人入学 | 1963 | M01 | 历史改编 | 将阿拉巴马大学事件移置到虚构哥伦比亚州；Hargrove为综合虚构人物。 | S02 |
 | H07 | JFK遇刺 | 1963 | M02 | 历史改编 | 虚构总统Kessler承接叙事；不将真实事件的责任归入Black Winter。 | 开发参考，待核验 |
-| H08 | Malcolm X遇刺 | 1965 | M08 | 历史改编 | Marcus K的经历被迁入New Carthage；游戏阴谋线不等同历史结论。 | 开发参考，待核验 |
-| H09 | 美国越战升级 | 1965 | M07、M22、M27 | 历史背景 | Leon及地方军工企业为虚构人物与机构。 | 开发参考，待核验 |
-| H10 | 康普顿咖啡馆骚乱 | 1966 | M09 | 历史改编 | 移置到Velvet District，不能与1969年石墙骚乱合并为同一事件。 | 开发参考，待核验 |
-| H11 | 黑豹党成立 | 1966 | M11 | 历史改编 | PLP为虚构组织，其名称、职务与城市布局不直接照搬真实黑豹党。 | 开发参考，待核验 |
-| H12 | 黑豹党《十大纲领》 | 1966 | M12 | 历史改编 | 游戏可借鉴纲领主题，原文引用另行核对。 | 开发参考，待核验 |
-| H13 | 黑豹党早期自卫活动 | 1966—1967 | M13 | 历史改编 | 改编为PLP的公开监督警察执法。 | 开发参考，待核验 |
-| H14 | 加州议会抗议及Mulford Act | 1967 | M14 | 历史改编 | 立法与抗议被移置至虚构州。 | 开发参考，待核验 |
-| H15 | Huey Newton入狱 | 1967—1970 | M19、M20 | 历史改编 | Trey司法经历与Robert继任程序为架空重组。 | 开发参考，待核验 |
-| H16 | Thomas D'Alesandro III就任 | 1967 | M21 | 原型借鉴 | 市长原型用于职务与政治世代关系，其他故事关系均虚构。 | 开发参考，待核验 |
-| H17 | 孟菲斯环卫工人罢工 | 1968 | M25 | 历史改编 | 工人罢工与Kingwood来访形成因果前置。 | 开发参考，待核验 |
-| H18 | Martin Luther King Jr.遇刺 | 1968 | M26 | 历史改编 | Kingwood死亡及城市反应改编；不能声称游戏阴谋是史实。 | 开发参考，待核验 |
-| H19 | Robert F. Kennedy遇刺 | 1968 | M28 | 历史改编 | 游戏人物名为Robert F. Kessler；任务英文原题Another Kennedy保留。 | 开发参考，待核验 |
-| H20 | 美国总统选举 | 1968 | M29 | 历史背景 | Noland胜选，1969年就任；Whitmore参选不等同与Hale的行政隶属。 | 开发参考，待核验 |
-| H21 | 黑豹党免费早餐计划 | 1969起 | M15、M16 | 提前移置 | 游戏黄金时代将项目提前至1966—1967年。 | S08 |
-| H22 | 彩虹联盟 | 1969 | M33 | 历史改编 | 跨族裔组织经验被重组成联合人民阵线UPF。 | 开发参考，待核验 |
-| H23 | Fred Hampton遇害 | 1969 | M34、M35 | 历史改编 | Franklin的职务与影响范围经重设；O'Connor线延后揭示。 | 开发参考，待核验 |
-| H24 | William O'Neal渗透与背叛 | 1968—1969等 | M05、M13、M20、M34、M52、M53 | 压缩重排 | 保留原对话的索引年代概括；不作为精确招募时间结论。游戏从1965—1966年铺垫。 | 开发参考，待核验 |
-| H25 | Alex Rackley谋杀案 | 1969 | M36 | 历史改编 | 体现党内真实犯罪及错误线人指控，不把一切责任转移给FBI。 | 开发参考，待核验 |
-| H26 | 纽黑文黑豹党审判 | 1969—1971 | M37、M46 | 压缩重排 | 并融合芝加哥审判意象；游戏两阶段司法危机不复刻真实程序。 | 开发参考，待核验 |
-| H27 | 石墙骚乱 | 1969 | M40 | 历史改编 | 角色借鉴运动组织者；不认定某位历史人物发起了第一击。 | 开发参考，待核验 |
-| H28 | 黑豹党免费医疗计划 | 1969—1970年代 | M17、M49 | 提前移置 | M17的社区诊所被提前；M49扩展为虚构共同体体系。 | S08 |
-| H29 | 肯特大学枪击事件 | 1970 | M41 | 历史改编 | 真实事件发生于5月4日，俄亥俄州国民警卫队致4人死亡；Hargrove及其思想为虚构。 | S04 |
-| H30 | Angela Davis案件 | 1970—1972 | M42 | 历史改编 | Audrey为独立盟友，不因原型关系自动成为中央委员。 | 开发参考，待核验 |
-| H31 | STAR互助住房 | 1970起 | M10、M40 | 提前移置 | M10借用后来互助住房的实践，不声称STAR在1966年已成立。 | 开发参考，待核验 |
-| H32 | Huey Newton获释 | 1970 | M43 | 历史改编 | Trey获释时，Evelyn正协调公开事务，Simone掌握Ed留下的地下势力。国内权力重组为虚构。 | 开发参考，待核验 |
-| H33 | 牛顿支持同性恋及妇女解放 | 1970 | M50 | 延后移置 | 公开信主题被移入1971—1972年的第二共同体。 | 开发参考，待核验 |
-| H34 | Newton与Cleaver分裂 | 1971 | M45 | 重排顺序 | 游戏固定为访华归来后驱逐Ed；不据此改写真实先后顺序。 | 开发参考，待核验 |
-| H35 | Huey Newton访华 | 1971 | M44 | 历史改编 | 代表团见闻与Simone随行均为游戏创作。 | 开发参考，待核验 |
-| H36 | COINTELPRO曝光 | 1971 | M52、M54 | 延长叙事 | 曝光过程在游戏延续到1972年，与医学调查交汇。 | S03 |
-| H37 | 越战老兵Dewey Canyon III | 1971 | M58 | 跨年代融合 | 与1932年Bonus Army结合；Leon不是历史运动的真实领导者。 | 开发参考，待核验 |
-| H38 | 塔斯基吉实验公开曝光 | 1972 | M51 | 历史改编 | Vivian、Whitman、Harlow是游戏叙事角色；不替代受害者与真实举报、报道过程。 | S01 |
-| H39 | 黑豹党参与奥克兰选举 | 1973 | M47、B11、B12、B13、B14、B15 | 提前移置 | 选举路线被提前，并扩写为虚构市政治理路线R4。 | 开发参考，待核验 |
+| H08 | Malcolm X遇刺 | 1965 | M09 | 历史改编 | Marcus K的经历被迁入New Carthage；游戏阴谋线不等同历史结论。 | 开发参考，待核验 |
+| H09 | 美国越战升级 | 1965 | M08、M23、M29 | 历史背景 | Leon及地方军工企业为虚构人物与机构。 | 开发参考，待核验 |
+| H10 | 康普顿咖啡馆骚乱 | 1966 | M10 | 历史改编 | 移置到Velvet District，不能与1969年石墙骚乱合并为同一事件。 | 开发参考，待核验 |
+| H11 | 黑豹党成立 | 1966 | M12 | 历史改编 | PLP为虚构组织，其名称、职务与城市布局不直接照搬真实黑豹党。 | 开发参考，待核验 |
+| H12 | 黑豹党《十大纲领》 | 1966 | M13 | 历史改编 | 游戏可借鉴纲领主题，原文引用另行核对。 | 开发参考，待核验 |
+| H13 | 黑豹党早期自卫活动 | 1966—1967 | M14 | 历史改编 | 改编为PLP的公开监督警察执法。 | 开发参考，待核验 |
+| H14 | 加州议会抗议及Mulford Act | 1967 | M15 | 历史改编 | 立法与抗议被移置至虚构州。 | 开发参考，待核验 |
+| H15 | Huey Newton入狱 | 1967—1970 | M20、M21 | 历史改编 | Trey司法经历与Robert继任程序为架空重组。 | 开发参考，待核验 |
+| H16 | Thomas D'Alesandro III就任 | 1967 | M22 | 原型借鉴 | 市长原型用于职务与政治世代关系，其他故事关系均虚构。 | 开发参考，待核验 |
+| H17 | 孟菲斯环卫工人罢工 | 1968 | M26 | 历史改编 | 工人罢工与Kingwood来访形成因果前置。 | 开发参考，待核验 |
+| H18 | Martin Luther King Jr.遇刺 | 1968 | M27 | 历史改编 | Kingwood死亡及城市反应改编；不能声称游戏阴谋是史实。 | 开发参考，待核验 |
+| H19 | Robert F. Kennedy遇刺 | 1968 | M30 | 历史改编 | 游戏人物名为Robert F. Kessler；任务英文原题Another Kennedy保留。 | 开发参考，待核验 |
+| H20 | 美国总统选举 | 1968 | M31 | 历史背景 | Noland胜选，1969年就任；Whitmore参选不等同与Hale的行政隶属。 | 开发参考，待核验 |
+| H21 | 黑豹党免费早餐计划 | 1969起 | M16、M17 | 提前移置 | 游戏黄金时代将项目提前至1966—1967年。 | S08 |
+| H22 | 彩虹联盟 | 1969 | M37 | 历史改编 | 跨族裔组织经验被重组成联合人民阵线UPF。 | 开发参考，待核验 |
+| H23 | Fred Hampton遇害 | 1969 | M38、M39 | 历史改编 | Franklin的职务与影响范围经重设；O'Connor线延后揭示。 | 开发参考，待核验 |
+| H24 | William O'Neal渗透与背叛 | 1968—1969等 | M06、M14、M21、M38、M56、M57 | 压缩重排 | 保留原对话的索引年代概括；不作为精确招募时间结论。游戏从1965—1966年铺垫。 | 开发参考，待核验 |
+| H25 | Alex Rackley谋杀案 | 1969 | M40 | 历史改编 | 体现党内真实犯罪及错误线人指控，不把一切责任转移给FBI。 | 开发参考，待核验 |
+| H26 | 纽黑文黑豹党审判 | 1969—1971 | M41、M50 | 压缩重排 | 并融合芝加哥审判意象；游戏两阶段司法危机不复刻真实程序。 | 开发参考，待核验 |
+| H27 | 石墙骚乱 | 1969 | M44 | 历史改编 | 角色借鉴运动组织者；不认定某位历史人物发起了第一击。 | 开发参考，待核验 |
+| H28 | 黑豹党免费医疗计划 | 1969—1970年代 | M18、M53 | 提前移置 | M18的社区诊所被提前；M53扩展为虚构共同体体系。 | S08 |
+| H29 | 肯特大学枪击事件 | 1970 | M45 | 历史改编 | 真实事件发生于5月4日，俄亥俄州国民警卫队致4人死亡；Hargrove及其思想为虚构。 | S04 |
+| H30 | Angela Davis案件 | 1970—1972 | M46 | 历史改编 | Audrey为独立盟友，不因原型关系自动成为中央委员。 | 开发参考，待核验 |
+| H31 | STAR互助住房 | 1970起 | M11、M44 | 提前移置 | M11借用后来互助住房的实践，不声称STAR在1966年已成立。 | 开发参考，待核验 |
+| H32 | Huey Newton获释 | 1970 | M47 | 历史改编 | Trey获释时，Evelyn正协调公开事务，Simone掌握Ed留下的地下势力。国内权力重组为虚构。 | 开发参考，待核验 |
+| H33 | 牛顿支持同性恋及妇女解放 | 1970 | M54 | 延后移置 | 公开信主题被移入1971—1972年的第二共同体。 | 开发参考，待核验 |
+| H34 | Newton与Cleaver分裂 | 1971 | M49 | 重排顺序 | 游戏固定为访华归来后驱逐Ed；不据此改写真实先后顺序。 | 开发参考，待核验 |
+| H35 | Huey Newton访华 | 1971 | M48 | 历史改编 | 代表团见闻与Simone随行均为游戏创作。 | 开发参考，待核验 |
+| H36 | COINTELPRO曝光 | 1971 | M56、M58 | 延长叙事 | 曝光过程在游戏延续到1972年，与医学调查交汇。 | S03 |
+| H37 | 越战老兵Dewey Canyon III | 1971 | M62 | 跨年代融合 | 与1932年Bonus Army结合；Leon不是历史运动的真实领导者。 | 开发参考，待核验 |
+| H38 | 塔斯基吉实验公开曝光 | 1972 | M55 | 历史改编 | Vivian、Whitman、Harlow是游戏叙事角色；不替代受害者与真实举报、报道过程。 | S01 |
+| H39 | 黑豹党参与奥克兰选举 | 1973 | M51、B11、B12、B13、B14、B15 | 提前移置 | 选举路线被提前，并扩写为虚构市政治理路线R4。 | 开发参考，待核验 |
 | H40 | Bobby Seale离开黑豹党 | 1974 | E01 | 虚构归宿 | 好莱坞编剧是Robert固定结局，不是Bobby Seale的真实职业结局。 | 开发参考，待核验 |
-| H41 | 黑豹党最终解体 | 1982 | M60 | 压缩年代 | 游戏将统一PLP解体压缩至1972年；真实组织的地方存续更复杂。 | 开发参考，待核验 |
-| H42 | 费城MOVE轰炸 | 1985 | M31 | 跨年代融合 | 真实事件为费城警方在市领导批准下投下炸药；不可写成真实联邦空军轰炸。 | S06 |
-| H43 | Huey Newton被杀 | 1989 | M55 | 提前移置 | 提前至1972年Trey之死，具体凶手待定；不强制设为Hale策划。 | 开发参考，待核验 |
+| H41 | 黑豹党最终解体 | 1982 | M64 | 压缩年代 | 游戏将统一PLP解体压缩至1972年；真实组织的地方存续更复杂。 | 开发参考，待核验 |
+| H42 | 费城MOVE轰炸 | 1985 | M34 | 跨年代融合 | 真实事件为费城警方在市领导批准下投下炸药；不可写成真实联邦空军轰炸。 | S06 |
+| H43 | Huey Newton被杀 | 1989 | M59 | 提前移置 | 提前至1972年Trey之死，具体凶手待定；不强制设为Hale策划。 | 开发参考，待核验 |
 
 ### 医学线的事实边界
 
@@ -883,7 +887,7 @@ R5是对抗程度最高的路线，也是国家级政治人物直接进入主线
 
 ### 军事线的事实边界
 
-M31借鉴1921年塔尔萨与1985年MOVE事件的不同意象。1985年MOVE事件涉及费城警方投掷炸药及市级决策，不是1969年的联邦军事轰炸。M41借鉴1970年肯特大学事件，Hargrove的种族观念与一人贯穿所有危机的安排是虚构。[MOVE调查报告](https://www.phila.gov/media/20220609141446/move-investigation-report-20220609.pdf)、[肯特大学档案](https://www.library.kent.edu/special-collections-and-archives/kent-state-shootings-may-4-collection)
+M34借鉴1921年塔尔萨与1985年MOVE事件的不同意象。1985年MOVE事件涉及费城警方投掷炸药及市级决策，不是1969年的联邦军事轰炸。M45借鉴1970年肯特大学事件，Hargrove的种族观念与一人贯穿所有危机的安排是虚构。[MOVE调查报告](https://www.phila.gov/media/20220609141446/move-investigation-report-20220609.pdf)、[肯特大学档案](https://www.library.kent.edu/special-collections-and-archives/kent-state-shootings-may-4-collection)
 
 
 <a id="relations"></a>
@@ -896,10 +900,10 @@ M31借鉴1921年塔尔萨与1985年MOVE事件的不同意象。1985年MOVE事件
 |---|---|---|---|
 | Simone Carter | Vivian Carter | 姐妹 | 家庭与公共卫生线交汇；Vivian保有调查自主权。 |
 | Simone Carter | Leon Brooks | 童年好友 | 战争经历最终连接老兵运动与社区联盟。 |
-| Simone Carter | William O'Connor | 信任与背叛 | 从街头伙伴到安全主管，M52揭露线人身份。 |
+| Simone Carter | William O'Connor | 信任与背叛 | 从街头伙伴到安全主管，M56揭露线人身份。 |
 | Trey Maxwell | Robert Shaw | 联合创始人与路线分歧 | 两次权力接替，Two Lines失败不抹去共同责任。 |
 | Trey Maxwell | Franklin Humphrey | 共同体与群众基础 | 黄金时代合作；Franklin掌握社区财政与联盟。 |
-| Trey Maxwell | Ed Crawford | 合作至驱逐 | 犯罪经济与共同体路线分歧，在M45公开决裂。 |
+| Trey Maxwell | Ed Crawford | 合作至驱逐 | 犯罪经济与共同体路线分歧，在M49公开决裂。 |
 | Robert Shaw | Franklin Humphrey | 行政权与群众权威 | Trey入狱后三方竞争的重要一轴。 |
 | Robert Shaw | Ed Crawford | 行政权与行动力量 | 警察局事件后Robert追问授权。Ed出逃后，原有党内席位与地下资源分别转交。 |
 | Simone Carter | Evelyn Brooks | 从互助住所到两本账 | 相识于女工讨薪，在Velvet争取住户自治。灾后她们共同签下救济支出，又要为钱的来路接受问责。 |
@@ -907,10 +911,10 @@ M31借鉴1921年塔尔萨与1985年MOVE事件的不同意象。1985年MOVE事件
 | Evelyn Brooks | Robert Shaw | 居民代表与中央党务 | 早在纲领会议上两人就为居民席位交涉，灾后共同主持重建。 |
 | Evelyn Brooks | Franklin Humphrey | 救援与社区代表 | Franklin协调重建经费，Evelyn让安置点选出的代表参与分配。 |
 | Evelyn Brooks | Ed Crawford | 党内席位更替 | Ed流亡后，Evelyn凭借权益工作和救援网络进入灾后领导三角。 |
-| Simone Carter | Robert Shaw | 行动与最后的领导 | 终章主持革命，M60结束组织，E01送别。 |
+| Simone Carter | Robert Shaw | 行动与最后的领导 | 终章主持革命，M64结束组织，E01送别。 |
 | Simone Carter | Franklin Humphrey | 共同建设Blackwood | 早餐、医疗、合作经济与彩虹联盟的执行伙伴。 |
 | Simone Carter | Audrey Dawson | 独立政治盟友 | 妇女解放、性少数平等、司法权利与制度约束。 |
-| William O'Connor | Franklin Humphrey | 渗透与遇害关联 | M34的背叛在M52才被确认，具体执行细节待写。 |
+| William O'Connor | Franklin Humphrey | 渗透与遇害关联 | M38的背叛在M56才被确认，具体执行细节待写。 |
 | Raymond Mitchell | William O'Connor | 线人与直接联系人 | FBI线人管理关系；不等同PLP内部命令链。 |
 | Richard Hale | Raymond Mitchell | 办事处与特别探员 | Black Winter地方执行与联络。 |
 | J. Edward Harrod | Richard Hale | 联邦上级与地方执行 | 联邦支持不使州政府与军队成为FBI下属。 |
@@ -922,11 +926,11 @@ M31借鉴1921年塔尔萨与1985年MOVE事件的不同意象。1985年MOVE事件
 | George Whitmore | Jonathan F. Kessler | 州权与联邦平权冲突 | M01大学入学事件，不是共同阴谋关系。 |
 | Jame R. Rhode | Maj. Gen. Charles R. Hargrove | 州政府与州武装 | 州级指挥体系；联邦化后的法律关系需另写。 |
 | Gen. Douglas Mercer | Maj. Gen. Charles R. Hargrove | 军事干预协同 | R5中联邦与州行动协同，并非默认同一指挥链。 |
-| Simone Carter | Anthony Bellandi Sr. | 经Clarence引介的政商往来 | M04先接触Clarence，M21后才与Bellandi Sr.建立直接关系；合作不构成家族归属。 |
+| Simone Carter | Anthony Bellandi Sr. | 经Clarence引介的政商往来 | M04先接触Clarence，M22后才与Bellandi Sr.建立直接关系；合作不构成家族归属。 |
 | Simone Carter | Anthony Bellandi Jr. | 有限市政合作 | 社区建设与地方机器存在合作与冲突。 |
 | Simone Carter | Elizabeth Bellandi | 长期政治联系 | 可能影响政治和解及E06，但非固定必然结果。 |
-| Audrey Dawson | Trey Maxwell | 长期思想伙伴与密切政治合作 | Audrey与Trey长期直接讨论社会主义共同体、群众自治及妇女与性少数解放，彼此信任并能够公开提出分歧。M50延续这段交流；Audrey保有独立身份。 |
-| Audrey Dawson | Robert Shaw | 长期信任、司法协作与路线讨论 | Audrey与Robert在司法责任、事实核查与组织制度上长期密切合作。M37中的支持与争论、M42的声援联络和M57的最后协商构成持续关系，不依赖Simone居中介绍。 |
+| Audrey Dawson | Trey Maxwell | 长期思想伙伴与密切政治合作 | Audrey与Trey长期直接讨论社会主义共同体、群众自治及妇女与性少数解放，彼此信任并能够公开提出分歧。M54延续这段交流；Audrey保有独立身份。 |
+| Audrey Dawson | Robert Shaw | 长期信任、司法协作与路线讨论 | Audrey与Robert在司法责任、事实核查与组织制度上长期密切合作。M41中的支持与争论、M46的声援联络和M61的最后协商构成持续关系，不依赖Simone居中介绍。 |
 | Audrey Dawson | Vivian Carter | 大学师友与学术、社会运动联系 | 两人在大学公开讨论与读书会中建立长期联系，围绕医疗志愿、研究伦理和校园声援保持来往。Audrey提供师生网络与讨论支持，Vivian主导自己的医学调查。 |
 
 Simone与Bellandi家族的个人权力线，与PLP的组织权力线可能发生分离。家族可以阻碍合作经济，也可能支持社区建设、反对轰炸或促成和解。其秘密交易与腐败均是虚构，不构成对真实原型的事实指控。
@@ -962,30 +966,30 @@ Simone与Bellandi家族的个人权力线，与PLP的组织权力线可能发生
 | 人物 | 主要任务 | 人物高潮 |
 |---|---|---|
 | Simone Carter | 全部主线 | 最后革命与个人结局 |
-| Trey Maxwell | M08—M19、M43—M55 | Death of a Panther |
-| Robert Shaw | M08—M60、E01 | Two Lines、The Last Chairman |
-| Franklin Humphrey | M11—M34 | Blackwood、Rainbow、Judas |
-| Ed Crawford | M11—M29、M45、M56 | 警察局事件、出逃古巴、海外决裂 |
-| Evelyn Brooks | M04—M57 | 女工与性少数权益、灾后领导、两本账 |
-| William O'Connor | M03—M53 | Judas、The Informant |
-| Audrey Dawson | M17—M54 | Free Audrey |
-| Vivian Carter | M01—M54 | The Human Files |
-| Leon Brooks | M06—M58 | The Second Bonus March |
-| Marcus K | M08 | The Last Speech |
-| Michael Kingwood | M25—M26 | The City Burns |
-| George Whitmore | M01、M29 | The Schoolhouse Door |
-| Jame R. Rhode | M14—M59 | 州级政治危机 |
-| Charles Hargrove | M01、M31、M41、M59 | Blackwood、校园枪击、军事干预 |
-| John Caldwell | M17、M23、M24、M51 | The Human Files |
-| Edward Harrington | M19、M34—M37、M46 | The Trial |
-| Richard Hale | M05—M60 | Black Winter、最终镇压 |
-| Raymond Mitchell | M05—M53 | The Informant |
-| J. Edward Harrod | M19—M54 | Black Winter |
+| Trey Maxwell | M09—M20、M47—M59 | Death of a Panther |
+| Robert Shaw | M09—M64、E01 | Two Lines、The Last Chairman |
+| Franklin Humphrey | M12—M38 | Blackwood、Rainbow、Judas |
+| Ed Crawford | M12—M32、M49、M60 | 警察局事件、出逃古巴、海外决裂 |
+| Evelyn Brooks | M04—M61 | 女工与性少数权益、灾后领导、两本账 |
+| William O'Connor | M03—M57 | Judas、The Informant |
+| Audrey Dawson | M18—M58 | Free Audrey |
+| Vivian Carter | M01—M58 | The Human Files |
+| Leon Brooks | M07—M62 | The Second Bonus March |
+| Marcus K | M09 | The Last Speech |
+| Michael Kingwood | M26—M27 | The City Burns |
+| George Whitmore | M01、M31 | The Schoolhouse Door |
+| Jame R. Rhode | M15—M63 | 州级政治危机 |
+| Charles Hargrove | M01、M34、M45、M63 | Blackwood、校园枪击、军事干预 |
+| John Caldwell | M18、M24、M25、M55 | The Human Files |
+| Edward Harrington | M20、M38—M41、M50 | The Trial |
+| Richard Hale | M06—M64 | Black Winter、最终镇压 |
+| Raymond Mitchell | M06—M57 | The Informant |
+| J. Edward Harrod | M20—M58 | Black Winter |
 | Bellandi家族 | M04—E06 | The Machine、The Broker |
 | Jonathan Kessler | M01—M02 | 大学废除种族隔离 |
-| Lawrence Jefferson | M02—M29 | 民权改革与越战 |
-| Richard Noland | M29—M60 | Presidential Address |
-| Douglas Mercer | M59军事干预分支 | The Fallen Republic |
+| Lawrence Jefferson | M02—M31 | 民权改革与越战 |
+| Richard Noland | M31—M64 | Presidential Address |
+| Douglas Mercer | M63军事干预分支 | The Fallen Republic |
 
 ### 七条汇合的人物线
 
@@ -1004,11 +1008,11 @@ Simone与Bellandi家族的个人权力线，与PLP的组织权力线可能发生
 
 | 人物 | 关联任务 | 人物高潮 |
 |---|---|---|
-| Nathaniel 'Nate' Ellis | M03、M13、M36、M39、M54 | 警徽、社区与自己签过的报告 |
-| Capt. Patrick Donnelly | M03、M13、M26、M38、M39、M54 | 熟人、人情与选择性执法 |
-| Sheriff Calvin D. Kincaid | M03、M37、M46、M54、M58 | 县域选票与拘留设施之外的等待 |
-| Supt. Russell V. Vance | M14、M31、M41、M54、M58、B05、B14、B19 | 把政治判断写成执行程序 |
-| Thomas K. Brennan | M09、M13、M31、M34、M40、M54、B12、B14 | 专业化、机构声誉与公共监督 |
+| Nathaniel 'Nate' Ellis | M03、M14、M40、M43、M58 | 警徽、社区与自己签过的报告 |
+| Capt. Patrick Donnelly | M03、M14、M27、M42、M43、M58 | 熟人、人情与选择性执法 |
+| Sheriff Calvin D. Kincaid | M03、M41、M50、M58、M62 | 县域选票与拘留设施之外的等待 |
+| Supt. Russell V. Vance | M15、M34、M45、M58、M62、B05、B14、B19 | 把政治判断写成执行程序 |
+| Thomas K. Brennan | M10、M14、M34、M38、M44、M58、B12、B14 | 专业化、机构声誉与公共监督 |
 
 <a id="scale"></a>
 
@@ -1017,21 +1021,21 @@ Simone与Bellandi家族的个人权力线，与PLP的组织权力线可能发生
 | 篇章 | 任务范围 | 数量 |
 |---|---|---|
 | 序章：The Schoolhouse Door | M01—M02 | 2 |
-| 第一幕：The Streets | M03—M10 | 8 |
-| 第二幕：The Golden Age | M11—M19 | 9 |
-| 第三幕：The Empty Throne | M20—M31 | 12 |
-| 第四幕：The Dark Age | M32—M42 | 11 |
-| 第五幕：The Return | M43—M48 | 6 |
-| 第六幕：The Second Commonwealth | M49—M54 | 6 |
-| 第七幕：All Power | M55—M60 | 6 |
-| 主线合计 | M01—M60 | 60 |
+| 第一幕：The Streets | M03—M11 | 9 |
+| 第二幕：The Golden Age | M12—M20 | 9 |
+| 第三幕：The Empty Throne | M21—M34 | 14 |
+| 第四幕：The Dark Age | M35—M46 | 12 |
+| 第五幕：The Return | M47—M52 | 6 |
+| 第六幕：The Second Commonwealth | M53—M58 | 6 |
+| 第七幕：All Power | M59—M64 | 6 |
+| 主线合计 | M01—M64 | 64 |
 | 五条动态终章路线 | B01—B21 | 21 |
 | 尾声候选 | E01—E08 | 8 |
 
 - 部分新增任务与军政医疗角色姓名为V5.0暂定方案。
 - O'Connor的最终命运、Trey被杀的具体凶手、总统对Black Winter的知情程度、联邦军事干预的授权程序尚未确定。
-- M37为前期追诉与履职危机；M46集中呈现驱逐Ed之后的再度被捕及获释。司法程序细节仍待写作，不拆出第61个主线任务。
-- Evelyn Brooks在统一组织解体后的个人去向未定。Ed在古巴期间仍能发表政治主张，党籍止于M45。
+- M41为前期追诉与履职危机；M50集中呈现驱逐Ed之后的再度被捕及获释。司法程序细节仍待写作，不另拆司法程序任务。
+- Evelyn Brooks在统一组织解体后的个人去向未定。Ed在古巴期间仍能发表政治主张，党籍止于M49。
 - 五路线触发阈值未设定。仅保留群众基础、经济自主、联盟凝聚、制度通路与干预烈度等叙事条件，不编造数值公式。
 - 新增B01—B21仅为网页与文档使用的稳定索引；英文分支任务名称与原顺序保留，中文分支译名为本次整理补充。
 - 人物任务区间是叙事覆盖范围，不能理解为每个角色都直接出现在该区间每个任务中。网页关联区分直接点名与整理补充的主题关联。
@@ -1063,17 +1067,17 @@ Redmond出生于1931年的美国南方，幼年随家人迁入新迦太基。父
 
 M04中，Simone最初接触的人就是Clarence。她先进入他的独立社区服务处，看见商户与工人的诉求，再根据具体事务接触他与Bellandi之间的商业和市政合作渠道。他给Simone一件需要街头判断的工作，同时观察她能否守住约定、处理居民损失。Simone先认识这位独立的黑人社区组织者，随后才理解他与家族之间既密切又需要协商的政治关系。
 
-1967年，他依靠黑人选民网络、自身民权资历与包括Bellandi在内的政治盟友支持当选市议员。M21由他安排Simone参加正式市政会谈，才把她引到Bellandi Jr.与Sr.面前。他可以争取家族资源，也以独立选票与社区信誉议价；市议员身份让服务、预算与政治合作同时进入公开问责范围。
+1967年，他依靠黑人选民网络、自身民权资历与包括Bellandi在内的政治盟友支持当选市议员。M22由他安排Simone参加正式市政会谈，才把她引到Bellandi Jr.与Sr.面前。他可以争取家族资源，也以独立选票与社区信誉议价；市议员身份让服务、预算与政治合作同时进入公开问责范围。
 
 他的权力来自提出议案、争取委员会支持、推动预算表决和组织选票。他会为学校修缮、反歧视招聘与青年培训谈判，也愿意与Bellandi市政机器交换有限支持。一次妥协可能真的保住一批岗位，却也使某个承包商获得更多接近权力的机会。他的难题，是居民如何继续监督那些以帮助居民为名形成的政治关系。
 
 他尊重Trey的社区建设，也承认Franklin比自己更能组织未被制度接纳的人；但他担心独立财政与居民议会逐渐构成不向全市选民负责的权力。Trey则担心市政资助会把社区组织变成拨款制度的附属。双方的分歧涉及所有权、代表资格与问责方式，不能化约为某一方更愿意帮助黑人。
 
-Robert的选举主张使两人拥有共同语言，却保留重要差别：Redmond希望在既有政党与市议会中扩大黑人代表权，Robert仍要求合作经济、广泛阶级联盟和对组织权力的约束。M47中，Redmond可以在会前提供选民和预算材料，不参加PLP内部表决；Robert方案被否决、仍留在新迦太基的固定情节保持。
+Robert的选举主张使两人拥有共同语言，却保留重要差别：Redmond希望在既有政党与市议会中扩大黑人代表权，Robert仍要求合作经济、广泛阶级联盟和对组织权力的约束。M51中，Redmond可以在会前提供选民和预算材料，不参加PLP内部表决；Robert方案被否决、仍留在新迦太基的固定情节保持。
 
 最后革命使他必须选择自己的公共承诺能承受多少政治风险。R4中，他可能支持有公开纲领、审计与民选问责的联合政府；R5中，他拒绝承认以双重权力取代现有选举授权的临时政权，同时反对不受监督的军事镇压。组织覆灭后，他仍可能为诊所、就业项目和被拘留居民奔走，也必须面对幸存者对其妥协的质问。他的最终选举前途不预先定为市长。
 
-**固定接触与归属：** M04先接触Clarence的独立服务网络；M21再由他引介Bellandi Jr.、Sr.的正式市政会谈。Clarence及BCPC独立于Bellandi，双方保持密切政治合作。Simone属于PLP，不列入家族势力；E06为组织覆灭后进入政商合作网络的候选个人去向。
+**固定接触与归属：** M04先接触Clarence的独立服务网络；M22再由他引介Bellandi Jr.、Sr.的正式市政会谈。Clarence及BCPC独立于Bellandi，双方保持密切政治合作。Simone属于PLP，不列入家族势力；E06为组织覆灭后进入政商合作网络的候选个人去向。
 
 <!-- GAMEPLAY_FOUNDATIONS_START -->
 
@@ -1134,10 +1138,10 @@ V1.0明确提出Political Surveillance独立于普通犯罪通缉，并列出以
 | Simone | 非裔跨性别女性，1963年21岁，行动事务部长 | 不是最高精神领袖；所有正式结局存活，不可用声望直接升为全城统治者 |
 | Robert | Two Lines后淡出核心但留城，Trey死后再度接管 | 好感、金钱或路线分数不能让他提前离城；E01才完成好莱坞归宿 |
 | Franklin与Trey | 两人死亡为固定主线 | 建设成果影响救援、继承、遗产与后续生活，不可花钱取消固定悲剧 |
-| O'Connor | 长期伙伴，M52才被证据揭穿 | 监视UI不能提前泄露其真实身份；不能靠反复询问刷出确证 |
+| O'Connor | 长期伙伴，M56才被证据揭穿 | 监视UI不能提前泄露其真实身份；不能靠反复询问刷出确证 |
 | Vivian与Audrey | 各有独立行动及判断 | 患者隐私、医学结论、发表时点和政治立场不由Simone购买 |
-| M59与M60 | 五条互斥革命高点，随后统一PLP覆灭 | 不设置刷满所有数值即可永久保党的隐藏胜利 |
-| 任务规模 | 60主线、21分支、8尾声候选、7故事线 | 新机制嵌入已有任务，不自动增加第61主线 |
+| M63与M64 | 五条互斥革命高点，随后统一PLP覆灭 | 不设置刷满所有数值即可永久保党的隐藏胜利 |
+| 任务规模 | 64主线、21分支、8尾声候选、7故事线 | 新机制嵌入已有任务，不自动增加主线任务 |
 | 历史边界 | 真实人物与事件另列，游戏人物与阴谋为虚构 | 机制不是历史事实；真实塔斯基吉研究不应被描写为主动感染实验 |
 
 旧版V1.0中的1971年终章、Elijah Crawford、Marcus X、Simone可能死亡、革命永久存续等不能覆盖当前设定。V3及部分旧稿中Robert先去好莱坞、再回来或拒绝接管的内容，同样已被用户明确修订。
@@ -1150,15 +1154,15 @@ V1.0明确提出Political Surveillance独立于普通犯罪通缉，并列出以
 | Robert | 行政、账目、组织纪律和制度责任 | 协调预算及履职，司法压力会占用时间和管理能力 |
 | Franklin | 社区工作、公共财政及群众联盟 | 将服务、居民信任和组织合作连成长期网络 |
 | Ed | 早期街头力量与地下经济 | 与Simone参与警察局袭击，流亡古巴后失去国内控制 |
-| Evelyn Brooks | 女工、性少数住户及政治联络 | 灾后与Robert、Franklin共同领导，M38协调公开事务 |
+| Evelyn Brooks | 女工、性少数住户及政治联络 | 灾后与Robert、Franklin共同领导，M42协调公开事务 |
 | Simone | 行动、建设与接手的地下势力 | 承担跨系统选择，个人财富与公共权力可以分离 |
 | Vivian、Helen、患者 | 医疗、调查及身体自主 | 决定专业合作与资料使用边界 |
 | Audrey | 独立思想、大学网络、司法及群众合作 | 可支持也可公开反对PLP，不是党内下属 |
 | Leon及老兵组织 | 退伍经历、互助与具体公共诉求 | 工作、住房、医疗和反战合作形成长期关系 |
-| Clarence与独立黑人建制派网络 | 选民服务、社区组织与民选代表权 | M04先接触Clarence，M21由其引介Bellandi；合作不构成家族隶属 |
+| Clarence与独立黑人建制派网络 | 选民服务、社区组织与民选代表权 | M04先接触Clarence，M22由其引介Bellandi；合作不构成家族隶属 |
 | Bellandi家族 | 地方政党、商业及市政关系 | 与黑人建制派密切协作；家族资源与社区选民基础分别接受各自问责 |
 
-Simone属于黑豹解放党，不列入Bellandi家族势力，也不因与Clarence合作而加入BCPC。M04的最初联系与M21的家族引介分别发生；E04的政治和解通路及E06的独立掮客身份仍是条件性个人结局，不能反推早年家族归属。
+Simone属于黑豹解放党，不列入Bellandi家族势力，也不因与Clarence合作而加入BCPC。M04的最初联系与M22的家族引介分别发生；E04的政治和解通路及E06的独立掮客身份仍是条件性个人结局，不能反推早年家族归属。
 
 Clarence及BCPC是独立的黑人建制派网络，与Bellandi家族保持密切政治合作，但不从属于家族。他有自身民权经历和社区支持，不预定成为市长。角色目录将两类人归为地方政治势力，并分别维护底层归属；黑人建制派可在后续设定中增加角色。其体态采用最新丰满肖像，不能退回早期外观。
 
@@ -1239,7 +1243,7 @@ FBI、NCPD、县警、州警、检方、州政府、国民警卫队与联邦军�
 
 筹款只满足剧情的资金条件，不能代替其他任务目标、专业人员、供给与共同授权。具体金额、检查时点和任务支出安排由关卡说明，本稿不补定正式门槛，不把阅读示例金额绑定既有任务，也不增加反向提现、利息或自动抽成。
 
-两类余额不取消实际资产权属。住房合作社、诊所和居民共同资产仍按自身授权、用途条件与专业规则使用；组织支出支持项目，不自动买下居民与医护的决定权。M10等建党前的投入可使用筹备中的组织资金／公共活动预算，不把M11建党提前。
+两类余额不取消实际资产权属。住房合作社、诊所和居民共同资产仍按自身授权、用途条件与专业规则使用；组织支出支持项目，不自动买下居民与医护的决定权。M11等建党前的投入可使用筹备中的组织资金／公共活动预算，不把M12建党提前。
 
 每笔收入和组织支出可以保留来源、用途及已作出的承诺，作为预算和责任记录，不是犯罪档案。地下收入投入供餐会改善当期资源，但真实受害者损失不会因转账而消失；普通通缉仍不产生犯罪记录。
 
@@ -1282,7 +1286,7 @@ Simone与PLP共用一个人民声望等级，主要表示社区人民的信任�
 
 声望英文为COMMUNITY REPUTATION，只有一组1—5级图标，最低和默认均为1级；重复点击保持，不设0级按钮或选中外框。五级为戒备、初步认可、获得支持、广泛支持与人民声望峰值。读者选择一次等级，先看社区实际后果，再看其他势力的评价与可能的政治监视风险。
 
-M31轰炸之后仍是已确认固定节点：监视1级、人民声望5级。高声望可能增加监视的一般风险说明不覆盖这一快照。人民支持不恢复被毁设施和住房，不取消灾后救援，也不代表政府警方转为友好、政治结盟、司法豁免或后续固定悲剧失效。
+M34轰炸之后仍是已确认固定节点：监视1级、人民声望5级。高声望可能增加监视的一般风险说明不覆盖这一快照。人民支持不恢复被毁设施和住房，不取消灾后救援，也不代表政府警方转为友好、政治结盟、司法豁免或后续固定悲剧失效。
 
 | 后果中的群体 | 人民声望提高时的具体作用或评价 | 边界 |
 |---|---|---|
@@ -1299,7 +1303,7 @@ M31轰炸之后仍是已确认固定节点：监视1级、人民声望5级。高
 
 高人民声望可能带来另一种压力：广泛支持、政治动员与自主治理能力可能被部分执政者视为对既有统治的威胁，从而提高政治监视。这不是犯罪惩罚，也不表示公共服务违法。它是可能的因果，不是每升一级就加监视的公式；网页选择声望仍不改监视读数。
 
-每级monitoringImpact解释这一风险：1—2级的单独政治影响通常较小，但不承诺无人调查；3级的稳定支持开始可能引起注意；4—5级的广泛群众基础和自治能力可能引起更强政治关注。是否升高由具体情境与剧情决定，M31固定1／5保持。
+每级monitoringImpact解释这一风险：1—2级的单独政治影响通常较小，但不承诺无人调查；3级的稳定支持开始可能引起注意；4—5级的广泛群众基础和自治能力可能引起更强政治关注。是否升高由具体情境与剧情决定，M34固定1／5保持。
 
 1—3星通缉对统一声望只有极轻微负面影响，通常不改变完整等级，具体权重未定。实际伤害和失约另行表现，不与低星反馈合成固定重罚。控件只供手动阅读，选择通缉或监视不自动改变声望。
 
@@ -1312,7 +1316,7 @@ M31轰炸之后仍是已确认固定节点：监视1级、人民声望5级。高
 | 提高 | 持续可靠的供餐、医疗、教育和生活支持改善居民处境，逐渐积累信任与参与意愿 | 玩家行动 |
 | 提高 | 兑现承诺、回应投诉、公开账目和接受监督，让居民感到诉求得到回应，愿意继续支持 | 玩家行动 |
 | 提高 | 停止伤害、补救真实损失并追究责任，经过持续守约才能逐步修复受损信任 | 玩家行动 |
-| 提高 | 具体救援提供实际帮助，明确剧情中的群众声援可提高声望；M31达到5级是已确认节点 | 剧情节点 |
+| 提高 | 具体救援提供实际帮助，明确剧情中的群众声援可提高声望；M34达到5级是已确认节点 | 剧情节点 |
 | 降低 | 伤害、勒索或威胁人民造成真实损失，破坏信任与自愿支持 | 玩家行动 |
 | 降低 | 挪用公共资金、私占共同资产或擅用居民资料，侵害服务与授权基础 | 玩家行动 |
 | 降低 | 因自身失责反复失约、项目停摆，却拒绝解释、调整和补救，使居民撤回支持 | 玩家行动 |
@@ -1367,7 +1371,7 @@ Franklin死亡后，已有培训、互相认识的联络人和公开程序能帮
 
 1—3星的声望影响非常小，不能把一次普通追捕写成居民态度大幅翻转。实际造成的居民伤害、损失和长期失约仍按各自事件表现。4—5星会把大规模街头行动带入更强的政治关注，但不把星级转换为特定线人的身份提示。
 
-F1将监视与声望各用一张主卡展示，后果中区分相关群体反应；通缉说明单独保留。各项只显示1—5图标，再次点击当前通缉星级归零，监视与声望重复点击保持。两张主卡下保留独立全宽11预设，手动载入surveillance和reputation两个值，不改通缉。M31固定监视1、声望5，其余阶段数值仍为可调整方案。
+F1将监视与声望各用一张主卡展示，后果中区分相关群体反应；通缉说明单独保留。各项只显示1—5图标，再次点击当前通缉星级归零，监视与声望重复点击保持。两张主卡下保留独立全宽11预设，手动载入surveillance和reputation两个值，不改通缉。M34固定监视1、声望5，其余阶段数值仍为可调整方案。
 
 国民警卫队及联邦军事干预仍按剧情、政治决定与机构权限出现，不能由普通街头行动连续刷星触发R5。
 
@@ -1393,15 +1397,15 @@ Simone与PLP共用一项监视等级，不另设个人和政党对象。等级�
 | 提高 | 机构因政治任务、目标或资源调整主动扩大调查，即使主角没有新犯罪也可能增加监视 | 政治判断 |
 | 降低 | 揭露滥权、独立报道和法律声援促成实际司法／舆论约束，使相关行动收缩，监视才可能下降 | 玩家行动 |
 | 降低 | 阶段政治降温、调查重点转移或资源投入减少，使机构实际收缩行动，可随剧情缓和 | 政治判断 |
-| 降低 | M31轰炸后按固定节点回到监视1级、人民声望5级，不代表所有灾难都清除关注 | 剧情节点 |
+| 降低 | M34轰炸后按固定节点回到监视1级、人民声望5级，不代表所有灾难都清除关注 | 剧情节点 |
 
-监视随机构投入、实际约束与阶段事件改变，不按固定天数结算。玩家可以推动问责，不能按按钮清空国家调查；隐藏、停止犯罪或短期等待不会自动清监视。高人民声望不必然提高监视，低声望也不保证无人调查。不得为了降低监视去破坏人民服务或用宣传掩盖伤害，M31固定1／5保持。
+监视随机构投入、实际约束与阶段事件改变，不按固定天数结算。玩家可以推动问责，不能按按钮清空国家调查；隐藏、停止犯罪或短期等待不会自动清监视。高人民声望不必然提高监视，低声望也不保证无人调查。不得为了降低监视去破坏人民服务或用宣传掩盖伤害，M34固定1／5保持。
 
-O'Connor的真实身份不通过监视颜色、头像标志或某个可反复刷的数值提前暴露。早期玩家可以注意到可疑事件，M52才获得明确证据。保护资料可以改变具体损失，不能改写固定揭露时点。
+O'Connor的真实身份不通过监视颜色、头像标志或某个可反复刷的数值提前暴露。早期玩家可以注意到可疑事件，M56才获得明确证据。保护资料可以改变具体损失，不能改写固定揭露时点。
 
 ### 11. 剧情司法程序：任务中的法庭与政治追诉
 
-M19、M37、M46及法律尾声中的拘押、指控、法庭和自由处境保留，按任务明确的背景与顺序展开。它们不是普通通缉自动生成的后续案件，与可玩星级无关联，也不进入常驻资源或日常犯罪档案。
+M20、M41、M50及法律尾声中的拘押、指控、法庭和自由处境保留，按任务明确的背景与顺序展开。它们不是普通通缉自动生成的后续案件，与可玩星级无关联，也不进入常驻资源或日常犯罪档案。
 
 指控、嫌疑、实际行为、公开认知和法院结果仍需分开叙述。政治追诉不必都有真实犯罪，组织内部真实伤害也不能因政治迫害存在而被抹去。律师、证人、档案、公开关注与具体政治协商，只在对应剧情中改变程序条件；金钱支付法律工作和生活支持，不直接兑换无罪、特赦或撤案。
 
@@ -1443,16 +1447,16 @@ Bellandi关系可以在具体剧情中提供联络或支持某项政治和解，
 
 | 场景 | 眼前选择 | 即时结果 | 延后结果 |
 |---|---|---|---|
-| M10互助住所 | 把个人资金转入筹备中的组织资金／公共活动预算，同时让居民参与制定规则 | 个人资金减少，筹备预算增加并用于住房项目 | 人际信任和居民能力上升；Simone不能随意收回公共决定权 |
-| M21市政合作 | 通过Clarence接受一项有明确用途的支持 | 供餐、住房或培训能够更快展开 | 形成审计和合作义务；保留或失去多少自主取决于合同及实践 |
-| M39血钱 | 支持压榨居民的地下扩张 | 可用现金或强制能力暂时上升 | 受害者投诉、关系恶化、即时追捕与合作流失；不因给食堂捐款自动恢复 |
-| M51人体档案 | 支持Vivian核验和由患者自主决定公开 | 花费时间及工作资源 | 证据可信度与公共影响改变；既不归Simone所有，也不自动消除其他指控 |
+| M11互助住所 | 把个人资金转入筹备中的组织资金／公共活动预算，同时让居民参与制定规则 | 个人资金减少，筹备预算增加并用于住房项目 | 人际信任和居民能力上升；Simone不能随意收回公共决定权 |
+| M22市政合作 | 通过Clarence接受一项有明确用途的支持 | 供餐、住房或培训能够更快展开 | 形成审计和合作义务；保留或失去多少自主取决于合同及实践 |
+| M43血钱 | 支持压榨居民的地下扩张 | 可用现金或强制能力暂时上升 | 受害者投诉、关系恶化、即时追捕与合作流失；不因给食堂捐款自动恢复 |
+| M55人体档案 | 支持Vivian核验和由患者自主决定公开 | 花费时间及工作资源 | 证据可信度与公共影响改变；既不归Simone所有，也不自动消除其他指控 |
 
 再以一个早餐点说明瓶颈：有预算和房子，却缺稳定食材与轮值人员，项目仍不可靠。玩家可以缩小承诺、寻找合作供应或重新安排人手；借一次地下收入解决当期支出，只解决现金问题，不能当成可持续生产能力。
 
 ### 16. Blackwood灾难与前期投入的价值
 
-M31的毁坏是固定主线。物质设施会受损，提前认识的医护、工人、居民代表、合作供应和保存的技能不全部清零。
+M34的毁坏是固定主线。物质设施会受损，提前认识的医护、工人、居民代表、合作供应和保存的技能不全部清零。
 
 前期投入分别影响救援中的可联系人员、受灾后能够提供帮助的街区、临时安置及重建速度；具体可救对象和损失清单以后在关卡中设计，不凭本稿补定新的死亡名单。
 
@@ -1460,14 +1464,14 @@ M31的毁坏是固定主线。物质设施会受损，提前认识的医护、�
 
 ### 17. 五条终章路线的连接
 
-沿用现有五条路线及所有路线最终汇入M60的事实。本稿只把条件连回机制，不设置数值门槛、权重或自动计算公式。
+沿用现有五条路线及所有路线最终汇入M64的事实。本稿只把条件连回机制，不设置数值门槛、权重或自动计算公式。
 
 | 路线 | 需要观察的积累 | 核心差别 |
 |---|---|---|
 | R1大清洗 | 群众与可运行网络薄弱，组织在压力下难以动员 | 革命高点留在地方组织阶段；不能简单等同余额为零 |
 | R2破碎的彩虹 | 能形成全城动员，联盟对长期目标及风险承诺不足 | 有广泛社会力量，但难维持统一政治行动 |
 | R3最后的公社 | 多社区实际供给与自治规则成熟，倾向维护共同体 | 保护合作经济及自治，而非自动接管市政府 |
-| R4人民政府 | 广泛支持、合作议程、行政能力及可行制度通路 | 需要真实的选举或治理授权，不能在M59凭现金现场买下市政厅 |
+| R4人民政府 | 广泛支持、合作议程、行政能力及可行制度通路 | 需要真实的选举或治理授权，不能在M63凭现金现场买下市政厅 |
 | R5共和国之殇 | 城市治理危机、公共治理能力、相应政治承诺与双重权力条件同时成立 | 规模最大，不由高通缉或高监视单独解锁，也不保证留下最多制度成果 |
 
 先根据已有条件形成可行议程，再由关键政治会议、各组织授权和玩家参与的选择分流，不让一个隐藏总分自动挑选“最高级结局”。某条路线的具体触发程序及锁定时点仍待确认。
@@ -1482,7 +1486,7 @@ E06权力掮客是可与部分法律结局组合的社会身份；E07强调独�
 
 社区遗产按项目分别结算：仍有谁工作、谁拥有资产、哪些合作继续，哪些被停办或接管。个人资产归属与受限制状态分别处理，不把全城公共资产作为Simone的个人通关奖励。
 
-E01始终在M60后完成Robert的离城告别；E08回到革命之后的城市，表现多种制度及人物遗产。统一PLP覆灭不能等于玩家此前一切努力全部无效。
+E01始终在M64后完成Robert的离城告别；E08回到革命之后的城市，表现多种制度及人物遗产。统一PLP覆灭不能等于玩家此前一切努力全部无效。
 
 ### 19. 界面表达
 
@@ -1498,11 +1502,11 @@ E01始终在M60后完成Robert的离城告别；E08回到革命之后的城市�
 
 第一个可玩原型建议覆盖一个街区、一个互助住所、一个早餐点、一家经营场所，以及居民、工人、政治中间人和执法机构的有限联系。玩家经历一次筹资、一次供给中断、一次现场执法和一次公共会议，验证钱、信任、运行能力与压力是否真正分开。
 
-应检查：是否只有个人与组织两类资金、收入是否先入个人、剧情筹款未完成是否停在相应节点、自愿转入与两类支出是否清楚；资金、人手与物资瓶颈是否保留；人民声望是否只存一个数值、主要影响社区自愿参与；其他三类是否只改变评价而不自动提供便利；每级监视风险是否解释可能性而不修改读数；高人民声望与高监视能否并存；私人关系和11预设是否保留；M31是否固定1／5且不取消物损；追捕结束是否只归零通缉且不留犯罪记录。
+应检查：是否只有个人与组织两类资金、收入是否先入个人、剧情筹款未完成是否停在相应节点、自愿转入与两类支出是否清楚；资金、人手与物资瓶颈是否保留；人民声望是否只存一个数值、主要影响社区自愿参与；其他三类是否只改变评价而不自动提供便利；每级监视风险是否解释可能性而不修改读数；高人民声望与高监视能否并存；私人关系和11预设是否保留；M34是否固定1／5且不取消物损；追捕结束是否只归零通缉且不留犯罪记录。
 
 价格、维护周期、类别权重、人员上限、重复收益、Wanted各级持续时间、低星声望影响量、高星监视影响量、监视事件频率、路线具体阈值及最终授权程序都尚未定稿。验证上述因果后再设参数，不先用任意公式制造看似精确的平衡。
 
-例外是已确认的M31节点快照：监视1级、统一声望5级。其他剧情阶段预设只提供可审阅的初始数值，不将其冒称为此前定稿。
+例外是已确认的M34节点快照：监视1级、统一声望5级。其他剧情阶段预设只提供可审阅的初始数值，不将其冒称为此前定稿。
 
 本方案的目标是让玩家持续面对一个连贯的问题：如何把自己能够取得的资源，变成别人愿意共同维护、也能在个人和组织危机之后继续存在的生活条件。
 
@@ -1528,15 +1532,15 @@ E01始终在M60后完成Robert的离城告别；E08回到革命之后的城市�
 
 | 节点 | 监视 | 社区内 | 联盟内和教育业 | 政府和商业 | FBI和警方 | 状态 |
 |---|---:|---:|---:|---:|---:|---|
-| M11成立 | 1 | 2 | 2 | 1 | 1 | 本轮新增阶段方案，可调整 |
-| M19 Trey入狱 | 3 | 3 | 3 | 2 | 1 | 本轮新增阶段方案，可调整 |
-| M31轰炸之后 | 1 | 5 | 5 | 5 | 5 | 用户已确认节点 |
-| M34 Franklin遇害之后 | 4 | 4 | 3 | 2 | 2 | 本轮新增阶段方案，可调整 |
-| M43 Trey获释归来 | 3 | 3 | 3 | 2 | 2 | 本轮新增阶段方案，可调整 |
-| M55 Trey死亡之后 | 4 | 4 | 4 | 2 | 2 | 本轮新增阶段方案，可调整 |
-| M60统一组织覆灭 | 3 | 3 | 2 | 2 | 2 | 本轮新增阶段方案，可依终章调整 |
+| M12成立 | 1 | 2 | 2 | 1 | 1 | 本轮新增阶段方案，可调整 |
+| M20 Trey入狱 | 3 | 3 | 3 | 2 | 1 | 本轮新增阶段方案，可调整 |
+| M34轰炸之后 | 1 | 5 | 5 | 5 | 5 | 用户已确认节点 |
+| M38 Franklin遇害之后 | 4 | 4 | 3 | 2 | 2 | 本轮新增阶段方案，可调整 |
+| M47 Trey获释归来 | 3 | 3 | 3 | 2 | 2 | 本轮新增阶段方案，可调整 |
+| M59 Trey死亡之后 | 4 | 4 | 4 | 2 | 2 | 本轮新增阶段方案，可调整 |
+| M64统一组织覆灭 | 3 | 3 | 2 | 2 | 2 | 本轮新增阶段方案，可依终章调整 |
 
-M31的满声望不取消轰炸灾难、物质损失或机构职责边界。M43不代表重建已经完成；M55仍是领导过渡，Robert到M57重新接管；M34、M55与M60固定事件、Simone存活及Robert在E01离城保持。除M31明确节点外，表中数值不是旧定稿或新的结局条件。历史聊天和早期方案保留，本项覆盖本轮展示与节点状态。
+M34的满声望不取消轰炸灾难、物质损失或机构职责边界。M47不代表重建已经完成；M59仍是领导过渡，Robert到M61重新接管；M38、M59与M64固定事件、Simone存活及Robert在E01离城保持。除M34明确节点外，表中数值不是旧定稿或新的结局条件。历史聊天和早期方案保留，本项覆盖本轮展示与节点状态。
 
 ### 2026-12-10：恢复单一声望，群体差异只放在后果中
 
@@ -1544,53 +1548,53 @@ M31的满声望不取消轰炸灾难、物质损失或机构职责边界。M43�
 
 | 剧情阶段 | 监视 | 统一声望 | 状态 |
 |---|---:|---:|---|
-| M11成立 | 1 | 2 | 可调整阶段方案 |
-| M19 Trey入狱 | 3 | 3 | 可调整阶段方案 |
-| M31轰炸之后 | 1 | 5 | 已确认节点 |
-| M34 Franklin遇害之后 | 4 | 4 | 可调整阶段方案 |
-| M43 Trey获释归来 | 3 | 3 | 可调整阶段方案 |
-| M55 Trey死亡之后 | 4 | 4 | 可调整阶段方案 |
-| M60统一组织覆灭 | 3 | 3 | 可调整阶段方案 |
+| M12成立 | 1 | 2 | 可调整阶段方案 |
+| M20 Trey入狱 | 3 | 3 | 可调整阶段方案 |
+| M34轰炸之后 | 1 | 5 | 已确认节点 |
+| M38 Franklin遇害之后 | 4 | 4 | 可调整阶段方案 |
+| M47 Trey获释归来 | 3 | 3 | 可调整阶段方案 |
+| M59 Trey死亡之后 | 4 | 4 | 可调整阶段方案 |
+| M64统一组织覆灭 | 3 | 3 | 可调整阶段方案 |
 
-M31只确认一个声望峰值，不再表示四项各5。其他快照先沿用旧社区列作为统一值，仍可调整。FBI和警方的高声望后果仅为有限专业认可，不是共同维护革命、结盟、免罪或自动降低监视。最低默认1级、无0级按钮、无选中框、通缉复点归零及不联动保持。私人关系、固定悲剧、物损与人物结局不改，旧记录作为历史保留。
+M34只确认一个声望峰值，不再表示四项各5。其他快照先沿用旧社区列作为统一值，仍可调整。FBI和警方的高声望后果仅为有限专业认可，不是共同维护革命、结盟、免罪或自动降低监视。最低默认1级、无0级按钮、无选中框、通缉复点归零及不联动保持。私人关系、固定悲剧、物损与人物结局不改，旧记录作为历史保留。
 
 ### 2026-12-10：声望主要服务于人民支持，可能引发政治监视
 
 用户最新纠正覆盖此前整体公信及其他势力合作便利的解释。唯一reputation明确为COMMUNITY REPUTATION，表示人民对主角与政党的信任、支持和参与，五级直接后果聚焦轮值、议事、互助与社区韧性。其他三类势力只改变对群众基础的评价，不由声望自动获得学校场地、会谈、供应、雇佣或执法便利；实质帮助另靠关系、承诺与剧情。
 
-高人民声望可能使部分执政者感到统治受到威胁，从而提高政治监视；不是犯罪惩罚、固定加级或必然结果。每级新增monitoringImpact，网页控件仍独立。monitoringResponses与11预设数值、身份元数据保持，M31的监视1／人民声望5不被一般风险覆盖。旧规则与原始聊天保留为历史，本项为最新机制解释。
+高人民声望可能使部分执政者感到统治受到威胁，从而提高政治监视；不是犯罪惩罚、固定加级或必然结果。每级新增monitoringImpact，网页控件仍独立。monitoringResponses与11预设数值、身份元数据保持，M34的监视1／人民声望5不被一般风险覆盖。旧规则与原始聊天保留为历史，本项为最新机制解释。
 
 ### 2026-12-10：人民声望与监视的升降说明
 
 本轮按用户要求补全可读的升降原因，区分玩家行动、政治判断和剧情节点。声望提高依赖持续服务、守约、回应诉求、救援与长期补救；下降来自真实伤害、资源滥用、失约后拒不补救及党内伤害失责。单纯被监视或受压不自动扣声望。
 
-监视下降不再仅描述如何承受压力，必须说明公开问责形成实际约束、政治与机构调整导致行动收缩，或M31明确回1。新增说明不构成正式加减分、计时或按钮清档；不能以破坏服务或掩盖伤害降低监视。两项最低1级、M31固定1／5、全部11预设及网页独立手选保持，历史记录不改写。
+监视下降不再仅描述如何承受压力，必须说明公开问责形成实际约束、政治与机构调整导致行动收缩，或M34明确回1。新增说明不构成正式加减分、计时或按钮清档；不能以破坏服务或掩盖伤害降低监视。两项最低1级、M34固定1／5、全部11预设及网页独立手选保持，历史记录不改写。
 
 
 ### 2026-12-10：下方详情只显示声望与监视的综合后果
 
 用户要求截图所指下方详情区不再改变等级，仅综合两项显示后果。本项覆盖此前逐级按钮与监视／声望详情切换。保留上方两张卡片的独立1—5级选择、默认展开的升降说明及全宽11预设；下方沿用core-level-detail锚点，只读展示当前两项、组合处境和四方反应，不另存或回写等级。
 
-社区内与联盟内和教育业展示同一声望下的支持或评价，政府商业与FBI警方同时展示声望评价和当前监视反应。高声望与高监视可以并存，不能相互抵扣。处境标题按现有“获得支持”和“干扰与施压”描述组织阅读，不构成新结算阈值、胜负判定或自动改级公式。升降指南不在此重复；M31固定监视1／声望5、通缉独立、私人关系及全部固定剧情保持。
+社区内与联盟内和教育业展示同一声望下的支持或评价，政府商业与FBI警方同时展示声望评价和当前监视反应。高声望与高监视可以并存，不能相互抵扣。处境标题按现有“获得支持”和“干扰与施压”描述组织阅读，不构成新结算阈值、胜负判定或自动改级公式。升降指南不在此重复；M34固定监视1／声望5、通缉独立、私人关系及全部固定剧情保持。
 
 
 ### 2026-12-10：一致的选择卡与独立说明章节
 
-行动资源页将选择、变化解释与后果分开阅读：监视和声望两卡使用相同的简短选择布局；全宽预设之后的独立文字章节解释两项如何提高或降低；综合后果统一说明人民支持与政治监视关系以及四方反应。移动说明不删除升降条件、不增加状态或自动结算，两项独立、M31固定1／5及其他剧情约束保持。
+行动资源页将选择、变化解释与后果分开阅读：监视和声望两卡使用相同的简短选择布局；全宽预设之后的独立文字章节解释两项如何提高或降低；综合后果统一说明人民支持与政治监视关系以及四方反应。移动说明不删除升降条件、不增加状态或自动结算，两项独立、M34固定1／5及其他剧情约束保持。
 
 
 ### 2026-12-10：八阶段预设替换旧七阶段
 
-行动资源页的剧情比较依次为黑豹党成立、Trey入狱前、Trey入狱后、Blackwood轰炸前、Blackwood轰炸后、Trey获释后、结局前、结局后；保留四个自由组合，共12个预设。M11的1／2、M19的3／3、M43的3／3、M60的3／3沿用可调整方案，M31的监视1／声望5仍为固定快照。新增M18入狱前2／4、M30轰炸前4／4、M58结束进入M59前4／4均为可调整阅读方案，不补定正式触发公式或路线。
+行动资源页的剧情比较依次为黑豹党成立、Trey入狱前、Trey入狱后、Blackwood轰炸前、Blackwood轰炸后、Trey获释后、结局前、结局后；保留四个自由组合，共12个预设。M12的1／2、M20的3／3、M47的3／3、M64的3／3沿用可调整方案，M34的监视1／声望5仍为固定快照。新增M19入狱前2／4、M33轰炸前4／4、M62结束进入M63前4／4均为可调整阅读方案，不补定正式触发公式或路线。
 
-八阶段按4×2或2×4显示，四个自由组合按4×1或2×2显示；移除按钮下重复节点详情框。原有说明与lesson保留在数据及下载文档，按钮选择仍只载入监视与声望、不改通缉。M34和M55不再单列预设，但所有固定事件、人物去向及只读综合后果保持。
+八阶段按4×2或2×4显示，四个自由组合按4×1或2×2显示；移除按钮下重复节点详情框。原有说明与lesson保留在数据及下载文档，按钮选择仍只载入监视与声望、不改通缉。M38和M59不再单列预设，但所有固定事件、人物去向及只读综合后果保持。
 
 
 ### 2026-12-10：合并过时压力观察台，保留等级收束句
 
 用户确认行动资源页旧“压力分层观察台”已经过时。移除独立的通缉滑杆、监视下拉和三项旧压力情境，不再保留第二套通缉／监视状态。resource-gameplay.json中的wantedLevels、watchLevels和pressurePresets仅属于这套废弃展示，予以删除；现行“政治压力”资源循环及其他资源、社区玩法与原始聊天保持。
 
-仍适用的内容并入前面的通缉等级说明：归零只结束眼前追捕，不生成犯罪记录，也不回滚已有监视和社区评价；守法公共活动也可能引起政治关注；监视1级不保证无人调查，读数是玩家掌握的迹象，各机构保有职责与信息边界；五星仍是警务响应，国民警卫队、联邦军事干预与R5需要各自剧情及授权条件。新wantedNotes整理这些阅读边界，不增加资源、正式阈值或自动结算。1—3星声望极轻微负面影响、4—5星推动监视、网页控件独立与M31固定1／5继续沿用。
+仍适用的内容并入前面的通缉等级说明：归零只结束眼前追捕，不生成犯罪记录，也不回滚已有监视和社区评价；守法公共活动也可能引起政治关注；监视1级不保证无人调查，读数是玩家掌握的迹象，各机构保有职责与信息边界；五星仍是警务响应，国民警卫队、联邦军事干预与R5需要各自剧情及授权条件。新wantedNotes整理这些阅读边界，不增加资源、正式阈值或自动结算。1—3星声望极轻微负面影响、4—5星推动监视、网页控件独立与M34固定1／5继续沿用。
 
 旧标题“追捕结束，星级清零。政治关注另有节奏。”保留为“三种力量”等级部分末尾的视觉收束句，由levelCoda维护；不再作为第二套观察台的入口。旧版历史记录保留，本项为当前页面与下载文档的最新归并规则。
 
@@ -1601,7 +1605,7 @@ M31只确认一个声望峰值，不再表示四项各5。其他快照先沿用�
 
 特定剧情会明确要求给组织筹集资金；未完成该节点筹款条件就无法继续推进，个人余额充足本身不算完成组织筹款。除此之外，玩家自由选择额外转入的金额，不新增自动抽成、利息或组织资金反向提现机制。具体任务要求、金额与检查方式由相应关卡明确，本项不补定门槛，不给现有任务强行绑定示例金额，也不因付款自动改变声望或终章。
 
-社区项目的预算、用途记录与账目归入组织支出，不构成第三个钱包；资产权属、用途条件、居民授权和专业自主继续保留。M10等建党前的个人投入可经过筹备中的组织资金／公共活动预算，不把M11建党提前。两类资金是游戏资金界面与流转规则，不能据此把全城公共资产归为Simone或PLP所有。
+社区项目的预算、用途记录与账目归入组织支出，不构成第三个钱包；资产权属、用途条件、居民授权和专业自主继续保留。M11等建党前的个人投入可经过筹备中的组织资金／公共活动预算，不把M12建党提前。两类资金是游戏资金界面与流转规则，不能据此把全城公共资产归为Simone或PLP所有。
 
 ### 2026-12-10：有限资金的建设沙盘与可见场所升级
 
@@ -1707,11 +1711,9 @@ Simone沿着几张单据追查，发现商业合同、工资和街头势力互�
 
 仓库答应付清装卸工的工资。一个抱着纸袋的女人却把刚写好的和解书推回柜台。她叫Evelyn Brooks，袋里装着夜班女工领走的计件票。工头把分拣算作家属帮忙，工资册上一个女人的名字也没有。Simone认出其中两人，昨晚她来取货时，天都快亮了，她们还在干活。
 
-Simone陪她们挨家核对票根。工头同意把争议工钱单列，Evelyn请女工自己选两个人去谈。等那两个人走远，Simone才发现Evelyn也没给自己留个座位。
+装卸工的纠纷暂时解决，几家商户免于停业，但一户居民仍担心仓储扩建会迫使自己搬走。Simone把问题带回服务处，Clarence承诺继续跟进，没有把家族的商业利益解释成所有居民的共同利益。两人由此建立了可以合作、也需要不断核实承诺的关系。
 
-纠纷暂时解决，几家商户免于停业，但一户居民仍担心仓储扩建会迫使自己搬走。Simone把问题带回服务处，Clarence承诺继续跟进，没有把家族的商业利益解释成所有居民的共同利益。两人由此建立了可以合作、也需要不断核实承诺的关系。
-
-临走时，Clarence把自己的电话号码写给她。Bellandi这个姓已经出现在合同、回电和旁人的称呼里，真正坐在她面前、安排工作并解释条件的人却一直是Clarence。此后的生意和社区请求仍先经过他；更深的家族与市政关系将在后续任务中逐步展开。
+临走时，Clarence把自己的电话号码写给她。Bellandi这个姓已经出现在合同、回电和旁人的称呼里，真正坐在她面前、安排工作并解释条件的人却一直是Clarence。门口，Evelyn还在等她。她需要一个亲眼见过夜班的人。
 
 > **Clarence：** 他们认识我的脸，知道我的服务处在哪儿。电话不回，明天堵在门口的人也是来找我。
 >
@@ -1719,9 +1721,29 @@ Simone陪她们挨家核对票根。工头同意把争议工钱单列，Evelyn�
 >
 > **Evelyn：** 他要我签字，说仓库的人都领到钱了。那我得先问一句，他管谁叫仓库的人？
 
-**收束：** Simone先与Clarence的独立黑人建制派网络建立联系，并开始认识其与Bellandi家族的合作渠道。M04不安排与Bellandi Jr.或Sr.直接见面；M21才由Clarence引介正式市政合作。Clarence与家族密切合作，BCPC及其社区支持基础不属于Bellandi。
+**收束：** Clarence替装卸工争到了工资。夜班分拣工的计件票却还在Evelyn的纸袋里，和解书上没有她们的名字。
 
-### M05 — Federal Business / 联邦事务
+### M05 — The Night Shift / 夜班名单
+
+清晨六点，Evelyn把一袋计件票倒在洗衣房的折衣桌上。她已经跑了三个月。仓库答应补发工资，条件是交一张有真名、住址和户主签字的名单。好几位女工一听就把票收回了口袋。
+
+Simone跟着她走完夜班工人的回家路。有人在站台上换鞋，赶去做第二份工。另一位女工和女伴租住在Velvet，房东一直以为她们是姐妹。她愿意当面作证，却不肯把住址留给工头。
+
+Simone找来自己的提货单，按车次和她们逐一核对装箱数。女工们决定用工号结算，各自当面领钱。Clarence能约到仓库经理，谁坐上谈判桌则由她们自己选。Evelyn把粉笔递给最后一班下工的人。
+
+开会时工头只朝Simone伸手。她把提货单放到两位代表面前，坐回旁听席。一个代表念出还差的工钱，另一个问，下星期一开工，谁来保证她们还能进门？
+
+发薪日，女工们逐一领回欠薪。下个星期一，工头照旧锁上侧门。两位代表拿着刚签过的排班表走到正门，带着整班人打了卡。Evelyn留下纸袋，把一张写着Velvet咖啡馆地址的车票塞给Simone。
+
+> **Simone：** 你跑了三个月，怎么没选你？
+>
+> **Evelyn：** 我星期一不用进那扇门。她们得进。
+>
+> **女工代表：** 钱请点两遍。地址那栏，给我划掉。
+
+**收束：** 夜班工人领到欠薪，工友自己保管联系名单。此后，Velvet的常客知道该把求助电话打给谁。
+
+### M06 — Federal Business / 联邦事务
 
 一次联邦调查打断了Simone与地方商户的交易。Hale和Mitchell带着正式证件出现，他们对账目、运输与地方犯罪团体的了解远超普通巡警。Hale第一次与Simone谈话时态度克制，甚至点出一个正在威胁她朋友的危险集团。
 
@@ -1739,7 +1761,7 @@ O'Connor因为个人犯罪问题被捕。Simone奔走寻找律师和关系，Mit
 
 **收束：** 埋下线人招募伏笔，但保持玩家当时认知的有限性。Hale由犯罪调查进入政治调查的变化尚未完成。
 
-### M06 — Sunday Dinner / 周日的晚餐
+### M07 — Sunday Dinner / 周日的晚餐
 
 一个周日，Vivian回到家中吃饭。Isaiah Walker比往常来得早，带着修车铺剩下的糕点，还夸耀自己最近又参加了免费的政府健康检查。Simone一边做饭，一边问他那辆旧车究竟准备修到哪一年。
 
@@ -1757,7 +1779,7 @@ Leon带来参军的消息，打断了关于医学的谈话。他希望军队能�
 
 **收束：** 医学与战争双线首次进入私人生活，不立刻触发公开指控或完整调查。
 
-### M07 — A Ticket to Saigon / 前往西贡的车票
+### M08 — A Ticket to Saigon / 前往西贡的车票
 
 Leon准备入伍的那天，Simone陪他回到童年生活过的街区。他把不再使用的工具交给邻居，和拖欠房租的家人谈最后一遍开支，并把未来工资的一部分许给母亲。参军对他首先是一项经济决定。
 
@@ -1775,7 +1797,7 @@ Simone想为他安排一份街头工作，Leon拒绝了。他说不想再替别�
 
 **收束：** Leon离城参战。战后互助与合作修理厂的约定，为返乡及最终老兵运动保留私人联系。
 
-### M08 — The Last Speech / 最后的演讲
+### M09 — The Last Speech / 最后的演讲
 
 Simone起初是在朋友的车里听见Marcus K的录音。关于黑人自卫、政治自主与殖民压迫的讨论，比要求她无条件忍耐的劝告更接近街头经验。她带着好奇去听公开演讲，却仍坐在离出口最近的位置。
 
@@ -1793,7 +1815,7 @@ Marcus没有替所有人的生活提供现成答案。他谈论经济控制、�
 
 **收束：** 思想启蒙转化为具体合作。Marcus事件是虚构迁置，调查异常不等于给真实遇刺案强加单一历史结论。
 
-### M09 — The Queens' Night / 女王之夜
+### M10 — The Queens' Night / 女王之夜
 
 Velvet District的通宵咖啡馆是Simone熟悉的安全角落。夜班工人、表演者与无处可去的年轻人会在清晨共用几张桌子；有人没有稳定证件，有人不敢回家，却都知道谁会在门口替自己留一杯咖啡。
 
@@ -1817,7 +1839,7 @@ Evelyn正替被辞退的女招待和遭驱赶的同性恋、跨性别常客收�
 
 **收束：** 街头反抗转入生存需求。互助住所的起因具体化，避免把性少数解放只写成主角的身份标签。
 
-### M10 — Our House / 我们的家
+### M11 — Our House / 我们的家
 
 Simone找到一处价格低廉但破损严重的住宅。她用地下经济积累的资金付下最初费用，O'Connor带着工具赶来，其他居民有人打扫、有人修窗，也有人怀疑这不过是另一种依附关系。
 
@@ -1839,7 +1861,7 @@ Simone最后没有独自保留住宅的全部决定权。晚饭时，十几个�
 
 ## 第二幕 · 黄金时代
 
-### M11 — The Panthers / 黑豹
+### M12 — The Panthers / 黑豹
 
 第一间党部设在普通商铺里。Robert把租约、名单和会议记录摆在桌上，Trey则反复修改组织的政治表述。Simone负责把街头青年带来，却很快发现，过去愿意跟她做事的人，不一定愿意准时参加一场漫长会议。
 
@@ -1859,7 +1881,7 @@ Evelyn答应筹办文化夜校，带来的第一份名单却只有她自己。�
 
 **收束：** PLP成立，四方合作与Simone跨部门角色确立；游戏职务体系按V5.0设定。
 
-### M12 — Ten Points / 十点纲领
+### M13 — Ten Points / 十点纲领
 
 成立后的第一场纲领会议没有采用Trey预想的抽象讨论方式。Franklin带来居民收据和求助信，Robert记录大家重复最多的要求，Ed追问这些愿望如何获得现实力量。Simone坐在门边，听到熟悉的生活困境第一次被写成政治语言。
 
@@ -1879,7 +1901,7 @@ Simone与年轻成员把第一批文本送到商铺、酒吧和学校附近。�
 
 **收束：** 十点纲领成为后续任务的生活承诺；具体政治词句为虚构编写，不冒充真实纲领原文。
 
-### M13 — The People's Guard / 人民的卫队
+### M14 — The People's Guard / 人民的卫队
 
 党部不断收到关于盘查、殴打与拘留的求助。Trey与Robert决定开展公开监督执法活动，要求成员理解法律边界、记录现场并保护居民，而不是借组织名义寻求私人报复。
 
@@ -1903,7 +1925,7 @@ O'Connor表现出出色的现场组织能力。他记住失散人员、联系家
 
 **收束：** PLP公开自卫与监督形象建立，O'Connor进入安全体系。
 
-### M14 — At the Capitol / 州议会
+### M15 — At the Capitol / 州议会
 
 州议会讨论限制公开携带武器与政治活动的新法案。报纸把PLP照片放在法案报道旁，Robert认为这既是法律问题，也是一次迫使全国看见社区处境的机会。
 
@@ -1923,7 +1945,7 @@ Rhode及州政府的强硬立场进入公开辩论。抗议没有阻止所有限
 
 **收束：** 全国关注与州级限制同时增强，为Trey司法危机及联邦政治监控作铺垫。
 
-### M15 — Survival Pending Revolution / 革命之前的生存
+### M16 — Survival Pending Revolution / 革命之前的生存
 
 新成员增加以后，党部收到的求助远远超过它的能力。Franklin让Simone暂时放下扩张计划，陪他走访最早来过党部的几户居民。他们不是缺少政治口号，而是缺食物、住房和能够维持生活的工作。
 
@@ -1941,7 +1963,7 @@ Ed提出继续提供地下经济收入，认为不能在合作社尚未站稳时
 
 **收束：** 生存计划启动，犯罪资金向公共用途和自主生产转型；项目年代按架空黄金时代提前。
 
-### M16 — Breakfast for the People / 人民的早餐
+### M17 — Breakfast for the People / 人民的早餐
 
 免费早餐中心开门前一晚，食材还没有全部到齐，厨房的炉子也出了故障。Simone和志愿者忙到深夜，Franklin挨家联系家长，Robert重新排值班表。孩子们早上会来，不会因为政治计划尚未完善就少饿一天。
 
@@ -1959,7 +1981,7 @@ Ed带来缺少的物资，Trey坐在小桌旁听孩子谈学校。几位领导�
 
 **收束：** 黄金时代获得具体情感记忆；早餐中心成为今后繁荣、轰炸和尾声回望的共同地点。
 
-### M17 — Medicine for the People / 人民的医疗
+### M18 — Medicine for the People / 人民的医疗
 
 厨房不断遇到生病的孩子和无法承担检查费用的成年人。Simone找到一间可以改成诊所的旧商铺，Helen Morris愿意负责医学工作，但先说明：组织不能因为付了房租，就决定病人的治疗。
 
@@ -1981,7 +2003,7 @@ Vivian带着同学来做志愿工作，在这里第一次把大学训练与姐�
 
 **收束：** 社区诊所与独立医疗原则确立，Caldwell以可信学术权威登场，后续反差因此成立。
 
-### M18 — Four Panthers / 四只黑豹
+### M19 — Four Panthers / 四只黑豹
 
 Blackwood的第一批公共服务逐渐稳定，Trey邀请核心干部共进晚餐。Robert带来新账目，Franklin还没坐下就谈起下一条街的住房，Ed则开玩笑说所有人都忘了钱最初从哪里来。
 
@@ -1999,7 +2021,7 @@ Trey分别承认几人的贡献，提出过渡安排，而不是把某一方一�
 
 **收束：** 四方合作的高点与独立矛盾同时展示；不能把日后的争权全部解释成O'Connor操纵。
 
-### M19 — Free Trey / 释放特雷
+### M20 — Free Trey / 释放特雷
 
 一次与警方有关的严重冲突使Trey被捕。消息传到党部时，成员掌握的情况并不完整：有人看到受伤者，有人只听到枪声，报纸已经印出最先的结论。Simone必须先确认人员与家属的情况，而不是用愤怒代替事实。
 
@@ -2019,7 +2041,7 @@ Robert接下日常领导工作。他一面组织法律援助与公开声援，�
 
 ## 第三幕 · 空缺的王座
 
-### M20 — Three Men, One Party / 三个人，一个党
+### M21 — Three Men, One Party / 三个人，一个党
 
 Robert接管后做的第一件事，是让所有部门按时提交账目与工作报告。过去由Trey一句话协调的事情，现在必须经过会议、签字和争论。许多人承认他的职务，却仍习惯在真正困难时问Trey会怎么想。
 
@@ -2037,7 +2059,7 @@ Robert任命O'Connor为安全事务主管，希望稳定总部和各部门联系
 
 **收束：** 三方竞争开始。O'Connor通过实际工作进入核心，不把党内分歧写成单纯的渗透产物。
 
-### M21 — The Machine / 政治机器
+### M22 — The Machine / 政治机器
 
 Anthony Bellandi Jr.就任市长之后，Clarence联系Simone，安排她代表PLP参加社区改革的正式会谈。走进市政厅，她先看见熟悉的Clarence，随后才被介绍给Bellandi Jr.、Sr.及其他到场的家族政治人物。服务处里听过的那些姓氏与电话，在此变成了具体的人和公职。
 
@@ -2057,7 +2079,7 @@ Redmond带来一份青年就业项目的候补名单参加市政会谈。市长�
 
 **收束：** 有限市政合作形成，资助速度与组织自主之间的张力延续至重建和终章。
 
-### M22 — War Profits / 战争利润
+### M23 — War Profits / 战争利润
 
 军工集团的公开活动邀请地方政治人物、工会和社区代表参加，Simone因Bellandi关系得以进入。大厅里展示新设备、就业数字与政府订单，窗外港口则不断装载战争物资。
 
@@ -2075,7 +2097,7 @@ Leon寄来的信在任务中穿插出现。他没有描绘新闻里那种整齐�
 
 **收束：** 战争经济被写成结构性利益问题。Hale没有发动战争，地方资本也不只依附他个人。
 
-### M23 — The Missing Records / 消失的记录
+### M24 — The Missing Records / 消失的记录
 
 Vivian在大学整理旧档案时，再次见到Isaiah医疗卡上的项目编号。起初它只是几份重复登记，随着查阅深入，几十年的检查记录却不断出现，完整治疗资料反而十分稀少。
 
@@ -2093,7 +2115,7 @@ Simone想利用组织关系取得更多文件，Vivian拒绝在没有患者同�
 
 **收束：** 医学调查从私人疑问升级为有程序的研究，保留证据不足与受害者不愿相信之间的情感冲突。
 
-### M24 — In the Name of Science / 以科学之名
+### M25 — In the Name of Science / 以科学之名
 
 Caldwell回到大学作公开演讲，谈公共卫生研究如何为社会带来长期利益。Vivian坐在过去最愿意向他请教的学生席上，这次却带着整理好的记录和无法回避的问题。
 
@@ -2111,7 +2133,7 @@ Vivian第一次把调查细节完整告诉Simone。姐姐立即把它理解成�
 
 **收束：** Caldwell的权威辩护与制度性阻力成形；后续与Hale的掩盖合作不被提前写成实验最初动机。
 
-### M25 — I Am a Man / 我也是一个人
+### M26 — I Am a Man / 我也是一个人
 
 市政工人长期承担最脏、最危险的工作，却得不到相应工资和保障。一场严重的工作事故让已经积累的愤怒公开化，工人决定停工，并要求城市承认他们首先是有家庭、有尊严的人。
 
@@ -2129,9 +2151,9 @@ Redmond为罢工工人安排与议员、家长和教会组织的会面。他支�
 >
 > **Simone：** 那我们明天还得给他们的孩子准备早餐。
 
-**收束：** 劳工运动与民权运动建立直接关系，为M26的死亡和全城反应提供情感及组织前置。
+**收束：** 劳工运动与民权运动建立直接关系，为M27的死亡和全城反应提供情感及组织前置。
 
-### M26 — The City Burns / 燃烧的城市
+### M27 — The City Burns / 燃烧的城市
 
 Kingwood遇刺的消息传来时，罢工支持者正在筹备下一次集会。电话在党部与教会间不断响起，Simone赶到工人家庭所在的街区，看见刚刚一起游行的人已经无法相信此前的和平承诺。
 
@@ -2139,31 +2161,49 @@ Kingwood遇刺的消息传来时，罢工支持者正在筹备下一次集会。
 
 Robert要求维持纪律和公共服务，Franklin试图把悲痛转为持续群众行动，Ed认为组织必须回应国家暴力。Simone在他们的不同命令之间救助居民，也面对旧街头伙伴借混乱牟利的行为。
 
-Bellandi市政府寻求恢复秩序，一些有限合作因此被重新解释为政治责任。Hale把公开危机视为扩大调查的机会，但不能被写成创造了所有暴乱与社会愤怒的人。
+市政府要求恢复秩序。前一天还在同一张桌上谈合作的商户和党员，今天各自接到市长办公室的电话，要求他们为街上的损失负责。Hale把这些通话记录也列进了调查范围。
 
 Donnelly以保护西区为由扩大搜查和拘留，把损坏商铺、抗议和普通围观混在一起处理。事后，他要求警员统一报告口径，Ellis看到所谓街区经验正在成为拒绝公开解释的理由。
 
-天亮之后，Simone经过前一天尚在营业的商店，看到居民一边清理碎片一边继续生活。工人的诉求没有因为Kingwood死亡而自动实现，PLP内部也没有因为共同悲痛而真正统一。
-
 动荡期间，Redmond把服务处临时改成家属联络点，推动停止不分对象的拘捕，同时在广播中呼吁居民回家。有人因他的协调找到失散亲人，也有人质问他为什么要求街头平静，却无法保证警察停止施压。Simone与他共同安排居民避险，争论仍留到天亮之后。
 
-街头稍静，Ed问Simone还记不记得那些被拘留的邻居。她当然记得。那一夜，她跟Ed一起参与了对西区警察局的袭击。回到互助住所时，她在台阶上坐了很久，直到值夜的女工下班，认出她外套上的血。
+天亮之后，Simone经过前一天尚在营业的商店，看到居民一边清理碎片一边继续生活。工人的诉求没有因为Kingwood死亡而自动实现，PLP内部也没有因为共同悲痛而真正统一。
 
-第二天，Robert把两人叫到党部，问是谁替全党作了决定。Ed把椅子往前挪，准备一个人答话。Simone打断了他。Evelyn刚从医院回来，手里还攥着找不到亲人的三户人家的电话号码。她问这两个人，谁愿意跟她一起回电话。
+当晚，家属联络点换班前，Evelyn核完最后一批电话。还有三户人家没有消息。Ed站在街对面等Simone，问她愿不愿意跟自己去西区警察局。
 
 > **Franklin：** 悲伤会把人带到街上，可要让他们下星期还在一起，我们得做更多事。
 >
+> **Evelyn：** 我答应他们，找到人就回电话。
+
+**收束：** 罢工委员会仍在寻找被拘留的工人。Robert要求守住联络点，Ed却要Simone和他一起行动。
+
+### M28 — West End Precinct / 西区警察局
+
+联络点的电话又响了。Ed说再等下去，明天还会有新的名字。Simone知道Robert没有同意这次行动。她把值班交给别人，跟Ed走了。
+
+当晚，Simone与Ed一起参与了对西区警察局的袭击。她回到互助住所时，收音机正一遍遍播报警局的伤情。值夜的女工在台阶上坐下来，拿湿毛巾擦她袖口的血。Simone说不出那是谁的血。
+
+第二天，Robert把两人叫进党部，追问谁授权他们代表全党行动。Ed把椅子往前挪了挪，想一个人答话。Simone打断了他。窗外有人喊他们的名字，Franklin起身把窗关上。
+
+Evelyn从医院带回三张电话条。Simone挨个拨号。最后一位母亲认出了她的声音，问她昨晚为什么没守在电话旁。她把自己去了哪里说了一遍，听筒那头很久都没有声音。
+
+律师分别约两人谈话。Ed可能重新入狱，Simone也要面对调查。回家路上，她看见那位母亲仍在联络点等人，便拉过一把椅子，和她一起等到换班。
+
 > **Ed：** 他们没有等我们准备好才动手。
 >
 > **Robert：** 我问的是谁同意了。
 >
 > **Simone：** 我同意了。你别光看他。
+>
+> **Evelyn：** 这三个电话，你跟我一起打。
 
-**收束：** 警方开始调查警察局遇袭案。Simone承认自己主动参与，Ed面临重新入狱的风险。两人的决定引发了党内问责。
+**收束：** Simone承认是自己决定参与袭击。党内开始追究授权责任，警局案的传唤接连送到。
 
-### M27 — Coming Home / 回家
+### M29 — Coming Home / 回家
 
 Leon返乡时没有提前告知所有朋友。他提着行李走出车站，发现街区的商店换了招牌，熟悉的朋友有些已经不在，而Simone正在指挥人给合作社搬设备。
+
+Simone把一摞警局案的律师函塞进车门，才腾出座位给Leon。她原想先把事情告诉他，看到他在后视镜里盯着一辆警车，便关了收音机，问他要不要把车窗摇下来。
 
 欢迎晚餐很快暴露出彼此的隔膜。朋友希望听战场故事，Leon却不愿成为娱乐；有人把军人一概视为战争帮凶，他则觉得自己替别人承担的东西被轻易否定。
 
@@ -2179,7 +2219,7 @@ Simone按照从前约定带他看修理厂，发现他的工作能力仍在，�
 
 **收束：** Leon由孤立返乡者走向互助组织者，其主体性独立于PLP，最终运动由自身经验推动。
 
-### M28 — Another Kennedy / 另一个Kessler
+### M30 — Another Kennedy / 另一个Kessler
 
 Robert F. Kessler的竞选活动来到城市附近，吸引希望延续民权、反贫困与反战改革的人。Vivian对公开制度仍保有期待，Simone则通过市政关系接触活动组织者，看到合法政治如何调动资源与注意力。
 
@@ -2197,7 +2237,7 @@ Kessler随后在竞选期间遇刺。不同于序章那次全家围着广播的�
 
 **收束：** 保留英文原题Another Kennedy，游戏人物仍为Robert F. Kessler；不把真实遇刺案责任并入虚构阴谋。
 
-### M29 — Law and Order / 法律与秩序
+### M31 — Law and Order / 法律与秩序
 
 1968年选举使电视与街头都充满“法律与秩序”的口号。Whitmore把序章大学事件改写成自己抵抗联邦权力的政治资本，利用城市冲突争取更广泛支持。
 
@@ -2207,21 +2247,35 @@ Noland最终胜选，但他要到1969年才就任。新闻里的权力交接并�
 
 Hale与地方机构接触增加。他不直接指挥州长，也没有能力决定每一种政策，但能够将不同部门的恐惧与利益带到同一张协调桌上。Simone暂时只感到检查变多、合作变难，尚未看到完整的Black Winter结构。
 
-选后会议快结束时，Ed的律师送来新的传唤通知。警察局遇袭案一直没有结案，重新入狱的可能越来越大。Ed把自己那份会议记录留给Simone，唯独抽走了夹在里面的早餐中心合影的翻印件。
+选后会议快结束时，Ed的律师送来新的传唤通知。警察局遇袭案一直没有结案，重新入狱的可能越来越大。Ed把自己那份会议记录留给Simone，只抽走了夹在里面的那张早餐中心合影。
+
+> **Robert：** 他们想过安稳日子。我们得听明白，谁把这件事变成了选票。
+>
+> **Ed：** 选举结束了。我的案子还没有。
+
+**收束：** Noland胜选，尚未就任。警局案再次传唤Ed，他面临重新入狱的风险。
+
+### M32 — Exile in Cuba / 流亡古巴
+
+Simone在早餐中心收完最后一张桌子，发现Ed还坐在角落里。多年来，谁能赊货、谁肯担保、谁的话要打个折扣，都是他教她认的。今天他只问了一句，要是自己回了监狱，她打算怎么办。
+
+律师来电催Ed到庭。Ed走前说，自己不会再回那间牢房。Simone把他忘在桌上的外套追到街口，他却已经走了。她没有跟他走，第二天照约去见了自己的律师。
 
 几天后，收音机里传来他的声音。Ed已经出逃古巴。广播员把同一段声明放了两遍。第二遍还没播完，夜总会的经理就到了门口，问Simone这个星期工钱该找谁领。她说她还不知道。
 
 桌上多了一份追查Ed国内联系的通报。最后一页列着Blackwood的合作社和诊所。Robert认出其中好几个名字来自当年的公开募捐名单。
 
-> **Robert：** 他们担心的东西，有些是真的。我们若只嘲笑他们，就永远不知道谁把恐惧变成了选票。
->
+Franklin从抽屉里找出旧传单，和Simone挨个核对机构名称。连早已搬走的诊所都按旧地址列在通报上。街坊问周末的庆典还办不办，Robert让他们自己投票。傍晚，孩子们又把彩旗挂了起来。
+
 > **Ed：** 你留在这儿，他们也会来找你。
 >
 > **Simone：** 已经有人在找我了。你倒是说说，我该怎么跟他们解释？
+>
+> **Franklin：** 他们管这叫联络网。你翻过来，背面是给孩子买牛奶的收据。
 
-**收束：** Ed流亡古巴，仍保留党籍。追查他的国内联系成了Black Winter扩大行动的借口。正式驱逐要到M45。
+**收束：** Ed在古巴流亡，仍保留党籍。Black Winter借追查他的国内联系扩大行动。Simone暂时没有答应接管生意。
 
-### M30 — The Promised Land / 应许之地
+### M33 — The Promised Land / 应许之地
 
 Blackwood举行社区庆典。Simone沿着自己曾处理帮派纠纷的街道走过，如今这里有早餐中心、诊所、修理合作社和居民会议室。一个过去替她讨债的青年穿着工作服，抱怨起供应商交货太慢。
 
@@ -2237,9 +2291,9 @@ Vivian在庆典间隙收到公共卫生内部人士的消息，终于获得能�
 >
 > **Simone：** 那就让他们把抱怨也写进下一次预算。
 
-**收束：** 第一次繁荣必须被充分体验，形成M31无法替代的物质与情感损失；不把社区理想化为没有内部问题的乌托邦。
+**收束：** 第一次繁荣必须被充分体验，形成M34无法替代的物质与情感损失；不把社区理想化为没有内部问题的乌托邦。
 
-### M31 — Blackwood Massacre / 黑木区大屠杀
+### M34 — Blackwood Massacre / 黑木区大屠杀
 
 追查Ed的通报变成了联邦行动的理由。Robert在广播里听见官员把接济过囚犯家属的厨房称作海外指挥的据点。Evelyn打电话要求更正，电台请她明早再来。还没等到天亮，街区就停电了。
 
@@ -2261,23 +2315,21 @@ Brennan批准部分地方情报共享及市警配合，Vance负责州警道路�
 >
 > **Franklin：** 是。所以接下来不能只让这条街替我们记得。
 
-**收束：** Ed出逃是行动的直接导火索。轰炸由联邦方面决定，具体授权仍有疑点。谁在此前筹划、谁借机扩大行动，要等M54的文件公开。
+**收束：** Ed出逃是行动的直接导火索。轰炸由联邦方面决定，具体授权仍有疑点。谁在此前筹划、谁借机扩大行动，要等M58的文件公开。
 
 ## 第四幕 · 黑暗时代
 
-### M32 — From the Ashes / 从灰烬中重生
+### M35 — From the Ashes / 从灰烬中重生
 
 灾后第一场重建会议在临时食堂举行。地图上标着倒塌房屋与失踪居民，桌边的人却首先争论在哪里过冬。Simone过去习惯把钱投到最需要的地方，现在发现几乎每一处都同样急迫。
 
 Franklin组织居民清点仍可使用的设备、找到愿意继续工作的成员，再联系未受损的街区提供协助。有人希望尽快恢复过去的Blackwood，也有人觉得旧模式已经证明无法保护他们，不愿再交出积蓄。
 
-救援会上，几个安置点各派了一名代表。他们坚持由Evelyn带着住户的意见进中央会议。Robert交给她Ed空出来的席位，自己继续主持党务，Franklin掌管公共财政与重建，Evelyn负责政治联络和居民代表工作。三个名字写在同一页上。
+救援会上，几个安置点各派了一名代表。他们坚持由Evelyn带着住户的意见进中央会议。中央会议接受了这份推举。Evelyn接替Ed进入领导层。Robert继续主持党务，Franklin掌管公共财政与重建，Evelyn负责政治联络和居民代表工作。三个名字写在同一页上。
 
 Bellandi家族提出快速重建方案。承包商、私人投资与市政资源能够让住房更早恢复，但土地、产权与未来租金也会改变。年轻市长认为不能让居民长期住在帐篷里，Vincent则把商业风险写进看似中立的合同。
 
 Simone陪受灾家庭讨论选择，不能代替他们把等待共同体重建视为天然正确。Vivian提醒，公共卫生已经不允许无限拖延；Franklin则试图提出兼顾临时安置与长期所有权的有限合作。
-
-同一晚，Ed留下的几名经理和街头伙伴在餐馆等Simone。她接手了Ed原先掌握的犯罪和地下势力，连同尚未结清的工钱、赌债和旧日人情。第二天的救援车靠她找来的钱重新上路。有人把那笔钱记成了无偿捐款，没人问车钥匙以后归谁。
 
 O'Connor参与物资与失散人员登记，继续成为可信赖的帮手。夜里，Simone把最早的合影从烧坏的相框中取出。重建开始，但没有人能假装回到灾难发生前那个仍然完整的组织。相纸背面还留着一串签名。Evelyn和她按着那串名字，找回了能在明早开火的第一班人。
 
@@ -2285,13 +2337,31 @@ O'Connor参与物资与失散人员登记，继续成为可信赖的帮手。夜
 >
 > **Franklin：** 所以临时的安排，不能悄悄变成他们永远搬不回来的理由。
 >
+> **Evelyn：** 我替住户带来了三个问题。先说头一个，今晚谁能回去住？
+
+**收束：** Robert主持党务，Franklin负责社区财政，Evelyn凭安置点的委托接替Ed进入领导三角。明早运送物资的车还缺一笔钱。
+
+### M36 — Who Pays the Bill? / 谁来付账
+
+重建会议散场后，Simone赶到餐馆，夜总会经理和Ed的几个老伙伴还在等她。桌上放着两本薄册，一本记着欠伙计的工钱，一本记着赌场的债。经理问，明早拿不到钱的人该去敲谁的门。
+
+她认得那些签名。一个司机从前替她运过家具，现在车上装满了安置点的毛毯。车主欠着他两周工钱，他没法再白跑一趟。Simone给Franklin打电话，得到的答复是公共账上只够明天的早饭。
+
+她把两本册子一起接了过来，答应先付工钱。Ed过去掌握的赌场、夜总会和街头人手，从这晚起遇事都来找她。她用自己的名字签了第一笔支出，没有动用中央的印章。
+
+天刚亮，车就开进了安置点。一个商户帮着卸完毛毯，问Simone，既然现在她说了算，店里每周交的那笔钱还要不要交。她看见他手里的收条，抬头才发现Evelyn也在看她。
+
+Evelyn划掉物资簿上的“无偿捐赠”，把原始收据夹了进去。她把毛毯分出去，留了一份副本给商户。下次有人来收钱，他总算知道可以找谁当面对账。
+
 > **Evelyn：** 这张单子谁签的？
 >
 > **Simone：** 我。你要是问谁准我用这笔钱，也是我。
+>
+> **商户：** 那我那张，你也给签个名吧。
 
-**收束：** 轰炸后的领导三角由Robert、Franklin与Evelyn组成。Simone仍任行动事务部长，她对地下网络的支配来自私人关系，中央没有授予她第四个席位。
+**收束：** Simone仍任行动事务部长。她靠私人关系接手地下网络，没有得到中央的第四个席位。救援用过的收据后来成了商户要求查账的凭据。
 
-### M33 — Rainbow / 彩虹
+### M37 — Rainbow / 彩虹
 
 Franklin先请Simone陪他去那些过去很少合作的街区。South Side的拉丁裔组织不愿只在黑人社区受灾时被想起，Uptown的白人工人担心被当作政治宣传里的点缀，原有帮派则怀疑停火会让自己失去保护。
 
@@ -2311,7 +2381,7 @@ Franklin请Redmond支持跨族群的共同诉求。Redmond愿意协助学校和�
 
 **收束：** UPF成立，联盟成员保有自主权。Franklin的群众组织能力与Simone的跨街区实践形成情感高点。
 
-### M34 — Judas / 犹大
+### M38 — Judas / 犹大
 
 Franklin准备召开更广泛的社区会议，讨论灾后住房、公共财政和工人合作。Simone见到他时，他正为一些看似琐碎的分歧奔走：谁能代表一栋楼，哪家工会愿意派人，食物是否足够。
 
@@ -2321,7 +2391,7 @@ Franklin在地方执法与虚构反情报行动相关的事件中遇害。Simone
 
 她随后面对的不是一个清晰的复仇目标，而是家属、受惊的社区成员和已经准备好会议的代表。有人不敢接受死亡，有人要求立即行动，O'Connor同样表现出震动，并帮助处理事务。
 
-事件之后，Brennan维护官方说法并限制市警材料流转。他批准过的地方情报共享与警务配合需要留下记录，不能以不知道全部计划免除责任；也不能由局长身份反推他预先掌握所有开火细节。O'Connor的确证仍保留至M52。
+事件之后，Brennan维护官方说法并限制市警材料流转。他批准过的地方情报共享与警务配合需要留下记录，不能以不知道全部计划免除责任；也不能由局长身份反推他预先掌握所有开火细节。O'Connor的确证仍保留至M56。
 
 Simone回到Franklin暂时空下的办公室，看到他没有寄出的便条与未完成的预算。他刚刚使不同的人相信可以共同决定未来，现在所有人都在等她解释下一步。她第一次明白，失去一个人和失去一座建筑不是同一种损失。
 
@@ -2329,9 +2399,9 @@ Simone回到Franklin暂时空下的办公室，看到他没有寄出的便条与
 >
 > **同伴：** 他们已经到了。都在问，他什么时候过来。
 
-**收束：** Franklin固定死亡。O'Connor责任存在但此时不向玩家证实，最终揭露保留到M52。
+**收束：** Franklin固定死亡。O'Connor责任存在但此时不向玩家证实，最终揭露保留到M56。
 
-### M35 — The Funeral of a Brother / 兄弟的葬礼
+### M39 — The Funeral of a Brother / 兄弟的葬礼
 
 Franklin的葬礼由许多互不熟悉的人共同筹办。合作社工人带来椅子，教会安排场地，帮派成员想穿着自己的标志参加，UPF代表则担心悼念现场变成新的冲突。
 
@@ -2349,7 +2419,7 @@ O'Connor站在灵柩附近，和其他人一起搬运花圈、照看家属。Sim
 
 **收束：** 个人哀悼与组织责任相连，联盟失去关键协调者，党内路线争论开始失去缓冲。
 
-### M36 — The Wrong Man / 错误的嫌疑人
+### M40 — The Wrong Man / 错误的嫌疑人
 
 Franklin死后，党部里的一次迟到、一段未解释的电话和一笔异常收入，都开始被当作线人证据。Simone收到互相矛盾的举报，过去熟悉的成员也不愿再单独谈话。
 
@@ -2367,7 +2437,7 @@ Ellis协助遇害者家属报案，Simone第一次处在需要接受这名熟悉
 
 **收束：** 明确党内真实责任。借鉴案件不等于宣判真实历史人物的全部事实，游戏受害者与细节为虚构重组。
 
-### M37 — The Trial / 审判
+### M41 — The Trial / 审判
 
 Harrington宣布对相关党内犯罪和领导责任展开调查。Robert需要同时面对律师、记者与组织成员，无法再像以前那样日常掌握全部党务。对公众而言，真实案件与政治标签已经被放进同一段新闻。
 
@@ -2379,7 +2449,7 @@ Robert接连缺席。Evelyn主持公开会议，挨家解释为什么这周领�
 
 司法压力延伸到羁押与家属等待。Kincaid掌管的县警体系使律师和家属面对延迟沟通、待遇投诉及记录核对；县警不能决定判决，具体收押安排随案件程序深化，不在这里补定完整司法流程。
 
-任务结束，Robert仍被司法程序缠住，而党部已经形成新的工作习惯。本任务呈现前期追诉与履职危机；V5.0规定的驱逐Ed之后再度被捕及获释，留在M46集中展开。
+任务结束，Robert仍被司法程序缠住，而党部已经形成新的工作习惯。本任务呈现前期追诉与履职危机；V5.0规定的驱逐Ed之后再度被捕及获释，留在M50集中展开。
 
 > **Audrey：** 反对政治迫害，不需要我们假装没有人真的受过伤。
 >
@@ -2387,7 +2457,7 @@ Robert接连缺席。Evelyn主持公开会议，挨家解释为什么这周领�
 
 **收束：** Robert陷入履职危机。Evelyn代表组织出面，Simone越来越能左右哪些项目可以继续。
 
-### M38 — Two Ledgers / 两本账
+### M42 — Two Ledgers / 两本账
 
 Evelyn刚向各家合作社宣布延付，房东就送来了收据。房租已经付清，车辆也修好了。她去问会计钱从哪里来，会计把一张空白的账页翻给她看。
 
@@ -2407,7 +2477,7 @@ Donnelly与Simone接管的街头团伙形成新的容忍关系，选择性放任
 
 **收束：** 厨房照常开门。Evelyn在账上签了名，Simone则必须回答那些被她手下找上门的商户。
 
-### M39 — Blood Money / 血钱
+### M43 — Blood Money / 血钱
 
 一位合作社成员退出，理由是家人不愿再被组织的地下活动牵连。Simone起初以为这只是个人失望，走访以后才发现，原来愿意无偿帮忙的商户、工人和志愿者正在持续减少。
 
@@ -2415,7 +2485,7 @@ Donnelly与Simone接管的街头团伙形成新的容忍关系，选择性放任
 
 Franklin留下的学校仍在运行，诊所也没有完全关闭，却必须与失去信任的党员重新划清财务和决定边界。Helen坚持患者不因政治立场受到区别对待，Vivian则拒绝把医疗资料交给安全部门审查。
 
-Evelyn把商户收据放到Simone面前。收钱的人说，他替早餐中心办事。两人对过日期，正是厨房补发欠薪的那天。Simone本想说那是Ed留下的规矩，却认出了自己上月刚提拔的经理的签名。Evelyn要求召开听证，也把自己签过的凭单放上桌。
+当初帮着卸毛毯的商户又来了。Evelyn翻出安置点的收据副本，把它和商户这星期新拿到的收条并排放在Simone面前。收钱的人说，他替早餐中心办事。两人对过日期，正是厨房补发欠薪的那天。Simone本想说那是Ed留下的规矩，却认出了自己上月刚提拔的经理的签名。Evelyn要求召开听证，也把自己签过的凭单放上桌。
 
 Simone接触的一名受害商户既不敢得罪Simone的手下，也不相信向Donnelly的分局投诉会有用。Ellis坚持调查，党内有人指责他借案件打击运动；Simone必须决定是否承认居民能够向组织之外寻求保护。
 
@@ -2427,7 +2497,7 @@ Simone接触的一名受害商户既不敢得罪Simone的手下，也不相信�
 
 **收束：** 群众基础的流失具有独立因果，为终章路线规模与Trey回归后的整顿提供基础。
 
-### M40 — Stonewall / 石墙
+### M44 — Stonewall / 石墙
 
 Velvet District再次因警方针对性少数群体的骚扰发生冲突。Simone赶到熟悉的街道，发现年轻居民已经不愿只依赖某个有势力的朋友来保护自己，他们希望拥有公开组织与发言权。
 
@@ -2449,7 +2519,7 @@ Evelyn替她们约好电台，按惯例把自己填在发言人一栏。Sofia把
 
 **收束：** 石墙与互助住房经验被虚构迁置；不指定真实历史中的“第一击”归属。
 
-### M41 — Four Dead in North Hill / 北山大学的四名死者
+### M45 — Four Dead in North Hill / 北山大学的四名死者
 
 1970年，战争扩大引发新的校园抗议。Vivian在大学协助医学与反战活动，Simone起初只把这当作妹妹能够自行处理的公共生活，直到广播出现枪击消息，校园电话也难以接通。
 
@@ -2471,7 +2541,7 @@ Vance的州警参与道路控制和机构联络。学生与医护追问州警何
 
 **收束：** 校园悲剧与序章形成镜像，主要行动为救援与平民保护；Hargrove的个人立场属于虚构。
 
-### M42 — Free Audrey / 释放奥德丽
+### M46 — Free Audrey / 释放奥德丽
 
 Audrey因一桩存在严重争议的案件受到追诉与逮捕。媒体把她的理论、朋友与公开活动拼成危险形象。Vivian回到两人曾共同参加讨论的校园，发现一位熟悉的老师和长期交往的政治盟友，正在被简化成一张宣传照片。
 
@@ -2491,7 +2561,7 @@ Vivian沿大学公开讨论、读书会与志愿工作中建立的师生联系�
 
 ## 第五幕 · 领袖归来
 
-### M43 — Free at Last / 重获自由
+### M47 — Free at Last / 重获自由
 
 Trey获释那天，城市里的画像比真正去接他的人更熟悉他。Simone在等候的人群中看到兴奋、敬畏与疲惫，不少年轻成员只认识狱中象征，从未与他共同工作过。
 
@@ -2509,7 +2579,7 @@ Trey与Franklin留下的合作者见面，第一次完整听到灾后联盟、�
 
 **收束：** Trey从政治符号回到现实，重新领导尚未立即完成，访华与路线整顿由此获得动机。
 
-### M44 — The Road to Beijing / 北京之路
+### M48 — The Road to Beijing / 北京之路
 
 Trey接受访问中国的邀请，希望为组织寻找政治联系与不同社会制度的经验。Simone随代表团出行，离开熟悉城市后第一次感到，自己的街头直觉无法自动理解每一种公共生活。
 
@@ -2527,7 +2597,7 @@ Trey关注反殖民政治与革命共同体的国际联系，代表团其他成�
 
 **收束：** 访华保留为1971年历史借鉴，具体见闻与Simone随行为虚构；随后必须进入归国驱逐Ed。
 
-### M45 — The Exile / 放逐
+### M49 — The Exile / 放逐
 
 回国后的首次中央会议上，Evelyn把录音机搬到长桌尽头。Ed从海外寄来的讲话断断续续。录音里响起他熟悉的笑声，连Trey都跟着笑了一下。随即，Ed指责老朋友借重建之名抹去自己的贡献。
 
@@ -2543,9 +2613,9 @@ Simone被要求说明犯罪化时期的实际后果。她既列出资金救急�
 >
 > **Simone：** 我没有说你没做过贡献。可贡献不能替那些被伤害的人回答。
 
-**收束：** Ed正式被驱逐，不自动复职或死亡。党内独立矛盾被保留，固定顺序承接M46。
+**收束：** Ed正式被驱逐，不自动复职或死亡。党内独立矛盾被保留，固定顺序承接M50。
 
-### M46 — The Lonely Chairman / 孤独的主席
+### M50 — The Lonely Chairman / 孤独的主席
 
 Ed被驱逐之后，Robert再次因司法案件被捕。对于刚刚试图恢复秩序的组织，这使行政与政治责任重新集中到少数人身上；Trey已经回归，Robert却再次只能从外部看着决定发生。
 
@@ -2565,19 +2635,21 @@ Robert没有立即离开。他提出，应把这些年反复发生的危机转�
 
 **收束：** 驱逐Ed之后的被捕及获释固定呈现；Robert由权力受挫走向制度路线提案，而非此时赴好莱坞。
 
-### M47 — Two Lines / 两条路线
+### M51 — Two Lines / 两条路线
 
 代表大会召开前，Robert带着选举、公开政治与制度改革方案走访各部门。他希望结束组织只能在地下收入与紧急动员之间选择的处境，也希望用程序限制任何单一领袖对全党方向的控制。
+
+大会前，Redmond向Robert提供选民登记、预算审议和候选人协调材料。他希望Robert加入可以在议会中协商的黑人改革阵线；Robert则要求讨论合作经济和跨群体的联合纲领。两人的一致只到公开政治这一步。Redmond不进入党内投票，会外的合作机会也没有改变Robert方案被否决的结果。
 
 Trey提出革命共同体主义，认为自主生产、互助制度与群众组织才是改变社会的基础。Franklin的合作者、地方居民代表和UPF盟友带来不同意见，支持某条路线不等于愿意交出自身决定权。
 
 Simone在大会中讲述互助住所、Blackwood与地下网络扩张时期的经验。Audrey通过信件或获准的政治联络强调平等与权力监督。讨论不是让主角用一次演讲改变所有人，而是把多年关系和实际后果放回同一张桌。Evelyn追问Robert，选举计划里谁替互助住所投票。她愿意支持把权力交给居民，却不能接受中央替居民挑代表。
 
+Simone把安置点留下的收据摊开，要求把每一笔向街坊收来的钱都列入审查，包括她签过的。Evelyn同意公开数目，却坚持让交钱的商户自己决定是否留下姓名。两人终于在大会上重提夜班女工当年争得的那一条。
+
 Robert最终被否决，Trey重新确立领导方向。部分成员把结果理解为个人胜负，Robert则努力要求保留正式记录。他承认大会程序的结果，却不声称自己的判断已经因此变错。
 
 会后，Simone陪他收拾材料。Robert没有退出城市，也没有立即推翻共同工作。他只是失去了继续争夺核心方向的意愿，开始思考自己还能以怎样的方式留在这段历史里。
-
-大会前，Redmond向Robert提供选民登记、预算审议和候选人协调材料。他希望Robert加入可以在议会中协商的黑人改革阵线；Robert则要求讨论合作经济和跨群体的联合纲领。两人的一致只到公开政治这一步。Redmond不进入党内投票，会外的合作机会也没有改变Robert方案被否决的结果。
 
 > **Robert：** 你们可以不选择这条路，但请把它写清楚。以后若再需要它，别假装今天没人提过。
 >
@@ -2585,7 +2657,7 @@ Robert最终被否决，Trey重新确立领导方向。部分成员把结果理�
 
 **收束：** Two Lines路线失败固定。Robert仍留城，未来R4可重新实践部分方案；不恢复旧版“此时离城”的设定。
 
-### M48 — The Silent Founder / 沉默的创始人
+### M52 — The Silent Founder / 沉默的创始人
 
 Robert辞去主要行政工作后，Simone第一次在白天的普通咖啡馆见到他。他带着一箱旧党报，准备整理档案，身边没有等待签字的报告，也没有一群人要求他立即决定。
 
@@ -2605,7 +2677,7 @@ Robert辞去主要行政工作后，Simone第一次在白天的普通咖啡馆�
 
 ## 第六幕 · 第二共同体
 
-### M49 — The Second Commonwealth / 第二共同体
+### M53 — The Second Commonwealth / 第二共同体
 
 第二次建设不再以恢复一处Blackwood为全部目标。Trey希望把合作生产、公共医疗、住房与居民议会连接成覆盖多社区的体系，Simone则被要求让这些宏观构想能够在每天的运输、工资和照护中运转。
 
@@ -2625,7 +2697,7 @@ Redmond提出把部分培训、学校供餐或诊所合作纳入依法审议的�
 
 **收束：** 第二共同体建立，建设成果与中央权威的张力并存，不将组织统一自动等同民主完成。
 
-### M50 — All Power to All People / 一切权力归于全体人民
+### M54 — All Power to All People / 一切权力归于全体人民
 
 Trey公开支持与妇女解放及同性恋解放运动建立合作，讲话让党内许多长期被忽视的人第一次获得明确的政治支持。Simone听见自己的身份不再只被当作需要私人包容的问题。
 
@@ -2649,7 +2721,7 @@ Simone主持具体规则讨论。她不要求所有人必须认同自己的经�
 
 **收束：** 将1970年公开信的主题延后融入第二共同体；制度推进不意味着偏见在一次任务中全部消失。
 
-### M51 — The Human Files / 人体档案
+### M55 — The Human Files / 人体档案
 
 Vivian与举报人Peter Whitman、记者Jane Harlow重新拼合多年材料。Blackwood毁掉的文件不能全部找回，他们因此更多依靠幸存患者、研究记录的交叉印证与公共卫生系统内部证词。
 
@@ -2669,13 +2741,13 @@ Jane发布报道，公开讨论迅速扩大。大学、公共卫生机构和政�
 
 **收束：** 医学真相在1972年公开。不是主动感染实验；Caldwell责任为综合虚构，Black Winter只涉及游戏后期掩盖线。
 
-### M52 — The Informant / 告密者
+### M56 — The Informant / 告密者
 
 医学调查与反情报资料公开之后，一些过去无法解释的文件开始能够互相印证。Simone最初不愿相信其中涉及O'Connor：他的名字与太多曾经真正帮助过大家的事情连在一起。
 
-她与Vivian、Audrey及可信的法律工作者核对材料，区分真实证据、传闻与仍无法确认的部分。M36的惨剧使她拒绝再次用集体恐惧代替证明，调查不能以另一场错误指控结束。
+她与Vivian、Audrey及可信的法律工作者核对材料，区分真实证据、传闻与仍无法确认的部分。M40的惨剧使她拒绝再次用集体恐惧代替证明，调查不能以另一场错误指控结束。
 
-Mitchell的联络关系、O'Connor的线人身份与Franklin案件的关联逐渐得到确认。旧事件被重新观看：M05异常顺利的获释、安全名单的周密、葬礼上的陪伴，以及司法危机期间仍然维持的私人信任。
+Mitchell的联络关系、O'Connor的线人身份与Franklin案件的关联逐渐得到确认。旧事件被重新观看：M06异常顺利的获释、安全名单的周密、葬礼上的陪伴，以及司法危机期间仍然维持的私人信任。
 
 Simone去看Franklin留下的办公室，没有立即召集全党宣布一个替所有失败负责的叛徒。她承认O'Connor造成的伤害，也知道群众流失、内部犯罪与权力争斗有许多其他责任人。
 
@@ -2683,9 +2755,9 @@ Simone去看Franklin留下的办公室，没有立即召集全党宣布一个替
 
 > **Simone：** 我现在知道你做过什么。可我还得弄清楚，哪些是我真的知道，哪些只是我终于愿意相信。
 
-**收束：** M52首次实证揭穿线人身份。历史原型曝光过程与游戏时间均经改编，不把猜疑本身当作证据。
+**收束：** M56首次实证揭穿线人身份。历史原型曝光过程与游戏时间均经改编，不把猜疑本身当作证据。
 
-### M53 — The Price of Betrayal / 背叛的代价
+### M57 — The Price of Betrayal / 背叛的代价
 
 Simone与O'Connor在一处曾共同修整过的旧场所见面。没有激昂的集会，周围还留着他们为互助住所找过的家具。他先谈别人的近况，像任何一次多年伙伴的重逢。
 
@@ -2703,7 +2775,7 @@ Simone问的不是只有“你为什么背叛”，还包括哪些资料能够�
 
 **收束：** 证据、责任与私人感情分别收束。O'Connor最终命运保持可变，组织矛盾不因对峙自动解决。
 
-### M54 — Black Winter / 黑色寒冬
+### M58 — Black Winter / 黑色寒冬
 
 独立记者、Vivian、Audrey与Simone掌握的资料进入同一轮公开讨论。过去分散的司法干预、渗透、诋毁、医疗调查阻挠与Blackwood行动，被证明在游戏中与Black Winter存在不同程度关联。 Vivian与Audrey沿既有大学联系寻找能够独立讨论材料的师生和公开空间；Audrey协助解释制度问题，医学证据与专业结论仍由Vivian、Peter和Jane各自负责。
 
@@ -2735,9 +2807,9 @@ Black Winter调查波及政治关系时，Redmond支持保存市政合作、投�
 
 ## 分支结构
 
-M55 → M56 → M57 → M58 → M59 → 五条互斥路线之一 → M60 → E01及相应个人尾声 → E08。
+M59 → M60 → M61 → M62 → M63 → 五条互斥路线之一 → M64 → E01及相应个人尾声 → E08。
 
-### M55 — Death of a Panther / 黑豹之死
+### M59 — Death of a Panther / 黑豹之死
 
 第二共同体刚开始讨论下一阶段扩展，Trey却在一起与街头犯罪势力有关的事件中被杀。消息来得突兀，没有与其政治地位相称的最后演讲，也没有让所有人预先准备告别的宏大决战。
 
@@ -2755,7 +2827,7 @@ Robert来到党部时没有立刻发号施令。他先确认家属、党员和�
 
 **收束：** Trey固定死亡，时间提前至1972年。其悲剧与Franklin的政治谋杀线拥有不同意义。
 
-### M56 — The People's Funeral / 人民的葬礼
+### M60 — The People's Funeral / 人民的葬礼
 
 Trey的葬礼汇聚了曾共同建设城市的人。规模随此前群众基础而变化：可能是党内与亲友勉强维持的一次悼念，也可能是工人、居民、学生、医护、老兵与各族裔组织共同参加的全城事件。
 
@@ -2771,9 +2843,9 @@ Evelyn带来早餐中心的老照片。主持人问要不要念出正面几个�
 
 > **Robert：** 我们今天聚在这里，不是因为过去没有分歧，是因为有些事情仍然值得共同承担。
 
-**收束：** 全党最后一次情感团结，为M57正式邀请Robert第二次接管铺垫，不自动指定Simone继位。
+**收束：** 全党最后一次情感团结，为M61正式邀请Robert第二次接管铺垫，不自动指定Simone继位。
 
-### M57 — The Last Chairman / 最后的主席
+### M61 — The Last Chairman / 最后的主席
 
 葬礼后，中央委员会与Simone邀请Robert临时接掌最后领导权。他首先拒绝把这当作Two Lines的翻案机会：自己的政治立场没有变化，但组织此刻最需要的不是又一场胜负清算。
 
@@ -2795,7 +2867,7 @@ Simone成为他的主要行动与建设伙伴。两人分担过去需要许多�
 
 **收束：** Robert第二次接管完成，不替换Trey的精神象征地位，也不废除此前路线决议。
 
-### M58 — The Second Bonus March / 第二次补偿金进军
+### M62 — The Second Bonus March / 第二次补偿金进军
 
 Leon领导的老兵互助发展为公开运动。越来越多退伍军人与家属聚集在Veterans' Flats，要求住房、就业、医疗和应有待遇，也要求战争不再不断制造下一批被遗忘的人。
 
@@ -2817,7 +2889,7 @@ Redmond帮助Leon联系供水、医疗和市政沟通渠道，但要求营地保
 
 **收束：** 营地清除引爆终章危机。1932与1971运动经验融合为游戏1972年事件，不混淆真实年代。
 
-### M59 — All Power / 一切权力
+### M63 — All Power / 一切权力
 
 紧急代表会议在城市局势仍不断变化时召开。Robert主持，Simone把各街区实际能够承担的物资、人员与公共服务情况摆在桌上，Leon说明老兵团体的诉求，UPF成员坚持自身组织有权独立决定参与程度。
 
@@ -2827,7 +2899,7 @@ Redmond帮助Leon联系供水、医疗和市政沟通渠道，但要求营地保
 
 Robert不会因获得最高职务就把所有人强行带上自己最偏好的路线。Simone也不能用个人勇敢代替资源和共同授权。五条路线是多年积累的不同政治高点，不是在此刻点击一个按钮就凭空生成的胜利等级。
 
-任务在代表们分别带着决定返回各自社区时分流。无论未来采取哪种路径，统一PLP都会在M60结束，但眼前每一个人仍必须认真对待正在发生的事，因为留下的生活与制度不会完全相同。
+任务在代表们分别带着决定返回各自社区时分流。无论未来采取哪种路径，统一PLP都会在M64结束，但眼前每一个人仍必须认真对待正在发生的事，因为留下的生活与制度不会完全相同。
 
 Redmond代表一部分选民、社区服务组织与黑人商户参加最后的政治协商。他的支持取决于具体路线：共同纲领、预算、授权和居民权利都需要逐项谈判。选举联盟、自治共同体与临时政权不是同一份协议，玩家不能用一段承诺同时取得他在五条互斥路线中的支持。
 
@@ -2835,7 +2907,7 @@ Redmond代表一部分选民、社区服务组织与黑人商户参加最后的�
 >
 > **Simone：** 那就把真正能做到的事情，一项一项说清楚。
 
-**收束：** 分流入口：M55—M59共用，B01—B21分属五条互斥路线，完成对应路线后汇入M60。
+**收束：** 分流入口：M59—M63共用，B01—B21分属五条互斥路线，完成对应路线后汇入M64。
 
 ## R1 — The Purge / 大清洗
 
@@ -2879,11 +2951,11 @@ Robert想保住最基本的行政协调，却不得不承认中央无法再保�
 
 Simone来到一处由普通居民继续维持的食堂，发现服务并未等待党中央恢复。她原本想把它作为重建起点，住户却要求先让孩子明天还能吃饭，而不是立即再悬起党旗。
 
-Robert最终承认没有足够力量恢复统一组织。他们把人员安置与法律援助转交给仍可信的联系网络，准备面对M60。这里的幸存并不等同政治成功，但也不应被抹成毫无意义。
+Robert最终承认没有足够力量恢复统一组织。他们把人员安置与法律援助转交给仍可信的联系网络，准备面对M64。这里的幸存并不等同政治成功，但也不应被抹成毫无意义。
 
 > **Robert：** 这不是我们能重新召集多少人的问题了。先让已经找到的人有地方去。
 
-**收束：** R1停留在地方政治组织高点，汇入M60；Robert与Simone存活，具体法律处境由尾声处理。
+**收束：** R1停留在地方政治组织高点，汇入M64；Robert与Simone存活，具体法律处境由尾声处理。
 
 ## R2 — The Broken Rainbow / 破碎的彩虹
 
@@ -2931,7 +3003,7 @@ Robert试图保留联席协调，党内却把联盟缩小视为其领导不力�
 
 > **Simone：** 如果你们要走，至少把以后还能一起做的事情留下。
 
-**收束：** R2以联盟解体结束，全城群众运动是最高点；进入M60处理PLP统一组织的覆灭。
+**收束：** R2以联盟解体结束，全城群众运动是最高点；进入M64处理PLP统一组织的覆灭。
 
 ## R3 — The Last Commune / 最后的公社
 
@@ -2991,7 +3063,7 @@ Robert同意把中央不再能够承担的权利交还，Simone在一面即将�
 
 > **居民：** 我们会记得他们。但这间屋子以后要靠在这里的人一起管。
 
-**收束：** R3保留部分制度遗产，统一组织仍汇入M60覆灭，不能写成PLP完整存续。
+**收束：** R3保留部分制度遗产，统一组织仍汇入M64覆灭，不能写成PLP完整存续。
 
 ## R4 — The People's Government / 人民政府
 
@@ -3077,7 +3149,7 @@ Simone协助安排公共服务交接，不愿让政治失败直接变成居民�
 
 Robert面对自己曾主张的道路同样无法挽救组织这一现实。他没有因此宣布所有制度实践毫无价值，也不能把失败只解释为没有得到足够忠诚。
 
-最后一次离开市政厅时，Simone看到墙上已经准备更换的名牌。她带走的是需要继续安置的居民名单，不是一份证明革命曾经成功的纪念品。统一PLP在此后进入M60的最终解体。
+最后一次离开市政厅时，Simone看到墙上已经准备更换的名牌。她带走的是需要继续安置的居民名单，不是一份证明革命曾经成功的纪念品。统一PLP在此后进入M64的最终解体。
 
 联合政府倒台时，Redmond争取让教师工资、基层医疗和就业项目的必要支出继续通过审议，也可能为了保住其中一项而接受一份令旧盟友失望的折中案。市政危机结束了统一执政联盟，不能把所有失败归结为他一个人的选择。居民会记住他保住了什么，也会记住他放弃了谁。
 
@@ -3175,13 +3247,13 @@ Robert与Simone会见最后一批愿意参加讨论的人。会议不再能够�
 
 Simone面对最难说出口的一件事：继续声称组织存在，有时只是把自己无法接受的结局交给别人付出代价。她把仍可实现的援助与无法兑现的政治保证分开。
 
-最后，幸存者决定转入M60的资产、人员与公共服务交代。Robert没有宣布思想从此消失，只承认统一政党与临时政权的历史已经结束。Simone走出会议室，仍需面对这座已经改变过、也再次伤害过她的城市。
+最后，幸存者决定转入M64的资产、人员与公共服务交代。Robert没有宣布思想从此消失，只承认统一政党与临时政权的历史已经结束。Simone走出会议室，仍需面对这座已经改变过、也再次伤害过她的城市。
 
 > **Simone：** 我们不能再用一个已经无法保护他们的名字，要求他们继续等下去。
 
-**收束：** R5明确汇入M60，而非在B21另设一次独立解散或让Simone死亡。
+**收束：** R5明确汇入M64，而非在B21另设一次独立解散或让Simone死亡。
 
-### M60 — The Last Panther / 最后的黑豹
+### M64 — The Last Panther / 最后的黑豹
 
 终章危机之后，统一的黑豹解放党已经无法恢复。具体景象随路线而异：总部可能被封，领导层可能四散，也可能仍有条件召开最后一次会议。Robert与Simone都必须承认，原有中央组织不再能够代表所有留下的人。
 
@@ -3297,7 +3369,7 @@ Robert的告别可以在她已经拥有自由身份时于车站完成，Vivian�
 
 她能够促成真实帮助，也可能让公共事务重新依赖少数人的私人电话。Vivian不因姐妹关系替她背书，独立合作社也坚持合同与账目应当公开，避免新的中间人重新垄断全部资源。
 
-Simone回到M21经Clarence引介、与Bellandi Sr.正式会谈的市政空间，发现自己如今也成为别人等待的联络者。曾经的来访者开始替各方安排会面，使她必须面对：她究竟扩大了普通人说话的空间，还是只成为更了解他们的新权力人物。
+Simone回到M22经Clarence引介、与Bellandi Sr.正式会谈的市政空间，发现自己如今也成为别人等待的联络者。曾经的来访者开始替各方安排会面，使她必须面对：她究竟扩大了普通人说话的空间，还是只成为更了解他们的新权力人物。
 
 尾声允许黑白社会影响并存，却不把“获得更多个人权力”自动写成革命成功。她可以与特赦、未被定罪或获释等法律处境组合，但统一PLP不会因此重新出现。
 
@@ -3354,13 +3426,13 @@ Vivian的研究与患者权利工作、Leon的老兵组织以及Robert寄来的�
 
 | 阶段 | 剧情走向 | 对应任务 |
 |---|---|---|
-| 私人保护走向共同生活（1963—1966） | Simone在服务处遇见替女工讨薪的Evelyn。Marcus之死让她靠近Trey和Robert。Velvet的住户决定自己投票，出资人第一次让出决定权。 | M01、M03、M04、M08、M09、M10 |
-| 四方合作把理想变成日常（1966—1967） | Trey提供方向，Robert建立制度，Franklin联结居民，Ed带来街头力量。厨房、诊所与合作社让Simone看到另一种城市生活，也让财政、行动与公共责任的分歧逐渐显现。Evelyn把女工照护和性少数住户的代表资格带进纲领会议。 | M11、M12、M15、M16、M17、M18、M19 |
-| 缺席的领袖与被毁的繁荣（1967—1969） | Trey入狱，Robert接管。Kingwood遇刺后，Simone与Ed参与袭击警察局。Ed因司法压力出逃古巴，联邦方面借追查他的国内关系轰炸Blackwood。 | M20、M21、M25、M26、M28、M29、M30、M31 |
-| 失去伙伴，也失去群众信任（1969—1970） | Evelyn接替Ed，与Robert、Franklin组成灾后领导三角。Simone接手Ed的犯罪和地下势力。Franklin遇害、Robert遭追诉之后，两人在救济单上签下的名字，成了商户追究责任的依据。 | M32、M33、M34、M35、M36、M37、M38、M39、M40 |
-| 重归统一，仍要回答谁能决定（1970—1972） | Trey归来、访华并驱逐Ed，Robert的制度路线随后被否决。Simone继续建设第二共同体，既支持统一，也要求居民、医疗机构与性少数组织拥有真实自主。Robert淡出核心但始终留城。Evelyn重提代表资格，Black Winter文件揭开轰炸前的决策过程。 | M43、M44、M45、M46、M47、M48、M49、M50、M54 |
-| 第二次接管与最后革命（1972） | Trey死亡让各派短暂团结，Robert承担最后领导责任。Leon的老兵运动与城市危机汇合后，Simone多年建立的经济与社会关系决定革命可以达到怎样的高点。读到M59后，可选择下方一条终章路线，再回到M60。 | M55、M56、M57、M58、M59 |
-| 组织结束，人生分向不同道路（1972及以后） | M60结束统一PLP；E01固定完成Robert告别。其余个人尾声按条件组合或选择，不应连续理解为同一条人生里必然逐次发生的事。E08把这些人生重新放回革命之后的城市。 | M60、E01、E02、E03、E04、E05、E06、E07、E08 |
+| 私人保护走向共同生活（1963—1966） | Simone在服务处遇见替女工讨薪的Evelyn。Marcus之死让她靠近Trey和Robert。Velvet的住户决定自己投票，出资人第一次让出决定权。 | M01、M03、M04、M05、M09、M10、M11 |
+| 四方合作把理想变成日常（1966—1967） | Trey提供方向，Robert建立制度，Franklin联结居民，Ed带来街头力量。厨房、诊所与合作社让Simone看到另一种城市生活，也让财政、行动与公共责任的分歧逐渐显现。Evelyn把女工照护和性少数住户的代表资格带进纲领会议。 | M12、M13、M16、M17、M18、M19、M20 |
+| 缺席的领袖与被毁的繁荣（1967—1969） | Trey入狱，Robert接管。Kingwood遇刺后，Simone与Ed参与袭击警察局。Ed因司法压力出逃古巴，联邦方面借追查他的国内关系轰炸Blackwood。 | M21、M22、M26、M27、M28、M30、M31、M32、M33、M34 |
+| 失去伙伴，也失去群众信任（1969—1970） | Evelyn接替Ed，与Robert、Franklin组成灾后领导三角。Simone接手Ed的犯罪和地下势力。Franklin遇害、Robert遭追诉之后，两人在救济单上签下的名字，成了商户追究责任的依据。 | M35、M36、M37、M38、M39、M40、M41、M42、M43、M44 |
+| 重归统一，仍要回答谁能决定（1970—1972） | Trey归来、访华并驱逐Ed，Robert的制度路线随后被否决。Simone继续建设第二共同体，既支持统一，也要求居民、医疗机构与性少数组织拥有真实自主。Robert淡出核心但始终留城。Evelyn重提代表资格，Black Winter文件揭开轰炸前的决策过程。 | M47、M48、M49、M50、M51、M52、M53、M54、M58 |
+| 第二次接管与最后革命（1972） | Trey死亡让各派短暂团结，Robert承担最后领导责任。Leon的老兵运动与城市危机汇合后，Simone多年建立的经济与社会关系决定革命可以达到怎样的高点。读到M63后，可选择下方一条终章路线，再回到M64。 | M59、M60、M61、M62、M63 |
+| 组织结束，人生分向不同道路（1972及以后） | M64结束统一PLP；E01固定完成Robert告别。其余个人尾声按条件组合或选择，不应连续理解为同一条人生里必然逐次发生的事。E08把这些人生重新放回革命之后的城市。 | M64、E01、E02、E03、E04、E05、E06、E07、E08 |
 
 **最终去向：** Franklin和Trey死亡，Ed被驱逐，Robert两次接管并在组织覆灭后赴好莱坞。统一PLP终结，Simone在所有路线存活；她可能拥有不同法律处境与社会身份，留下的公共制度也不完全相同。
 
@@ -3370,12 +3442,12 @@ Vivian的研究与患者权利工作、Leon的老兵组织以及Robert寄来的�
 
 | 阶段 | 剧情走向 | 对应任务 |
 |---|---|---|
-| 进入制度，相信制度（1963—1967） | 联邦介入帮助Vivian入学，她因此更相信教育与科学能够带来改变。Isaiah的医疗卡最初只是一项疑问，社区诊所则让她接触到大学文件之外的患者生活。 | M01、M02、M06、M17 |
-| 疑问变成可验证的调查（1967—1969） | 长期观察与治疗记录之间的不相称，迫使Vivian重新审视权威。Caldwell以经验和科研价值回应，她则学习把怀疑与能够证明的事实分开，并保护患者的自主与隐私。 | M23、M24 |
-| 灾难中失去证据，先照顾活着的人（1969） | Blackwood轰炸使部分资料遗失。研究暂时让位于救援和公共卫生，Vivian与姐姐因职责不同承受不同压力，但受灾患者的存在也提醒她：揭露不是调查唯一的目的。 | M31、M32 |
-| 在政治压力下保持研究自主（1970—1972） | 校园枪击与Audrey被捕使学术、反战和司法网络交汇。第二共同体提供新的公共医疗空间，但Vivian必须同时抵抗国家机构和革命组织可能对患者权利施加的压力。 Audrey与Vivian的大学师友关系连接校园声援和研究伦理，医学调查仍由Vivian主导。 | M41、M42、M49 |
-| 让患者说出自己的历史（1972） | 举报人、记者、医学人员和受害者共同恢复证据。公开的中心不只是推翻一位教授的说法，而是让长期被隐瞒的人知道发生了什么、决定如何作证，并获得应有照护。 | M51 |
-| 揭露之后，制度仍要继续建立（1972及以后） | Black Winter与医学掩盖的关系公开，不等于实验由FBI从头组织。组织覆灭后，患者权利与专业医疗仍可作为独立事业延续，Vivian的道路不随PLP终结。 | M54、E08 |
+| 进入制度，相信制度（1963—1967） | 联邦介入帮助Vivian入学，她因此更相信教育与科学能够带来改变。Isaiah的医疗卡最初只是一项疑问，社区诊所则让她接触到大学文件之外的患者生活。 | M01、M02、M07、M18 |
+| 疑问变成可验证的调查（1967—1969） | 长期观察与治疗记录之间的不相称，迫使Vivian重新审视权威。Caldwell以经验和科研价值回应，她则学习把怀疑与能够证明的事实分开，并保护患者的自主与隐私。 | M24、M25 |
+| 灾难中失去证据，先照顾活着的人（1969） | Blackwood轰炸使部分资料遗失。研究暂时让位于救援和公共卫生，Vivian与姐姐因职责不同承受不同压力，但受灾患者的存在也提醒她：揭露不是调查唯一的目的。 | M34、M35 |
+| 在政治压力下保持研究自主（1970—1972） | 校园枪击与Audrey被捕使学术、反战和司法网络交汇。第二共同体提供新的公共医疗空间，但Vivian必须同时抵抗国家机构和革命组织可能对患者权利施加的压力。 Audrey与Vivian的大学师友关系连接校园声援和研究伦理，医学调查仍由Vivian主导。 | M45、M46、M53 |
+| 让患者说出自己的历史（1972） | 举报人、记者、医学人员和受害者共同恢复证据。公开的中心不只是推翻一位教授的说法，而是让长期被隐瞒的人知道发生了什么、决定如何作证，并获得应有照护。 | M55 |
+| 揭露之后，制度仍要继续建立（1972及以后） | Black Winter与医学掩盖的关系公开，不等于实验由FBI从头组织。组织覆灭后，患者权利与专业医疗仍可作为独立事业延续，Vivian的道路不随PLP终结。 | M58、E08 |
 
 **最终去向：** 医学研究在1972年被公开，伦理调查和责任追究不会在一夜完成。Vivian继续维护知情同意、隐私与医疗独立；Simone提供支持，不能替她决定调查方法和公布内容。
 
@@ -3385,14 +3457,14 @@ Vivian的研究与患者权利工作、Leon的老兵组织以及Robert寄来的�
 
 | 阶段 | 剧情走向 | 对应任务 |
 |---|---|---|
-| 街头伙伴许下看门的承诺（1965—1966） | O'Connor先是能帮助Simone渡过麻烦、照顾朋友的人。被捕获释在当时没有完整解释；他参与Our House，又把私人忠诚带入一个真正需要相互信任的公共空间。 | M03、M05、M10 |
-| 被信任的人掌握越来越多信息（1966—1969） | 公开行动和安全事务使O'Connor的细致成为组织优势。Trey缺席以后，他进入各部门的联系网络；此时Franklin的社区工作也让公共理想拥有越来越广泛的群众基础。 | M13、M15、M16、M18、M20 |
-| 同一场救援，同一个葬礼（1969） | 灾后联盟扩大，Franklin的政治影响力随之上升。谋杀发生以后，O'Connor仍站在Simone身边帮助善后，他在葬礼上的存在使日后的揭露不仅是一份档案结论。 | M31、M32、M33、M34、M35 |
-| 恐惧伤害了真正需要保护的人（1969—1970） | 线人恐慌导致错误指控和真实党内犯罪，真正的线人却仍在安全体系中。地下经济扩张期间，O'Connor继续与Simone共事；读者需要看到信任如何持续，而不是把所有成员都写成早已察觉。 | M36、M38 |
-| 证据重新排列共同记忆（1971—1972） | Simone核验档案后才确认线人身份与Franklin案件关联。最终对峙既要求承担责任，也承认共同经历曾经真实存在；宽恕或惩罚都不提供复活死者的补偿。 | M52、M53 |
-| 背叛公开，组织仍有自己的责任（1972及以后） | Black Winter曝光使外部政治迫害得到解释，但组织的犯罪化、权力竞争和权威集中仍有独立原因。幸存者带着这些无法相互抵消的记忆进入革命之后。 | M54、E08 |
+| 街头伙伴许下看门的承诺（1965—1966） | O'Connor先是能帮助Simone渡过麻烦、照顾朋友的人。被捕获释在当时没有完整解释；他参与Our House，又把私人忠诚带入一个真正需要相互信任的公共空间。 | M03、M06、M11 |
+| 被信任的人掌握越来越多信息（1966—1969） | 公开行动和安全事务使O'Connor的细致成为组织优势。Trey缺席以后，他进入各部门的联系网络；此时Franklin的社区工作也让公共理想拥有越来越广泛的群众基础。 | M14、M16、M17、M19、M21 |
+| 同一场救援，同一个葬礼（1969） | 灾后联盟扩大，Franklin的政治影响力随之上升。谋杀发生以后，O'Connor仍站在Simone身边帮助善后，他在葬礼上的存在使日后的揭露不仅是一份档案结论。 | M34、M35、M37、M38、M39 |
+| 恐惧伤害了真正需要保护的人（1969—1970） | 线人恐慌导致错误指控和真实党内犯罪，真正的线人却仍在安全体系中。地下经济扩张期间，O'Connor继续与Simone共事；读者需要看到信任如何持续，而不是把所有成员都写成早已察觉。 | M40、M42 |
+| 证据重新排列共同记忆（1971—1972） | Simone核验档案后才确认线人身份与Franklin案件关联。最终对峙既要求承担责任，也承认共同经历曾经真实存在；宽恕或惩罚都不提供复活死者的补偿。 | M56、M57 |
+| 背叛公开，组织仍有自己的责任（1972及以后） | Black Winter曝光使外部政治迫害得到解释，但组织的犯罪化、权力竞争和权威集中仍有独立原因。幸存者带着这些无法相互抵消的记忆进入革命之后。 | M58、E08 |
 
-**最终去向：** Franklin固定遇害，O'Connor直到M52才被证据揭穿。M53保留作证、受审、离城或决裂等方向；他的最终命运仍待选择，任何一种都不能弥补Franklin的死亡，也不能解释全部党内问题。
+**最终去向：** Franklin固定遇害，O'Connor直到M56才被证据揭穿。M57保留作证、受审、离城或决裂等方向；他的最终命运仍待选择，任何一种都不能弥补Franklin的死亡，也不能解释全部党内问题。
 
 ### SL04 — Robert与Harrington / 革命路线、司法与组织责任
 
@@ -3400,11 +3472,11 @@ Vivian的研究与患者权利工作、Leon的老兵组织以及Robert寄来的�
 
 | 阶段 | 剧情走向 | 对应任务 |
 |---|---|---|
-| 把街头合作变成可持续的组织（1965—1967） | Robert首先看到Simone的组织能力。成立PLP之后，他不断将宣言变为会议记录、纪律、账目与可兑现的公共责任，直到Trey入狱迫使他从行政工作走向最高领导。 | M08、M11、M12、M14、M18、M19、M20 |
-| 第一次领导，被真实案件与政治追诉夹住（1969—1970） | Franklin死亡后的恐惧导致党内犯罪。Harrington把合法调查与政治指控连接起来，Robert既不能为组织声誉否认受害者，也无法在持续司法压力下维持全部行政工作。 Audrey与Robert的长期信任贯穿证据整理、法律声援和对真实伤害的追责。 | M34、M35、M36、M37、M38、M42 |
-| 回到组织，却回不到原来的位置（1970—1971） | Trey归来、访华并驱逐Ed之后，Robert再度被捕及获释。他发现组织已经重新围绕Trey运转；制度与选举方案在Two Lines被否决，他开始记录历史，但仍留在New Carthage。 | M43、M44、M45、M46、M47、M48 |
-| 不是重夺胜利，而是再次承担（1972） | Trey死亡后，幸存干部与Simone请Robert回到领导位置。他不借此推翻此前大会，也不能继承Trey的精神权威；最后革命要求他协调许多仍拥有独立诉求的力量。 Audrey以长期合作的独立盟友身份直接参与最后协商。 | M55、M56、M57、M58、M59 |
-| 由创始人结束组织，走向写作（1972及以后） | 五路线都汇入M60。Robert的最后工作是资产、人员和公共服务交代，而不是证明自己从来正确。只有完成这项责任，他才在Fade Out真正离开政治核心。 | M60、E01 |
+| 把街头合作变成可持续的组织（1965—1967） | Robert首先看到Simone的组织能力。成立PLP之后，他不断将宣言变为会议记录、纪律、账目与可兑现的公共责任，直到Trey入狱迫使他从行政工作走向最高领导。 | M09、M12、M13、M15、M19、M20、M21 |
+| 第一次领导，被真实案件与政治追诉夹住（1968—1970） | Robert追问袭击由谁授权。Ed流亡后，他与Franklin、Evelyn重组领导层。Franklin死亡后的恐惧导致党内犯罪。Harrington把合法调查与政治指控连接起来，Robert既不能为组织声誉否认受害者，也无法在持续司法压力下维持全部行政工作。 Audrey与Robert的长期信任贯穿证据整理、法律声援和对真实伤害的追责。 | M28、M32、M35、M38、M39、M40、M41、M42、M46 |
+| 回到组织，却回不到原来的位置（1970—1971） | Trey归来、访华并驱逐Ed之后，Robert再度被捕及获释。他发现组织已经重新围绕Trey运转；制度与选举方案在Two Lines被否决，他开始记录历史，但仍留在New Carthage。 | M47、M48、M49、M50、M51、M52 |
+| 不是重夺胜利，而是再次承担（1972） | Trey死亡后，幸存干部与Simone请Robert回到领导位置。他不借此推翻此前大会，也不能继承Trey的精神权威；最后革命要求他协调许多仍拥有独立诉求的力量。 Audrey以长期合作的独立盟友身份直接参与最后协商。 | M59、M60、M61、M62、M63 |
+| 由创始人结束组织，走向写作（1972及以后） | 五路线都汇入M64。Robert的最后工作是资产、人员和公共服务交代，而不是证明自己从来正确。只有完成这项责任，他才在Fade Out真正离开政治核心。 | M64、E01 |
 
 **最终去向：** Robert不会在Two Lines后离城。Trey死后，他第二次领导组织，尊重已有决议并尽力保护居民；组织最终覆灭，他才在E01前往好莱坞。R4让其政治方案获得实践，但不改变这个固定归宿。
 
@@ -3414,11 +3486,11 @@ Vivian的研究与患者权利工作、Leon的老兵组织以及Robert寄来的�
 
 | 阶段 | 剧情走向 | 对应任务 |
 |---|---|---|
-| 军队是希望，也是公共权力（1963—1966） | Hargrove最初作为州武装领导人进入平权事件。几年后Leon把参军视为收入、技能和离开街头的机会，这种私人选择与国家战争动员同时发生。 | M01、M06、M07 |
-| 利润流向城市，代价落在家庭（1967—1969） | 军工企业增长与Leon寄回的经历形成对照。返乡以后，他面对的不是立即兑现的荣誉，而是就业、医疗与难以解释的战争变化；修理厂给了他重新联结他人的空间。 | M22、M27 |
-| 战争语言回到国内街道（1969—1970） | Blackwood的军事灾难与校园枪击把国家暴力带回生活现场。Leon在学生和居民中看见与自己不同、却能互相理解的处境，老兵组织开始走出孤立的个人求助。 | M31、M41、M42 |
-| 营地把多年互助集中到一处（1972） | Trey死亡后，Robert临时领导与Leon的独立运动相接。帐篷城市依靠工人、诊所、合作社和居民网络运行，清除行动使老兵诉求成为整座城市无法回避的问题。 | M55、M56、M57、M58、M59 |
-| 运动结束以后，老兵仍需生活（1972及以后） | 五种革命高点对老兵网络造成不同后果。阅读R2时关注联盟诉求差异，阅读R5时关注居民保护与军事介入；M60和E08则提醒，政治组织消失并不取消医疗、住房与工作。 | M60、E08 |
+| 军队是希望，也是公共权力（1963—1966） | Hargrove最初作为州武装领导人进入平权事件。几年后Leon把参军视为收入、技能和离开街头的机会，这种私人选择与国家战争动员同时发生。 | M01、M07、M08 |
+| 利润流向城市，代价落在家庭（1967—1969） | 军工企业增长与Leon寄回的经历形成对照。返乡以后，他面对的不是立即兑现的荣誉，而是就业、医疗与难以解释的战争变化；修理厂给了他重新联结他人的空间。 | M23、M29 |
+| 战争语言回到国内街道（1969—1970） | Blackwood的军事灾难与校园枪击把国家暴力带回生活现场。Leon在学生和居民中看见与自己不同、却能互相理解的处境，老兵组织开始走出孤立的个人求助。 | M34、M45、M46 |
+| 营地把多年互助集中到一处（1972） | Trey死亡后，Robert临时领导与Leon的独立运动相接。帐篷城市依靠工人、诊所、合作社和居民网络运行，清除行动使老兵诉求成为整座城市无法回避的问题。 | M59、M60、M61、M62、M63 |
+| 运动结束以后，老兵仍需生活（1972及以后） | 五种革命高点对老兵网络造成不同后果。阅读R2时关注联盟诉求差异，阅读R5时关注居民保护与军事介入；M64和E08则提醒，政治组织消失并不取消医疗、住房与工作。 | M64、E08 |
 
 **最终去向：** Second Bonus March遭清除后，老兵运动与城市革命汇合。R2关注群众联盟如何裂化，R5呈现国家级干预；其他路线同样改变老兵网络的去向。Simone存活，但运动的诉求不因组织终结就自动得到满足。
 
@@ -3428,11 +3500,11 @@ Vivian的研究与患者权利工作、Leon的老兵组织以及Robert寄来的�
 
 | 阶段 | 剧情走向 | 对应任务 |
 |---|---|---|
-| 先认识能接电话的人（1965—1967） | M04先由Clarence以独立社区组织者身份安排工作与联络，Simone借此认识地方力量之间的合作；M21由他引介Bellandi家族和市政核心，正式市政合作才展开。 | M04、M21、M22 |
-| 自主社区开始触及旧机器的利益（1969） | Blackwood的繁荣扩大公共服务，也改变商业、土地和选民关系。灾难发生以后，家族的快速重建方案让Simone必须面对即时住房与长期所有权之间的困难选择。 | M30、M31、M32、M33 |
-| 群众离开，也可能重新依赖私人关系（1969—1972） | 地下经济扩张期间的伤害使公共信任下降，第二共同体又试图恢复自主。Black Winter公开时，家族不同成员对证据、改革与自身利益采取不同立场，Simone必须分别判断。 | M39、M49、M54 |
-| 在革命高点中重新定位地方权力（1972） | M59以后，可分别阅读五条路线。R3聚焦资本、产权与自治经济，R4聚焦传统机器与联合政府，R5则让地方关系进入国家级危机；这些关系不会统一归到Hale之下。 | M59 |
-| 组织没了，个人的电话仍有人接（1972及以后） | M60结束统一组织。特赦、未被定罪和权力掮客分别属于可能组合的法律及社会结果，不是必然先后顺序。Simone必须决定，自己留下的影响是为居民打开空间，还是重新让所有事务依赖少数中间人。 | M60、E04、E05、E06、E08 |
+| 先认识能接电话的人（1965—1967） | M04先由Clarence以独立社区组织者身份安排工作与联络，Simone借此认识地方力量之间的合作；M22由他引介Bellandi家族和市政核心，正式市政合作才展开。 | M04、M05、M22、M23 |
+| 自主社区开始触及旧机器的利益（1969） | Blackwood的繁荣扩大公共服务，也改变商业、土地和选民关系。灾难发生以后，家族的快速重建方案让Simone必须面对即时住房与长期所有权之间的困难选择。 | M33、M34、M35、M36、M37 |
+| 群众离开，也可能重新依赖私人关系（1969—1972） | 地下经济扩张期间的伤害使公共信任下降，第二共同体又试图恢复自主。Black Winter公开时，家族不同成员对证据、改革与自身利益采取不同立场，Simone必须分别判断。 | M43、M53、M58 |
+| 在革命高点中重新定位地方权力（1972） | M63以后，可分别阅读五条路线。R3聚焦资本、产权与自治经济，R4聚焦传统机器与联合政府，R5则让地方关系进入国家级危机；这些关系不会统一归到Hale之下。 | M63 |
+| 组织没了，个人的电话仍有人接（1972及以后） | M64结束统一组织。特赦、未被定罪和权力掮客分别属于可能组合的法律及社会结果，不是必然先后顺序。Simone必须决定，自己留下的影响是为居民打开空间，还是重新让所有事务依赖少数中间人。 | M64、E04、E05、E06、E08 |
 
 **最终去向：** 统一PLP最终覆灭，Simone却可能凭借法律和解与长期关系继续拥有权力。E06的掮客身份不等于革命成功，也不是所有路线的必然归宿；E04、E05等法律处境可以与社会身份组合。
 
@@ -3442,12 +3514,12 @@ Vivian的研究与患者权利工作、Leon的老兵组织以及Robert寄来的�
 
 | 阶段 | 剧情走向 | 对应任务 |
 |---|---|---|
-| 调查犯罪，开始接触政治力量（1965—1967） | Hale最初并非以革命对手形象出现。随着PLP公开监督执法、建设服务并获得全国关注，调查对象逐渐从具体犯罪转为整个能够动员居民的组织。 | M05、M11、M13、M14、M15、M19、M20 |
-| 真正的威胁来自独立社会能力（1967—1969） | 医学调查面对既有机构的阻力，Blackwood的繁荣则证明居民可以部分脱离旧资本和政治机器。两者各有独立起源，后来才因政治风险与掩盖利益发生交集。 | M23、M24、M30、M31 |
-| 渗透利用裂缝，组织也制造自己的伤害（1969—1970） | Franklin遇害与O'Connor长期存在构成政治迫害线。随后线人恐慌、真实犯罪与司法危机表明，外部干预会加深内部矛盾，但不能解释或免除所有人的责任。 | M33、M34、M35、M36、M37、M38、M39 |
-| 重建与公开，把秘密带回公共视野（1970—1972） | Trey重建政治方向，第二共同体扩大自主能力；Vivian完成医学揭露，档案也终于证明O'Connor身份。M53与M54把私人背叛、公共责任与跨机构关系分别展示。 | M43、M44、M45、M49、M51、M52、M53、M54 |
-| 曝光没有提供一次性的最终胜利（1972） | Trey死亡不能自动被归入同一阴谋。Robert与Simone仍须面对继承危机和老兵运动；M59的不同路线决定公开冲突达到怎样的规模，而不补定总统知情程度与军事授权。 | M55、M57、M58、M59 |
-| 一个执行者的结局，不是整个历史的结局（1972及以后） | Hale可能晋升、受调查、失去职位或在虚构冲突中死亡，这些仍是可变方向。无论哪种，统一PLP最终结束，政治记忆、公共制度和受害者工作继续留在城市。 | M60、E08 |
+| 调查犯罪，开始接触政治力量（1965—1967） | Hale最初并非以革命对手形象出现。随着PLP公开监督执法、建设服务并获得全国关注，调查对象逐渐从具体犯罪转为整个能够动员居民的组织。 | M06、M12、M14、M15、M16、M20、M21 |
+| 真正的威胁来自独立社会能力（1967—1969） | 医学调查面对既有机构的阻力，Blackwood的繁荣则证明居民可以部分脱离旧资本和政治机器。两者各有独立起源，后来才因政治风险与掩盖利益发生交集。 | M24、M25、M28、M31、M32、M33、M34 |
+| 渗透利用裂缝，组织也制造自己的伤害（1969—1970） | Franklin遇害与O'Connor长期存在构成政治迫害线。随后线人恐慌、真实犯罪与司法危机表明，外部干预会加深内部矛盾，但不能解释或免除所有人的责任。 | M37、M38、M39、M40、M41、M42、M43 |
+| 重建与公开，把秘密带回公共视野（1970—1972） | Trey重建政治方向，第二共同体扩大自主能力；Vivian完成医学揭露，档案也终于证明O'Connor身份。M57与M58把私人背叛、公共责任与跨机构关系分别展示。 | M47、M48、M49、M53、M55、M56、M57、M58 |
+| 曝光没有提供一次性的最终胜利（1972） | Trey死亡不能自动被归入同一阴谋。Robert与Simone仍须面对继承危机和老兵运动；M63的不同路线决定公开冲突达到怎样的规模，而不补定总统知情程度与军事授权。 | M59、M61、M62、M63 |
+| 一个执行者的结局，不是整个历史的结局（1972及以后） | Hale可能晋升、受调查、失去职位或在虚构冲突中死亡，这些仍是可变方向。无论哪种，统一PLP最终结束，政治记忆、公共制度和受害者工作继续留在城市。 | M64、E08 |
 
 **最终去向：** Black Winter可以曝光，Hale个人命运也可变化，但政治镇压体系不会因此自动消失。Franklin之死与O'Connor背叛属于其中重要一线；Trey死于街头犯罪相关事件，不默认由Hale策划。
 

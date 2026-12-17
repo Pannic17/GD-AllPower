@@ -26,7 +26,7 @@ describe("party power narrative snapshots", () => {
     const franklin = after.actors.find((actor) => actor.characterId === "C03")!;
     expect(franklin.presence).toBe("active");
     expect(franklin.status).toContain("仍存活");
-    expect(franklin.explanation).toContain("之后的M34");
+    expect(franklin.explanation).toContain("之后的M38");
     const ed = after.actors.find((actor) => actor.characterId === "C04")!;
     expect(ed.status).toContain("流亡古巴");
     expect(ed.influence.operations).toBe(0);
@@ -36,14 +36,14 @@ describe("party power narrative snapshots", () => {
     expect(after.actors.find((a) => a.characterId === "C05")!.status).toContain(
       "接手地下势力",
     );
-    expect(getPowerSnapshot("dark").leader).toContain("M38");
+    expect(getPowerSnapshot("dark").leader).toContain("M42");
     expect(
       getPowerSnapshot("return").actors.find(
         (actor) => actor.characterId === "C02",
       )!.explanation,
-    ).toContain("直到M60");
+    ).toContain("直到M64");
     const last = getPowerSnapshot("last");
-    expect(last.leader).toContain("M57");
+    expect(last.leader).toContain("M61");
     expect(
       last.actors.find((actor) => actor.characterId === "C01")!.presence,
     ).toBe("lost");
@@ -88,7 +88,7 @@ describe("party power narrative snapshots", () => {
     await app
       .find('.power-actor-controls button[data-character="C03"]')
       .trigger("click");
-    expect(app.find("#power-actor-detail").text()).toContain("之后的M34");
+    expect(app.find("#power-actor-detail").text()).toContain("之后的M38");
     expect(app.findAll(".power-impact-grid article")).toHaveLength(3);
     expect(app.find("#power-actor-detail").text()).toContain("不是历史统计");
     expect(app.find(".power-diagram-description").text()).toContain(
@@ -98,7 +98,7 @@ describe("party power narrative snapshots", () => {
       .findAll(".power-stage-controls button")
       .find((button) => button.text() === "Trey死后")!
       .trigger("click");
-    expect(app.find(".power-stage-intro").text()).toContain("M57");
+    expect(app.find(".power-stage-intro").text()).toContain("M61");
     expect(
       app
         .find('.power-actor-controls [data-character="C01"]')

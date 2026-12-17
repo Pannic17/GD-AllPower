@@ -34,6 +34,8 @@ Ed Crawford, African American man late-30s, angular face, close cropped hair and
 
 ### C05
 
+2026-12-17 · 党内人物与关系图使用 public/portraits/c05-bust.webp（768 × 1024）。以 c05-afro.webp 保留 Simone 的五官、圆形 Afro、大框眼镜与黑色皮衣，以 c01.webp 对齐面部比例、胸像取景与暗红光线。主角页封面保留原图。
+
 #### 现行版本：Afro与大框眼镜（2026-12-08）
 
 用户参考仅为造型方向；原创角色形象不补造照片人物的历史履历。使用内置image_gen生成；四图完整提示词与资产记录见[Simone主角形象记录](Simone_Character_Art_Prompts.md)。原始PNG保存在本地art/characters/simone-afro/，旧版本保留。

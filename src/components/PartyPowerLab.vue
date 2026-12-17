@@ -58,7 +58,7 @@ const linkPath = (index: number) =>
       role="group"
       aria-label="Blackwood灾难前后对照"
     >
-      <span>M31 / 比较政治后果</span>
+      <span>M34 / 比较政治后果</span>
       <button
         type="button"
         :aria-pressed="phase === 'before'"

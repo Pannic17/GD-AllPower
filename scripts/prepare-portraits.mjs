@@ -18,7 +18,7 @@ for (const item of manifest.images) {
     `${root}/art/${portraitPath(item.id).replace(/\.webp$/, ".png")}`,
   );
   const info = await sharp(item.source)
-    .resize({ width: item.id === "C05" ? 1000 : 768, withoutEnlargement: true })
+    .resize({ width: 768, withoutEnlargement: true })
     .webp({ quality: 84 })
     .toFile(out);
   total += info.size;

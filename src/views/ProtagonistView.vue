@@ -5,6 +5,7 @@ import page from "../../content/simone-page.json";
 import { simone, simoneArt } from "../data/simone";
 import { assetUrl } from "../data/archive";
 import { profileById } from "../data/people";
+import CharacterPortrait from "../components/CharacterPortrait.vue";
 import ProtagonistBiography from "../components/ProtagonistBiography.vue";
 import ProtagonistConnections from "../components/ProtagonistConnections.vue";
 import { useConceptGallery } from "../composables/useConceptGallery";
@@ -207,10 +208,13 @@ onMounted(revealAnchor);
           </nav>
           <section class="simone-original-background">
             <h3>从私人保护，走向公共责任。</h3>
-            <div class="simone-background-columns">
-              <p v-for="paragraph in profile.background" :key="paragraph">
-                {{ paragraph }}
-              </p>
+            <div class="simone-profile-intro">
+              <CharacterPortrait id="C05" caption />
+              <div class="simone-background-columns">
+                <p v-for="paragraph in profile.background" :key="paragraph">
+                  {{ paragraph }}
+                </p>
+              </div>
             </div>
           </section>
           <div class="simone-core-motives">

@@ -234,7 +234,7 @@ describe("rainbow coalition introduction", () => {
     );
   });
 
-  it("previews one ending at a time while every route still converges on M60", async () => {
+  it("previews one ending at a time while every route still converges on M64", async () => {
     const { app, router } = await open(
       "/rainbow-coalition?community=latino-community#coalition-endings",
     );
@@ -261,7 +261,7 @@ describe("rainbow coalition introduction", () => {
         `/routes/${ending.routeId.toLowerCase()}`,
       );
       expect(detail.find(".coalition-ending-convergence").text()).toContain(
-        "M60",
+        "M64",
       );
       expect(detail.find(".coalition-ending-convergence").text()).toContain(
         "Simone在所有路线存活",
@@ -319,12 +319,12 @@ describe("rainbow coalition introduction", () => {
         .slice(0, 3)
         .map((stage) => stage.attributes("data-coalition-stage")),
     ).toEqual(["ruins", "formation", "loss"]);
-    expect(missionLabels(stages[0]!)).toEqual(["M31", "M32"]);
-    expect(missionLabels(stages[1]!)).toEqual(["M33"]);
-    expect(missionLabels(stages[2]!)).toEqual(["M34", "M35"]);
+    expect(missionLabels(stages[0]!)).toEqual(["M34", "M35"]);
+    expect(missionLabels(stages[1]!)).toEqual(["M37"]);
+    expect(missionLabels(stages[2]!)).toEqual(["M38", "M39"]);
     expect(stages[0]!.text()).toContain("Franklin幸存");
     const legacy = stages[stages.length - 1]!;
-    expect(missionLabels(legacy)).toEqual(["M60", "E01", "E08"]);
+    expect(missionLabels(legacy)).toEqual(["M64", "E01", "E08"]);
     for (const id of ["E01", "E08"])
       expect(legacy.text()).toContain(`${id} · ${missionById(id)!.title}`);
     expect(app.find(".coalition-timeline").text()).not.toContain("undefined");

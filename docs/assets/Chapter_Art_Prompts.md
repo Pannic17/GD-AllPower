@@ -54,7 +54,7 @@ Use case: historical-scene / stylized-concept. Create one original landscape 16:
 
 ## I / 共同生活的房间
 
-关联任务：M09、M10。
+关联任务：M10、M11。
 
 Use case: historical-scene / stylized-concept. Create one original landscape 16:9 cinematic environment concept illustration for ALL POWER, a fictional 1963–1972 American Black liberation and urban political narrative. 1966 warm interior of an improvised queer mutual-aid home above an all-night cafe in an American port city. Diverse Black and Latina women and gender-nonconforming young adults cook, mend clothes, read and share a meal; some secondhand beds and a fire escape window. Period clothing, respectful ordinary lives, no fetishization or visible nudity, no modern pride flags. Visual language: grounded realistic oil painting, hand-painted brush texture, rich but muted charcoal, brick red and warm light, lived-in period materials, composed like a thoughtful narrative game concept sheet but ONE image only, not collage or panels. Period-correct American architecture, vehicles, clothing and equipment. No modern technology, readable text, logos or watermark. No real person's likeness; secondary figures are anonymous, not definitive depictions of the main game cast. Preserve human dignity; avoid stereotypes or sensationalism. This is fictional narrative concept art, not a historical photograph.
 
@@ -64,7 +64,7 @@ Use case: historical-scene / stylized-concept. Create one original landscape 16:
 
 ## II / 清晨先有一顿饭
 
-关联任务：M15、M16。
+关联任务：M16、M17。
 
 Use case: historical-scene / stylized-concept. Create one original landscape 16:9 cinematic environment concept illustration for ALL POWER, a fictional 1963–1972 American Black liberation and urban political narrative. 1967 Black neighborhood community hall before school: volunteers serve simple breakfast to children seated at long wooden tables while parents share news. Worn pots, milk cartons, folded chairs and windows overlooking a brick street. A newly organized Black liberation movement making public service tangible; modest resources, bright morning light, no recognizable party leaders. Visual language: grounded realistic oil painting, hand-painted brush texture, rich but muted charcoal, brick red and warm light, lived-in period materials, composed like a thoughtful narrative game concept sheet but ONE image only, not collage or panels. Period-correct American architecture, vehicles, clothing and equipment. No modern technology, readable text, logos or watermark. No real person's likeness; secondary figures are anonymous, not definitive depictions of the main game cast. Preserve human dignity; avoid stereotypes or sensationalism. This is fictional narrative concept art, not a historical photograph.
 
@@ -74,7 +74,7 @@ Use case: historical-scene / stylized-concept. Create one original landscape 16:
 
 ## II / 诊所亮起的灯
 
-关联任务：M17。
+关联任务：M18。
 
 Use case: historical-scene / stylized-concept. Create one original landscape 16:9 cinematic environment concept illustration for ALL POWER, a fictional 1963–1972 American Black liberation and urban political narrative. 1967 free community clinic in a repurposed neighborhood shop. A Black nurse checks a patient's blood pressure while a physician speaks with a mother and child; volunteer records, shelves of basic supplies, careful privacy and dignity, evening lights. No dangerous experiment or forced injection, no modern equipment. Visual language: grounded realistic oil painting, hand-painted brush texture, rich but muted charcoal, brick red and warm light, lived-in period materials, composed like a thoughtful narrative game concept sheet but ONE image only, not collage or panels. Period-correct American architecture, vehicles, clothing and equipment. No modern technology, readable text, logos or watermark. No real person's likeness; secondary figures are anonymous, not definitive depictions of the main game cast. Preserve human dignity; avoid stereotypes or sensationalism. This is fictional narrative concept art, not a historical photograph.
 
@@ -84,7 +84,7 @@ Use case: historical-scene / stylized-concept. Create one original landscape 16:
 
 ## II / 把理想写成公共生活
 
-关联任务：M11、M12、M18。
+关联任务：M12、M13、M19。
 
 Use case: historical-scene / stylized-concept. Create one original landscape 16:9 cinematic environment concept illustration for ALL POWER, a fictional 1963–1972 American Black liberation and urban political narrative. 1966–1967 founding-era Black liberation organization office, modest tables covered with a typewriter, mimeograph sheets, notebooks, breakfast supply ledgers and a hand-drawn street plan without readable text. Several organizers discuss work in the middle distance, warm autumn light and cautious confidence. No real historical leaders, no invented official flags. Visual language: grounded realistic oil painting, hand-painted brush texture, rich but muted charcoal, brick red and warm light, lived-in period materials, composed like a thoughtful narrative game concept sheet but ONE image only, not collage or panels. Period-correct American architecture, vehicles, clothing and equipment. No modern technology, readable text, logos or watermark. No real person's likeness; secondary figures are anonymous, not definitive depictions of the main game cast. Preserve human dignity; avoid stereotypes or sensationalism. This is fictional narrative concept art, not a historical photograph.
 
@@ -94,7 +94,7 @@ Use case: historical-scene / stylized-concept. Create one original landscape 16:
 
 ## III / 桌首空了一个位置
 
-关联任务：M20、M21。
+关联任务：M21、M22。
 
 Use case: historical-scene / stylized-concept. Create one original landscape 16:9 cinematic environment concept illustration for ALL POWER, a fictional 1963–1972 American Black liberation and urban political narrative. 1967 political organization meeting room with one empty chair at the head of a long worn table, three distinct clusters of anonymous organizers discussing budgets, neighborhood reports and security arrangements. Tension without weapons, overlapping lamplight and daylight, an industrial city visible through windows. Emphasize absence and competing responsibilities rather than named faces. Visual language: grounded realistic oil painting, hand-painted brush texture, rich but muted charcoal, brick red and warm light, lived-in period materials, composed like a thoughtful narrative game concept sheet but ONE image only, not collage or panels. Period-correct American architecture, vehicles, clothing and equipment. No modern technology, readable text, logos or watermark. No real person's likeness; secondary figures are anonymous, not definitive depictions of the main game cast. Preserve human dignity; avoid stereotypes or sensationalism. This is fictional narrative concept art, not a historical photograph.
 
@@ -104,7 +104,7 @@ Use case: historical-scene / stylized-concept. Create one original landscape 16:
 
 ## III / 黑木区曾经的清晨
 
-关联任务：M30。
+关联任务：M33。
 
 Use case: historical-scene / stylized-concept. Create one original landscape 16:9 cinematic environment concept illustration for ALL POWER, a fictional 1963–1972 American Black liberation and urban political narrative. Fictional Blackwood neighborhood in 1969 before its destruction: a flourishing Black cooperative street with a breakfast center, small shops, clinic, parents taking children to school, workers unloading food, community noticeboard with unreadable text. Bright lived-in brick buildings, mutual aid and ordinary prosperity, no military presence. Visual language: grounded realistic oil painting, hand-painted brush texture, rich but muted charcoal, brick red and warm light, lived-in period materials, composed like a thoughtful narrative game concept sheet but ONE image only, not collage or panels. Period-correct American architecture, vehicles, clothing and equipment. No modern technology, readable text, logos or watermark. No real person's likeness; secondary figures are anonymous, not definitive depictions of the main game cast. Preserve human dignity; avoid stereotypes or sensationalism. This is fictional narrative concept art, not a historical photograph.
 
@@ -114,7 +114,7 @@ Use case: historical-scene / stylized-concept. Create one original landscape 16:
 
 ## III / 繁荣之后的废墟
 
-关联任务：M31。
+关联任务：M34。
 
 Use case: historical-scene / stylized-concept. Create one original landscape 16:9 cinematic environment concept illustration for ALL POWER, a fictional 1963–1972 American Black liberation and urban political narrative. Same kind of fictional Blackwood industrial-city street after an entirely alternate-history 1969 bombing, not a real historical scene. Broken brick facades, dust and thin smoke, a damaged community hall, residents and rescuers carrying water and blankets. No bodies, no gore, no visible attacking aircraft, no depiction of a real place. Tragic aftermath focused on civic loss. Visual language: grounded realistic oil painting, hand-painted brush texture, rich but muted charcoal, brick red and warm light, lived-in period materials, composed like a thoughtful narrative game concept sheet but ONE image only, not collage or panels. Period-correct American architecture, vehicles, clothing and equipment. No modern technology, readable text, logos or watermark. No real person's likeness; secondary figures are anonymous, not definitive depictions of the main game cast. Preserve human dignity; avoid stereotypes or sensationalism. This is fictional narrative concept art, not a historical photograph.
 
@@ -124,7 +124,7 @@ Use case: historical-scene / stylized-concept. Create one original landscape 16:
 
 ## IV / 废墟中的联盟
 
-关联任务：M32、M33。
+关联任务：M35、M37。
 
 Use case: historical-scene / stylized-concept. Create one original landscape 16:9 cinematic environment concept illustration for ALL POWER, a fictional 1963–1972 American Black liberation and urban political narrative. 1969 improvised disaster relief center in a damaged industrial neighborhood. Black, Puerto Rican and white working-class residents cooperate to unload food, sort blankets and hold a small neighborhood meeting; different groups retain their own organizers. Dawn light, damaged buildings outside, solidarity built through concrete work, no uniform ethnicity or giant ideological symbols. Visual language: grounded realistic oil painting, hand-painted brush texture, rich but muted charcoal, brick red and warm light, lived-in period materials, composed like a thoughtful narrative game concept sheet but ONE image only, not collage or panels. Period-correct American architecture, vehicles, clothing and equipment. No modern technology, readable text, logos or watermark. No real person's likeness; secondary figures are anonymous, not definitive depictions of the main game cast. Preserve human dignity; avoid stereotypes or sensationalism. This is fictional narrative concept art, not a historical photograph.
 
@@ -134,7 +134,7 @@ Use case: historical-scene / stylized-concept. Create one original landscape 16:
 
 ## IV / 葬礼之后的空房间
 
-关联任务：M34、M35。
+关联任务：M38、M39。
 
 Use case: historical-scene / stylized-concept. Create one original landscape 16:9 cinematic environment concept illustration for ALL POWER, a fictional 1963–1972 American Black liberation and urban political narrative. 1969 evening inside a recently emptied community memorial hall: rows of simple folding chairs, flowers, a covered lectern with no photograph or readable names, a few grieving residents embracing near the exit. Outside the window distant police lights on wet streets. Quiet aftermath of a fictional community leader's murder, no corpse or graphic violence, no identification of an informant. Visual language: grounded realistic oil painting, hand-painted brush texture, rich but muted charcoal, brick red and warm light, lived-in period materials, composed like a thoughtful narrative game concept sheet but ONE image only, not collage or panels. Period-correct American architecture, vehicles, clothing and equipment. No modern technology, readable text, logos or watermark. No real person's likeness; secondary figures are anonymous, not definitive depictions of the main game cast. Preserve human dignity; avoid stereotypes or sensationalism. This is fictional narrative concept art, not a historical photograph.
 
@@ -144,7 +144,7 @@ Use case: historical-scene / stylized-concept. Create one original landscape 16:
 
 ## IV / 信任从柜台前流失
 
-关联任务：M38、M39。
+关联任务：M42、M43。
 
 Use case: historical-scene / stylized-concept. Create one original landscape 16:9 cinematic environment concept illustration for ALL POWER, a fictional 1963–1972 American Black liberation and urban political narrative. 1970 small Black neighborhood grocery after closing. A weary shop owner studies a damaged account book and receipts at the counter while two anxious neighbors talk by the half-open doorway, anonymous figures in dark coats waiting outside at a distance. Scarce stock, oppressive late-night light, implied coercion and erosion of trust, no assault, guns or glorified criminals. Visual language: grounded realistic oil painting, hand-painted brush texture, rich but muted charcoal, brick red and warm light, lived-in period materials, composed like a thoughtful narrative game concept sheet but ONE image only, not collage or panels. Period-correct American architecture, vehicles, clothing and equipment. No modern technology, readable text, logos or watermark. No real person's likeness; secondary figures are anonymous, not definitive depictions of the main game cast. Preserve human dignity; avoid stereotypes or sensationalism. This is fictional narrative concept art, not a historical photograph.
 
@@ -154,7 +154,7 @@ Use case: historical-scene / stylized-concept. Create one original landscape 16:
 
 ## V / 归来的领袖与旧街区
 
-关联任务：M43、M45。
+关联任务：M47、M49。
 
 Use case: historical-scene / stylized-concept. Create one original landscape 16:9 cinematic environment concept illustration for ALL POWER, a fictional 1963–1972 American Black liberation and urban political narrative. 1970 industrial port-city neighborhood hall reopening for a public meeting. Anonymous Black organizers take down old meeting notices, repair a table and welcome returning members; residents watch with hope and reservation. Fresh daylight on visibly worn interiors, collective rebuilding after organizational crisis, no recognizable game or historical leader. Visual language: grounded realistic oil painting, hand-painted brush texture, rich but muted charcoal, brick red and warm light, lived-in period materials, composed like a thoughtful narrative game concept sheet but ONE image only, not collage or panels. Period-correct American architecture, vehicles, clothing and equipment. No modern technology, readable text, logos or watermark. No real person's likeness; secondary figures are anonymous, not definitive depictions of the main game cast. Preserve human dignity; avoid stereotypes or sensationalism. This is fictional narrative concept art, not a historical photograph.
 
@@ -164,7 +164,7 @@ Use case: historical-scene / stylized-concept. Create one original landscape 16:
 
 ## V / 同一张桌上的两条路线
 
-关联任务：M47。
+关联任务：M51。
 
 Use case: historical-scene / stylized-concept. Create one original landscape 16:9 cinematic environment concept illustration for ALL POWER, a fictional 1963–1972 American Black liberation and urban political narrative. 1971 internal political debate in a Black community organization hall, balanced composition with two clusters discussing municipal election forms and cooperative housing plans on opposite sides of a shared table. A Black woman takes notes between them, viewed from behind. Handwritten materials unreadable, respectful serious disagreement, no ballot-box victory or leader leaving town. Visual language: grounded realistic oil painting, hand-painted brush texture, rich but muted charcoal, brick red and warm light, lived-in period materials, composed like a thoughtful narrative game concept sheet but ONE image only, not collage or panels. Period-correct American architecture, vehicles, clothing and equipment. No modern technology, readable text, logos or watermark. No real person's likeness; secondary figures are anonymous, not definitive depictions of the main game cast. Preserve human dignity; avoid stereotypes or sensationalism. This is fictional narrative concept art, not a historical photograph.
 
@@ -174,7 +174,7 @@ Use case: historical-scene / stylized-concept. Create one original landscape 16:
 
 ## V / 仍在新迦太基的写作者
 
-关联任务：M48。
+关联任务：M52。
 
 Use case: historical-scene / stylized-concept. Create one original landscape 16:9 cinematic environment concept illustration for ALL POWER, a fictional 1963–1972 American Black liberation and urban political narrative. 1971 modest apartment in fictional New Carthage. A middle-aged Black male organizer seen from behind types at a small desk surrounded by community newspapers, meeting notes and photographs; outside his window are the same brick blocks and industrial chimneys. Quiet reflection while remaining in the city. No suitcase, train, Hollywood, studio or departure imagery. Visual language: grounded realistic oil painting, hand-painted brush texture, rich but muted charcoal, brick red and warm light, lived-in period materials, composed like a thoughtful narrative game concept sheet but ONE image only, not collage or panels. Period-correct American architecture, vehicles, clothing and equipment. No modern technology, readable text, logos or watermark. No real person's likeness; secondary figures are anonymous, not definitive depictions of the main game cast. Preserve human dignity; avoid stereotypes or sensationalism. This is fictional narrative concept art, not a historical photograph.
 
@@ -184,7 +184,7 @@ Use case: historical-scene / stylized-concept. Create one original landscape 16:
 
 ## VI / 第二共同体的一天
 
-关联任务：M49、M50。
+关联任务：M53、M54。
 
 Use case: historical-scene / stylized-concept. Create one original landscape 16:9 cinematic environment concept illustration for ALL POWER, a fictional 1963–1972 American Black liberation and urban political narrative. 1971–1972 shared courtyard of an urban socialist cooperative in a fictional American industrial city, residents of varied races and genders meet around a public noticeboard, repair bicycles, serve lunch and help children with homework. Cooperative housing, a small clinic doorway and shared workshop, practical democratic community life, no futuristic utopia or grand monumental architecture. Visual language: grounded realistic oil painting, hand-painted brush texture, rich but muted charcoal, brick red and warm light, lived-in period materials, composed like a thoughtful narrative game concept sheet but ONE image only, not collage or panels. Period-correct American architecture, vehicles, clothing and equipment. No modern technology, readable text, logos or watermark. No real person's likeness; secondary figures are anonymous, not definitive depictions of the main game cast. Preserve human dignity; avoid stereotypes or sensationalism. This is fictional narrative concept art, not a historical photograph.
 
@@ -194,7 +194,7 @@ Use case: historical-scene / stylized-concept. Create one original landscape 16:
 
 ## VI / 人体档案里的证词
 
-关联任务：M51。
+关联任务：M55。
 
 Use case: historical-scene / stylized-concept. Create one original landscape 16:9 cinematic environment concept illustration for ALL POWER, a fictional 1963–1972 American Black liberation and urban political narrative. 1972 modest newsroom and community research table: a young Black woman researcher, an older white public-health whistleblower and a female journalist compare paper medical records, consent documents and handwritten timelines, faces at a distance. Warm desk lamps, archival boxes and a rotary telephone. Ethical investigation, not an experiment; no infected bodies, forced injections or modern computers. Visual language: grounded realistic oil painting, hand-painted brush texture, rich but muted charcoal, brick red and warm light, lived-in period materials, composed like a thoughtful narrative game concept sheet but ONE image only, not collage or panels. Period-correct American architecture, vehicles, clothing and equipment. No modern technology, readable text, logos or watermark. No real person's likeness; secondary figures are anonymous, not definitive depictions of the main game cast. Preserve human dignity; avoid stereotypes or sensationalism. This is fictional narrative concept art, not a historical photograph.
 
@@ -204,7 +204,7 @@ Use case: historical-scene / stylized-concept. Create one original landscape 16:
 
 ## VI / 寒冬中的档案
 
-关联任务：M52、M53、M54。
+关联任务：M56、M57、M58。
 
 Use case: historical-scene / stylized-concept. Create one original landscape 16:9 cinematic environment concept illustration for ALL POWER, a fictional 1963–1972 American Black liberation and urban political narrative. 1972 small community office after dark, two anonymous former comrades seated apart across a table of copied federal files, photographs and letters, one a Black woman seen from behind. Snow or cold rain beyond the window, one empty chair and a desk lamp. Emotional weight of exposed surveillance and broken trust, no boss fight, no weapon, no specific final punishment. Visual language: grounded realistic oil painting, hand-painted brush texture, rich but muted charcoal, brick red and warm light, lived-in period materials, composed like a thoughtful narrative game concept sheet but ONE image only, not collage or panels. Period-correct American architecture, vehicles, clothing and equipment. No modern technology, readable text, logos or watermark. No real person's likeness; secondary figures are anonymous, not definitive depictions of the main game cast. Preserve human dignity; avoid stereotypes or sensationalism. This is fictional narrative concept art, not a historical photograph.
 
@@ -214,7 +214,7 @@ Use case: historical-scene / stylized-concept. Create one original landscape 16:
 
 ## VII / 最后一次共同集结
 
-关联任务：M55、M56、M57、M58。
+关联任务：M59、M60、M61、M62。
 
 Use case: historical-scene / stylized-concept. Create one original landscape 16:9 cinematic environment concept illustration for ALL POWER, a fictional 1963–1972 American Black liberation and urban political narrative. 1972 fictional American industrial city: a solemn community funeral procession passes near a separate veterans protest camp of canvas tents, people carrying flowers, veterans in worn field jackets speaking with residents. A sense of grief and final political mobilization before paths diverge. No open coffin, identifiable leader, killing, victory or final republic imagery. Visual language: grounded realistic oil painting, hand-painted brush texture, rich but muted charcoal, brick red and warm light, lived-in period materials, composed like a thoughtful narrative game concept sheet but ONE image only, not collage or panels. Period-correct American architecture, vehicles, clothing and equipment. No modern technology, readable text, logos or watermark. No real person's likeness; secondary figures are anonymous, not definitive depictions of the main game cast. Preserve human dignity; avoid stereotypes or sensationalism. This is fictional narrative concept art, not a historical photograph.
 

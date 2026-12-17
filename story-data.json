@@ -10,20 +10,20 @@
     "Trey入狱后，Ed与Simone共同参与袭击警察局。Ed出逃古巴引发Blackwood轰炸。灾后Robert、Franklin、Evelyn组成领导三角，Simone另接手Ed的地下势力。Trey获释→访华→归来驱逐海外的Ed→Robert被捕及获释→Two Lines→Robert淡出核心→Trey死亡→Robert第二次接管→最终革命→组织覆灭→Fade Out。",
     "Franklin与Trey均死亡；Ed被驱逐；统一的PLP在所有路线最终覆灭。革命高点、覆灭方式、制度遗产与Simone的法律及社会身份可变。",
     "Audrey是独立政治盟友；Vivian是医学调查线的真正主角，医疗与调查自主性不从属于Simone或PLP。",
-    "O'Connor从M03建立长期信任，Franklin遇害后仍留在党内，M52才被揭穿；不能用其背叛解释所有党内矛盾。",
-    "主线共60个，M59进入五条互斥的革命高点路线（共21个候选分支），再汇入M60。E01固定，E02—E07按人物处境组合或择一，E08回到革命之后的城市。",
+    "O'Connor从M03建立长期信任，Franklin遇害后仍留在党内，M56才被揭穿；不能用其背叛解释所有党内矛盾。",
+    "主线共64个，M63进入五条互斥的革命高点路线（共21个候选分支），再汇入M64。E01固定，E02—E07按人物处境组合或择一，E08回到革命之后的城市。",
     "所有游戏人物均为虚构人物或综合改编人物；真实原型、真实职务及真实事件另行展示。历史关联不证明游戏中的阴谋、犯罪或责任是史实。",
     "整个故事以黑豹党的历史、少数族裔遭受的压迫与反抗斗争，以及20世纪60—70年代美国历史事件为改编基础。人物思想、组织行动、政治制度、社会关系、科技与日常生活须符合当时的历史背景。允许为戏剧性压缩年代、合成人物及夸张演绎，但冲突规模、权力运作、社会动员和行动后果应保持现实依据与可信因果，不能过度脱离时代条件；超出史实的情节须明确标注为虚构或架空改编。"
   ],
   "unresolved": [
     "部分新增任务与军政医疗角色姓名为V5.0暂定方案。",
     "O'Connor的最终命运、Trey被杀的具体凶手、总统对Black Winter的知情程度、联邦军事干预的授权程序尚未确定。",
-    "M37为前期追诉与履职危机；M46集中呈现驱逐Ed之后的再度被捕及获释。司法程序细节仍待写作，不拆出第61个主线任务。",
+    "M41为前期追诉与履职危机；M50集中呈现驱逐Ed之后的再度被捕及获释。司法程序细节仍待写作，不另拆司法程序任务。",
     "五路线触发阈值未设定。仅保留群众基础、经济自主、联盟凝聚、制度通路与干预烈度等叙事条件，不编造数值公式。",
     "新增B01—B21仅为网页与文档使用的稳定索引；英文分支任务名称与原顺序保留，中文分支译名为本次整理补充。",
     "人物任务区间是叙事覆盖范围，不能理解为每个角色都直接出现在该区间每个任务中。网页关联区分直接点名与整理补充的主题关联。",
     "原对话中部分原型职务及历史年份属开发参考。43条映射全部保留；有来源链接的条目注明本次核对依据，其余仍需逐条史学核验。",
-    "Evelyn Brooks在统一组织解体后的个人去向未定。Ed在古巴期间仍能发表政治主张，党籍止于M45。"
+    "Evelyn Brooks在统一组织解体后的个人去向未定。Ed在古巴期间仍能发表政治主张，党籍止于M49。"
   ],
   "acts": [
     {
@@ -43,7 +43,7 @@
       "title": "街头岁月",
       "years": "1965—1966",
       "start": 3,
-      "end": 10,
+      "end": 11,
       "synopsis": "Simone 与 O'Connor 建立街头友谊，并与 Clarence 的独立黑人社区服务网络展开合作，逐步认识它与 Bellandi 家族的政治及商业联系。女工代表Evelyn Brooks为夜班工人追回欠薪，也让Simone认识了Velvet的互助网络。Marcus K 的思想与死亡促成政治启蒙；她在 Velvet District 建立互助住所，开始把个人财富转化为共同生存的保障。"
     },
     {
@@ -52,8 +52,8 @@
       "titleEn": "The Golden Age",
       "title": "黄金时代",
       "years": "1966—1967",
-      "start": 11,
-      "end": 19,
+      "start": 12,
+      "end": 20,
       "synopsis": "Trey、Robert、Franklin、Ed 形成四方合作，Simone 在各部门之间推动行动与社区建设。Evelyn把互助住所的住户会议带进纲领讨论。早餐、医疗和住房让革命拥有具体生活内容；Trey 入狱打破平衡，Robert 第一次接管最高领导权。"
     },
     {
@@ -62,8 +62,8 @@
       "titleEn": "The Empty Throne",
       "title": "空缺的王座",
       "years": "1967—1969",
-      "start": 20,
-      "end": 31,
+      "start": 21,
+      "end": 34,
       "synopsis": "Trey入狱后，Robert接管党务，Franklin和Ed各有拥护者。Kingwood遇刺后的动荡中，Simone与Ed共同参与袭击警察局。司法调查迫使Ed出逃古巴，Black Winter借追查他的国内联系推动联邦轰炸。Vivian追查医学项目，Leon回到家乡。Blackwood在第一次繁荣后沦为废墟。"
     },
     {
@@ -72,8 +72,8 @@
       "titleEn": "The Dark Age",
       "title": "黑暗时代",
       "years": "1969—1970",
-      "start": 32,
-      "end": 42,
+      "start": 35,
+      "end": 46,
       "synopsis": "Blackwood轰炸后，Evelyn接替Ed，与Robert、Franklin组成新的领导三角。Simone接手Ed的地下势力。Franklin组织跨社区联盟后遇害，错误指控酿成党内命案，Robert遭到追诉。Evelyn主持公开事务，Simone手里的钱能让厨房开门，也让街坊不敢进门。"
     },
     {
@@ -82,8 +82,8 @@
       "titleEn": "The Return",
       "title": "领袖归来",
       "years": "1970—1971",
-      "start": 43,
-      "end": 48,
+      "start": 47,
+      "end": 52,
       "synopsis": "Trey 获释后访华，归来后与流亡古巴的Ed公开决裂，将他驱逐出党。Simone必须向居民交代自己接手的生意。Robert 此后再度被捕并获释，其选举与改革路线在 Two Lines 中被否决。他淡出核心、整理党史并开始写作，但仍留在 New Carthage，为终章的第二次接管保留人物基础。"
     },
     {
@@ -92,8 +92,8 @@
       "titleEn": "The Second Commonwealth",
       "title": "第二共同体",
       "years": "1971—1972",
-      "start": 49,
-      "end": 54,
+      "start": 53,
+      "end": 58,
       "synopsis": "第二共同体把合作经济、住房与医疗带到全城。Evelyn让早年互助住所的争论重新回到大会，争取女性与性少数的实际表决权。Vivian揭露医学丑闻，Simone查明O'Connor的身份。Black Winter档案让警察局遇袭案与Blackwood轰炸的因果关系浮出水面。"
     },
     {
@@ -102,9 +102,9 @@
       "titleEn": "All Power",
       "title": "最后的革命",
       "years": "1972",
-      "start": 55,
-      "end": 60,
-      "synopsis": "Trey 死于街头犯罪相关事件，Robert 在葬礼后第二次接掌领导权。Leon 的老兵营地遭清除，引爆全城危机。M59 分流至五种革命高点，随后汇入 M60：统一的黑豹解放党最终覆灭。"
+      "start": 59,
+      "end": 64,
+      "synopsis": "Trey 死于街头犯罪相关事件，Robert 在葬礼后第二次接掌领导权。Leon 的老兵营地遭清除，引爆全城危机。M63 分流至五种革命高点，随后汇入 M64：统一的黑豹解放党最终覆灭。"
     }
   ],
   "characters": [
@@ -113,26 +113,26 @@
       "name": "Trey Maxwell",
       "prototype": "Huey Newton",
       "role": "Supreme Chairman，最高主席",
-      "description": "创始人、最高主席与精神象征。入狱打破四方平衡，重返领导层后驱逐Ed并重建共同体。M55死于街头犯罪相关事件；不能将其死亡默认归因于Hale。",
+      "description": "创始人、最高主席与精神象征。入狱打破四方平衡，重返领导层后驱逐Ed并重建共同体。M59死于街头犯罪相关事件；不能将其死亡默认归因于Hale。",
       "faction": "黑豹解放党及盟友",
       "fiction": "fictional_character",
       "missionIds": [
-        "M08",
-        "M10",
+        "M09",
         "M11",
         "M12",
         "M13",
-        "M16",
-        "M18",
+        "M14",
+        "M17",
         "M19",
-        "M42",
-        "M43",
-        "M44",
-        "M45",
+        "M20",
+        "M46",
         "M47",
+        "M48",
         "M49",
-        "M50",
-        "M55"
+        "M51",
+        "M53",
+        "M54",
+        "M59"
       ]
     },
     {
@@ -144,34 +144,36 @@
       "faction": "黑豹解放党及盟友",
       "fiction": "fictional_character",
       "missionIds": [
-        "M08",
-        "M10",
+        "M09",
         "M11",
         "M12",
         "M13",
         "M14",
         "M15",
         "M16",
-        "M18",
+        "M17",
         "M19",
         "M20",
-        "M26",
-        "M29",
-        "M30",
+        "M21",
+        "M27",
+        "M28",
         "M31",
         "M32",
+        "M33",
+        "M34",
         "M35",
-        "M36",
-        "M37",
-        "M42",
+        "M39",
+        "M40",
+        "M41",
         "M46",
-        "M47",
-        "M48",
-        "M56",
-        "M57",
-        "M58",
-        "M59",
+        "M50",
+        "M51",
+        "M52",
         "M60",
+        "M61",
+        "M62",
+        "M63",
+        "M64",
         "B01",
         "B02",
         "B03",
@@ -201,24 +203,27 @@
       "name": "Franklin Humphrey",
       "prototype": "Fred Hampton",
       "role": "Minister of Community Affairs and Finance，社区事务与财政部长",
-      "description": "负责公共财政、社区建设与群众联盟。其声望也形成对Robert的权力压力；与Robert、Evelyn共同领导的Blackwood灾后建设及UPF是政治高点，M34遇害。",
+      "description": "负责公共财政、社区建设与群众联盟。其声望也形成对Robert的权力压力；与Robert、Evelyn共同领导的Blackwood灾后建设及UPF是政治高点，M38遇害。",
       "faction": "黑豹解放党及盟友",
       "fiction": "fictional_character",
       "missionIds": [
-        "M11",
         "M12",
-        "M15",
+        "M13",
         "M16",
-        "M18",
-        "M20",
-        "M26",
-        "M29",
-        "M30",
+        "M17",
+        "M19",
+        "M21",
+        "M27",
+        "M28",
         "M31",
         "M32",
         "M33",
         "M34",
-        "M39"
+        "M35",
+        "M36",
+        "M37",
+        "M38",
+        "M43"
       ]
     },
     {
@@ -226,20 +231,22 @@
       "name": "Ed Crawford",
       "prototype": "Eldridge Cleaver",
       "role": "Minister of Defense，国防部长",
-      "description": "国防部长，掌握街头与地下势力。与Simone参与袭击警察局后受司法调查，M29出逃古巴，成为Blackwood轰炸的直接诱因。失去国内权力后仍有党籍，M45被驱逐。",
+      "description": "国防部长，掌握街头与地下势力。与Simone参与袭击警察局后受司法调查，M32出逃古巴，成为Blackwood轰炸的直接诱因。失去国内权力后仍有党籍，M49被驱逐。",
       "faction": "黑豹解放党及盟友",
       "fiction": "fictional_character",
       "missionIds": [
-        "M11",
         "M12",
-        "M15",
+        "M13",
         "M16",
-        "M18",
-        "M20",
-        "M26",
-        "M29",
-        "M45",
-        "M56"
+        "M17",
+        "M19",
+        "M21",
+        "M27",
+        "M28",
+        "M31",
+        "M32",
+        "M49",
+        "M60"
       ]
     },
     {
@@ -311,6 +318,10 @@
         "M58",
         "M59",
         "M60",
+        "M61",
+        "M62",
+        "M63",
+        "M64",
         "B01",
         "B02",
         "B03",
@@ -347,22 +358,22 @@
       "name": "William O'Connor",
       "prototype": "William O'Neal",
       "role": "Chief of Security，安全事务主管",
-      "description": "公开身份为安全事务主管，秘密身份为FBI有偿线人，直接联系人为Raymond Mitchell。从M03建立信任，Franklin遇害后仍留在党内，直到M52才被揭穿。",
+      "description": "公开身份为安全事务主管，秘密身份为FBI有偿线人，直接联系人为Raymond Mitchell。从M03建立信任，Franklin遇害后仍留在党内，直到M56才被揭穿。",
       "faction": "黑豹解放党及盟友",
       "fiction": "fictional_character",
       "missionIds": [
         "M03",
-        "M05",
-        "M09",
+        "M06",
         "M10",
-        "M13",
-        "M20",
-        "M34",
-        "M35",
-        "M36",
+        "M11",
+        "M14",
+        "M21",
         "M38",
-        "M52",
-        "M53"
+        "M39",
+        "M40",
+        "M42",
+        "M56",
+        "M57"
       ]
     },
     {
@@ -374,7 +385,7 @@
       "faction": "黑豹解放党及盟友",
       "fiction": "fictional_character",
       "missionIds": [
-        "M57"
+        "M61"
       ]
     },
     {
@@ -407,27 +418,30 @@
       "fiction": "fictional_character",
       "missionIds": [
         "M04",
-        "M09",
+        "M05",
         "M10",
         "M11",
         "M12",
-        "M16",
-        "M26",
-        "M30",
-        "M31",
-        "M32",
+        "M13",
+        "M17",
+        "M27",
+        "M28",
+        "M33",
+        "M34",
         "M35",
-        "M37",
-        "M38",
+        "M36",
         "M39",
-        "M40",
+        "M41",
+        "M42",
         "M43",
-        "M45",
+        "M44",
         "M47",
-        "M50",
+        "M49",
+        "M51",
         "M54",
-        "M56",
-        "M57"
+        "M58",
+        "M60",
+        "M61"
       ]
     },
     {
@@ -459,12 +473,12 @@
       "faction": "黑豹解放党及盟友",
       "fiction": "fictional_character",
       "missionIds": [
-        "M17",
-        "M37",
-        "M42",
-        "M50",
+        "M18",
+        "M41",
+        "M46",
         "M54",
-        "M57"
+        "M58",
+        "M61"
       ]
     },
     {
@@ -478,16 +492,16 @@
       "missionIds": [
         "M01",
         "M02",
-        "M06",
-        "M17",
-        "M23",
+        "M07",
+        "M18",
         "M24",
-        "M30",
-        "M41",
-        "M42",
-        "M49",
-        "M51",
-        "M54"
+        "M25",
+        "M33",
+        "M45",
+        "M46",
+        "M53",
+        "M55",
+        "M58"
       ]
     },
     {
@@ -499,9 +513,9 @@
       "faction": "家庭与社会运动",
       "fiction": "fictional_character",
       "missionIds": [
-        "M06",
-        "M23",
-        "M51"
+        "M07",
+        "M24",
+        "M55"
       ]
     },
     {
@@ -509,16 +523,16 @@
       "name": "Leon Brooks",
       "prototype": "原创，综合越战老兵经历",
       "role": "越战退伍军人、老兵互助组织负责人",
-      "description": "Simone童年好友。参军、返乡、组织老兵互助，最终在M58带领老兵运动，与群众联盟汇合。",
+      "description": "Simone童年好友。参军、返乡、组织老兵互助，最终在M62带领老兵运动，与群众联盟汇合。",
       "faction": "家庭与社会运动",
       "fiction": "fictional_character",
       "missionIds": [
-        "M06",
         "M07",
-        "M27",
-        "M42",
-        "M58",
-        "M59",
+        "M08",
+        "M29",
+        "M46",
+        "M62",
+        "M63",
         "B04",
         "B05",
         "B06"
@@ -533,7 +547,7 @@
       "faction": "家庭与社会运动",
       "fiction": "fictional_character",
       "missionIds": [
-        "M08"
+        "M09"
       ]
     },
     {
@@ -545,8 +559,8 @@
       "faction": "家庭与社会运动",
       "fiction": "fictional_character",
       "missionIds": [
-        "M25",
-        "M26"
+        "M26",
+        "M27"
       ]
     },
     {
@@ -578,8 +592,8 @@
       "faction": "家庭与社会运动",
       "fiction": "fictional_character",
       "missionIds": [
-        "M40",
-        "M50"
+        "M44",
+        "M54"
       ]
     },
     {
@@ -591,8 +605,8 @@
       "faction": "家庭与社会运动",
       "fiction": "fictional_character",
       "missionIds": [
-        "M40",
-        "M50"
+        "M44",
+        "M54"
       ]
     },
     {
@@ -604,7 +618,7 @@
       "faction": "家庭与社会运动",
       "fiction": "fictional_character",
       "missionIds": [
-        "M33"
+        "M37"
       ]
     },
     {
@@ -616,7 +630,7 @@
       "faction": "家庭与社会运动",
       "fiction": "fictional_character",
       "missionIds": [
-        "M33"
+        "M37"
       ]
     },
     {
@@ -642,8 +656,8 @@
       "fiction": "fictional_character",
       "missionIds": [
         "M02",
-        "M07",
-        "M22"
+        "M08",
+        "M23"
       ]
     },
     {
@@ -655,10 +669,10 @@
       "faction": "总统与联邦政府",
       "fiction": "fictional_character",
       "missionIds": [
-        "M29",
         "M31",
-        "M41",
-        "M59",
+        "M34",
+        "M45",
+        "M63",
         "B11",
         "B12",
         "B13",
@@ -681,7 +695,7 @@
       "faction": "总统与联邦政府",
       "fiction": "fictional_character",
       "missionIds": [
-        "M28"
+        "M30"
       ]
     },
     {
@@ -693,7 +707,7 @@
       "faction": "总统与联邦政府",
       "fiction": "fictional_character",
       "missionIds": [
-        "M54"
+        "M58"
       ]
     },
     {
@@ -705,15 +719,15 @@
       "faction": "总统与联邦政府",
       "fiction": "fictional_character",
       "missionIds": [
-        "M05",
-        "M19",
-        "M29",
+        "M06",
+        "M20",
         "M31",
         "M34",
-        "M52",
-        "M54",
-        "M59",
-        "M60",
+        "M38",
+        "M56",
+        "M58",
+        "M63",
+        "M64",
         "B01",
         "B02",
         "B03",
@@ -741,10 +755,10 @@
       "faction": "总统与联邦政府",
       "fiction": "fictional_character",
       "missionIds": [
-        "M05",
-        "M34",
-        "M52",
-        "M53"
+        "M06",
+        "M38",
+        "M56",
+        "M57"
       ]
     },
     {
@@ -756,7 +770,7 @@
       "faction": "总统与联邦政府",
       "fiction": "fictional_character",
       "missionIds": [
-        "M59",
+        "M63",
         "B16",
         "B17",
         "B18",
@@ -775,7 +789,7 @@
       "fiction": "fictional_character",
       "missionIds": [
         "M01",
-        "M29"
+        "M31"
       ]
     },
     {
@@ -787,7 +801,7 @@
       "faction": "州政府与地方执法",
       "fiction": "fictional_character",
       "missionIds": [
-        "M14",
+        "M15",
         "B04",
         "B05",
         "B06",
@@ -812,11 +826,11 @@
       "fiction": "fictional_character",
       "missionIds": [
         "M01",
-        "M29",
         "M31",
-        "M41",
-        "M58",
-        "M59",
+        "M34",
+        "M45",
+        "M62",
+        "M63",
         "B04",
         "B05",
         "B06",
@@ -837,12 +851,12 @@
       "faction": "NCPD新迦太基警察局",
       "fiction": "fictional_character",
       "missionIds": [
-        "M09",
-        "M13",
-        "M31",
+        "M10",
+        "M14",
         "M34",
-        "M40",
-        "M54",
+        "M38",
+        "M44",
+        "M58",
         "B12",
         "B14"
       ]
@@ -856,13 +870,13 @@
       "faction": "州政府与地方执法",
       "fiction": "fictional_character",
       "missionIds": [
-        "M19",
-        "M34",
-        "M36",
-        "M37",
-        "M42",
+        "M20",
+        "M38",
+        "M40",
+        "M41",
         "M46",
-        "M54",
+        "M50",
+        "M58",
         "B01",
         "B02",
         "B03"
@@ -897,10 +911,10 @@
       "faction": "医疗与学术机构",
       "fiction": "fictional_character",
       "missionIds": [
-        "M17",
-        "M24",
-        "M51",
-        "M54"
+        "M18",
+        "M25",
+        "M55",
+        "M58"
       ]
     },
     {
@@ -912,7 +926,7 @@
       "faction": "医疗与学术机构",
       "fiction": "fictional_character",
       "missionIds": [
-        "M51"
+        "M55"
       ]
     },
     {
@@ -924,7 +938,7 @@
       "faction": "医疗与学术机构",
       "fiction": "fictional_character",
       "missionIds": [
-        "M51"
+        "M55"
       ]
     },
     {
@@ -936,7 +950,7 @@
       "faction": "医疗与学术机构",
       "fiction": "fictional_character",
       "missionIds": [
-        "M51"
+        "M55"
       ]
     },
     {
@@ -948,7 +962,7 @@
       "faction": "医疗与学术机构",
       "fiction": "fictional_character",
       "missionIds": [
-        "M51"
+        "M55"
       ]
     },
     {
@@ -960,7 +974,7 @@
       "faction": "医疗与学术机构",
       "fiction": "fictional_character",
       "missionIds": [
-        "M51"
+        "M55"
       ]
     },
     {
@@ -972,7 +986,7 @@
       "faction": "医疗与学术机构",
       "fiction": "fictional_character",
       "missionIds": [
-        "M23"
+        "M24"
       ]
     },
     {
@@ -984,8 +998,8 @@
       "faction": "医疗与学术机构",
       "fiction": "fictional_character",
       "missionIds": [
-        "M17",
-        "M49"
+        "M18",
+        "M53"
       ]
     },
     {
@@ -997,7 +1011,7 @@
       "faction": "Bellandi 家族与资本",
       "fiction": "fictional_character",
       "missionIds": [
-        "M21",
+        "M22",
         "E06"
       ]
     },
@@ -1010,8 +1024,8 @@
       "faction": "Bellandi 家族与资本",
       "fiction": "fictional_character",
       "missionIds": [
-        "M21",
-        "M32",
+        "M22",
+        "M35",
         "E06"
       ]
     },
@@ -1024,7 +1038,7 @@
       "faction": "Bellandi 家族与资本",
       "fiction": "fictional_character",
       "missionIds": [
-        "M21",
+        "M22",
         "E06"
       ]
     },
@@ -1062,7 +1076,7 @@
       "faction": "Bellandi 家族与资本",
       "fiction": "fictional_character",
       "missionIds": [
-        "M22"
+        "M23"
       ]
     },
     {
@@ -1090,11 +1104,11 @@
       "fiction": "fictional_character",
       "missionIds": [
         "M03",
-        "M13",
-        "M26",
-        "M36",
-        "M39",
-        "M54"
+        "M14",
+        "M27",
+        "M40",
+        "M43",
+        "M58"
       ]
     },
     {
@@ -1107,11 +1121,11 @@
       "fiction": "fictional_character",
       "missionIds": [
         "M03",
-        "M13",
-        "M26",
-        "M38",
-        "M39",
-        "M54"
+        "M14",
+        "M27",
+        "M42",
+        "M43",
+        "M58"
       ]
     },
     {
@@ -1124,10 +1138,10 @@
       "fiction": "fictional_character",
       "missionIds": [
         "M03",
-        "M37",
-        "M46",
-        "M54",
-        "M58"
+        "M41",
+        "M50",
+        "M58",
+        "M62"
       ]
     },
     {
@@ -1139,11 +1153,11 @@
       "faction": "哥伦比亚州警",
       "fiction": "fictional_character",
       "missionIds": [
-        "M14",
-        "M31",
-        "M41",
-        "M54",
+        "M15",
+        "M34",
+        "M45",
         "M58",
+        "M62",
         "B05",
         "B14",
         "B19"
@@ -1159,18 +1173,19 @@
       "fiction": "fictional_character",
       "missionIds": [
         "M04",
-        "M21",
-        "M25",
+        "M05",
+        "M22",
         "M26",
-        "M33",
-        "M39",
-        "M47",
-        "M49",
+        "M27",
+        "M37",
+        "M43",
         "M51",
-        "M54",
+        "M53",
+        "M55",
         "M58",
-        "M59",
-        "M60",
+        "M62",
+        "M63",
+        "M64",
         "B11",
         "B12",
         "B13",
@@ -1262,6 +1277,23 @@
     },
     {
       "id": "M05",
+      "titleEn": "The Night Shift",
+      "title": "夜班名单",
+      "summary": "Evelyn带Simone走访夜班女工，追讨被抹去的工钱。工友们选出谈判代表，也决定谁能看见自己的姓名。",
+      "historicalNote": "架空社区劳动纠纷。",
+      "type": "main",
+      "actId": "I",
+      "years": "1965—1966",
+      "characterIds": [
+        "C05",
+        "C10",
+        "C59"
+      ],
+      "historyIds": [],
+      "fiction": "fictional"
+    },
+    {
+      "id": "M06",
       "titleEn": "Federal Business",
       "title": "联邦事务",
       "summary": "联邦探员Richard Hale与Raymond Mitchell开始调查当地犯罪集团。O'Connor因个人犯罪问题被捕，随后获释。",
@@ -1282,7 +1314,7 @@
       "fiction": "adapted"
     },
     {
-      "id": "M06",
+      "id": "M07",
       "titleEn": "Sunday Dinner",
       "title": "周日的晚餐",
       "summary": "Vivian在家庭聚餐中看到Isaiah的医疗登记卡。随后谈及Leon即将参军的决定。",
@@ -1302,7 +1334,7 @@
       "fiction": "adapted"
     },
     {
-      "id": "M07",
+      "id": "M08",
       "titleEn": "A Ticket to Saigon",
       "title": "前往西贡的车票",
       "summary": "Leon正式参军。Jefferson政府扩大越南战争，Simone第一次感受到战争对街区家庭的影响。",
@@ -1321,7 +1353,7 @@
       "fiction": "adapted"
     },
     {
-      "id": "M08",
+      "id": "M09",
       "titleEn": "The Last Speech",
       "title": "最后的演讲",
       "summary": "Simone接触Marcus K的思想。Marcus随后遇刺，Simone在善后过程中认识Trey和Robert。",
@@ -1341,7 +1373,7 @@
       "fiction": "adapted"
     },
     {
-      "id": "M09",
+      "id": "M10",
       "titleEn": "The Queens' Night",
       "title": "女王之夜",
       "summary": "Velvet咖啡馆遭警方驱赶。Simone和Evelyn陪常客找住处，面对曝光歧视和保护当事人隐私之间的冲突。",
@@ -1361,7 +1393,7 @@
       "fiction": "adapted"
     },
     {
-      "id": "M10",
+      "id": "M11",
       "titleEn": "Our House",
       "title": "我们的家",
       "summary": "Simone和O'Connor修起第一处互助住所。Evelyn与住户争取共同管账、轮值和选举代表的权利。Trey和Robert带来建党邀请。",
@@ -1382,7 +1414,7 @@
       "fiction": "fictional"
     },
     {
-      "id": "M11",
+      "id": "M12",
       "titleEn": "The Panthers",
       "title": "黑豹",
       "summary": "Trey和Robert创立黑豹解放党。Evelyn带着女工和互助住所的委托加入，承担文化与政治联络工作。",
@@ -1404,7 +1436,7 @@
       "fiction": "adapted"
     },
     {
-      "id": "M12",
+      "id": "M13",
       "titleEn": "Ten Points",
       "title": "十点纲领",
       "summary": "领导层起草十点纲领。Evelyn要求把女性与性少数的住房、劳动和发言权写进执行细则。",
@@ -1426,7 +1458,7 @@
       "fiction": "adapted"
     },
     {
-      "id": "M13",
+      "id": "M14",
       "titleEn": "The People's Guard",
       "title": "人民的卫队",
       "summary": "党开始公开监督警察执法。O'Connor参与安全事务，逐渐获得Trey和Robert的认可。",
@@ -1450,7 +1482,7 @@
       "fiction": "adapted"
     },
     {
-      "id": "M14",
+      "id": "M15",
       "titleEn": "At the Capitol",
       "title": "州议会",
       "summary": "州政府提出限制黑豹党公开活动的新法案，Robert组织抗议。黑豹党首次成为全国性新闻。",
@@ -1470,7 +1502,7 @@
       "fiction": "adapted"
     },
     {
-      "id": "M15",
+      "id": "M16",
       "titleEn": "Survival Pending Revolution",
       "title": "革命之前的生存",
       "summary": "Franklin与Simone建立食品、医疗和住房互助体系，开始将街头收入转向社区建设。",
@@ -1490,7 +1522,7 @@
       "fiction": "adapted"
     },
     {
-      "id": "M16",
+      "id": "M17",
       "titleEn": "Breakfast for the People",
       "title": "人民的早餐",
       "summary": "第一所免费早餐中心开门。Evelyn把照料和备餐者写进名册，第一张集体照留下了当年的分工。",
@@ -1512,7 +1544,7 @@
       "fiction": "adapted"
     },
     {
-      "id": "M17",
+      "id": "M18",
       "titleEn": "Medicine for the People",
       "title": "人民的医疗",
       "summary": "Simone建立社区诊所。Vivian参与医疗志愿工作，Audrey连接大学师生与社区讨论，Caldwell以大学医学专家的身份登场。",
@@ -1534,7 +1566,7 @@
       "fiction": "adapted"
     },
     {
-      "id": "M18",
+      "id": "M19",
       "titleEn": "Four Panthers",
       "title": "四只黑豹",
       "summary": "Trey主持组织会议，协调Franklin与Ed关于财政和犯罪收入的争论。几位领导人仍然维持深厚的私人关系。",
@@ -1553,7 +1585,7 @@
       "fiction": "fictional"
     },
     {
-      "id": "M19",
+      "id": "M20",
       "titleEn": "Free Trey",
       "title": "释放特雷",
       "summary": "Trey在与警方有关的严重事件后遭到逮捕，Harrington负责相关司法事务。Free Trey运动开始。",
@@ -1575,7 +1607,7 @@
       "fiction": "adapted"
     },
     {
-      "id": "M20",
+      "id": "M21",
       "titleEn": "Three Men, One Party",
       "title": "三个人，一个党",
       "summary": "Robert接管党务，Franklin与Ed开始争取更大的政治权力。O'Connor升任安全事务主管。",
@@ -1597,7 +1629,7 @@
       "fiction": "fictional"
     },
     {
-      "id": "M21",
+      "id": "M22",
       "titleEn": "The Machine",
       "title": "政治机器",
       "summary": "Anthony Bellandi Jr.就任市长，Clarence引介Simone参加正式社区改革会谈。她以PLP代表身份与家族核心建立直接往来，地方政府、黑豹党与独立黑人建制派在各自权限内展开有限合作。",
@@ -1619,7 +1651,7 @@
       "fiction": "fictional"
     },
     {
-      "id": "M22",
+      "id": "M23",
       "titleEn": "War Profits",
       "title": "战争利润",
       "summary": "Simone接触军工集团负责人Charles Whitaker，发现越战为地方资本带来的巨大经济利益。",
@@ -1638,7 +1670,7 @@
       "fiction": "fictional"
     },
     {
-      "id": "M23",
+      "id": "M24",
       "titleEn": "The Missing Records",
       "title": "消失的记录",
       "summary": "Vivian在大学研究中重新发现Isaiah的医疗项目，注意到患者长期缺乏有效治疗记录。",
@@ -1658,7 +1690,7 @@
       "fiction": "adapted"
     },
     {
-      "id": "M24",
+      "id": "M25",
       "titleEn": "In the Name of Science",
       "title": "以科学之名",
       "summary": "Vivian向Caldwell询问研究伦理问题，却遭到回避与学术压力。她首次将发现的实验细节告诉Simone。",
@@ -1677,7 +1709,7 @@
       "fiction": "adapted"
     },
     {
-      "id": "M25",
+      "id": "M26",
       "titleEn": "I Am a Man",
       "title": "我也是一个人",
       "summary": "市政工人因劳动条件与种族歧视举行罢工。Michael Kingwood来到New Carthage支持工人。",
@@ -1696,11 +1728,11 @@
       "fiction": "adapted"
     },
     {
-      "id": "M26",
+      "id": "M27",
       "titleEn": "The City Burns",
       "title": "燃烧的城市",
-      "summary": "Kingwood遇刺，全城陷入动荡。Ed与Simone参与袭击西区警察局。Robert追问谁授权行动，两人各自面对调查。",
-      "historicalNote": "1968年民权领袖遇刺及城市动荡。袭击警察局为架空情节，另参考Cleaver与奥克兰警方交火。",
+      "summary": "Kingwood遇刺，城市陷入动荡。Simone与Evelyn协助家属寻找被拘留的工人，Ed提出采取行动。",
+      "historicalNote": "1968年民权领袖遇刺与城市动荡。",
       "type": "main",
       "actId": "III",
       "years": "1967—1969",
@@ -1721,7 +1753,26 @@
       "fiction": "adapted"
     },
     {
-      "id": "M27",
+      "id": "M28",
+      "titleEn": "West End Precinct",
+      "title": "西区警察局",
+      "summary": "Simone与Ed共同参与袭击西区警察局。事后她拒绝让Ed独自担责，陪Evelyn回访仍在等消息的家属。",
+      "historicalNote": "袭击警察局为架空情节，借鉴Cleaver与奥克兰警方交火的时代背景。",
+      "type": "main",
+      "actId": "III",
+      "years": "1967—1969",
+      "characterIds": [
+        "C05",
+        "C04",
+        "C02",
+        "C03",
+        "C10"
+      ],
+      "historyIds": [],
+      "fiction": "fictional"
+    },
+    {
+      "id": "M29",
       "titleEn": "Coming Home",
       "title": "回家",
       "summary": "Leon从越南归来，面临就业困难与战争创伤。Simone帮助他重新融入社区。",
@@ -1739,7 +1790,7 @@
       "fiction": "fictional"
     },
     {
-      "id": "M28",
+      "id": "M30",
       "titleEn": "Another Kennedy",
       "title": "另一个Kessler",
       "summary": "前司法部长Robert F. Kessler竞选总统，希望推动民权与反贫困政策，却在竞选期间遇刺。",
@@ -1757,11 +1808,11 @@
       "fiction": "adapted"
     },
     {
-      "id": "M29",
+      "id": "M31",
       "titleEn": "Law and Order",
       "title": "法律与秩序",
-      "summary": "Noland胜选。因警察局遇袭案面临司法调查与执法压力，Ed出逃古巴。Simone留城，Black Winter把追查范围转向Blackwood。",
-      "historicalNote": "1968年美国大选与Cleaver流亡经历。追查牵连Blackwood是虚构改编。",
+      "summary": "Noland凭借“法律与秩序”的承诺胜选。选后会议上，Ed收到警局案的新传票。",
+      "historicalNote": "1968年美国总统选举。",
       "type": "main",
       "actId": "III",
       "years": "1967—1969",
@@ -1781,7 +1832,25 @@
       "fiction": "adapted"
     },
     {
-      "id": "M30",
+      "id": "M32",
+      "titleEn": "Exile in Cuba",
+      "title": "流亡古巴",
+      "summary": "警局案的司法调查和执法压力迫使Ed出逃古巴。Simone留在城里，联邦方面借追查Ed的国内关系把矛头指向Blackwood。",
+      "historicalNote": "借鉴Cleaver流亡经历。追查牵连Blackwood为架空改编。",
+      "type": "main",
+      "actId": "III",
+      "years": "1967—1969",
+      "characterIds": [
+        "C04",
+        "C05",
+        "C02",
+        "C03"
+      ],
+      "historyIds": [],
+      "fiction": "fictional"
+    },
+    {
+      "id": "M33",
       "titleEn": "The Promised Land",
       "title": "应许之地",
       "summary": "Blackwood迎来第一次繁荣。庆典上Evelyn让居民自己发言。Ed已在古巴，追查其国内联系的压力正逼近街区。",
@@ -1802,7 +1871,7 @@
       "fiction": "fictional"
     },
     {
-      "id": "M31",
+      "id": "M34",
       "titleEn": "Blackwood Massacre",
       "title": "黑木区大屠杀",
       "summary": "Ed出逃古巴后，Black Winter以追查其国内联络网为由推动联邦轰炸Blackwood。Simone与Evelyn救援，Franklin幸存。",
@@ -1828,10 +1897,10 @@
       "fiction": "fictional"
     },
     {
-      "id": "M32",
+      "id": "M35",
       "titleEn": "From the Ashes",
       "title": "从灰烬中重生",
-      "summary": "Robert、Franklin和Evelyn在安置点重组领导层。Evelyn接替Ed的政治席位，Simone接手他留下的犯罪和地下势力。Bellandi提出重建条件。",
+      "summary": "安置点推选Evelyn Brooks进入中央。她接替Ed，与Robert、Franklin共同领导。居民必须在Bellandi的重建条件和漫长的等待之间作选择。",
       "historicalNote": "塔尔萨灾后重建",
       "type": "main",
       "actId": "IV",
@@ -1849,7 +1918,24 @@
       "fiction": "fictional"
     },
     {
-      "id": "M33",
+      "id": "M36",
+      "titleEn": "Who Pays the Bill?",
+      "title": "谁来付账",
+      "summary": "Simone接手Ed留下的犯罪和地下势力，救援车得以重新上路。Evelyn追问谁为这笔钱负责，第一张收据留下了Simone的名字。",
+      "historicalNote": "虚构的地下经济与救援冲突。",
+      "type": "main",
+      "actId": "IV",
+      "years": "1969—1970",
+      "characterIds": [
+        "C05",
+        "C10",
+        "C03"
+      ],
+      "historyIds": [],
+      "fiction": "fictional"
+    },
+    {
+      "id": "M37",
       "titleEn": "Rainbow",
       "title": "彩虹",
       "summary": "Franklin联合黑人帮派、拉丁裔社区及贫困白人工人，建立United People's Front。",
@@ -1870,7 +1956,7 @@
       "fiction": "adapted"
     },
     {
-      "id": "M34",
+      "id": "M38",
       "titleEn": "Judas",
       "title": "犹大",
       "summary": "Franklin在政治影响力不断扩大的时期遭到谋杀。O'Connor在背后负有责任，但其真实身份尚未被公开。",
@@ -1895,7 +1981,7 @@
       "fiction": "adapted"
     },
     {
-      "id": "M35",
+      "id": "M39",
       "titleEn": "The Funeral of a Brother",
       "title": "兄弟的葬礼",
       "summary": "Franklin的葬礼上，Robert、Evelyn、Simone和O'Connor各自追忆旧友。联盟代表追问，今后谁还能替他们作保。",
@@ -1915,7 +2001,7 @@
       "fiction": "adapted"
     },
     {
-      "id": "M36",
+      "id": "M40",
       "titleEn": "The Wrong Man",
       "title": "错误的嫌疑人",
       "summary": "党内出现严重的线人恐慌。一名无辜党员遭到错误指控并遇害，真正的线人O'Connor仍未暴露。",
@@ -1936,7 +2022,7 @@
       "fiction": "adapted"
     },
     {
-      "id": "M37",
+      "id": "M41",
       "titleEn": "The Trial",
       "title": "审判",
       "summary": "Harrington利用组织内部真实发生的犯罪及政治调查追诉Robert。Robert无法正常履行领导职责。Evelyn接下公开事务，越来越多的人转向Simone要钱。",
@@ -1958,7 +2044,7 @@
       "fiction": "adapted"
     },
     {
-      "id": "M38",
+      "id": "M42",
       "titleEn": "Two Ledgers",
       "title": "两本账",
       "summary": "Evelyn主持党内公开事务。Simone用接手的地下生意填补财政缺口，西区商户却开始为这些钱付出代价。",
@@ -1976,7 +2062,7 @@
       "fiction": "fictional"
     },
     {
-      "id": "M39",
+      "id": "M43",
       "titleEn": "Blood Money",
       "title": "血钱",
       "summary": "Simone接手的地下网络伤害了曾经得到党帮助的居民。Evelyn要求公开听证，商户转向Ellis和Redmond求助。",
@@ -1996,7 +2082,7 @@
       "fiction": "fictional"
     },
     {
-      "id": "M40",
+      "id": "M44",
       "titleEn": "Stonewall",
       "title": "石墙",
       "summary": "Velvet District再次发生针对性少数群体的警方冲突。Martha Jackson与Sofia Ramírez建立独立解放组织。Evelyn支持Martha与Sofia争取独立发言权。",
@@ -2018,7 +2104,7 @@
       "fiction": "adapted"
     },
     {
-      "id": "M41",
+      "id": "M45",
       "titleEn": "Four Dead in North Hill",
       "title": "北山大学的四名死者",
       "summary": "Noland政府扩大越战范围后，大学爆发反战示威。Hargrove领导的州国民警卫队卷入校园枪击事件，Simone寻找Vivian。",
@@ -2039,7 +2125,7 @@
       "fiction": "adapted"
     },
     {
-      "id": "M42",
+      "id": "M46",
       "titleEn": "Free Audrey",
       "title": "释放奥德丽",
       "summary": "Audrey遭到司法追诉与逮捕。Vivian沿既有大学联系发起声援，Simone协调社区力量，Trey与Robert通过书信及法律联络支持她，Leon扩大老兵互助。",
@@ -2062,7 +2148,7 @@
       "fiction": "adapted"
     },
     {
-      "id": "M43",
+      "id": "M47",
       "titleEn": "Free at Last",
       "title": "重获自由",
       "summary": "Trey获释。Simone带他重访旧街区，Evelyn把公共开支和商户投诉交给他。",
@@ -2081,7 +2167,7 @@
       "fiction": "adapted"
     },
     {
-      "id": "M44",
+      "id": "M48",
       "titleEn": "The Road to Beijing",
       "title": "北京之路",
       "summary": "Trey受邀访问中国，Simone随代表团访问工厂、学校、医疗设施和集体经济组织。",
@@ -2099,7 +2185,7 @@
       "fiction": "adapted"
     },
     {
-      "id": "M45",
+      "id": "M49",
       "titleEn": "The Exile",
       "title": "放逐",
       "summary": "访华归来，Trey与流亡海外的Ed公开决裂，将他驱逐出党。Evelyn与Simone必须交代国内资金的去向。",
@@ -2119,7 +2205,7 @@
       "fiction": "adapted"
     },
     {
-      "id": "M46",
+      "id": "M50",
       "titleEn": "The Lonely Chairman",
       "title": "孤独的主席",
       "summary": "Robert在Ed被驱逐后入狱，获释后发现组织已经重新围绕Trey建立领导体系。",
@@ -2139,10 +2225,10 @@
       "fiction": "adapted"
     },
     {
-      "id": "M47",
+      "id": "M51",
       "titleEn": "Two Lines",
       "title": "两条路线",
-      "summary": "Robert提出选举及制度改革路线，与Trey的革命共同体主义展开党内辩论。Robert最终被否决。",
+      "summary": "Robert的选举改革路线与Trey的革命共同体主义交锋。Simone要求审查地下收入，Evelyn坚持由住户自选代表。大会最终否决Robert的方案。",
       "historicalNote": "黑豹党路线分歧及后来的选举政治",
       "type": "main",
       "actId": "V",
@@ -2160,7 +2246,7 @@
       "fiction": "adapted"
     },
     {
-      "id": "M48",
+      "id": "M52",
       "titleEn": "The Silent Founder",
       "title": "沉默的创始人",
       "summary": "Robert退出党内核心决策，开始整理过去的革命经历并尝试写作，但仍留在New Carthage。",
@@ -2176,7 +2262,7 @@
       "fiction": "fictional"
     },
     {
-      "id": "M49",
+      "id": "M53",
       "titleEn": "The Second Commonwealth",
       "title": "第二共同体",
       "summary": "Simone与Trey将合作经济、集体住房、公共医疗及居民议会推广至全城。",
@@ -2197,7 +2283,7 @@
       "fiction": "fictional"
     },
     {
-      "id": "M50",
+      "id": "M54",
       "titleEn": "All Power to All People",
       "title": "一切权力归于全体人民",
       "summary": "Trey公开支持妇女解放及同性恋解放运动，组织讨论性别平等、社区权力与民主制度。Evelyn将当年搁置的代表资格重新列入议程。",
@@ -2219,7 +2305,7 @@
       "fiction": "adapted"
     },
     {
-      "id": "M51",
+      "id": "M55",
       "titleEn": "The Human Files",
       "title": "人体档案",
       "summary": "Vivian与Peter Whitman、记者Jane Harlow共同完成医学调查。Caldwell参与的秘密梅毒实验被公开。",
@@ -2246,7 +2332,7 @@
       "fiction": "adapted"
     },
     {
-      "id": "M52",
+      "id": "M56",
       "titleEn": "The Informant",
       "title": "告密者",
       "summary": "Black Winter相关档案逐渐曝光，Simone终于发现O'Connor是FBI线人，并确认其与Franklin遇害存在关联。",
@@ -2268,7 +2354,7 @@
       "fiction": "adapted"
     },
     {
-      "id": "M53",
+      "id": "M57",
       "titleEn": "The Price of Betrayal",
       "title": "背叛的代价",
       "summary": "Simone与O'Connor发生最终对峙。O'Connor解释自己的过去，玩家决定如何处理两人的关系及相关证据。",
@@ -2288,7 +2374,7 @@
       "fiction": "fictional"
     },
     {
-      "id": "M54",
+      "id": "M58",
       "titleEn": "Black Winter",
       "title": "黑色寒冬",
       "summary": "Hale、Harrod、Harrington、医学机构与部分地方政治人物的秘密关系逐渐公开，New Carthage陷入政治危机。Evelyn查到联邦方面借Ed出逃升级行动的记录。",
@@ -2319,7 +2405,7 @@
       "fiction": "adapted"
     },
     {
-      "id": "M55",
+      "id": "M59",
       "titleEn": "Death of a Panther",
       "title": "黑豹之死",
       "summary": "Trey在一起与街头犯罪势力有关的事件中被杀。他的死亡促成党内最后一次团结。",
@@ -2337,7 +2423,7 @@
       "fiction": "fictional"
     },
     {
-      "id": "M56",
+      "id": "M60",
       "titleEn": "The People's Funeral",
       "title": "人民的葬礼",
       "summary": "全城举行Trey的葬礼。Robert重返组织核心，Ed可能表达哀悼，幸存同志重新聚集。",
@@ -2355,7 +2441,7 @@
       "fiction": "fictional"
     },
     {
-      "id": "M57",
+      "id": "M61",
       "titleEn": "The Last Chairman",
       "title": "最后的主席",
       "summary": "Robert在Simone及其他干部邀请下重新接管党内领导权，主持最后一次政治整合。",
@@ -2374,7 +2460,7 @@
       "fiction": "fictional"
     },
     {
-      "id": "M58",
+      "id": "M62",
       "titleEn": "The Second Bonus March",
       "title": "第二次补偿金进军",
       "summary": "Leon组织越战老兵建立营地并举行游行。营地遭到强制清除，引发全城政治危机。",
@@ -2398,7 +2484,7 @@
       "fiction": "adapted"
     },
     {
-      "id": "M59",
+      "id": "M63",
       "titleEn": "All Power",
       "title": "一切权力",
       "summary": "Robert与Simone主持最后的革命，根据此前社会建设成果进入不同规模的终章分支。",
@@ -2420,7 +2506,7 @@
       "fiction": "fictional"
     },
     {
-      "id": "M60",
+      "id": "M64",
       "titleEn": "The Last Panther",
       "title": "最后的黑豹",
       "summary": "无论革命达到什么高度，黑豹解放党最终覆灭，Robert与Simone面对组织解体的现实。",
@@ -3121,9 +3207,9 @@
       "title": "塔尔萨大屠杀",
       "actualYears": "1921",
       "missionIds": [
-        "M30",
-        "M31",
-        "M32"
+        "M33",
+        "M34",
+        "M35"
       ],
       "adaptation": "跨年代融合",
       "note": "Blackwood借用黑人商业区毁灭与重建的意象；并非1969年发生过同名联邦轰炸。",
@@ -3136,7 +3222,7 @@
       "title": "Bonus Army",
       "actualYears": "1932",
       "missionIds": [
-        "M58"
+        "M62"
       ],
       "adaptation": "跨年代融合",
       "note": "与1971年越战老兵运动合成为1972年的第二次补偿金进军。",
@@ -3149,11 +3235,11 @@
       "title": "塔斯基吉梅毒实验",
       "actualYears": "1932—1972",
       "missionIds": [
-        "M06",
-        "M17",
-        "M23",
+        "M07",
+        "M18",
         "M24",
-        "M51"
+        "M25",
+        "M55"
       ],
       "adaptation": "历史改编",
       "note": "未取得知情同意并隐瞒、延误或不给予适当治疗；不能写成主动感染实验。",
@@ -3167,7 +3253,7 @@
       "actualYears": "1940—1970年代",
       "missionIds": [
         "M04",
-        "M21",
+        "M22",
         "E06"
       ],
       "adaptation": "原型借鉴",
@@ -3179,12 +3265,12 @@
       "title": "COINTELPRO",
       "actualYears": "1956—1971",
       "missionIds": [
-        "M05",
-        "M19",
-        "M34",
-        "M52",
-        "M53",
-        "M54"
+        "M06",
+        "M20",
+        "M38",
+        "M56",
+        "M57",
+        "M58"
       ],
       "adaptation": "历史改编",
       "note": "Black Winter是虚构项目，医学掩盖及1969年轰炸关联属于游戏创作。",
@@ -3221,7 +3307,7 @@
       "title": "Malcolm X遇刺",
       "actualYears": "1965",
       "missionIds": [
-        "M08"
+        "M09"
       ],
       "adaptation": "历史改编",
       "note": "Marcus K的经历被迁入New Carthage；游戏阴谋线不等同历史结论。",
@@ -3232,9 +3318,9 @@
       "title": "美国越战升级",
       "actualYears": "1965",
       "missionIds": [
-        "M07",
-        "M22",
-        "M27"
+        "M08",
+        "M23",
+        "M29"
       ],
       "adaptation": "历史背景",
       "note": "Leon及地方军工企业为虚构人物与机构。",
@@ -3245,7 +3331,7 @@
       "title": "康普顿咖啡馆骚乱",
       "actualYears": "1966",
       "missionIds": [
-        "M09"
+        "M10"
       ],
       "adaptation": "历史改编",
       "note": "移置到Velvet District，不能与1969年石墙骚乱合并为同一事件。",
@@ -3256,7 +3342,7 @@
       "title": "黑豹党成立",
       "actualYears": "1966",
       "missionIds": [
-        "M11"
+        "M12"
       ],
       "adaptation": "历史改编",
       "note": "PLP为虚构组织，其名称、职务与城市布局不直接照搬真实黑豹党。",
@@ -3267,7 +3353,7 @@
       "title": "黑豹党《十大纲领》",
       "actualYears": "1966",
       "missionIds": [
-        "M12"
+        "M13"
       ],
       "adaptation": "历史改编",
       "note": "游戏可借鉴纲领主题，原文引用另行核对。",
@@ -3278,7 +3364,7 @@
       "title": "黑豹党早期自卫活动",
       "actualYears": "1966—1967",
       "missionIds": [
-        "M13"
+        "M14"
       ],
       "adaptation": "历史改编",
       "note": "改编为PLP的公开监督警察执法。",
@@ -3289,7 +3375,7 @@
       "title": "加州议会抗议及Mulford Act",
       "actualYears": "1967",
       "missionIds": [
-        "M14"
+        "M15"
       ],
       "adaptation": "历史改编",
       "note": "立法与抗议被移置至虚构州。",
@@ -3300,8 +3386,8 @@
       "title": "Huey Newton入狱",
       "actualYears": "1967—1970",
       "missionIds": [
-        "M19",
-        "M20"
+        "M20",
+        "M21"
       ],
       "adaptation": "历史改编",
       "note": "Trey司法经历与Robert继任程序为架空重组。",
@@ -3312,7 +3398,7 @@
       "title": "Thomas D'Alesandro III就任",
       "actualYears": "1967",
       "missionIds": [
-        "M21"
+        "M22"
       ],
       "adaptation": "原型借鉴",
       "note": "市长原型用于职务与政治世代关系，其他故事关系均虚构。",
@@ -3323,7 +3409,7 @@
       "title": "孟菲斯环卫工人罢工",
       "actualYears": "1968",
       "missionIds": [
-        "M25"
+        "M26"
       ],
       "adaptation": "历史改编",
       "note": "工人罢工与Kingwood来访形成因果前置。",
@@ -3334,7 +3420,7 @@
       "title": "Martin Luther King Jr.遇刺",
       "actualYears": "1968",
       "missionIds": [
-        "M26"
+        "M27"
       ],
       "adaptation": "历史改编",
       "note": "Kingwood死亡及城市反应改编；不能声称游戏阴谋是史实。",
@@ -3345,7 +3431,7 @@
       "title": "Robert F. Kennedy遇刺",
       "actualYears": "1968",
       "missionIds": [
-        "M28"
+        "M30"
       ],
       "adaptation": "历史改编",
       "note": "游戏人物名为Robert F. Kessler；任务英文原题Another Kennedy保留。",
@@ -3356,7 +3442,7 @@
       "title": "美国总统选举",
       "actualYears": "1968",
       "missionIds": [
-        "M29"
+        "M31"
       ],
       "adaptation": "历史背景",
       "note": "Noland胜选，1969年就任；Whitmore参选不等同与Hale的行政隶属。",
@@ -3367,8 +3453,8 @@
       "title": "黑豹党免费早餐计划",
       "actualYears": "1969起",
       "missionIds": [
-        "M15",
-        "M16"
+        "M16",
+        "M17"
       ],
       "adaptation": "提前移置",
       "note": "游戏黄金时代将项目提前至1966—1967年。",
@@ -3381,7 +3467,7 @@
       "title": "彩虹联盟",
       "actualYears": "1969",
       "missionIds": [
-        "M33"
+        "M37"
       ],
       "adaptation": "历史改编",
       "note": "跨族裔组织经验被重组成联合人民阵线UPF。",
@@ -3392,8 +3478,8 @@
       "title": "Fred Hampton遇害",
       "actualYears": "1969",
       "missionIds": [
-        "M34",
-        "M35"
+        "M38",
+        "M39"
       ],
       "adaptation": "历史改编",
       "note": "Franklin的职务与影响范围经重设；O'Connor线延后揭示。",
@@ -3404,12 +3490,12 @@
       "title": "William O'Neal渗透与背叛",
       "actualYears": "1968—1969等",
       "missionIds": [
-        "M05",
-        "M13",
-        "M20",
-        "M34",
-        "M52",
-        "M53"
+        "M06",
+        "M14",
+        "M21",
+        "M38",
+        "M56",
+        "M57"
       ],
       "adaptation": "压缩重排",
       "note": "保留原对话的索引年代概括；不作为精确招募时间结论。游戏从1965—1966年铺垫。",
@@ -3420,7 +3506,7 @@
       "title": "Alex Rackley谋杀案",
       "actualYears": "1969",
       "missionIds": [
-        "M36"
+        "M40"
       ],
       "adaptation": "历史改编",
       "note": "体现党内真实犯罪及错误线人指控，不把一切责任转移给FBI。",
@@ -3431,8 +3517,8 @@
       "title": "纽黑文黑豹党审判",
       "actualYears": "1969—1971",
       "missionIds": [
-        "M37",
-        "M46"
+        "M41",
+        "M50"
       ],
       "adaptation": "压缩重排",
       "note": "并融合芝加哥审判意象；游戏两阶段司法危机不复刻真实程序。",
@@ -3443,7 +3529,7 @@
       "title": "石墙骚乱",
       "actualYears": "1969",
       "missionIds": [
-        "M40"
+        "M44"
       ],
       "adaptation": "历史改编",
       "note": "角色借鉴运动组织者；不认定某位历史人物发起了第一击。",
@@ -3454,11 +3540,11 @@
       "title": "黑豹党免费医疗计划",
       "actualYears": "1969—1970年代",
       "missionIds": [
-        "M17",
-        "M49"
+        "M18",
+        "M53"
       ],
       "adaptation": "提前移置",
-      "note": "M17的社区诊所被提前；M49扩展为虚构共同体体系。",
+      "note": "M18的社区诊所被提前；M53扩展为虚构共同体体系。",
       "sourceIds": [
         "S08"
       ]
@@ -3468,7 +3554,7 @@
       "title": "肯特大学枪击事件",
       "actualYears": "1970",
       "missionIds": [
-        "M41"
+        "M45"
       ],
       "adaptation": "历史改编",
       "note": "真实事件发生于5月4日，俄亥俄州国民警卫队致4人死亡；Hargrove及其思想为虚构。",
@@ -3481,7 +3567,7 @@
       "title": "Angela Davis案件",
       "actualYears": "1970—1972",
       "missionIds": [
-        "M42"
+        "M46"
       ],
       "adaptation": "历史改编",
       "note": "Audrey为独立盟友，不因原型关系自动成为中央委员。",
@@ -3492,11 +3578,11 @@
       "title": "STAR互助住房",
       "actualYears": "1970起",
       "missionIds": [
-        "M10",
-        "M40"
+        "M11",
+        "M44"
       ],
       "adaptation": "提前移置",
-      "note": "M10借用后来互助住房的实践，不声称STAR在1966年已成立。",
+      "note": "M11借用后来互助住房的实践，不声称STAR在1966年已成立。",
       "sourceIds": []
     },
     {
@@ -3504,7 +3590,7 @@
       "title": "Huey Newton获释",
       "actualYears": "1970",
       "missionIds": [
-        "M43"
+        "M47"
       ],
       "adaptation": "历史改编",
       "note": "Trey获释时，Evelyn正协调公开事务，Simone掌握Ed留下的地下势力。国内权力重组为虚构。",
@@ -3515,7 +3601,7 @@
       "title": "牛顿支持同性恋及妇女解放",
       "actualYears": "1970",
       "missionIds": [
-        "M50"
+        "M54"
       ],
       "adaptation": "延后移置",
       "note": "公开信主题被移入1971—1972年的第二共同体。",
@@ -3526,7 +3612,7 @@
       "title": "Newton与Cleaver分裂",
       "actualYears": "1971",
       "missionIds": [
-        "M45"
+        "M49"
       ],
       "adaptation": "重排顺序",
       "note": "游戏固定为访华归来后驱逐Ed；不据此改写真实先后顺序。",
@@ -3537,7 +3623,7 @@
       "title": "Huey Newton访华",
       "actualYears": "1971",
       "missionIds": [
-        "M44"
+        "M48"
       ],
       "adaptation": "历史改编",
       "note": "代表团见闻与Simone随行均为游戏创作。",
@@ -3548,8 +3634,8 @@
       "title": "COINTELPRO曝光",
       "actualYears": "1971",
       "missionIds": [
-        "M52",
-        "M54"
+        "M56",
+        "M58"
       ],
       "adaptation": "延长叙事",
       "note": "曝光过程在游戏延续到1972年，与医学调查交汇。",
@@ -3562,7 +3648,7 @@
       "title": "越战老兵Dewey Canyon III",
       "actualYears": "1971",
       "missionIds": [
-        "M58"
+        "M62"
       ],
       "adaptation": "跨年代融合",
       "note": "与1932年Bonus Army结合；Leon不是历史运动的真实领导者。",
@@ -3573,7 +3659,7 @@
       "title": "塔斯基吉实验公开曝光",
       "actualYears": "1972",
       "missionIds": [
-        "M51"
+        "M55"
       ],
       "adaptation": "历史改编",
       "note": "Vivian、Whitman、Harlow是游戏叙事角色；不替代受害者与真实举报、报道过程。",
@@ -3586,7 +3672,7 @@
       "title": "黑豹党参与奥克兰选举",
       "actualYears": "1973",
       "missionIds": [
-        "M47",
+        "M51",
         "B11",
         "B12",
         "B13",
@@ -3613,7 +3699,7 @@
       "title": "黑豹党最终解体",
       "actualYears": "1982",
       "missionIds": [
-        "M60"
+        "M64"
       ],
       "adaptation": "压缩年代",
       "note": "游戏将统一PLP解体压缩至1972年；真实组织的地方存续更复杂。",
@@ -3624,7 +3710,7 @@
       "title": "费城MOVE轰炸",
       "actualYears": "1985",
       "missionIds": [
-        "M31"
+        "M34"
       ],
       "adaptation": "跨年代融合",
       "note": "真实事件为费城警方在市领导批准下投下炸药；不可写成真实联邦空军轰炸。",
@@ -3637,7 +3723,7 @@
       "title": "Huey Newton被杀",
       "actualYears": "1989",
       "missionIds": [
-        "M55"
+        "M59"
       ],
       "adaptation": "提前移置",
       "note": "提前至1972年Trey之死，具体凶手待定；不强制设为Hale策划。",
@@ -3667,7 +3753,7 @@
       "to": "C06",
       "label": "信任与背叛",
       "type": "betrayal",
-      "note": "从街头伙伴到安全主管，M52揭露线人身份。"
+      "note": "从街头伙伴到安全主管，M56揭露线人身份。"
     },
     {
       "id": "L04",
@@ -3691,7 +3777,7 @@
       "to": "C04",
       "label": "合作至驱逐",
       "type": "conflict",
-      "note": "犯罪经济与共同体路线分歧，在M45公开决裂。"
+      "note": "犯罪经济与共同体路线分歧，在M49公开决裂。"
     },
     {
       "id": "L07",
@@ -3715,7 +3801,7 @@
       "to": "C02",
       "label": "行动与最后的领导",
       "type": "political",
-      "note": "终章主持革命，M60结束组织，E01送别。"
+      "note": "终章主持革命，M64结束组织，E01送别。"
     },
     {
       "id": "L10",
@@ -3739,7 +3825,7 @@
       "to": "C03",
       "label": "渗透与遇害关联",
       "type": "betrayal",
-      "note": "M34的背叛在M52才被确认，具体执行细节待写。"
+      "note": "M38的背叛在M56才被确认，具体执行细节待写。"
     },
     {
       "id": "L13",
@@ -3835,7 +3921,7 @@
       "to": "C48",
       "label": "经Clarence引介的政商往来",
       "type": "political",
-      "note": "Simone先在M04接触Clarence，M21后才与Bellandi Sr.建立直接关系；家族内部利益分别判断。"
+      "note": "Simone先在M04接触Clarence，M22后才与Bellandi Sr.建立直接关系；家族内部利益分别判断。"
     },
     {
       "id": "L25",
@@ -3859,7 +3945,7 @@
       "to": "C01",
       "label": "长期思想伙伴与密切政治合作",
       "type": "political",
-      "note": "Audrey与Trey长期直接讨论社会主义共同体、群众自治及妇女与性少数解放，彼此信任并能够公开提出分歧。M50延续这段交流；Audrey保有独立身份。"
+      "note": "Audrey与Trey长期直接讨论社会主义共同体、群众自治及妇女与性少数解放，彼此信任并能够公开提出分歧。M54延续这段交流；Audrey保有独立身份。"
     },
     {
       "id": "L28",
@@ -3867,7 +3953,7 @@
       "to": "C02",
       "label": "长期信任、司法协作与路线讨论",
       "type": "political",
-      "note": "Audrey与Robert在司法责任、事实核查与组织制度上长期密切合作。M37中的支持与争论、M42的声援联络和M57的最后协商构成持续关系，不依赖Simone居中介绍。"
+      "note": "Audrey与Robert在司法责任、事实核查与组织制度上长期密切合作。M41中的支持与争论、M46的声援联络和M61的最后协商构成持续关系，不依赖Simone居中介绍。"
     },
     {
       "id": "L29",
@@ -3883,7 +3969,7 @@
       "to": "C05",
       "label": "熟悉彼此的社区纠纷与权利冲突",
       "type": "conflict",
-      "note": "M03起长期相识，Ellis承认Simone保护过居民，也反对以私人忠诚决定保护资格；M36—M39中要求组织面对受害者。"
+      "note": "M03起长期相识，Ellis承认Simone保护过居民，也反对以私人忠诚决定保护资格；M40—M43中要求组织面对受害者。"
     },
     {
       "id": "L31",
@@ -3907,7 +3993,7 @@
       "to": "C55",
       "label": "分局指挥、晋升压力与证词决裂",
       "type": "command",
-      "note": "Donnelly以排班和晋升要求Ellis保持沉默，M54证词使双方彻底决裂。"
+      "note": "Donnelly以排班和晋升要求Ellis保持沉默，M58证词使双方彻底决裂。"
     },
     {
       "id": "L34",
@@ -3923,7 +4009,7 @@
       "to": "C05",
       "label": "旧街区默契与集体诉求的决裂",
       "type": "conflict",
-      "note": "M03私人协商在M13公开监督后失效，Simone不能替居民撤回投诉。"
+      "note": "M03私人协商在M14公开监督后失效，Simone不能替居民撤回投诉。"
     },
     {
       "id": "L36",
@@ -3931,7 +4017,7 @@
       "to": "C05",
       "label": "地下经济与选择性执法交易",
       "type": "political",
-      "note": "M38形成容忍关系，M39呈现其对居民的伤害；交易为虚构角色行为。"
+      "note": "M42形成容忍关系，M43呈现其对居民的伤害；交易为虚构角色行为。"
     },
     {
       "id": "L37",
@@ -3955,7 +4041,7 @@
       "to": "C02",
       "label": "县域羁押与司法责任",
       "type": "conflict",
-      "note": "M37、M46补充家属等待与投诉；县警不决定法庭判决，具体收押程序仍待深化。"
+      "note": "M41、M50补充家属等待与投诉；县警不决定法庭判决，具体收押程序仍待深化。"
     },
     {
       "id": "L40",
@@ -3971,7 +4057,7 @@
       "to": "C16",
       "label": "本县老兵与清场立场的冲突",
       "type": "conflict",
-      "note": "M58营地中也有本县退伍军人，Kincaid仍支持清场，不能将所有参与者称为外来者。"
+      "note": "M62营地中也有本县退伍军人，Kincaid仍支持清场，不能将所有参与者称为外来者。"
     },
     {
       "id": "L42",
@@ -4027,7 +4113,7 @@
       "to": "C05",
       "label": "居民服务与政治交换",
       "type": "political",
-      "note": "M04中Clarence以独立社区组织者身份与Simone建立联系，M21再引介她接触Bellandi家族。后续社区服务与政治交换使两人既合作，也不断追问谁能决定资源的条件。"
+      "note": "M04中Clarence以独立社区组织者身份与Simone建立联系，M22再引介她接触Bellandi家族。后续社区服务与政治交换使两人既合作，也不断追问谁能决定资源的条件。"
     },
     {
       "id": "L49",
@@ -4059,7 +4145,7 @@
       "to": "C16",
       "label": "老兵服务与抗议权利",
       "type": "political",
-      "note": "Redmond为Leon联系市属服务和公开联络渠道；M58的营地清除使议会协调的限度与老兵的自主诉求直接冲突。"
+      "note": "Redmond为Leon联系市属服务和公开联络渠道；M62的营地清除使议会协调的限度与老兵的自主诉求直接冲突。"
     },
     {
       "id": "L53",
@@ -4114,31 +4200,31 @@
     {
       "leader": "Trey Maxwell",
       "years": "1966—1967",
-      "missions": "M11—M19",
+      "missions": "M12—M20",
       "note": "黄金时代，Trey、Robert、Franklin、Ed四方合作。"
     },
     {
       "leader": "Robert Shaw",
       "years": "1967—1969",
-      "missions": "M20—M37",
-      "note": "Trey入狱，Robert第一次接管。Ed流亡后，Blackwood遭轰炸。M32起Robert、Franklin与Evelyn共同领导，直至Franklin遇害，Robert遭追诉。"
+      "missions": "M21—M41",
+      "note": "Trey入狱，Robert第一次接管。Ed流亡后，Blackwood遭轰炸。M35起Robert、Franklin与Evelyn共同领导，直至Franklin遇害，Robert遭追诉。"
     },
     {
       "leader": "Evelyn Brooks",
       "years": "1969—1971",
-      "missions": "M38—M45",
+      "missions": "M42—M49",
       "note": "Evelyn协调公开党务，Simone掌握地下势力。Trey获释、访华归来后将流亡中的Ed驱逐出党。"
     },
     {
       "leader": "Trey Maxwell",
       "years": "1971—1972",
-      "missions": "M45—M55",
-      "note": "第二次领导，整顿、Two Lines与第二共同体；M55死亡。"
+      "missions": "M49—M59",
+      "note": "第二次领导，整顿、Two Lines与第二共同体；M59死亡。"
     },
     {
       "leader": "Robert Shaw",
       "years": "1972",
-      "missions": "M57—M60",
+      "missions": "M61—M64",
       "note": "第二次接管，主持最后革命与统一组织的终结。"
     },
     {
@@ -4278,97 +4364,97 @@
     ],
     [
       "Trey Maxwell",
-      "M08—M19、M43—M55",
+      "M09—M20、M47—M59",
       "Death of a Panther"
     ],
     [
       "Robert Shaw",
-      "M08—M60、E01",
+      "M09—M64、E01",
       "Two Lines、The Last Chairman"
     ],
     [
       "Franklin Humphrey",
-      "M11—M34",
+      "M12—M38",
       "Blackwood、Rainbow、Judas"
     ],
     [
       "Ed Crawford",
-      "M11—M29、M45、M56",
+      "M12—M32、M49、M60",
       "警察局事件、出逃古巴、海外决裂"
     ],
     [
       "Evelyn Brooks",
-      "M04—M57",
+      "M04—M61",
       "女工与性少数权益、灾后领导、两本账"
     ],
     [
       "William O'Connor",
-      "M03—M53",
+      "M03—M57",
       "Judas、The Informant"
     ],
     [
       "Audrey Dawson",
-      "M17—M54",
+      "M18—M58",
       "Free Audrey"
     ],
     [
       "Vivian Carter",
-      "M01—M54",
+      "M01—M58",
       "The Human Files"
     ],
     [
       "Leon Brooks",
-      "M06—M58",
+      "M07—M62",
       "The Second Bonus March"
     ],
     [
       "Marcus K",
-      "M08",
+      "M09",
       "The Last Speech"
     ],
     [
       "Michael Kingwood",
-      "M25—M26",
+      "M26—M27",
       "The City Burns"
     ],
     [
       "George Whitmore",
-      "M01、M29",
+      "M01、M31",
       "The Schoolhouse Door"
     ],
     [
       "Jame R. Rhode",
-      "M14—M59",
+      "M15—M63",
       "州级政治危机"
     ],
     [
       "Charles Hargrove",
-      "M01、M31、M41、M59",
+      "M01、M34、M45、M63",
       "Blackwood、校园枪击、军事干预"
     ],
     [
       "John Caldwell",
-      "M17、M23、M24、M51",
+      "M18、M24、M25、M55",
       "The Human Files"
     ],
     [
       "Edward Harrington",
-      "M19、M34—M37、M46",
+      "M20、M38—M41、M50",
       "The Trial"
     ],
     [
       "Richard Hale",
-      "M05—M60",
+      "M06—M64",
       "Black Winter、最终镇压"
     ],
     [
       "Raymond Mitchell",
-      "M05—M53",
+      "M06—M57",
       "The Informant"
     ],
     [
       "J. Edward Harrod",
-      "M19—M54",
+      "M20—M58",
       "Black Winter"
     ],
     [
@@ -4383,47 +4469,47 @@
     ],
     [
       "Lawrence Jefferson",
-      "M02—M29",
+      "M02—M31",
       "民权改革与越战"
     ],
     [
       "Richard Noland",
-      "M29—M60",
+      "M31—M64",
       "Presidential Address"
     ],
     [
       "Douglas Mercer",
-      "M59军事干预分支",
+      "M63军事干预分支",
       "The Fallen Republic"
     ],
     [
       "Nathaniel 'Nate' Ellis",
-      "M03、M13、M36、M39、M54",
+      "M03、M14、M40、M43、M58",
       "警徽、社区与自己签过的报告"
     ],
     [
       "Capt. Patrick Donnelly",
-      "M03、M13、M26、M38、M39、M54",
+      "M03、M14、M27、M42、M43、M58",
       "熟人、人情与选择性执法"
     ],
     [
       "Sheriff Calvin D. Kincaid",
-      "M03、M37、M46、M54、M58",
+      "M03、M41、M50、M58、M62",
       "县域选票与拘留设施之外的等待"
     ],
     [
       "Supt. Russell V. Vance",
-      "M14、M31、M41、M54、M58、B05、B14、B19",
+      "M15、M34、M45、M58、M62、B05、B14、B19",
       "把政治判断写成执行程序"
     ],
     [
       "Thomas K. Brennan",
-      "M09、M13、M31、M34、M40、M54、B12、B14",
+      "M10、M14、M34、M38、M44、M58、B12、B14",
       "专业化、机构声誉与公共监督"
     ],
     [
       "Clarence 'Clay' Redmond",
-      "M04、M21、M25、M26、M33、M39、M47、M49、M51、M54、M58、M59、B11、B12、B13、B14、B15、M60、E08",
+      "M04、M22、M26、M27、M37、M43、M51、M53、M55、M58、M62、M63、B11、B12、B13、B14、B15、M64、E08",
       "选民服务、公共预算与黑人建制派的独立路线"
     ]
   ]

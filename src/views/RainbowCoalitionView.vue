@@ -306,7 +306,7 @@ const closingArt = coalitionArt("delegates");
           <h2>共同走出的道路，<br /><em>会通向哪里。</em></h2>
           <p>
             选择一条终章路线，查看联盟在这一种政治高点中的作用与分裂方式。五条路线互斥，全部汇入
-            M60。
+            M64。
           </p>
         </header>
         <div class="coalition-ending-controls" aria-label="选择联盟终章路线">
@@ -338,7 +338,7 @@ const closingArt = coalitionArt("delegates");
           >
           <div class="coalition-ending-convergence">
             <span aria-hidden="true">↓</span
-            ><strong>M60 · 统一黑豹党覆灭</strong
+            ><strong>M64 · 统一黑豹党覆灭</strong
             ><small
               >Robert在E01离城；Simone在所有路线存活。社区项目与独立组织的遗产另行延续。</small
             >

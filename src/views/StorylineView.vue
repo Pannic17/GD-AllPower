@@ -79,7 +79,7 @@ const mode = useQueryField("mode");
       <div v-if="stage.kind === 'fork'" class="storyline-fork">
         <h3>此处进入一条终章路线</h3>
         <p>
-          选择一页阅读该分支，完成后回到本线继续M60及后续。五条路线不是连续的五章。
+          选择一页阅读该分支，完成后回到本线继续M64及后续。五条路线不是连续的五章。
         </p>
         <RouteCards :ids="line.routeIds" />
       </div>

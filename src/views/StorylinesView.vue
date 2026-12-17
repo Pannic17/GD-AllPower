@@ -39,6 +39,6 @@ import NarrativePostcard from "../components/NarrativePostcard.vue";
     </NarrativePostcard>
   </div>
   <h2 class="section-head">五条终章，各自一页</h2>
-  <p>每条路线从M55—M59的共用前情开始，接专属任务，再汇入M60与相应尾声。</p>
+  <p>每条路线从M59—M63的共用前情开始，接专属任务，再汇入M64与相应尾声。</p>
   <RouteCards />
 </template>

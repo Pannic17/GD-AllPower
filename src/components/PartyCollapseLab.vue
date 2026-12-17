@@ -16,7 +16,7 @@ const current = computed(() =>
           04 / DIFFERENT HEIGHTS, ONE ORGANIZATIONAL END
         </p>
         <h3>革命走得多远，和党能否延续，是两个问题。</h3>
-        <p>点选一条路线，看它如何抵达自己的高点，又怎样回到M60。</p>
+        <p>点选一条路线，看它如何抵达自己的高点，又怎样回到M64。</p>
       </div>
     </header>
     <div
@@ -51,7 +51,7 @@ const current = computed(() =>
           <p>{{ current.fracture }}</p>
         </li>
         <li class="party-collapse-fixed">
-          <span>03 / M60 · 固定结果</span>
+          <span>03 / M64 · 固定结果</span>
           <h4>统一PLP覆灭</h4>
           <p>领导体系与统一组织结束，没有继任的统一中央。</p>
         </li>
@@ -65,7 +65,7 @@ const current = computed(() =>
         <aside>
           <strong>人物的固定归宿</strong>
           <p>
-            Robert在M60之后于E01赴好莱坞；Simone所有正式路线存活，法律处境与后续社会身份另行结算。
+            Robert在M64之后于E01赴好莱坞；Simone所有正式路线存活，法律处境与后续社会身份另行结算。
           </p>
         </aside>
       </div>

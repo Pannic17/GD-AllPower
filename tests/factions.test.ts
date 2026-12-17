@@ -197,7 +197,7 @@ describe("other powers directory and independent dossiers", () => {
         .map((entry) => entry.attributes("data-institution")),
     ).toEqual(["fbi"]);
     expect(app.find("#faction-ncpd").exists()).toBe(false);
-    expect(app.find("#faction-fbi").text()).toContain("M52");
+    expect(app.find("#faction-fbi").text()).toContain("M56");
     expect(app.find("#faction-fbi").text()).toContain("Trey死于街头犯罪");
     expect(
       factionAtlas.entries.find((entry) => entry.id === "fbi")!.characterIds,
@@ -252,7 +252,7 @@ describe("other powers directory and independent dossiers", () => {
       ),
     );
     await flushPromises();
-    expect(app.find(".person-background").text()).toContain("M54");
+    expect(app.find(".person-background").text()).toContain("M58");
   });
 
   it("preserves the unified dossiers and their sourced comparisons while keeping subordinate reference records out of the page presentation", async () => {
@@ -493,7 +493,7 @@ describe("other powers directory and independent dossiers", () => {
       .trigger("click");
     await flushPromises();
     expect(router.currentRoute.value.path).toBe("/factions/medicine");
-    expect(router.currentRoute.value.query.mission).toBe("M06");
+    expect(router.currentRoute.value.query.mission).toBe("M07");
     await app.find('button[aria-label="关闭详情"]').trigger("click");
     await flushPromises();
     await router.push("/factions/university");
@@ -518,7 +518,7 @@ describe("other powers directory and independent dossiers", () => {
     await app.find("#faction-fbi .faction-timeline button").trigger("click");
     await flushPromises();
     expect(router.currentRoute.value.path).toBe("/factions/fbi");
-    expect(router.currentRoute.value.query.mission).toBe("M05");
+    expect(router.currentRoute.value.query.mission).toBe("M06");
     expect(app.find("dialog #detail-title").text()).toBe("联邦事务");
     await app.find('button[aria-label="关闭详情"]').trigger("click");
     await flushPromises();

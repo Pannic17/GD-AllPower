@@ -160,3 +160,22 @@
     break-inside: avoid;
   }
 }
+
+.simone-profile-intro {
+  display: grid;
+  grid-template-columns: clamp(170px, 19%, 260px) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(20px, 2.5vw, 40px);
+}
+.simone-profile-intro p:first-child {
+  margin-top: 0;
+}
+@media (max-width: 720px) {
+  .simone-profile-intro {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .simone-profile-intro .character-portrait {
+    width: min(75%, 240px);
+    justify-self: center;
+  }
+}

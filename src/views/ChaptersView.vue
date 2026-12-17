@@ -11,7 +11,7 @@ import NarrativePostcard from "../components/NarrativePostcard.vue";
     title="从街头，到最后的革命"
     english="Chapters & Narrative"
     number="D1"
-    intro="序章、七幕与尾声各有独立地址。89个候选任务均含完整剧情、对白与收束。"
+    :intro="`序章、七幕与尾声各有独立地址。${archive.missions.length}个候选任务均含完整剧情、对白与收束。`"
   /><ArchiveStats />
   <div class="note">
     新增场景与对白为V5.0扩写草案，保留最新Robert与Simone固定设定。历史原型与架空情节分开呈现。

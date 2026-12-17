@@ -45,7 +45,7 @@ export const settingGuides: SettingGuide[] = [
       { label: "Robert的人物档案", to: "/characters/robert-shaw" },
       { label: "司法与责任故事线", to: "/storylines/justice" },
     ],
-    missionIds: ["M48", "M57", "E01"],
+    missionIds: ["M52", "M61", "E01"],
   },
   {
     title: "后期事件的固定顺序",
@@ -55,7 +55,7 @@ export const settingGuides: SettingGuide[] = [
       { label: "逐幕阅读", to: "/chapters" },
       { label: "领导权更迭", to: "/parties#leadership" },
     ],
-    missionIds: ["M43", "M45", "M48", "M55", "M57"],
+    missionIds: ["M47", "M49", "M52", "M59", "M61"],
   },
   {
     title: "组织的终点与留下的生活",
@@ -65,7 +65,7 @@ export const settingGuides: SettingGuide[] = [
       { label: "党派介绍", to: "/parties" },
       { label: "终章与结尾", to: "/endings" },
     ],
-    missionIds: ["M34", "M55", "M60"],
+    missionIds: ["M38", "M59", "M64"],
   },
   {
     title: "盟友与研究者的独立性",
@@ -76,7 +76,7 @@ export const settingGuides: SettingGuide[] = [
       { label: "Vivian的人物档案", to: "/characters/vivian-carter" },
       { label: "医学故事线", to: "/storylines/medicine" },
     ],
-    missionIds: ["M42", "M51"],
+    missionIds: ["M46", "M55"],
   },
   {
     title: "信任与背叛的时间线",
@@ -86,7 +86,7 @@ export const settingGuides: SettingGuide[] = [
       { label: "O'Connor的人物档案", to: "/characters/william-oconnor" },
       { label: "背叛故事线", to: "/storylines/betrayal" },
     ],
-    missionIds: ["M03", "M34", "M52", "M53"],
+    missionIds: ["M03", "M38", "M56", "M57"],
   },
   {
     title: "一条主线，五种革命高点",
@@ -96,7 +96,7 @@ export const settingGuides: SettingGuide[] = [
       { label: "第七幕分支图", to: "/chapters/act-7" },
       { label: "五条路线与尾声", to: "/endings" },
     ],
-    missionIds: ["M59", "M60", "E01", "E08"],
+    missionIds: ["M63", "M64", "E01", "E08"],
   },
   {
     title: "历史参照与虚构的边界",

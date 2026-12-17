@@ -72,7 +72,17 @@ describe("party introduction and family classification", () => {
     ).toEqual(["C1党派介绍", "C2其他势力"]);
     expect(app.find("h1").text()).toContain("黑豹解放党");
     expect(app.findAll(".party-platform article")).toHaveLength(10);
-    expect(app.findAll(".party-offices tbody tr")).toHaveLength(12);
+    const offices = app.find(".party-offices");
+    expect(offices.findAll(".office-branch")).toHaveLength(3);
+    const members = offices.findAll(".party-person");
+    expect(members).toHaveLength(12);
+    expect(new Set(members.map((m) => m.attributes("href"))).size).toBe(12);
+    const simone = members.find((m) => m.text().includes("Simone Carter"))!;
+    expect(simone.attributes("href")).toContain("/protagonist");
+    expect(simone.find("img").attributes("src")).toContain("c05-bust.webp");
+    const central = offices.find(".office-branch").text();
+    expect(central).toContain("Evelyn Brooks");
+    expect(central).not.toContain("Simone Carter");
     expect(app.findAll(".party-timeline [data-phase-id]")).toHaveLength(6);
     expect(app.find("#historical-party").text()).toContain("真实黑豹党");
     expect(app.find("#governance").text()).toContain("制度设计草案");
@@ -247,12 +257,12 @@ describe("party introduction and family classification", () => {
     ).toContain("1970—1972");
     const last = history.find('[data-phase-id="last"]');
     expect(last.find("details.party-history-record summary").text()).toContain(
-      "M57—M60",
+      "M61—M64",
     );
     expect(
       last
         .findAll(".party-history-missions .linked")
-        .some((button) => button.text().startsWith("M55 ·")),
+        .some((button) => button.text().startsWith("M59 ·")),
     ).toBe(true);
     const after = history.find('[data-phase-id="after"] .party-history-leader');
     expect(after.text()).toContain("统一组织覆灭");
@@ -295,12 +305,12 @@ describe("party introduction and family classification", () => {
     const interim = partyTimeline.find((entry) => entry.phaseId === "dark")!;
     expect(interim.handoff.from).toContain("Robert Shaw");
     expect(interim.handoff.to).toContain("Evelyn Brooks");
-    expect(interim.handoff.missionIds).toEqual(["M34", "M36", "M37", "M38"]);
-    expect(interim.leadership.missions).toBe("M38—M45");
+    expect(interim.handoff.missionIds).toEqual(["M38", "M40", "M41", "M42"]);
+    expect(interim.leadership.missions).toBe("M42—M49");
     const interimCard = app.find(
       '[data-phase-id="dark"] .party-history-handoff',
     );
-    expect(interimCard.text()).toContain("M37");
+    expect(interimCard.text()).toContain("M41");
     expect(interimCard.text()).toContain("Robert");
     expect(interimCard.text()).toMatch(/履职/);
 
@@ -308,11 +318,11 @@ describe("party introduction and family classification", () => {
     expect(restored.handoff.from).toContain("Evelyn Brooks");
     expect(restored.handoff.to).toContain("Trey Maxwell");
     expect(restored.handoff.missionIds.slice(0, 3)).toEqual([
-      "M43",
-      "M44",
-      "M45",
+      "M47",
+      "M48",
+      "M49",
     ]);
-    expect(restored.leadership.missions).toBe("M45—M55");
+    expect(restored.leadership.missions).toBe("M49—M59");
     expect(
       app.find('[data-phase-id="return"] .party-history-date').text(),
     ).toContain("1971—1972");
@@ -343,8 +353,8 @@ describe("party introduction and family classification", () => {
     const missions = bombing
       .findAll(".linked")
       .map((link) => link.text().split(" · ")[0]);
-    expect(missions).toContain("M31");
-    expect(missions).toContain("M32");
+    expect(missions).toContain("M34");
+    expect(missions).toContain("M35");
     for (const name of ["Robert", "Franklin", "Evelyn", "Ed", "Simone"])
       expect(bombing.text()).toContain(name);
     const impacts = bombing.findAll(".party-era-impacts > div");
@@ -357,7 +367,7 @@ describe("party introduction and family classification", () => {
     const firstRobert = history.find('[data-phase-id="empty"]');
     expect(
       firstRobert.find("details.party-history-record summary").text(),
-    ).toContain("M20—M37");
+    ).toContain("M21—M41");
     expect(firstRobert.find(".party-history-leader").text()).toContain(
       "Robert Shaw",
     );

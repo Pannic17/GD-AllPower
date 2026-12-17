@@ -14,8 +14,8 @@ const sections = computed(() => [
   {
     title: "共用前情：最后一次团结",
     intro:
-      "Trey死亡、Robert第二次接管与老兵营地事件，把多年建设带到M59的分流点。",
-    ids: ["M55", "M56", "M57", "M58", "M59"],
+      "Trey死亡、Robert第二次接管与老兵营地事件，把多年建设带到M63的分流点。",
+    ids: ["M59", "M60", "M61", "M62", "M63"],
   },
   {
     title: `专属路线：${finalRoute.value.title}`,
@@ -26,7 +26,7 @@ const sections = computed(() => [
     title: "共同归宿：统一组织结束",
     intro:
       "革命高点不同，组织最终覆灭的固定结果不变；居民生活与制度遗产仍有差异。",
-    ids: ["M60"],
+    ids: ["M64"],
   },
   {
     title: "固定告别与相应个人尾声",
@@ -57,7 +57,7 @@ const sections = computed(() => [
   <div class="note">
     当前只阅读「{{
       finalRoute.title
-    }}」。其他四条路线互斥；所有路线最后汇入M60，Simone存活，Robert在组织结束后赴好莱坞。
+    }}」。其他四条路线互斥；所有路线最后汇入M64，Simone存活，Robert在组织结束后赴好莱坞。
   </div>
   <EntityLinks :ids="finalRoute.antagonists" kind="character" /><ReadingMode />
   <div class="storyline-reading">

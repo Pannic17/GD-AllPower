@@ -75,8 +75,8 @@
           "src": "chapters/act-1/velvet-home.webp",
           "year": "1965—1966",
           "missionIds": [
-            "M09",
-            "M10"
+            "M10",
+            "M11"
           ],
           "alt": "共同生活的房间：新迦太基的虚构剧情氛围概念图。",
           "caption": "虚构剧情氛围 / 人物与空间概念"
@@ -94,8 +94,8 @@
           "src": "chapters/act-2/morning-table.webp",
           "year": "1966—1967",
           "missionIds": [
-            "M15",
-            "M16"
+            "M16",
+            "M17"
           ],
           "alt": "清晨先有一顿饭：新迦太基的虚构剧情氛围概念图。",
           "caption": "虚构剧情氛围 / 人物与空间概念"
@@ -106,7 +106,7 @@
           "src": "chapters/act-2/community-clinic.webp",
           "year": "1966—1967",
           "missionIds": [
-            "M17"
+            "M18"
           ],
           "alt": "诊所亮起的灯：新迦太基的虚构剧情氛围概念图。",
           "caption": "虚构剧情氛围 / 人物与空间概念"
@@ -117,9 +117,9 @@
           "src": "chapters/act-2/organizing-room.webp",
           "year": "1966—1967",
           "missionIds": [
-            "M11",
             "M12",
-            "M18"
+            "M13",
+            "M19"
           ],
           "alt": "把理想写成公共生活：新迦太基的虚构剧情氛围概念图。",
           "caption": "虚构剧情氛围 / 人物与空间概念"
@@ -137,8 +137,8 @@
           "src": "chapters/act-3/empty-chair.webp",
           "year": "1967—1969",
           "missionIds": [
-            "M20",
-            "M21"
+            "M21",
+            "M22"
           ],
           "alt": "桌首空了一个位置：新迦太基的虚构剧情氛围概念图。",
           "caption": "虚构剧情氛围 / 人物与空间概念"
@@ -149,7 +149,7 @@
           "src": "chapters/act-3/blackwood-before.webp",
           "year": "1967—1969",
           "missionIds": [
-            "M30"
+            "M33"
           ],
           "alt": "黑木区曾经的清晨：新迦太基的虚构剧情氛围概念图。",
           "caption": "虚构剧情氛围 / 人物与空间概念"
@@ -160,7 +160,7 @@
           "src": "chapters/act-3/blackwood-after.webp",
           "year": "1967—1969",
           "missionIds": [
-            "M31"
+            "M34"
           ],
           "alt": "繁荣之后的废墟：新迦太基的虚构剧情氛围概念图。",
           "caption": "虚构剧情氛围 / 人物与空间概念"
@@ -178,8 +178,8 @@
           "src": "chapters/act-4/rainbow-relief.webp",
           "year": "1969—1970",
           "missionIds": [
-            "M32",
-            "M33"
+            "M35",
+            "M37"
           ],
           "alt": "废墟中的联盟：新迦太基的虚构剧情氛围概念图。",
           "caption": "虚构剧情氛围 / 人物与空间概念"
@@ -190,8 +190,8 @@
           "src": "chapters/act-4/mourning-hall.webp",
           "year": "1969—1970",
           "missionIds": [
-            "M34",
-            "M35"
+            "M38",
+            "M39"
           ],
           "alt": "葬礼之后的空房间：新迦太基的虚构剧情氛围概念图。",
           "caption": "虚构剧情氛围 / 人物与空间概念"
@@ -202,8 +202,8 @@
           "src": "chapters/act-4/blood-money.webp",
           "year": "1969—1970",
           "missionIds": [
-            "M38",
-            "M39"
+            "M42",
+            "M43"
           ],
           "alt": "信任从柜台前流失：新迦太基的虚构剧情氛围概念图。",
           "caption": "虚构剧情氛围 / 人物与空间概念"
@@ -221,8 +221,8 @@
           "src": "chapters/act-5/return-to-streets.webp",
           "year": "1970—1971",
           "missionIds": [
-            "M43",
-            "M45"
+            "M47",
+            "M49"
           ],
           "alt": "归来的领袖与旧街区：新迦太基的虚构剧情氛围概念图。",
           "caption": "虚构剧情氛围 / 人物与空间概念"
@@ -233,7 +233,7 @@
           "src": "chapters/act-5/two-lines.webp",
           "year": "1970—1971",
           "missionIds": [
-            "M47"
+            "M51"
           ],
           "alt": "同一张桌上的两条路线：新迦太基的虚构剧情氛围概念图。",
           "caption": "虚构剧情氛围 / 人物与空间概念"
@@ -244,7 +244,7 @@
           "src": "chapters/act-5/local-writer.webp",
           "year": "1970—1971",
           "missionIds": [
-            "M48"
+            "M52"
           ],
           "alt": "仍在新迦太基的写作者：新迦太基的虚构剧情氛围概念图。",
           "caption": "虚构剧情氛围 / 人物与空间概念"
@@ -262,8 +262,8 @@
           "src": "chapters/act-6/commonwealth-courtyard.webp",
           "year": "1971—1972",
           "missionIds": [
-            "M49",
-            "M50"
+            "M53",
+            "M54"
           ],
           "alt": "第二共同体的一天：新迦太基的虚构剧情氛围概念图。",
           "caption": "虚构剧情氛围 / 人物与空间概念"
@@ -274,7 +274,7 @@
           "src": "chapters/act-6/human-files.webp",
           "year": "1971—1972",
           "missionIds": [
-            "M51"
+            "M55"
           ],
           "alt": "人体档案里的证词：新迦太基的虚构剧情氛围概念图。",
           "caption": "虚构剧情氛围 / 人物与空间概念"
@@ -285,9 +285,9 @@
           "src": "chapters/act-6/winter-records.webp",
           "year": "1971—1972",
           "missionIds": [
-            "M52",
-            "M53",
-            "M54"
+            "M56",
+            "M57",
+            "M58"
           ],
           "alt": "寒冬中的档案：新迦太基的虚构剧情氛围概念图。",
           "caption": "虚构剧情氛围 / 人物与空间概念"
@@ -305,10 +305,10 @@
           "src": "chapters/act-7/last-gathering.webp",
           "year": "1972",
           "missionIds": [
-            "M55",
-            "M56",
-            "M57",
-            "M58"
+            "M59",
+            "M60",
+            "M61",
+            "M62"
           ],
           "alt": "最后一次共同集结：新迦太基的虚构剧情氛围概念图。",
           "caption": "虚构剧情氛围 / 人物与空间概念"

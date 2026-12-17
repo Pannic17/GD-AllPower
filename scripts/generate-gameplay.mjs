@@ -141,7 +141,7 @@ export async function generateGameplay(root, archive, notice) {
       "Core action presets require eight story stages and four reading examples",
     );
   const bombingPreset = core.scenarios.find(
-    (item) => item.kind === "story-stage" && item.missionId === "M31",
+    (item) => item.kind === "story-stage" && item.missionId === "M34",
   );
   if (
     !bombingPreset ||
@@ -253,7 +253,7 @@ export async function generateGameplay(root, archive, notice) {
   for (const item of core.monitoringResponses)
     f1 += `#### 监视${item.value}级\n\n**政府和商业：** ${item.governmentBusiness}\n\n**FBI和警方：** ${item.fbiPolice}\n\n`;
   f1 +=
-    "### 人民支持与其他势力的评价\n\n主角与政党共用一个社区声望值，主要影响人民的信任、支持和参与。其他势力只改变评价与政治判断，资金、场地和交涉便利仍依具体关系、承诺与剧情决定。人民支持扩大可能被政府视为统治威胁，从而提高政治监视；这不是必然惩罚或固定数值公式，网页控件仍独立，M31已确认的1／5快照保持。\n\n";
+    "### 人民支持与其他势力的评价\n\n主角与政党共用一个社区声望值，主要影响人民的信任、支持和参与。其他势力只改变评价与政治判断，资金、场地和交涉便利仍依具体关系、承诺与剧情决定。人民支持扩大可能被政府视为统治威胁，从而提高政治监视；这不是必然惩罚或固定数值公式，网页控件仍独立，M34已确认的1／5快照保持。\n\n";
   for (const item of core.reputationResponses)
     f1 += `#### 声望${item.value}级\n\n**社区内：** ${item.community}\n\n**联盟内和教育业：** ${item.allianceEducation}\n\n**政府和商业：** ${item.governmentBusiness}\n\n**FBI和警方：** ${item.fbiPolice}\n\n`;
   f1 += "### 监视与声望的情境组合\n\n";
@@ -333,7 +333,7 @@ export async function generateGameplay(root, archive, notice) {
       f2 += `**${label}：** ${project[key]}\n\n`;
     f2 += missionLinks(project.missionIds) + "\n\n";
   }
-  f2 += `## ${community.planner.title}\n\n${community.planner.intro}\n\n项目规划分别检查空间、人手、供应、治理问责和运营支持。缺少任何一项时列出缺口；条件齐全只代表可准备试运行。危机情境下，只能准备条件允许的救援恢复，不以交互按钮取消M31或M60。\n\n${community.planner.boundary}\n\n`;
+  f2 += `## ${community.planner.title}\n\n${community.planner.intro}\n\n项目规划分别检查空间、人手、供应、治理问责和运营支持。缺少任何一项时列出缺口；条件齐全只代表可准备试运行。危机情境下，只能准备条件允许的救援恢复，不以交互按钮取消M34或M64。\n\n${community.planner.boundary}\n\n`;
   f2 +=
     "## 尚待原型验证\n\n" +
     community.openQuestions.map((text) => "- " + text).join("\n") +

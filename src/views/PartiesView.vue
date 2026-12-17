@@ -7,7 +7,7 @@ import LeadershipSection from "../components/LeadershipSection.vue";
 import PlaceHero from "../components/PlaceHero.vue";
 import ConceptImage from "../components/ConceptImage.vue";
 import EntityLinks from "../components/EntityLinks.vue";
-import CharacterPortrait from "../components/CharacterPortrait.vue";
+import PartyOffices from "../components/PartyOffices.vue";
 import PartyManifesto from "../components/PartyManifesto.vue";
 import BlackPantherHistory from "../components/BlackPantherHistory.vue";
 import PartyDynamics from "../components/PartyDynamics.vue";
@@ -85,44 +85,7 @@ const sections = [
         </aside>
       </section>
       <PartyManifesto />
-      <section id="offices" class="party-section">
-        <header class="party-section-heading">
-          <p class="place-kicker">THE ORGANIZATION</p>
-          <h2>职务不同，权力也不同。</h2>
-          <p>
-            以下沿用V5.0人物职务，不是严格的同期人员编制图。独立盟友不自动进入中央委员会，秘密线人关系也不属于党的正式命令链。
-          </p>
-        </header>
-        <div class="table-wrap party-offices">
-          <table>
-            <thead>
-              <tr>
-                <th>人物与游戏职务</th>
-                <th>职责侧重</th>
-                <th>权力边界与剧情含义</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr v-for="office in party.offices" :key="office.characterId">
-                <td>
-                  <RouterLink
-                    class="party-person"
-                    :to="characterPath(office.characterId)"
-                    ><CharacterPortrait :id="office.characterId" /><span
-                      >{{ characterById(office.characterId)?.name
-                      }}<small>{{
-                        characterById(office.characterId)?.role
-                      }}</small></span
-                    ></RouterLink
-                  >
-                </td>
-                <td>{{ office.responsibility }}</td>
-                <td>{{ office.boundary }}</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </section>
+      <PartyOffices />
       <section id="governance" class="party-section">
         <header class="party-section-heading">
           <p class="place-kicker">MEMBERSHIP & ACCOUNTABILITY</p>

@@ -108,6 +108,6 @@ describe("chapter concept art", () => {
     expect(
       app.findAll(".chapter-concepts-routes [data-route-art]"),
     ).toHaveLength(5);
-    expect(app.find(".graph-reader").text()).toContain("M55");
+    expect(app.find(".graph-reader").text()).toContain("M59");
   });
 });

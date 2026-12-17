@@ -270,7 +270,7 @@ export async function generateRainbowCoalition(root, archive, rightsNotice) {
   for (const stage of data.timeline)
     doc += `### ${stage.years} · ${stage.title}\n\n${stage.text}\n\n相关人物：${stage.characterIds.map(personName).join("、")}\n\n关联任务：${missionNames(stage.missionIds)}\n\n`;
   doc +=
-    "## 五条互斥终章\n\nM59每次只进入一条路线，随后全部汇入M60。Robert在M60后的E01离城，Simone在所有路线存活。\n\n";
+    "## 五条互斥终章\n\nM63每次只进入一条路线，随后全部汇入M64。Robert在M64后的E01离城，Simone在所有路线存活。\n\n";
   for (const ending of data.routes) {
     const route = archive.routes.find((item) => item.id === ending.routeId);
     doc += `### ${ending.routeId} · ${ending.title}\n\n**革命高点：** ${route.peak}\n\n${ending.text}\n\n分支任务：${missionNames(route.missionIds)}\n\n`;

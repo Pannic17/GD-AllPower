@@ -10,7 +10,7 @@ import MissionCard from "../components/MissionCard.vue";
     title="革命能走多远"
     english="Five Revolutionary Peaks"
     number="D3"
-    intro="M59分流至五条路线之一，再回到M60。革命高点可变，统一组织覆灭固定。"
+    intro="M63分流至五条路线之一，再回到M64。革命高点可变，统一组织覆灭固定。"
   /><RouteCards />
   <div class="note">
     触发条件围绕群众基础、经济自主、联盟凝聚、制度通路与干预烈度展开，尚未设定数值阈值。五条路线互斥。

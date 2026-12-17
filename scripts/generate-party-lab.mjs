@@ -79,12 +79,12 @@ export async function generatePartyLab(root, archive) {
         option.trey + option.robert + option.abstain !== 100,
     )
   )
-    throw new Error("Illustrative votes must preserve the M47 decision");
+    throw new Error("Illustrative votes must preserve the M51 decision");
   const guide = await readFile(
     path.join(root, "docs/Party_Interaction_Lab.md"),
     "utf8",
   );
-  if (!guide.startsWith("# ALL POWER") || !guide.includes("M60"))
+  if (!guide.startsWith("# ALL POWER") || !guide.includes("M64"))
     throw new Error("Party lab guide missing");
   await writeFile(
     path.join(root, "public/ALL_POWER_Party_Interaction_Lab.md"),

@@ -1,78 +1,79 @@
 [
   {
     "phaseId": "golden",
-    "leadershipMissions": "M11—M19",
+    "leadershipMissions": "M12—M20",
     "artId": "chapter-act-2-organizing-room",
     "tag": "共同创党",
     "handoff": {
       "from": "分散的街区自卫与互助网络",
       "to": "Trey Maxwell与Robert Shaw（创党分工）",
       "title": "共同创党，形成最初分工",
-      "cause": "M11中，街区自卫、互助需求与政治讨论促成创党。Trey与Robert将分散的联系组织起来，Franklin和Ed分别带入社区、财政与行动资源。",
+      "cause": "M12中，街区自卫、互助需求与政治讨论促成创党。Trey与Robert将分散的联系组织起来，Franklin和Ed分别带入社区、财政与行动资源。",
       "change": "Trey负责政治方向，Robert承担行政与党务；Franklin、Ed各有分工，Simone连接现场执行。这是最初的合作结构，尚未发生单一领袖退出后的接管。Evelyn将女工和性少数住户的代表权带上议程。",
-      "missionIds": ["M11", "M18"]
+      "missionIds": ["M12", "M19"]
     }
   },
   {
     "phaseId": "empty",
-    "leadershipMissions": "M20—M37",
+    "leadershipMissions": "M21—M41",
     "artId": "chapter-act-3-empty-chair",
     "tag": "第一次接管",
     "handoff": {
       "from": "Trey Maxwell（最高主席）",
       "to": "Robert Shaw（第一次接管）",
       "title": "Trey入狱，Robert接下日常领导",
-      "cause": "M19中Trey因与警方有关的严重事件被捕，无法继续主持日常工作。法律援助与声援运动展开的同时，诊所、厨房和各部门仍需要有人协调。",
+      "cause": "M20中Trey因与警方有关的严重事件被捕，无法继续主持日常工作。法律援助与声援运动展开的同时，诊所、厨房和各部门仍需要有人协调。",
       "change": "Robert主持党务，Franklin与Ed分别掌握财政和街头力量。袭击警察局后，Ed面临调查并逃往古巴。灾后Evelyn接替Ed，与Robert、Franklin共同领导。",
       "missionIds": [
-        "M19",
         "M20",
-        "M26",
-        "M29",
-        "M32"
+        "M21",
+        "M28",
+        "M32",
+        "M34",
+        "M35"
       ]
     }
   },
   {
     "phaseId": "dark",
-    "leadershipMissions": "M38—M45",
+    "leadershipMissions": "M42—M49",
     "artId": "chapter-act-4-blood-money",
     "tag": "公开协调",
     "handoff": {
       "from": "Robert Shaw（行政领导）",
       "to": "Evelyn Brooks（公开党务）",
       "title": "司法危机下的公开协调与地下资源",
-      "cause": "M34失去Franklin后，党内争论失去缓冲。M36的错误指控导致党员遇害，Harrington在M37借真实犯罪与政治调查追诉Robert，使他无法正常履职。",
-      "change": "M38，Evelyn主持公开协调，Simone用接手的地下资金支付欠款。面对商户的投诉，她们必须分别交代谁同意了这笔支出，谁收取了这些钱。",
-      "missionIds": ["M34", "M36", "M37", "M38"]
+      "cause": "M38失去Franklin后，党内争论失去缓冲。M40的错误指控导致党员遇害，Harrington在M41借真实犯罪与政治调查追诉Robert，使他无法正常履职。",
+      "change": "M42，Evelyn主持公开协调，Simone用接手的地下资金支付欠款。面对商户的投诉，她们必须分别交代谁同意了这笔支出，谁收取了这些钱。",
+      "missionIds": ["M38", "M40", "M41", "M42"]
     }
   },
   {
     "phaseId": "return",
-    "leadershipMissions": "M45—M55",
+    "leadershipMissions": "M49—M59",
     "artId": "chapter-act-6-commonwealth-courtyard",
     "tag": "重建共同体",
     "handoff": {
       "from": "Evelyn Brooks（公开党务）",
       "to": "Trey Maxwell（第二次领导）",
       "title": "访华归来，党内公开决裂",
-      "cause": "M43获释后，Trey看到了Simone掌管的生意和Evelyn签过字的凭单。M44访华，回国后与仍在海外的Ed公开决裂。",
-      "change": "Ed被驱逐后，Trey重新掌握组织方向并推动共同体重建，原有四方平衡已无法恢复。Robert随后在M46再次被捕及获释，M47路线被否决后仍留在城中。",
-      "missionIds": ["M43", "M44", "M45", "M46", "M47"]
+      "cause": "M47获释后，Trey看到了Simone掌管的生意和Evelyn签过字的凭单。M48访华，回国后与仍在海外的Ed公开决裂。",
+      "change": "Ed被驱逐后，Trey重新掌握组织方向并推动共同体重建，原有四方平衡已无法恢复。Robert随后在M50再次被捕及获释，M51路线被否决后仍留在城中。",
+      "missionIds": ["M47", "M48", "M49", "M50", "M51"]
     }
   },
   {
     "phaseId": "last",
-    "leadershipMissions": "M57—M60",
+    "leadershipMissions": "M61—M64",
     "artId": "chapter-act-7-last-gathering",
     "tag": "第二次接管",
     "handoff": {
       "from": "Trey Maxwell（最高主席）",
       "to": "Robert Shaw（最后接管）",
       "title": "Trey死亡，幸存干部邀请Robert重返领导层",
-      "cause": "Trey在M55死于与街头犯罪势力有关的事件，最高领导位置再次空缺。M56葬礼后，Simone与幸存干部请仍留城的Robert承担最后协调责任。",
-      "change": "M57中央委员会与Simone正式邀请，Robert临时接管行政与政治整合。他没有继承Trey同样的精神权威，Simone成为主要行动与建设伙伴，UPF仍保有独立性。",
-      "missionIds": ["M55", "M56", "M57"]
+      "cause": "Trey在M59死于与街头犯罪势力有关的事件，最高领导位置再次空缺。M60葬礼后，Simone与幸存干部请仍留城的Robert承担最后协调责任。",
+      "change": "M61中央委员会与Simone正式邀请，Robert临时接管行政与政治整合。他没有继承Trey同样的精神权威，Simone成为主要行动与建设伙伴，UPF仍保有独立性。",
+      "missionIds": ["M59", "M60", "M61"]
     }
   },
   {
@@ -84,9 +85,9 @@
       "from": "Robert Shaw（最后接管）",
       "to": "统一组织终结，无继任者",
       "title": "五条路线汇入覆灭，中央不再延续",
-      "cause": "五条终章分别经历司法清洗、联盟瓦解、自治分离、联合政府倒台或临时政权被镇压，最终都汇入M60。统一领导体系与共同政治行动无法继续。",
+      "cause": "五条终章分别经历司法清洗、联盟瓦解、自治分离、联合政府倒台或临时政权被镇压，最终都汇入M64。统一领导体系与共同政治行动无法继续。",
       "change": "中央不再能够代表所有旧成员，合作社、居民组织与街头派系各走自己的道路。Robert完成最后责任后在E01离城，Simone存活；社会遗产的延续不等于旧党恢复。",
-      "missionIds": ["M59", "M60", "E01", "E08"]
+      "missionIds": ["M63", "M64", "E01", "E08"]
     }
   }
 ]

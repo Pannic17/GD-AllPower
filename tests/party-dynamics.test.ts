@@ -88,10 +88,10 @@ describe("interactive party development and collapse", () => {
     const range = app.find("#party-stage");
     const jump = app.find("#party-stage-jump");
     const blackwood = partyDynamics.milestones.findIndex((point) =>
-      point.missionIds.includes("M31"),
+      point.missionIds.includes("M34"),
     );
     const collapse = partyDynamics.milestones.findIndex((point) =>
-      point.missionIds.includes("M60"),
+      point.missionIds.includes("M64"),
     );
     await range.setValue(String(blackwood));
     expect((jump.element as HTMLSelectElement).value).toBe(String(blackwood));
@@ -123,7 +123,7 @@ describe("interactive party development and collapse", () => {
     expect(app.findAll("path[data-trend]")).toHaveLength(3);
     expect(trendPath("community")).toContain("C");
     expect(trendPath("community")).toContain("L");
-    expect(app.find(".party-stage-readout").text()).toContain("M60");
+    expect(app.find(".party-stage-readout").text()).toContain("M64");
     await jump.setValue(String(partyDynamics.milestones.length - 1));
     expect(
       app.find('button[aria-label="下一个叙事阶段"]').attributes(),
@@ -151,7 +151,7 @@ describe("interactive party development and collapse", () => {
     }
   });
 
-  it("previews one of five exclusive finales while preserving M60 and both protagonists' fixed outcomes", async () => {
+  it("previews one of five exclusive finales while preserving M64 and both protagonists' fixed outcomes", async () => {
     const { app } = await open("/parties?lab=collapse");
     const choices = app.findAll(".party-collapse-choices button");
     expect(choices).toHaveLength(5);
@@ -166,12 +166,12 @@ describe("interactive party development and collapse", () => {
       const detail = app.find(".party-collapse-detail");
       expect(detail.text()).toContain(route.route.peak);
       expect(detail.text()).toContain(route.fracture);
-      expect(detail.find(".party-collapse-fixed").text()).toContain("M60");
+      expect(detail.find(".party-collapse-fixed").text()).toContain("M64");
       expect(detail.find(".party-collapse-fixed").text()).toContain(
         "统一PLP覆灭",
       );
       expect(detail.find(".party-collapse-legacy aside").text()).toContain(
-        "Robert在M60之后于E01赴好莱坞",
+        "Robert在M64之后于E01赴好莱坞",
       );
       expect(detail.find(".party-collapse-legacy aside").text()).toContain(
         "Simone所有正式路线存活",

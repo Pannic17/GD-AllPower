@@ -108,37 +108,191 @@
   margin: 4px 5px 4px 0;
   background: transparent;
 }
-.party-offices table {
-  min-width: 760px;
+.party-offices {
+  container-type: inline-size;
+  --stem: var(--accent-fill);
 }
-.party-offices td:first-child {
-  width: 42%;
+.party-offices ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
-.party-offices td {
-  font-size: 12px;
+.office-root {
+  width: fit-content;
+  margin-inline: auto;
+  padding: 12px 32px;
+  background: var(--accent-fill);
+  color: #fff;
+  font: 700 19px/1.5 var(--sans);
+  letter-spacing: 0.08em;
 }
-.party-offices td:last-child {
-  color: var(--muted);
-  line-height: 1.9;
+.party-offices .office-branches {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 24px;
+  position: relative;
+  padding-top: 44px;
+}
+.office-branches::before,
+.office-branches::after,
+.office-branch::before,
+.office-member::before {
+  content: "";
+  position: absolute;
+  background: var(--stem);
+}
+.office-branches::before {
+  top: 0;
+  left: 50%;
+  width: 1px;
+  height: 22px;
+}
+.office-branches::after {
+  top: 22px;
+  inset-inline: calc((100% - 48px) / 6);
+  height: 1px;
+}
+.office-branch,
+.office-member {
+  position: relative;
+}
+.office-branch::before {
+  left: 50%;
+  top: -22px;
+  height: 22px;
+  width: 1px;
+}
+.party-page .office-branch h3 {
+  margin: 0;
+  padding: 11px 8px;
+  text-align: center;
+  font-size: 16px;
+  color: var(--accent);
+  border: 1px solid var(--stem);
+  background: var(--accent-tint);
+}
+.office-branch > ul {
+  margin-left: 10px;
+  padding: 14px 0 0 15px;
+  background: linear-gradient(var(--stem), var(--stem)) left top / 1px
+    calc(100% - 1px) no-repeat;
+}
+.office-member {
+  padding: 15px;
+  background: var(--surface);
+  border: 1px solid var(--border-soft);
+}
+.office-member + .office-member {
+  margin-top: 12px;
+}
+.office-member::before {
+  left: -16px;
+  top: 34px;
+  width: 16px;
+  height: 1px;
+}
+.office-member:last-child::after {
+  content: "";
+  position: absolute;
+  left: -16px;
+  top: 35px;
+  bottom: -1px;
+  width: 1px;
+  background: var(--page);
+}
+.office-member:focus-within,
+.office-member:hover {
+  border-color: var(--accent-fill);
 }
 .party-person {
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 14px;
   text-decoration: none;
-  font-weight: 700;
-  font-size: 15px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.party-person::after {
+  content: "";
+  position: absolute;
+  inset: 0;
 }
 .party-person .character-portrait {
-  width: 55px;
-  flex: 0 0 55px;
+  flex: 0 0 clamp(62px, 7cqi, 86px);
+}
+.party-person strong {
+  display: block;
+  font: 700 clamp(17px, 1.7cqi, 22px)/1.18 var(--serif);
 }
 .party-person small {
   display: block;
-  font: 11px/1.9 var(--sans);
-  color: var(--muted);
+  font: 600 13px/1.5 var(--sans);
+  color: var(--accent);
   margin-top: 6px;
 }
+.party-page .office-member p {
+  margin: 12px 0 0;
+  color: var(--text-muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+.office-member b {
+  display: block;
+  color: var(--text);
+  margin-bottom: 3px;
+}
+.office-note {
+  font-size: 13px;
+  color: var(--muted);
+}
+.office-note a {
+  color: var(--accent);
+}
+@container (max-width: 870px) {
+  .office-root {
+    margin: 0;
+  }
+  .party-offices .office-branches {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 0 0 0 18px;
+    margin-left: 8px;
+    border-left: 1px solid var(--stem);
+  }
+  .office-branches::before,
+  .office-branches::after,
+  .office-member:last-child::after {
+    display: none;
+  }
+  .office-branch {
+    margin-top: 22px;
+  }
+  .office-branch::before {
+    left: -19px;
+    top: 23px;
+    height: 1px;
+    width: 19px;
+  }
+  .office-branch > ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 255px), 1fr));
+    gap: 10px;
+    background: none;
+    padding: 10px 0 0;
+    margin: 0;
+  }
+  .office-member + .office-member {
+    margin: 0;
+  }
+  .office-member::before {
+    display: none;
+  }
+}
+@media print {
+  .office-member {
+    break-inside: avoid;
+  }
+}
+
 .party-governance {
   border-top: 1px solid var(--line);
 }
@@ -451,9 +605,6 @@
   }
   .party-facts {
     padding: 23px;
-  }
-  .party-offices .party-person {
-    font-size: 13px;
   }
   .party-page .place-title-en {
     font-size: clamp(42px, 11.5vw, 68px);

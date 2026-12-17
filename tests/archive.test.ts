@@ -55,9 +55,9 @@ describe("archive navigation and content", () => {
     expect(app.find("#city-life").exists()).toBe(true);
   });
   it("keeps illustrated settings separate from city content and redirects the former merged anchor", async () => {
-    const { app, router } = await open("/overview?mission=M51");
+    const { app, router } = await open("/overview?mission=M55");
     expect(router.currentRoute.value.path).toBe("/overview");
-    expect(router.currentRoute.value.query.mission).toBe("M51");
+    expect(router.currentRoute.value.query.mission).toBe("M55");
     expect(app.find("h1").text()).toContain("基础设定");
     expect(app.findAll(".setting-rule,.settings-unresolved li")).toHaveLength(
       archive.fixedRules.length + archive.unresolved.length,
@@ -175,7 +175,7 @@ describe("archive navigation and content", () => {
       expect(router.currentRoute.value.path).toBe("/districts/blackwood"),
     );
     await flushPromises();
-    expect(app.find("main").text()).toContain("M31");
+    expect(app.find("main").text()).toContain("M34");
     expect(app.find("main").text()).toContain("明确地点");
     expect(app.find("main").text()).toContain("新增");
   });
@@ -214,13 +214,13 @@ describe("archive navigation and content", () => {
     expect(router.currentRoute.value.query.district).toBe("blackwood");
     const task = app
       .findAll(".place-mission-list a")
-      .find((a) => a.text().startsWith("M31"))!;
+      .find((a) => a.text().startsWith("M34"))!;
     await task.trigger("click");
     await flushPromises();
     await vi.waitFor(() =>
       expect(router.currentRoute.value.path).toBe("/missions"),
     );
-    expect(router.currentRoute.value.query.mission).toBe("M31");
+    expect(router.currentRoute.value.query.mission).toBe("M34");
   });
   it("resolves every chapter, storyline and exclusive ending route", async () => {
     const router = createArchiveRouter(createMemoryHistory());
@@ -244,31 +244,31 @@ describe("archive navigation and content", () => {
       await router.push(path);
       expect(router.currentRoute.value.name).not.toBe("not-found");
     }
-    expect(normalizeLegacyHash("#chapter/VII/M59")).toBe("/chapters/act-7#M59");
-    expect(normalizeLegacyHash("#line/betrayal/M34")).toBe(
-      "/storylines/betrayal#M34",
+    expect(normalizeLegacyHash("#chapter/VII/M63")).toBe("/chapters/act-7#M63");
+    expect(normalizeLegacyHash("#line/betrayal/M38")).toBe(
+      "/storylines/betrayal#M38",
     );
-    expect(normalizeLegacyHash("#mission/M53")).toBe("/missions?mission=M53");
+    expect(normalizeLegacyHash("#mission/M57")).toBe("/missions?mission=M57");
   });
   it("restores search filters from the URL and resets the full archive", async () => {
     const { router, app } = await open("/missions?act=VI&q=O%E2%80%99Connor");
     expect(app.findAll(".mission").length).toBeGreaterThan(0);
     expect(app.findAll(".mission").length).toBeLessThan(6);
-    expect(app.find(".mission").text()).toContain("M52");
+    expect(app.find(".mission").text()).toContain("M56");
     await app.find("button.reset").trigger("click");
     await flushPromises();
     expect(router.currentRoute.value.query).toEqual({});
-    expect(app.findAll(".mission")).toHaveLength(89);
+    expect(app.findAll(".mission")).toHaveLength(93);
     await app.find('input[aria-label="搜索任务"]').setValue("不存在的任务XYZ");
     await flushPromises();
     expect(app.find(".empty").exists()).toBe(true);
     expect(router.currentRoute.value.query.q).toBe("不存在的任务XYZ");
   });
   it("opens a shared mission URL with full narrative and historical mapping", async () => {
-    const { app, router } = await open("/missions?mission=M53");
+    const { app, router } = await open("/missions?mission=M57");
     expect(app.find("dialog").attributes()).toHaveProperty("open");
     expect(app.find("dialog").text()).toContain(
-      archive.missions.find((m) => m.id === "M53")!.story[0],
+      archive.missions.find((m) => m.id === "M57")!.story[0],
     );
     await app.find('button[aria-label="关闭详情"]').trigger("click");
     await flushPromises();
@@ -286,6 +286,16 @@ describe("archive navigation and content", () => {
     expect(app.find("dialog").attributes("open")).toBeUndefined();
     expect(app.find("#M03").exists()).toBe(true);
   });
+  it("opens the linked finale node and follows the next selection", async () => {
+    const { app, router } = await open("/chapters/act-7#M63");
+    expect(app.find(".graph-reader #M63").exists()).toBe(true);
+    await router.push("/chapters/act-7#B04");
+    expect(app.find(".graph-reader #B04").exists()).toBe(true);
+    await app.find('g[aria-label^="M64 "]').trigger("click");
+    await flushPromises();
+    expect(router.currentRoute.value.hash).toBe("#M64");
+    expect(app.find(".graph-reader #M64").exists()).toBe(true);
+  });
   it("switches terminal branches without flattening mutually exclusive stories", async () => {
     const { app } = await open("/chapters/act-7");
     expect(app.findAll("svg .graph-node")).toHaveLength(29);
@@ -296,7 +306,7 @@ describe("archive navigation and content", () => {
       .trigger("click");
     expect(app.find(".graph-reader").text()).toContain(route.missionIds[0]);
     await app
-      .find('g[aria-label^="M60 "]')
+      .find('g[aria-label^="M64 "]')
       .trigger("keydown", { key: "Enter" });
     expect(app.find(".graph-reader").text()).toContain("最后的黑豹");
   });
@@ -321,11 +331,37 @@ describe("archive navigation and content", () => {
     const { app } = await open("/history?history=H01");
     expect(app.find("dialog").text()).toContain("1921");
     expect(app.find("dialog").text()).toContain("并非1969年");
-    expect(app.find("dialog").text()).toContain("M31");
+    expect(app.find("dialog").text()).toContain("M34");
   });
   it("keeps the proprietary notice on routed pages", async () => {
     const { app } = await open("/license");
     expect(app.find("footer").text()).toContain("保留所有权利");
     expect(app.find(".license-text").text()).toContain("商业和非商业用途");
   });
+});
+
+it("keeps every main mission in order across chapters, character indexes and the new handoffs", () => {
+  const main = archive.missions.filter((m) => m.type === "main");
+  expect(main).toHaveLength(64);
+  for (const [i, m] of main.entries()) {
+    expect(m.id).toBe("M" + String(i + 1).padStart(2, "0"));
+    expect(m.storylineIds.length).toBeGreaterThan(0);
+    for (const id of m.characterIds) {
+      expect(archive.characters.find((c) => c.id === id)?.missionIds).toContain(
+        m.id,
+      );
+    }
+  }
+  for (const [id, title] of Object.entries({
+    M05: "夜班名单",
+    M28: "西区警察局",
+    M32: "流亡古巴",
+    M34: "黑木区大屠杀",
+    M35: "从灰烬中重生",
+    M36: "谁来付账",
+    M49: "放逐",
+    M63: "一切权力",
+    M64: "最后的黑豹",
+  }))
+    expect(main.find((m) => m.id === id)?.title).toBe(title);
 });

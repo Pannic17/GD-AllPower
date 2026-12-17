@@ -232,7 +232,7 @@ function next(index: number) {
               </div>
               <header class="party-history-card-heading">
                 <p class="party-era-event-label">THE BLACKWOOD TURNING POINT</p>
-                <p class="party-era-continuity">Robert第一次接管期间 · M31</p>
+                <p class="party-era-continuity">Robert第一次接管期间 · M34</p>
                 <h3>{{ screen.event.title }}</h3>
                 <p class="party-era-subtitle">{{ screen.event.subtitle }}</p>
               </header>
@@ -277,7 +277,7 @@ function next(index: number) {
       </p>
       <div class="party-history-extras">
         <div class="party-final-routes party-history-routes">
-          <p class="place-kicker">M59 → 五条互斥路线之一 → M60</p>
+          <p class="place-kicker">M63 → 五条互斥路线之一 → M64</p>
           <h3>五种高点，同一个组织终点。</h3>
           <div class="party-history-route-list">
             <RouterLink
