@@ -360,7 +360,11 @@ describe("archive navigation and content", () => {
     expect(app.find("dialog").text()).toContain("克利弗出逃");
     expect(archive.histories.length).toBeGreaterThanOrEqual(69);
     for (const h of archive.histories) {
-      expect(h.facts.length).toBeGreaterThan(30);
+      const paragraphs = h.facts.split("\n\n");
+      expect(paragraphs).toHaveLength(2);
+      for (const paragraph of paragraphs) {
+        expect(paragraph.trim().length).toBeGreaterThan(40);
+      }
       expect(h.sourceIds.length).toBeGreaterThan(0);
       expect(
         h.missionIds.every((id) =>
@@ -368,6 +372,15 @@ describe("archive navigation and content", () => {
         ),
       ).toBe(true);
     }
+  });
+  it("finds the second paragraph and shows both paragraphs before references", async () => {
+    const { app } = await open("/history?q=交保走出监狱");
+    const folio = app.get(".folio");
+    const paragraphs = folio.findAll("section:first-of-type > p");
+    expect(paragraphs.map((p) => p.text())).toEqual(
+      archive.histories.find((h) => h.id === "H32")!.facts.split("\n\n"),
+    );
+    expect(folio.findAll(".references a").length).toBeGreaterThan(0);
   });
   it("preserves people anchors, archive filters and fictional epilogues", async () => {
     const { app, router } = await open("/history?era=1973&topic=医疗与教育");
@@ -383,6 +396,7 @@ describe("archive navigation and content", () => {
     const { app } = await open("/history?history=H01");
     expect(app.find("dialog").text()).toContain("1921");
     expect(app.find("dialog").text()).toContain("并非1969年");
+    expect(app.findAll("dialog .folio section:first-of-type > p")).toHaveLength(2);
     expect(app.find("dialog").text()).toContain("M34");
   });
   it("keeps the proprietary notice on routed pages", async () => {

@@ -42,7 +42,7 @@ export function renderHistoryIndex(markdown, data) {
       h.title,
       h.actualYears,
       h.place,
-      h.facts,
+      h.facts.replaceAll("\n\n", "<br><br>"),
       h.missionIds.join("、"),
       h.adaptation,
       h.note,

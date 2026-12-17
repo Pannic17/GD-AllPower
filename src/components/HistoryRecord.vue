@@ -38,7 +38,9 @@ const missions = computed(() =>
           event.actualYears
         }}</small>
       </h3>
-      <p>{{ event.facts }}</p>
+      <p v-for="(paragraph, index) in event.facts.split('\n\n')" :key="index">
+        {{ paragraph }}
+      </p>
       <div v-if="people.length" class="people-links">
         相关人物
         <RouterLink
@@ -66,7 +68,7 @@ const missions = computed(() =>
     </section>
     <section class="references">
       <h3>
-        史料出处 <small>{{ sources.length }} 份</small>
+        史料出处与延伸阅读 <small>{{ sources.length }} 份</small>
       </h3>
       <a
         v-for="s in sources"
