@@ -2,10 +2,13 @@
 import { computed } from "vue";
 import { RouterLink } from "vue-router";
 import type { Mission } from "../types/narrative";
-import { archive, typeNames } from "../data/archive";
+import { missionGallery } from "../data/gallery";
+import { useConceptGallery } from "../composables/useConceptGallery";
+import { archive, assetUrl, typeNames } from "../data/archive";
 import MissionHistoricalPeople from "./MissionHistoricalPeople.vue";
 import EntityLinks from "./EntityLinks.vue";
 import { districtsForMission } from "../data/city";
+const { open } = useConceptGallery();
 const props = withDefaults(
   defineProps<{
     mission: Mission;
@@ -36,6 +39,23 @@ const places = computed(() => districtsForMission(props.mission.id));
       <div class="sub">{{ mission.titleEn }}</div>
     </header>
     <p class="chapter-summary">{{ mission.summary }}</p>
+    <figure class="mission-scene" :class="{ compact: outline }">
+      <button
+        type="button"
+        :aria-label="`放大任务插图：${mission.title}`"
+        @click="open(mission.illustration, missionGallery)"
+      >
+        <img
+          :src="assetUrl(mission.illustration.src)"
+          :alt="mission.illustration.alt"
+          width="1600"
+          height="900"
+          loading="lazy"
+          decoding="async"
+        />
+      </button>
+      <figcaption>{{ mission.illustration.caption }}</figcaption>
+    </figure>
     <div v-if="!outline" class="chapter-prose">
       <p v-for="(paragraph, i) in mission.story" :key="i">{{ paragraph }}</p>
       <blockquote class="scene-dialogue">

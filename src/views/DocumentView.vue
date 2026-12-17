@@ -7,6 +7,10 @@ import documentMarkdown from "../../ALL_POWER_Narrative_Bible_V5.md?raw";
 import SectionHeading from "../components/SectionHeading.vue";
 const documentHtml = computed(() =>
   DOMPurify.sanitize(marked.parse(documentMarkdown, { async: false }) as string)
+    .replaceAll(
+      'src="public/',
+      `loading="lazy" decoding="async" width="1600" height="900" src="${assetUrl("")}`,
+    )
     .replace(/href="#([^"]+)"/g, 'href="#/document#doc-$1"')
     .replace(/id="([^"]+)"/g, 'id="doc-$1"'),
 );
@@ -44,3 +48,10 @@ function print() {
   </div>
   <div class="story document-body" v-html="documentHtml"></div>
 </template>
+<style scoped>
+.document-body :deep(img) {
+  display: block;
+  max-width: min(100%, 900px);
+  height: auto;
+}
+</style>

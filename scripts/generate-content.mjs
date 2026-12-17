@@ -1,3 +1,4 @@
+import sharp from 'sharp';
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
@@ -39,9 +40,25 @@ const coveredMissions = new Set(data.storylines.flatMap(l => l.stages.flatMap(s 
 for (const m of data.missions.filter(m => m.type !== 'branch')) {
   if (!coveredMissions.has(m.id)) throw new Error(`Mission not covered by any storyline: ${m.id}`);
 }
+const illustrations = JSON.parse(await readFile(path.join(root, 'content/mission-art.json'), 'utf8'));
+const thumbnails = path.join(root, 'public/mission-thumbs');
+await mkdir(thumbnails, { recursive: true });
+const used = new Set();
+for (const mission of data.missions) {
+  const art = illustrations[mission.id];
+  if (!art?.alt?.trim() || !/^[a-z0-9-]+(?:\/[a-z0-9-]+)+\.webp$/i.test(art.src) || used.has(art.src)) {
+    throw new Error('Missing, invalid or duplicate illustration: ' + mission.id);
+  }
+  used.add(art.src);
+  mission.illustration = { ...art, id: 'mission-' + mission.id, title: mission.id + ' · ' + mission.title, year: mission.years, caption: art.alt };
+  await sharp(path.join(root, 'public', art.src)).resize(384, 216).webp({ quality: 77 }).toFile(path.join(thumbnails, mission.id + '.webp'));
+}
+if (used.size !== Object.keys(illustrations).length) throw new Error('Orphaned mission illustration');
 let expansion;
 try { expansion = JSON.parse(await readFile(path.join(root, 'content/narrative-expansion.json'), 'utf8')); } catch (error) { if (error.code !== 'ENOENT') throw error; }
 if (expansion) for (const m of data.missions) Object.assign(m, expansion.missions[m.id] || {});
+const fullNarrative = m => `### ${m.id} — ${m.titleEn} / ${m.title}\n\n![${m.illustration.alt}](public/${m.illustration.src})\n\n${m.story.join('\n\n')}\n\n${m.dialogue.map(q => `> **${q.speaker}：** ${q.text}`).join('\n>\n')}\n\n**收束：** ${m.aftermath}\n\n`;
+const forDocs = text => text.trimEnd().replaceAll('](public/', '](../../public/');
 let markdown = await readFile(path.join(root, 'ALL_POWER_Narrative_Bible_V5.md'), 'utf8');
 markdown = await includeFoundations(markdown, root);
 const narrativeStart = '<!-- NARRATIVE_EXPANSION_START -->';
@@ -49,7 +66,7 @@ const narrativeEnd = '<!-- NARRATIVE_EXPANSION_END -->';
 if (expansion) {
   const missing = data.missions.filter(m => !m.story || m.story.length < 4 || !m.dialogue?.length || !m.aftermath);
   if (missing.length) throw new Error(`Incomplete narratives: ${missing.map(m => m.id).join(', ')}`);
-  const narrative = m => `### ${m.id} — ${m.titleEn} / ${m.title}\n\n${m.story.join('\n\n')}\n\n${m.dialogue.map(q => `> **${q.speaker}：** ${q.text}`).join('\n>\n')}\n\n**收束：** ${m.aftermath}\n\n`;
+  const narrative = fullNarrative;
   const chapterData = data.acts.concat([{ id: 'E', label: '尾声', title: '最后的幸存者', titleEn: 'The Last Survivor', years: '1972及以后' }]);
   await mkdir(path.join(root, 'docs', 'chapters'), { recursive: true });
   let appendix = `${narrativeStart}\n\n<a id="expanded-narrative"></a>\n\n## 14. 逐任务完整剧情扩写\n\n> 依据V5.0固定设定扩写，参考用户提供V1.0的连续场景、人物互动与城市变化方式。新增场景与对白为本次扩写草案，并非声称恢复了旧版原文。旧版1971年终章、Elijah与Marcus X旧名、主角可死亡等内容不覆盖V5.0。\n\n`;
@@ -63,7 +80,7 @@ if (expansion) {
       chapter += narrative(data.missions.find(m => m.id === 'M64'));
     } else chapter += missions.map(narrative).join('');
     const file = a.id === 'P' ? 'prologue.md' : a.id === 'E' ? 'epilogue.md' : `act-${['I','II','III','IV','V','VI','VII'].indexOf(a.id)+1}.md`;
-    await writeFile(path.join(root, 'docs', 'chapters', file), rightsNotice + chapter.trimEnd() + '\n');
+    await writeFile(path.join(root, 'docs', 'chapters', file), rightsNotice + forDocs(chapter) + '\n');
     appendix += `## ${a.label} · ${a.title}\n\n` + chapter.split('> V5.0剧情扩写草案，固定人物设定与历史边界保持不变。\n\n')[1];
   }
   appendix += '\n<a id="storyline-paths"></a>\n\n## 15. 不同故事线\n\n人物与主题线可以交叉，五条终章路线互斥。下列阶段为同一任务全文的不同阅读编排，不改变V5.0固定事实。每条线另见docs/storylines下的独立文档。\n\n';
@@ -108,7 +125,6 @@ if (counts.join(',') !== '64,21,8') throw new Error(`Unexpected mission counts: 
 if (data.routes.map(r => r.missionIds.length).join(',') !== '3,3,4,5,6') throw new Error('Unexpected branch counts');
 if (data.histories.length !== 43 || data.characters.length !== 59) throw new Error('Unexpected index counts');
 await mkdir(path.join(root, 'docs', 'storylines'), { recursive: true });
-const fullNarrative = m => `### ${m.id} — ${m.titleEn} / ${m.title}\n\n${m.story.join('\n\n')}\n\n${m.dialogue.map(q => `> **${q.speaker}：** ${q.text}`).join('\n>\n')}\n\n**收束：** ${m.aftermath}\n\n`;
 let storylineIndex = '# 不同故事线\n\n人物与主题线可以交叉；五条终章路线互斥。全文复用V5.0任务扩写，固定设定与历史边界保持不变。\n\n';
 for (const line of data.storylines) {
   const file = `storyline-${line.slug}.html`;
@@ -117,7 +133,7 @@ for (const line of data.storylines) {
     text += `## ${stage.title}（${stage.years}）\n\n${stage.summary}\n\n` + stage.missionIds.map(id => fullNarrative(data.missions.find(m => m.id === id))).join('');
     if (stage.kind === 'fork') text += '### 终章分流\n\n' + line.routeIds.map(id => { const r = data.routes.find(r => r.id === id); return `- [${r.title}](route-${id.toLowerCase()}.md)：${r.summary}`; }).join('\n') + '\n\n';
   }
-  await writeFile(path.join(root, 'docs', 'storylines', `${line.slug}.md`), rightsNotice + text.trimEnd() + '\n');
+  await writeFile(path.join(root, 'docs', 'storylines', `${line.slug}.md`), rightsNotice + forDocs(text) + '\n');
   storylineIndex += `- [${line.title}：${line.subtitle}](${line.slug}.md)\n`;
 }
 storylineIndex += '\n## 五条终章路线\n\n';
@@ -126,14 +142,14 @@ for (const r of data.routes) {
   let text = `# ${r.id} — ${r.titleEn} / ${r.title}\n\n革命高点：${r.peak}\n\n${r.summary}\n\n> 本页只串联本条路线。其他四条互斥，不是后续章节。所有路线汇入M64，E01固定，其余个人结局按条件组合。\n\n`;
   text += missionIds.map(id => fullNarrative(data.missions.find(m => m.id === id))).join('');
   text += '## 尾声候选\n\n' + data.missions.filter(m => m.type === 'epilogue').map(fullNarrative).join('');
-  await writeFile(path.join(root, 'docs', 'storylines', `route-${r.id.toLowerCase()}.md`), rightsNotice + text.trimEnd() + '\n');
+  await writeFile(path.join(root, 'docs', 'storylines', `route-${r.id.toLowerCase()}.md`), rightsNotice + forDocs(text) + '\n');
   storylineIndex += `- [${r.title}](route-${r.id.toLowerCase()}.md)\n`;
 }
 await writeFile(path.join(root, 'docs', 'storylines', 'README.md'), storylineIndex);
 await mkdir(path.join(root, 'src', 'generated'), { recursive: true });
 await mkdir(path.join(root, 'public'), { recursive: true });
 await writeFile(path.join(root, 'src', 'generated', 'narrative.json'), JSON.stringify(data, null, 2) + '\n');
-await writeFile(path.join(root, 'public', 'ALL_POWER_Narrative_Bible_V5.md'), markdown);
+await writeFile(path.join(root, 'public', 'ALL_POWER_Narrative_Bible_V5.md'), markdown.replaceAll('](public/', '](https://pannic17.github.io/GD-AllPower/'));
 await writeFile(path.join(root, 'public', 'ALL_POWER_Simone_Character_Design.md'), await readFile(path.join(root, 'docs', 'Simone_Character_Design.md'), 'utf8'));
 await writeFile(path.join(root, 'public', 'LICENSE.txt'), license);
 await writeFile(path.join(root, 'public', '.nojekyll'), '');

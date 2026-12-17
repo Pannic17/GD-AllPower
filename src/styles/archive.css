@@ -352,8 +352,8 @@ main {
 }
 .mission {
   display: grid;
-  grid-template-columns: 65px minmax(0, 1fr) 80px;
-  gap: 12px;
+  grid-template-columns: clamp(140px, 18vw, 208px) minmax(0, 1fr) 80px;
+  gap: 20px;
   padding: 20px 0;
   border-top: 1px solid var(--line);
   cursor: pointer;
@@ -363,11 +363,47 @@ main {
 .mission:hover {
   background: var(--surface);
 }
+.mission-cover {
+  position: relative;
+  align-self: start;
+}
+.mission-cover img,
+.mission-scene img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
 .mission-id {
-  font-family: var(--serif);
-  font-size: 16px;
-  color: var(--red);
-  padding-top: 2px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  color: #fff6e4;
+  background: #291b17ed;
+  padding: 3px 10px;
+  font: 600 15px/1.5 var(--serif);
+  letter-spacing: 0.04em;
+}
+.mission-scene {
+  max-width: 900px;
+  margin: 22px 0 28px;
+  break-inside: avoid;
+}
+.mission-scene.compact {
+  max-width: 440px;
+}
+.mission-scene button {
+  display: block;
+  width: 100%;
+  padding: 0;
+  cursor: zoom-in;
+}
+.mission-scene figcaption {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.65;
+  padding: 8px 0 0;
 }
 .mission h3 {
   font-size: 19px;
@@ -890,9 +926,12 @@ dialog .sub {
     font-size: 14px;
   }
   .mission {
-    grid-template-columns: 42px minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1fr);
     gap: 8px;
     padding: 18px 0;
+  }
+  .mission-cover {
+    margin-bottom: 6px;
   }
   .mission h3 {
     font-size: 17px;

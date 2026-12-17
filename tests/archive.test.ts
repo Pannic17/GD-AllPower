@@ -264,6 +264,25 @@ describe("archive navigation and content", () => {
     expect(app.find(".empty").exists()).toBe(true);
     expect(router.currentRoute.value.query.q).toBe("不存在的任务XYZ");
   });
+  it("illustrates every mission and keeps the scene viewer inside its own collection", async () => {
+    const { app } = await open("/missions?mission=M05");
+    const scenes = archive.missions.map((m) => m.illustration);
+    expect(new Set(scenes.map((scene) => scene.src)).size).toBe(93);
+    expect(app.findAll(".mission-cover img")).toHaveLength(93);
+    expect(app.find(".mission-scene img").attributes("src")).toContain(
+      "missions/m05.webp",
+    );
+    await app.find(".mission-scene button").trigger("click");
+    await flushPromises();
+    const lightbox = app.find("dialog.concept-lightbox");
+    expect(lightbox.attributes()).toHaveProperty("open");
+    await lightbox.trigger("keydown", { key: "ArrowRight" });
+    await flushPromises();
+    expect(lightbox.find("img").attributes("src")).toContain(scenes[5].src);
+    await lightbox.trigger("cancel");
+    await flushPromises();
+    expect(app.find("dialog").attributes()).toHaveProperty("open");
+  });
   it("opens a shared mission URL with full narrative and historical mapping", async () => {
     const { app, router } = await open("/missions?mission=M57");
     expect(app.find("dialog").attributes()).toHaveProperty("open");

@@ -1,14 +1,13 @@
 <script setup lang="ts">
 import { computed, nextTick, ref, watch } from "vue";
 import { useRoute } from "vue-router";
-import { conceptGallery } from "../data/gallery";
 import { assetUrl } from "../data/archive";
 import { useConceptGallery } from "../composables/useConceptGallery";
-const { selected, close, move } = useConceptGallery();
+const { selected, gallery, close, move } = useConceptGallery();
 const dialog = ref<HTMLDialogElement>();
 const route = useRoute();
 const index = computed(
-  () => conceptGallery.findIndex((a) => a.id === selected.value?.id) + 1,
+  () => gallery.value.findIndex((a) => a.id === selected.value?.id) + 1,
 );
 watch(
   selected,
@@ -54,7 +53,7 @@ function backdrop(event: MouseEvent) {
         <div>
           <span
             >{{ String(index).padStart(2, "0") }} /
-            {{ String(conceptGallery.length).padStart(2, "0") }}</span
+            {{ String(gallery.length).padStart(2, "0") }}</span
           >
           <p>{{ selected.year }} · {{ selected.caption }}</p>
           <small>原创生成的虚构场景概念，不是历史照片或定稿关卡。</small>

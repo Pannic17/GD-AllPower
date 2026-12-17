@@ -1,0 +1,374 @@
+{
+  "M01": {
+    "src": "chapters/prologue/schoolhouse-door.webp",
+    "alt": "州立大学校门前的入学队伍"
+  },
+  "M02": {
+    "src": "chapters/prologue/silent-broadcast.webp",
+    "alt": "一家人围在桌前听收音机里的消息"
+  },
+  "M03": {
+    "src": "chapters/act-1/west-end-night.webp",
+    "alt": "夜色中的西区街口"
+  },
+  "M04": {
+    "src": "chapters/act-1/clarence-office.webp",
+    "alt": "Clarence在办公室接待Simone"
+  },
+  "M05": {
+    "src": "missions/m05.webp",
+    "alt": "天亮时，洗衣房的折衣台上摊满了计件票"
+  },
+  "M06": {
+    "src": "factions/fbi/interior.webp",
+    "alt": "联邦办公室的录音机和档案柜"
+  },
+  "M07": {
+    "src": "missions/m07.webp",
+    "alt": "周日晚餐桌上，Isaiah拿出旧医疗登记卡"
+  },
+  "M08": {
+    "src": "missions/m08.webp",
+    "alt": "Simone隔着车窗目送Leon登车"
+  },
+  "M09": {
+    "src": "missions/m09.webp",
+    "alt": "空讲台上留下话筒和半杯水，听众在台下低声交谈"
+  },
+  "M10": {
+    "src": "missions/m10.webp",
+    "alt": "霓虹灯下的Velvet街区咖啡馆"
+  },
+  "M11": {
+    "src": "chapters/act-1/velvet-home.webp",
+    "alt": "住户围坐长桌商量新家的规矩"
+  },
+  "M12": {
+    "src": "organizations/founding-hall.webp",
+    "alt": "第一间党部里，筹备成员围着小桌开会"
+  },
+  "M13": {
+    "src": "chapters/act-2/organizing-room.webp",
+    "alt": "桌上散放着纲领草稿和居民来信"
+  },
+  "M14": {
+    "src": "factions/ncpd/exterior.webp",
+    "alt": "巡警和行人聚集在西区警察局外"
+  },
+  "M15": {
+    "src": "factions/state/exterior.webp",
+    "alt": "州议会大楼前聚集的市民"
+  },
+  "M16": {
+    "src": "organizations/survival-programs.webp",
+    "alt": "志愿者们在热闹的公共厨房里分餐"
+  },
+  "M17": {
+    "src": "chapters/act-2/morning-table.webp",
+    "alt": "公共厨房里，孩子们围桌吃早餐"
+  },
+  "M18": {
+    "src": "chapters/act-2/community-clinic.webp",
+    "alt": "社区诊所的候诊室"
+  },
+  "M19": {
+    "src": "storylines/revolution/founding-table.webp",
+    "alt": "四把椅子围着党部的会议桌"
+  },
+  "M20": {
+    "src": "missions/m20.webp",
+    "alt": "法院前，志愿者为等候的家属送上热饮"
+  },
+  "M21": {
+    "src": "chapters/act-3/empty-chair.webp",
+    "alt": "党部会议桌前空出的主位"
+  },
+  "M22": {
+    "src": "factions/bellandi/interior.webp",
+    "alt": "市长与社区代表在长桌旁会谈"
+  },
+  "M23": {
+    "src": "factions/capital/exterior.webp",
+    "alt": "军工企业的厂房与装卸区"
+  },
+  "M24": {
+    "src": "storylines/medicine/clinic-records.webp",
+    "alt": "Vivian逐页比对多年的就诊档案"
+  },
+  "M25": {
+    "src": "factions/medicine/interior.webp",
+    "alt": "大学研究室里摊开的实验记录"
+  },
+  "M26": {
+    "src": "missions/m26.webp",
+    "alt": "市政清洁工在街边歇脚，身后堆着待清运的垃圾桶"
+  },
+  "M27": {
+    "src": "missions/m27.webp",
+    "alt": "橱窗破碎的街道上，居民俯身清扫玻璃"
+  },
+  "M28": {
+    "src": "missions/m28.webp",
+    "alt": "Simone握着电话，街对面是受损的西区警察局"
+  },
+  "M29": {
+    "src": "storylines/veterans/homecoming-workshop.webp",
+    "alt": "返乡的退伍军人在修理厂里工作"
+  },
+  "M30": {
+    "src": "missions/m30.webp",
+    "alt": "竞选列车旁，一名男子举着收音机，候车的人屏息听着"
+  },
+  "M31": {
+    "src": "missions/m31.webp",
+    "alt": "小餐馆里的顾客望着电视上的大选报道"
+  },
+  "M32": {
+    "src": "missions/m32.webp",
+    "alt": "Simone和同伴在餐馆里收听来自古巴的广播"
+  },
+  "M33": {
+    "src": "chapters/act-3/blackwood-before.webp",
+    "alt": "Blackwood庆典当天的街市"
+  },
+  "M34": {
+    "src": "chapters/act-3/blackwood-after.webp",
+    "alt": "轰炸过后，街坊们在受损的房屋前聚集"
+  },
+  "M35": {
+    "src": "chapters/act-4/rainbow-relief.webp",
+    "alt": "居民和救援人员围桌商议重建"
+  },
+  "M36": {
+    "src": "missions/m36.webp",
+    "alt": "安置点外，Simone在车盖上签字，车里堆着毛毯"
+  },
+  "M37": {
+    "src": "coalition/coalition-hall.webp",
+    "alt": "不同街区的代表在联合会议上交谈"
+  },
+  "M38": {
+    "src": "storylines/betrayal/coalition-empty-chair.webp",
+    "alt": "Franklin留下的折椅和未收起的餐具"
+  },
+  "M39": {
+    "src": "chapters/act-4/mourning-hall.webp",
+    "alt": "悼念Franklin的会场里，鲜花摆在前排"
+  },
+  "M40": {
+    "src": "missions/m40.webp",
+    "alt": "一件外套挂在墙边，桌上留下摊开的文件和一只搪瓷杯"
+  },
+  "M41": {
+    "src": "storylines/justice/legal-defense.webp",
+    "alt": "庭审日，家属和记者守在法院台阶上"
+  },
+  "M42": {
+    "src": "storylines/bellandi/deeds-and-keys.webp",
+    "alt": "租约、支出凭证和两套账目铺满桌面"
+  },
+  "M43": {
+    "src": "chapters/act-4/blood-money.webp",
+    "alt": "受勒索的店主站在柜台后清点收入"
+  },
+  "M44": {
+    "src": "missions/m44.webp",
+    "alt": "夜店门前，两名女性向围拢的人群讲话"
+  },
+  "M45": {
+    "src": "missions/m45.webp",
+    "alt": "校园台阶上落下一本书，学生们在草坪上互相搀扶"
+  },
+  "M46": {
+    "src": "factions/university/interior.webp",
+    "alt": "师生在大学教室里筹备声援活动"
+  },
+  "M47": {
+    "src": "chapters/act-5/return-to-streets.webp",
+    "alt": "Trey重访社区的公共活动室"
+  },
+  "M48": {
+    "src": "missions/m48.webp",
+    "alt": "代表团在北京的车间听女工介绍车床"
+  },
+  "M49": {
+    "src": "missions/m49.webp",
+    "alt": "中央会议桌上，一台盘式录音机正在播放讲话"
+  },
+  "M50": {
+    "src": "factions/county-police/interior.webp",
+    "alt": "探视者在县监狱的等候室里排队"
+  },
+  "M51": {
+    "src": "chapters/act-5/two-lines.webp",
+    "alt": "代表大会上，两条路线的支持者面对面辩论"
+  },
+  "M52": {
+    "src": "chapters/act-5/local-writer.webp",
+    "alt": "窗边的写作者与街对面的老城区"
+  },
+  "M53": {
+    "src": "chapters/act-6/commonwealth-courtyard.webp",
+    "alt": "第二共同体的街坊在院落里工作"
+  },
+  "M54": {
+    "src": "storylines/revolution/residents-assembly.webp",
+    "alt": "居民大会上，妇女举手要求发言"
+  },
+  "M55": {
+    "src": "chapters/act-6/human-files.webp",
+    "alt": "诊所里，调查人员整理证词和病历"
+  },
+  "M56": {
+    "src": "chapters/act-6/winter-records.webp",
+    "alt": "夜色中，Simone和同伴在窗前核对档案"
+  },
+  "M57": {
+    "src": "storylines/betrayal/evidence-between-friends.webp",
+    "alt": "两把椅子之间摆着卷宗和证物"
+  },
+  "M58": {
+    "src": "storylines/black-winter/public-archive.webp",
+    "alt": "新闻编辑部逐份查验公开档案"
+  },
+  "M59": {
+    "src": "missions/m59.webp",
+    "alt": "雨夜的街边，一副眼镜落在路沿下"
+  },
+  "M60": {
+    "src": "missions/m60.webp",
+    "alt": "送葬的队伍撑着伞，沿街缓缓前行"
+  },
+  "M61": {
+    "src": "storylines/justice/handover-ledger.webp",
+    "alt": "交接时的名册、账本与待签文件"
+  },
+  "M62": {
+    "src": "storylines/veterans/cleared-camp.webp",
+    "alt": "清场后空旷的营地和遗下的生活用品"
+  },
+  "M63": {
+    "src": "chapters/act-7/last-gathering.webp",
+    "alt": "紧急会议前，代表们穿过临时营地"
+  },
+  "M64": {
+    "src": "storylines/revolution/office-after.webp",
+    "alt": "敞开的党部大门和打包中的纸箱"
+  },
+  "B01": {
+    "src": "factions/federal/exterior.webp",
+    "alt": "联邦办公楼前聚集的记者与行人"
+  },
+  "B02": {
+    "src": "chapters/act-7/route-purge.webp",
+    "alt": "关门停业的商铺和街区办公室"
+  },
+  "B03": {
+    "src": "chapters/epilogue/surviving-streets.webp",
+    "alt": "街坊们在依旧开张的店铺前停留"
+  },
+  "B04": {
+    "src": "storylines/veterans/camp-kitchen.webp",
+    "alt": "营地厨房外，志愿者和老兵等候开饭"
+  },
+  "B05": {
+    "src": "factions/state-police/interior.webp",
+    "alt": "州警在城区地图前部署宵禁"
+  },
+  "B06": {
+    "src": "chapters/act-7/route-rainbow.webp",
+    "alt": "联盟散场后，各支队伍从街口分开"
+  },
+  "B07": {
+    "src": "coalition/delegates.webp",
+    "alt": "各社区代表参加人民议会"
+  },
+  "B08": {
+    "src": "missions/b08.webp",
+    "alt": "市中心的金融街与远处的住宅区"
+  },
+  "B09": {
+    "src": "factions/community/interior.webp",
+    "alt": "代表们在预算会上争论共同基金的分配"
+  },
+  "B10": {
+    "src": "chapters/act-7/route-commune.webp",
+    "alt": "仍在运转的街区合作社"
+  },
+  "B11": {
+    "src": "missions/b11.webp",
+    "alt": "投票人将选票投入木制票箱"
+  },
+  "B12": {
+    "src": "missions/b12.webp",
+    "alt": "市政厅前的广场与石阶"
+  },
+  "B13": {
+    "src": "coalition/mutual-aid.webp",
+    "alt": "志愿者在街边接力搬运物资"
+  },
+  "B14": {
+    "src": "factions/state/interior.webp",
+    "alt": "州府走廊里等待答复的市政代表"
+  },
+  "B15": {
+    "src": "chapters/act-7/route-government.webp",
+    "alt": "市政会议结束前的最后一轮交接"
+  },
+  "B16": {
+    "src": "missions/b16.webp",
+    "alt": "从高处俯瞰行政中心与河岸街区"
+  },
+  "B17": {
+    "src": "organizations/people-assembly.webp",
+    "alt": "临时政府与各界代表召开会议"
+  },
+  "B18": {
+    "src": "factions/federal/interior.webp",
+    "alt": "电视演播室的摄影机和总统讲台"
+  },
+  "B19": {
+    "src": "chapters/act-7/route-republic.webp",
+    "alt": "军用车辆驶入居民街道"
+  },
+  "B20": {
+    "src": "missions/b20.webp",
+    "alt": "临时政府的工作人员抱着纸箱走下台阶"
+  },
+  "B21": {
+    "src": "organizations/after-the-party.webp",
+    "alt": "党部人去楼空，邻近厨房仍有灯光"
+  },
+  "E01": {
+    "src": "chapters/epilogue/fade-out.webp",
+    "alt": "离城列车旁的行李与送行人"
+  },
+  "E02": {
+    "src": "missions/e02.webp",
+    "alt": "深夜的西区街道与灯火未熄的店铺"
+  },
+  "E03": {
+    "src": "missions/e03.webp",
+    "alt": "狱中的Simone在窗下读家书"
+  },
+  "E04": {
+    "src": "missions/e04.webp",
+    "alt": "Simone在窗前拆阅特赦文件"
+  },
+  "E05": {
+    "src": "missions/e05.webp",
+    "alt": "Simone走下法院台阶，街道就在眼前"
+  },
+  "E06": {
+    "src": "storylines/bellandi/network-after.webp",
+    "alt": "办公室的书桌上放着电话和文件"
+  },
+  "E07": {
+    "src": "characters/simone/off-duty-afro.webp",
+    "alt": "Simone独自在小餐馆里歇脚"
+  },
+  "E08": {
+    "src": "chapters/epilogue/open-door.webp",
+    "alt": "革命过后重新开张的街区店铺"
+  }
+}

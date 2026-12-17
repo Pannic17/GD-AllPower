@@ -1,3 +1,5 @@
+import type { ConceptArt } from "./city";
+
 export type MissionType = "main" | "branch" | "epilogue";
 export interface Mission {
   id: string;
@@ -14,6 +16,7 @@ export interface Mission {
   routeId?: string;
   category?: string;
   storylineIds: string[];
+  illustration: ConceptArt;
   story: string[];
   dialogue: { speaker: string; text: string }[];
   aftermath: string;
