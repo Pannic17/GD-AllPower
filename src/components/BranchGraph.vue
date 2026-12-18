@@ -86,6 +86,7 @@ function selectRoute(id: string) {
 }
 </script>
 <template>
+  <slot :active-route="activeRoute" :select-route="selectRoute" />
   <div class="note">
     <strong>M63 分流：</strong
     >五条路线互斥，共21个候选分支，最后汇入M64。E01固定；E02—E07按法律处境与社会身份选择或组合，E08开启革命之后。
